@@ -1,0 +1,57 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "e-pawn",
+  "start": 0.24,
+  "end": 0.8
+ },
+ {
+  "w": "took",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "w": "back,",
+  "start": 1.12,
+  "end": 1.76
+ },
+ {
+  "w": "and",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "the",
+  "start": 1.96,
+  "end": 2.0
+ },
+ {
+  "w": "light",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "w": "bishop",
+  "start": 2.4,
+  "end": 2.72
+ },
+ {
+  "w": "developed",
+  "start": 2.8,
+  "end": 3.36
+ },
+ {
+  "w": "to",
+  "start": 3.44,
+  "end": 3.52
+ },
+ {
+  "w": "d3.",
+  "start": 3.6,
+  "end": 4.48
+ }
+]

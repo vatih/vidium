@@ -1,0 +1,52 @@
+[
+ {
+  "w": "Why",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "resign?",
+  "start": 0.32,
+  "end": 1.36
+ },
+ {
+  "w": "The",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "w": "white",
+  "start": 1.6,
+  "end": 1.84
+ },
+ {
+  "w": "king",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "w": "had",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "w": "just",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "w": "one",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "w": "square",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "w": "left.",
+  "start": 3.52,
+  "end": 4.4
+ }
+]

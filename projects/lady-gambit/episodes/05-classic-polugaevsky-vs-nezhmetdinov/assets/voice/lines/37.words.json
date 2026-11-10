@@ -1,0 +1,67 @@
+[
+ {
+  "w": "One",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "queen",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "w": "given",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "w": "up,",
+  "start": 0.96,
+  "end": 1.44
+ },
+ {
+  "w": "one",
+  "start": 1.52,
+  "end": 1.76
+ },
+ {
+  "w": "king",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "w": "hunted",
+  "start": 2.16,
+  "end": 2.56
+ },
+ {
+  "w": "down.",
+  "start": 3.0,
+  "end": 3.48
+ },
+ {
+  "w": "See",
+  "start": 3.52,
+  "end": 3.6
+ },
+ {
+  "w": "you",
+  "start": 3.64,
+  "end": 3.68
+ },
+ {
+  "w": "next",
+  "start": 3.76,
+  "end": 4.0
+ },
+ {
+  "w": "game,",
+  "start": 4.12,
+  "end": 4.32
+ },
+ {
+  "w": "darlings.",
+  "start": 4.44,
+  "end": 5.28
+ }
+]

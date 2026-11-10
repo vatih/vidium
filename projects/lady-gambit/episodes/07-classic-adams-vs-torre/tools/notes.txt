@@ -1,0 +1,47 @@
+Edwin Adams vs Carlos Torre · Philidor Defense
+ply  move       eval   engine-best (swing)      facts
+  1  1.e4         +0.3                          opens line for bishop f1, queen d1
+  2  1...e5       +0.4                          opens line for bishop f8, queen d8
+  3  2.Nf3        +0.4                          hits pawn e5 (loose); threat Nxe5
+  4  2...d6       +0.6                          opens line for bishop c8
+  5  3.d4         +0.5                          pawn break; opens line for bishop c1, queen d1; threat dxe5
+  6  3...exd4     +0.6                          takes pawn
+  7  4.Qxd4       +0.5                          takes pawn
+  8  4...Nc6      +0.4                          hits queen d4; threat Nxd4
+  9  5.Bb5        +0.4                          pins knight c6 to king
+ 10  5...Bd7      +0.5                          opens line for queen d8; threat Nxd4
+ 11  6.Bxc6       +0.5                          takes knight; hits pawn b7 (loose); pins bishop d7 to king; threat Bxd7+
+ 12  6...Bxc6     +0.5                          takes bishop
+ 13  7.Nc3        +0.4                          
+ 14  7...Nf6      +0.4                          
+ 15  8.O-O        +0.2                          castles short; threat Rd1
+ 16  8...Be7      +0.2                          
+ 17  9.Nd5        +0.1                          
+ 18  9...Bxd5     +0.2                          takes knight; threat Bxe4
+ 19  10.exd5      +0.3                          takes bishop; opens line for queen d4
+ 20  10...O-O     +0.2                          castles short
+ 21  11.Bg5       +0.1                          opens line for rook a1, rook f1
+ 22  11...c6      +0.2                          pawn break; opens line for queen d8
+ 23  12.c4        -0.1                          
+ 24  12...cxd5    -0.1                          takes pawn
+ 25  13.cxd5      -0.1                          takes pawn; opens line for queen d4
+ 26  13...Re8     -0.1                          
+ 27  14.Rfe1      -0.1                          
+ 28  14...a5      +0.1                          opens line for rook a8
+ 29  15.Re2       +0.1                          opens line for rook a1
+ 30  15...Rc8     +0.5                          
+ 31  16.Rae1      +0.4                          threat Bxf6
+ 32  16...Qd7     +0.5                          
+ 33  17.Bxf6      +0.5                          takes knight; threat Bxe7
+ 34  17...Bxf6    +0.6                          takes bishop; hits queen d4; opens line for rook e8; threat Rxe2
+ 35  18.Qg4       +0.3                          hits queen d7 (loose); pins pawn g7 to king; threat Qxd7
+ 36  18...Qb5     +0.3                          hits pawn d5 (loose); threat Qxe2
+ 37  19.Qc4       +0.3                          hits queen b5 (loose); threat Qxb5
+ 38  19...Qd7     +0.3                          threat Rxe2
+ 39  20.Qc7       +0.3                          hits pawn a5 (loose), pawn b7 (loose), queen d7 (loose); threat Qxd7
+ 40  20...Qb5     +0.3                          hits pawn d5 (loose); threat Be5
+ 41  21.a4        +5.0                          hits queen b5 (loose); threat axb5
+ 42  21...Qxa4    +5.5                          takes pawn; threat Red8
+ 43  22.Re4       +6.1                          hits queen a4 (loose); opens line for rook e1
+ 44  22...Qb5     +7.9  Bd4 (-1.8)              hits pawn b2 (loose), pawn d5 (loose); threat Red8
+ 45  23.Qxb7      +8.9                          takes pawn; hits queen b5 (loose)

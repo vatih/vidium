@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suara Lady Gambit</title>
+<style>
+  :root { --bg:#fdf6f8; --card:#fff; --ink:#2b1d24; --muted:#7a6570; --line:#efd9e1; --accent:#c4577c; --warn:#b5543a; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1d161a; --card:#271e23; --ink:#f5e9ee; --muted:#b39aa6; --line:#3a2c33; --accent:#ef93b2; --warn:#f0a080; } }
+  :root[data-theme="dark"] { --bg:#1d161a; --card:#271e23; --ink:#f5e9ee; --muted:#b39aa6; --line:#3a2c33; --accent:#ef93b2; --warn:#f0a080; }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, sans-serif; padding:32px 16px 64px }
+  main { max-width:1000px; margin:0 auto }
+  h1 { font-size:28px; margin:0 0 6px }
+  .lead { color:var(--muted); margin:0 0 8px }
+  blockquote { margin:16px 0 28px; padding:12px 16px; border-left:3px solid var(--accent); background:var(--card); border-radius:0 8px 8px 0; font-style:italic }
+  table { width:100%; border-collapse:separate; border-spacing:0 10px }
+  th { text-align:left; font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); font-weight:600; padding:0 12px }
+  td { background:var(--card); padding:14px 12px; vertical-align:top; border-top:1px solid var(--line); border-bottom:1px solid var(--line) }
+  td:first-child { border-left:1px solid var(--line); border-radius:10px 0 0 10px; width:26% }
+  td:last-child { border-right:1px solid var(--line); border-radius:0 10px 10px 0 }
+  .name { font-weight:700 } .desc { color:var(--muted); font-size:14px; margin-top:4px }
+  audio { width:100%; height:36px }
+  .warn { color:var(--warn); font-size:13px; margin-top:6px }
+  td.round { background:none; border:0; padding:18px 4px 2px; font-weight:700; color:var(--accent); font-size:14px; text-transform:uppercase; letter-spacing:.06em }
+  @media (max-width:700px) {
+    table, tbody, tr, td { display:block; width:100% } thead { display:none }
+    tr { margin-bottom:14px } td, td:first-child, td:last-child { width:100%; border-radius:0; border:1px solid var(--line); border-top:0 }
+    td:first-child { border-top:1px solid var(--line); border-radius:10px 10px 0 0 } td:last-child { border-radius:0 0 10px 10px }
+    td[data-l]::before { content:attr(data-l); display:block; font-size:12px; color:var(--muted); text-transform:uppercase; margin-bottom:4px }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Suara Lady Gambit</h1>
+  <p class="lead">Kolom kiri: suara dari deskripsi (VoxCPM2). Kolom kanan: suara yang sama ditiru Chatterbox dengan ekspresi dinaikkan (exaggeration 0.75).</p>
+  <blockquote>"Alright darlings, let's see who blunders first. Oh, the knight is feeling brave today. Watch the bishop, she's eyeing f7… and boom! Ohhh, that's nasty. Checkmate, sweetie. See you next game."</blockquote>
+  <table>
+    <thead><tr><th>Kandidat</th><th>VoxCPM2</th><th>Chatterbox</th></tr></thead>
+    <tbody>
+      <tr><td colspan="3" class="round">Putaran 3 · nuansa Lauren (ramah, menenangkan, lembut), 30-an, ceria · dibuat dari teks saja</td></tr>
+      <tr>
+        <td><div class="name">Acuan nuansa: Lauren</div><div class="desc">ElevenLabs. Hanya untuk didengar, tidak dipakai untuk clone</div></td>
+        <td data-l="Acuan" colspan="2"><audio controls preload="none" src="elevenlabs-lauren.mp3"></audio></td>
+      </tr>
+      <tr>
+        <td><div class="name">I · Friendly</div><div class="desc">Awal 30-an, hangat, lembut, menenangkan, tersenyum</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-i-friendly30.wav"></audio></td>
+        <td data-l="Chatterbox">—</td>
+      </tr>
+      <tr>
+        <td><div class="name">J · Comforting</div><div class="desc">30-an, bicara lembut dan tenang tapi ceria, menenangkan</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-j-comfort30.wav"></audio></td>
+        <td data-l="Chatterbox">—</td>
+      </tr>
+      <tr>
+        <td><div class="name">K · Soft &amp; bright</div><div class="desc">Sekitar 30, lembut sedikit berdesah, akrab, ceria</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-k-softbright30.wav"></audio></td>
+        <td data-l="Chatterbox">—</td>
+      </tr>
+      <tr>
+        <td><div class="name">L · Cozy host</div><div class="desc">30-an, lembut dan menenangkan seperti host podcast santai</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-l-cozyhost30.wav"></audio></td>
+        <td data-l="Chatterbox">—</td>
+      </tr>
+      <tr><td colspan="3" class="round">Putaran 2 · feminin, dewasa (30-an), ceria</td></tr>
+      <tr>
+        <td><div class="name">E · Warm</div><div class="desc">30-an, hangat, ceria, bicara sambil tersenyum</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-e-warm30.wav"></audio></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-e-warm30.wav"></audio></td>
+      </tr>
+      <tr>
+        <td><div class="name">F · Elegant</div><div class="desc">Pertengahan 30-an, anggun, percaya diri, ada tawa ringan</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-f-elegant30.wav"></audio></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-f-elegant30.wav"></audio></td>
+      </tr>
+      <tr>
+        <td><div class="name">G · Host</div><div class="desc">30-an, ceria seperti penyiar radio yang ramah</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-g-host30.wav"></audio><div class="warn">Menambah kalimat sendiri di akhir</div></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-g-host30.wav"></audio></td>
+      </tr>
+      <tr>
+        <td><div class="name">H · Sweet</div><div class="desc">Sekitar 35, lembut dan manis, tapi ceria dan suka menggoda</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-h-sweet30.wav"></audio></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-h-sweet30.wav"></audio><div class="warn">Kurang jelas: "blenders", "of seven"</div></td>
+      </tr>
+      <tr><td colspan="3" class="round">Putaran 1</td></tr>
+      <tr>
+        <td><div class="name">A · Playful</div><div class="desc">Perempuan 20-an, usil, energik, aksen Amerika</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-a-playful.wav"></audio></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-a-playful.wav"></audio></td>
+      </tr>
+      <tr>
+        <td><div class="name">B · Sassy British</div><div class="desc">Percaya diri, sarkastis, aksen Inggris</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-b-sassy-uk.wav"></audio></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-b-sassy-uk.wav"></audio></td>
+      </tr>
+      <tr>
+        <td><div class="name">C · Streamer</div><div class="desc">Ceria, cepat, suka cekikikan, aksen Amerika</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-c-streamer.wav"></audio></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-c-streamer.wav"></audio><div class="warn">"f7" terbaca "of seven"</div></td>
+      </tr>
+      <tr>
+        <td><div class="name">D · Smoky</div><div class="desc">Suara rendah, humor kering, santai</div></td>
+        <td data-l="VoxCPM2"><audio controls preload="none" src="voxcpm-d-smoky.wav"></audio></td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-d-smoky.wav"></audio></td>
+      </tr>
+      <tr>
+        <td><div class="name">Chatterbox bawaan</div><div class="desc">Suara default Chatterbox, tanpa referensi</div></td>
+        <td data-l="VoxCPM2">—</td>
+        <td data-l="Chatterbox"><audio controls preload="none" src="chatterbox-default.wav"></audio><div class="warn">"f7" terbaca "fovin'"</div></td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>

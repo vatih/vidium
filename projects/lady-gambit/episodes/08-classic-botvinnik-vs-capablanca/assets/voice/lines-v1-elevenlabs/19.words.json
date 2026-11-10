@@ -1,0 +1,57 @@
+[
+ {
+  "w": "Botvinnik",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "w": "pushed",
+  "start": 0.64,
+  "end": 1.04
+ },
+ {
+  "w": "e4,",
+  "start": 1.12,
+  "end": 1.973
+ },
+ {
+  "w": "and",
+  "start": 2.027,
+  "end": 2.08
+ },
+ {
+  "w": "Capablanca",
+  "start": 2.2,
+  "end": 2.88
+ },
+ {
+  "w": "grabbed",
+  "start": 2.96,
+  "end": 3.28
+ },
+ {
+  "w": "the",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "w": "a-pawn",
+  "start": 3.6,
+  "end": 4.08
+ },
+ {
+  "w": "with",
+  "start": 4.12,
+  "end": 4.16
+ },
+ {
+  "w": "his",
+  "start": 4.24,
+  "end": 4.4
+ },
+ {
+  "w": "queen.",
+  "start": 4.84,
+  "end": 5.36
+ }
+]

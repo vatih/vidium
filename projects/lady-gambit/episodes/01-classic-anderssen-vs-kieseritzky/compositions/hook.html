@@ -1,0 +1,41 @@
+<template>
+  <style>
+    @font-face{font-family:'Bitter';font-weight:400;src:url('assets/fonts/bitter-400.woff2') format('woff2')}
+@font-face{font-family:'Bitter';font-weight:700;src:url('assets/fonts/bitter-700.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-weight:400;src:url('assets/fonts/work-sans-400.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-weight:600;src:url('assets/fonts/work-sans-600.woff2') format('woff2')}
+@font-face{font-family:'DM Mono';font-weight:500;src:url('assets/fonts/dm-mono-500.woff2') format('woff2')}
+    #root { position:absolute; inset:0; --ground:#3A2531;--light:#FDEFF2;--dark:#EFB6C5;--hl:#93C9A6;--ink:#FBF3F5;--accent:#F49AB4;--threat:#E2506F;--plan:#93C9A6;--trap:#9A7BD0 }
+    #hk-back { position:absolute; left:140px; top:560px; width:800px; height:800px; border-radius:6px;
+      background:rgba(58,37,49,.82) }
+    #hk-text { position:absolute; left:196px; width:688px; top:672px; margin:0;
+      font:700 70px/1.12 'Bitter', serif; color:var(--ink); letter-spacing:-.01em }
+    #hk-text .acc { color:var(--accent) }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hk-back"></div>
+    <p id="hk-text"><span id="hw0">In</span> <span id="hw1">this</span> <span id="hw2">game,</span> <span id="hw3">Anderssen</span> <span id="hw4">gave</span> <span id="hw5">away</span> <span id="hw6" class="acc">both</span> <span id="hw7" class="acc">rooks,</span> <span id="hw8" class="acc">a</span> <span id="hw9" class="acc">bishop,</span> <span id="hw10">and</span> <span id="hw11" class="acc">his</span> <span id="hw12" class="acc">queen,</span> <span id="hw13">and</span> <span id="hw14">still</span> <span id="hw15">won.</span></p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#hk-text span", { opacity: 0.6 }, 0);
+    tl.fromTo("#hw0", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 0.150);
+tl.fromTo("#hw1", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 0.370);
+tl.fromTo("#hw2", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 0.550);
+tl.fromTo("#hw3", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 0.980);
+tl.fromTo("#hw4", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 1.190);
+tl.fromTo("#hw5", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 1.510);
+tl.fromTo("#hw6", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 1.730);
+tl.fromTo("#hw7", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 2.030);
+tl.fromTo("#hw8", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 2.790);
+tl.fromTo("#hw9", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 2.830);
+tl.fromTo("#hw10", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 3.430);
+tl.fromTo("#hw11", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 3.690);
+tl.fromTo("#hw12", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 3.810);
+tl.fromTo("#hw13", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 4.510);
+tl.fromTo("#hw14", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 4.610);
+tl.fromTo("#hw15", {opacity:0.6}, {opacity:1, duration:0.12, immediateRender:false}, 4.850);
+    tl.to(["#hk-back", "#hk-text"], { opacity: 0, duration: 0.35, ease: "power2.in" }, 5.262);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

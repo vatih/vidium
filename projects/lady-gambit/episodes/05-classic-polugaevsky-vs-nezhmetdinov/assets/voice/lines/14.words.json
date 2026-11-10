@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Polugaevsky",
+  "start": 0.0,
+  "end": 0.88
+ },
+ {
+  "w": "closed",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "w": "the",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "w": "door",
+  "start": 1.6,
+  "end": 1.76
+ },
+ {
+  "w": "with",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "w": "f3,",
+  "start": 2.32,
+  "end": 3.093
+ },
+ {
+  "w": "and",
+  "start": 3.147,
+  "end": 3.2
+ },
+ {
+  "w": "the",
+  "start": 3.24,
+  "end": 3.28
+ },
+ {
+  "w": "bishop",
+  "start": 3.36,
+  "end": 3.76
+ },
+ {
+  "w": "jumped",
+  "start": 3.84,
+  "end": 4.08
+ },
+ {
+  "w": "to",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "h6.",
+  "start": 4.48,
+  "end": 5.6
+ }
+]

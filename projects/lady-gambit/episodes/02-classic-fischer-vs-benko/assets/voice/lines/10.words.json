@@ -1,0 +1,102 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "pushed",
+  "start": 0.24,
+  "end": 0.58
+ },
+ {
+  "w": "again",
+  "start": 0.58,
+  "end": 0.92
+ },
+ {
+  "w": "with",
+  "start": 0.92,
+  "end": 1.26
+ },
+ {
+  "w": "F5,",
+  "start": 1.26,
+  "end": 1.9
+ },
+ {
+  "w": "Benko",
+  "start": 2.52,
+  "end": 2.94
+ },
+ {
+  "w": "captured",
+  "start": 2.94,
+  "end": 3.32
+ },
+ {
+  "w": "it,",
+  "start": 3.32,
+  "end": 3.56
+ },
+ {
+  "w": "and",
+  "start": 3.8,
+  "end": 3.98
+ },
+ {
+  "w": "the",
+  "start": 3.98,
+  "end": 4.08
+ },
+ {
+  "w": "White",
+  "start": 4.08,
+  "end": 4.3
+ },
+ {
+  "w": "Queen",
+  "start": 4.3,
+  "end": 4.56
+ },
+ {
+  "w": "took",
+  "start": 4.56,
+  "end": 4.8
+ },
+ {
+  "w": "back,",
+  "start": 4.8,
+  "end": 5.12
+ },
+ {
+  "w": "now",
+  "start": 5.64,
+  "end": 5.9
+ },
+ {
+  "w": "standing",
+  "start": 5.9,
+  "end": 6.3
+ },
+ {
+  "w": "deep",
+  "start": 6.3,
+  "end": 6.68
+ },
+ {
+  "w": "in",
+  "start": 6.68,
+  "end": 6.98
+ },
+ {
+  "w": "Black's",
+  "start": 6.98,
+  "end": 7.4
+ },
+ {
+  "w": "half.",
+  "start": 7.4,
+  "end": 7.6
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "w": "Four",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "offers,",
+  "start": 0.48,
+  "end": 1.2
+ },
+ {
+  "w": "and",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "w": "not",
+  "start": 1.48,
+  "end": 1.6
+ },
+ {
+  "w": "one",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "w": "could",
+  "start": 2.16,
+  "end": 2.24
+ },
+ {
+  "w": "be",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "w": "accepted.",
+  "start": 2.48,
+  "end": 3.6
+ },
+ {
+  "w": "See",
+  "start": 3.68,
+  "end": 3.76
+ },
+ {
+  "w": "you",
+  "start": 3.84,
+  "end": 3.92
+ },
+ {
+  "w": "next",
+  "start": 4.0,
+  "end": 4.16
+ },
+ {
+  "w": "game,",
+  "start": 4.24,
+  "end": 4.52
+ },
+ {
+  "w": "darlings.",
+  "start": 4.56,
+  "end": 5.28
+ }
+]

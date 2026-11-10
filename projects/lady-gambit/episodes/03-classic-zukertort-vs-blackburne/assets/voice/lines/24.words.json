@@ -1,0 +1,62 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "gave",
+  "start": 0.36,
+  "end": 0.48
+ },
+ {
+  "w": "a",
+  "start": 0.56,
+  "end": 0.64
+ },
+ {
+  "w": "bishop",
+  "start": 0.72,
+  "end": 1.04
+ },
+ {
+  "w": "for",
+  "start": 1.12,
+  "end": 1.28
+ },
+ {
+  "w": "it,",
+  "start": 1.36,
+  "end": 1.76
+ },
+ {
+  "w": "and",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "Black",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "w": "recaptured",
+  "start": 2.32,
+  "end": 2.96
+ },
+ {
+  "w": "with",
+  "start": 3.04,
+  "end": 3.12
+ },
+ {
+  "w": "the",
+  "start": 3.2,
+  "end": 3.28
+ },
+ {
+  "w": "d-pawn.",
+  "start": 3.36,
+  "end": 4.48
+ }
+]

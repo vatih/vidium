@@ -1,0 +1,92 @@
+[
+ {
+  "w": "Back",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "in",
+  "start": 0.16,
+  "end": 0.38
+ },
+ {
+  "w": "the",
+  "start": 0.38,
+  "end": 0.48
+ },
+ {
+  "w": "real",
+  "start": 0.48,
+  "end": 0.72
+ },
+ {
+  "w": "game,",
+  "start": 0.72,
+  "end": 1.0
+ },
+ {
+  "w": "a",
+  "start": 1.12,
+  "end": 1.2
+ },
+ {
+  "w": "new",
+  "start": 1.2,
+  "end": 1.4
+ },
+ {
+  "w": "Black",
+  "start": 1.4,
+  "end": 1.62
+ },
+ {
+  "w": "Queen",
+  "start": 1.62,
+  "end": 1.94
+ },
+ {
+  "w": "was",
+  "start": 1.94,
+  "end": 2.14
+ },
+ {
+  "w": "only",
+  "start": 2.14,
+  "end": 2.5
+ },
+ {
+  "w": "moves",
+  "start": 2.5,
+  "end": 2.78
+ },
+ {
+  "w": "away,",
+  "start": 2.78,
+  "end": 3.1
+ },
+ {
+  "w": "so",
+  "start": 3.44,
+  "end": 3.54
+ },
+ {
+  "w": "Topolov",
+  "start": 3.54,
+  "end": 4.14
+ },
+ {
+  "w": "ended",
+  "start": 4.14,
+  "end": 4.38
+ },
+ {
+  "w": "it",
+  "start": 4.38,
+  "end": 4.56
+ },
+ {
+  "w": "there.",
+  "start": 4.56,
+  "end": 4.78
+ }
+]

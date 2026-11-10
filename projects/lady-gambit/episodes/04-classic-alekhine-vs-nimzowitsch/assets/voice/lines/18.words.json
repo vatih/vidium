@@ -1,0 +1,62 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "light-squared",
+  "start": 0.16,
+  "end": 0.8
+ },
+ {
+  "w": "bishop",
+  "start": 0.88,
+  "end": 1.28
+ },
+ {
+  "w": "arrived",
+  "start": 1.4,
+  "end": 1.68
+ },
+ {
+  "w": "on",
+  "start": 1.76,
+  "end": 1.92
+ },
+ {
+  "w": "b5,",
+  "start": 2.0,
+  "end": 2.96
+ },
+ {
+  "w": "and",
+  "start": 3.0,
+  "end": 3.04
+ },
+ {
+  "w": "the",
+  "start": 3.12,
+  "end": 3.2
+ },
+ {
+  "w": "knight",
+  "start": 3.28,
+  "end": 3.52
+ },
+ {
+  "w": "returned",
+  "start": 3.6,
+  "end": 4.08
+ },
+ {
+  "w": "to",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "e7.",
+  "start": 4.32,
+  "end": 5.36
+ }
+]

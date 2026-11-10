@@ -1,0 +1,47 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "centralised",
+  "start": 0.4,
+  "end": 1.12
+ },
+ {
+  "w": "on",
+  "start": 1.2,
+  "end": 1.36
+ },
+ {
+  "w": "e5,",
+  "start": 1.44,
+  "end": 2.4
+ },
+ {
+  "w": "and",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "w": "Black",
+  "start": 2.64,
+  "end": 2.96
+ },
+ {
+  "w": "blockaded",
+  "start": 3.12,
+  "end": 3.68
+ },
+ {
+  "w": "on",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "w": "e7.",
+  "start": 4.08,
+  "end": 5.28
+ }
+]

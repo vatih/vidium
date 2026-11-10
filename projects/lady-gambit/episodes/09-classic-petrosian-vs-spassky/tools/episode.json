@@ -1,0 +1,12 @@
+{
+ "theme": "mint",
+ "piece_set": "kosal",
+ "head": {
+  "tag": "MOSCOW · 1966",
+  "title": "Two Exchanges Down",
+  "end_tag": "FINAL POSITION",
+  "end_line": "Spassky resigns",
+  "hook": "In this game, Petrosian *gave up two exchanges,* then *offered his queen on h8* to finish it."
+ },
+ "voice": "elevenlabs"
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "bishop",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "w": "retreated",
+  "start": 0.56,
+  "end": 1.12
+ },
+ {
+  "w": "to",
+  "start": 1.2,
+  "end": 1.28
+ },
+ {
+  "w": "d7,",
+  "start": 1.36,
+  "end": 2.32
+ },
+ {
+  "w": "and",
+  "start": 2.4,
+  "end": 2.48
+ },
+ {
+  "w": "Topalov",
+  "start": 2.6,
+  "end": 3.12
+ },
+ {
+  "w": "played",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "w": "a4.",
+  "start": 3.68,
+  "end": 4.56
+ }
+]

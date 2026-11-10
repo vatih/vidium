@@ -1,0 +1,67 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "tried",
+  "start": 0.4,
+  "end": 0.8
+ },
+ {
+  "w": "a4.",
+  "start": 0.88,
+  "end": 2.08
+ },
+ {
+  "w": "Black",
+  "start": 2.16,
+  "end": 2.4
+ },
+ {
+  "w": "played",
+  "start": 2.48,
+  "end": 2.8
+ },
+ {
+  "w": "c5",
+  "start": 2.88,
+  "end": 3.44
+ },
+ {
+  "w": "with",
+  "start": 3.56,
+  "end": 3.68
+ },
+ {
+  "w": "check,",
+  "start": 3.76,
+  "end": 4.373
+ },
+ {
+  "w": "and",
+  "start": 4.427,
+  "end": 4.48
+ },
+ {
+  "w": "White",
+  "start": 4.56,
+  "end": 4.8
+ },
+ {
+  "w": "took",
+  "start": 4.88,
+  "end": 5.12
+ },
+ {
+  "w": "en",
+  "start": 5.2,
+  "end": 5.28
+ },
+ {
+  "w": "passant.",
+  "start": 5.36,
+  "end": 6.32
+ }
+]

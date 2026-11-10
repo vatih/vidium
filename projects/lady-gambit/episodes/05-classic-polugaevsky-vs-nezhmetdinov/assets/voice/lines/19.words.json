@@ -1,0 +1,72 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "black",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "w": "queen",
+  "start": 0.48,
+  "end": 0.8
+ },
+ {
+  "w": "slipped",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "w": "into",
+  "start": 1.36,
+  "end": 1.6
+ },
+ {
+  "w": "h3,",
+  "start": 1.76,
+  "end": 2.56
+ },
+ {
+  "w": "and",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "w": "White",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "w": "pushed",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "w": "f4",
+  "start": 3.52,
+  "end": 4.08
+ },
+ {
+  "w": "to",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "kick",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "w": "the",
+  "start": 4.56,
+  "end": 4.64
+ },
+ {
+  "w": "knight.",
+  "start": 4.68,
+  "end": 5.36
+ }
+]

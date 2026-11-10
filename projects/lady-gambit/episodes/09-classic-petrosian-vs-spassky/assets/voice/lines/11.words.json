@@ -1,0 +1,117 @@
+[
+ {
+  "w": "Petrosian",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "rerouted",
+  "start": 0.8,
+  "end": 1.2
+ },
+ {
+  "w": "a",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "w": "knight",
+  "start": 1.4,
+  "end": 1.68
+ },
+ {
+  "w": "through",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "w": "d1,",
+  "start": 2.08,
+  "end": 2.88
+ },
+ {
+  "w": "heading",
+  "start": 2.96,
+  "end": 3.2
+ },
+ {
+  "w": "for",
+  "start": 3.28,
+  "end": 3.44
+ },
+ {
+  "w": "e3",
+  "start": 3.52,
+  "end": 4.16
+ },
+ {
+  "w": "to",
+  "start": 4.24,
+  "end": 4.32
+ },
+ {
+  "w": "blockade",
+  "start": 4.48,
+  "end": 4.8
+ },
+ {
+  "w": "that",
+  "start": 4.88,
+  "end": 5.04
+ },
+ {
+  "w": "pair.",
+  "start": 5.12,
+  "end": 5.88
+ },
+ {
+  "w": "Spassky",
+  "start": 5.92,
+  "end": 6.4
+ },
+ {
+  "w": "hit",
+  "start": 6.48,
+  "end": 6.56
+ },
+ {
+  "w": "the",
+  "start": 6.64,
+  "end": 6.72
+ },
+ {
+  "w": "queenside",
+  "start": 6.8,
+  "end": 7.36
+ },
+ {
+  "w": "with",
+  "start": 7.48,
+  "end": 7.6
+ },
+ {
+  "w": "b5",
+  "start": 7.68,
+  "end": 8.32
+ },
+ {
+  "w": "to",
+  "start": 8.4,
+  "end": 8.48
+ },
+ {
+  "w": "open",
+  "start": 8.56,
+  "end": 8.8
+ },
+ {
+  "w": "lines",
+  "start": 8.96,
+  "end": 9.12
+ },
+ {
+  "w": "there.",
+  "start": 9.2,
+  "end": 10.0
+ }
+]

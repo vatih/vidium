@@ -1,0 +1,97 @@
+[
+ {
+  "w": "Banyak",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "yang",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "w": "bilang,",
+  "start": 0.6,
+  "end": 1.2
+ },
+ {
+  "w": "posisi",
+  "start": 1.32,
+  "end": 1.6
+ },
+ {
+  "w": "nomor",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "w": "dua",
+  "start": 1.92,
+  "end": 2.08
+ },
+ {
+  "w": "ini",
+  "start": 2.16,
+  "end": 2.4
+ },
+ {
+  "w": "bukan",
+  "start": 2.48,
+  "end": 2.8
+ },
+ {
+  "w": "karena",
+  "start": 2.907,
+  "end": 3.12
+ },
+ {
+  "w": "Wings",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "w": "gagal",
+  "start": 3.6,
+  "end": 4.0
+ },
+ {
+  "w": "jadi",
+  "start": 4.08,
+  "end": 4.24
+ },
+ {
+  "w": "nomor",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "w": "satu.",
+  "start": 4.52,
+  "end": 5.44
+ },
+ {
+  "w": "Tapi",
+  "start": 5.48,
+  "end": 5.92
+ },
+ {
+  "w": "memang",
+  "start": 6.0,
+  "end": 6.16
+ },
+ {
+  "w": "strateginya",
+  "start": 6.24,
+  "end": 6.8
+ },
+ {
+  "w": "begitu.",
+  "start": 6.88,
+  "end": 7.72
+ },
+ {
+  "w": "Terencana.",
+  "start": 7.76,
+  "end": 9.04
+ }
+]

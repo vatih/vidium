@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Alekhine",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "w": "simply",
+  "start": 0.64,
+  "end": 1.04
+ },
+ {
+  "w": "took",
+  "start": 1.12,
+  "end": 1.28
+ },
+ {
+  "w": "that",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "w": "pawn,",
+  "start": 1.6,
+  "end": 2.187
+ },
+ {
+  "w": "and",
+  "start": 2.213,
+  "end": 2.24
+ },
+ {
+  "w": "the",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "w": "black",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "w": "king",
+  "start": 2.8,
+  "end": 3.12
+ },
+ {
+  "w": "stepped",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "w": "to",
+  "start": 3.6,
+  "end": 3.68
+ },
+ {
+  "w": "e8.",
+  "start": 3.76,
+  "end": 4.8
+ }
+]

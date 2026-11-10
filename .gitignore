@@ -1,0 +1,22 @@
+# Mesin (repo/instalasi sendiri, besar)
+/hyperframes/
+/voicestudio/
+/engines/
+
+# Hasil build & render
+renders/
+.hyperframes/
+node_modules/
+__pycache__/
+.venv/
+*.mp4
+*.mov
+*.webm
+
+# Lain-lain
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VO hasil generate per episode (besar, bisa dibuat ulang)
+projects/*/episodes/*/assets/voice/**/*.wav

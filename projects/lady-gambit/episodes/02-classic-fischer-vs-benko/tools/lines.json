@@ -1,0 +1,513 @@
+[
+ {
+  "text": "In this game, Fischer left his rook where Black could take it, and won in twenty-one moves.",
+  "plies": [
+   0,
+   0
+  ]
+ },
+ {
+  "text": "New York, 1963. Fischer opened with his king's pawn, and Benko answered with g6.",
+  "plies": [
+   1,
+   2
+  ],
+  "cues": [
+   [
+    1,
+    "pawn,"
+   ],
+   [
+    2,
+    "g6."
+   ]
+  ]
+ },
+ {
+  "text": "White took more of the centre with d4, and the bishop settled on g7.",
+  "plies": [
+   3,
+   4
+  ],
+  "cues": [
+   [
+    3,
+    "d4,"
+   ],
+   [
+    4,
+    "g7."
+   ]
+  ]
+ },
+ {
+  "text": "The knight came out to c3, Black played d6, and Fischer pushed his f-pawn two squares: the Austrian Attack against the Pirc.",
+  "plies": [
+   5,
+   7
+  ],
+  "cues": [
+   [
+    5,
+    "c3,"
+   ],
+   [
+    6,
+    "d6,"
+   ],
+   [
+    7,
+    "pushed"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "squares:",
+    "key": [
+     "f4"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "Benko developed to f6, Fischer matched him on f3, and Black castled early.",
+  "plies": [
+   8,
+   10
+  ],
+  "cues": [
+   [
+    8,
+    "f6,"
+   ],
+   [
+    9,
+    "f3,"
+   ],
+   [
+    10,
+    "castled"
+   ]
+  ]
+ },
+ {
+  "text": "Fischer placed a bishop on d3, and Benko replied with g4, pinning the knight to the queen behind it.",
+  "plies": [
+   11,
+   12
+  ],
+  "cues": [
+   [
+    11,
+    "d3,"
+   ],
+   [
+    12,
+    "g4,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pinning",
+    "arrow": [
+     "g4",
+     "d1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "With h3, Fischer asked that piece to decide. It captured on f3, and White recaptured.",
+  "plies": [
+   13,
+   15
+  ],
+  "cues": [
+   [
+    13,
+    "h3,"
+   ],
+   [
+    14,
+    "captured"
+   ],
+   [
+    15,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "Benko brought his second knight to c6, and White's dark-squared bishop arrived on e3.",
+  "plies": [
+   16,
+   17
+  ],
+  "cues": [
+   [
+    16,
+    "c6,"
+   ],
+   [
+    17,
+    "e3."
+   ]
+  ]
+ },
+ {
+  "text": "Then Black struck at the centre with e5. The pawns met on that square, and they were traded off.",
+  "plies": [
+   18,
+   20
+  ],
+  "cues": [
+   [
+    18,
+    "e5."
+   ],
+   [
+    19,
+    "met"
+   ],
+   [
+    20,
+    "traded"
+   ]
+  ]
+ },
+ {
+  "text": "White pushed again with f5. Benko captured it, and the white queen took back, now standing deep in Black's half.",
+  "plies": [
+   21,
+   23
+  ],
+  "cues": [
+   [
+    21,
+    "f5."
+   ],
+   [
+    22,
+    "captured"
+   ],
+   [
+    23,
+    "took"
+   ]
+  ]
+ },
+ {
+  "text": "A knight leapt to d4, hitting her on f5 and the pawn on c2. Fischer calmly stepped back to f2.",
+  "plies": [
+   24,
+   25
+  ],
+  "cues": [
+   [
+    24,
+    "d4,"
+   ],
+   [
+    25,
+    "stepped"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hitting",
+    "arrow": [
+     "d4",
+     "f5"
+    ],
+    "kind": "threat"
+   },
+   {
+    "at": "c2.",
+    "arrow": [
+     "d4",
+     "c2"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The piece on f6 dropped back to e8, White castled, and it came forward again to d6.",
+  "plies": [
+   26,
+   28
+  ],
+  "cues": [
+   [
+    26,
+    "e8,"
+   ],
+   [
+    27,
+    "castled,"
+   ],
+   [
+    28,
+    "d6."
+   ]
+  ]
+ },
+ {
+  "text": "The queen swung across to g3, and Benko tucked his king into the corner on h8.",
+  "plies": [
+   29,
+   30
+  ],
+  "cues": [
+   [
+    29,
+    "g3,"
+   ],
+   [
+    30,
+    "h8."
+   ]
+  ]
+ },
+ {
+  "text": "Next stop was g4. After Black's c6, it went on to h5, aiming straight at h7, and Benko replied on e8.",
+  "plies": [
+   31,
+   34
+  ],
+  "cues": [
+   [
+    31,
+    "g4."
+   ],
+   [
+    32,
+    "c6,"
+   ],
+   [
+    33,
+    "h5,"
+   ],
+   [
+    34,
+    "e8."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "aiming",
+    "arrow": [
+     "h5",
+     "h7"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Then Fischer swapped off on d4, and Black recaptured with a pawn.",
+  "plies": [
+   35,
+   36
+  ],
+  "cues": [
+   [
+    35,
+    "swapped"
+   ],
+   [
+    36,
+    "recaptured"
+   ]
+  ]
+ },
+ {
+  "text": "Now the key move: rook to f6, right in front of the black bishop.",
+  "plies": [
+   37,
+   37
+  ],
+  "cues": [
+   [
+    37,
+    "f6,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "f6,",
+    "key": [
+     "f6"
+    ]
+   },
+   {
+    "at": "bishop.",
+    "arrow": [
+     "g7",
+     "f6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Taking it would have cost the game. One pawn push, and mate on h7 could not be stopped.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "push,",
+    "arrow": [
+     "d3",
+     "h7"
+    ],
+    "kind": "plan"
+   },
+   {
+    "at": "h7",
+    "arrow": [
+     "h5",
+     "h7"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Benko moved his king to g8 instead. Fischer played e5 anyway, and Black answered with h6.",
+  "plies": [
+   38,
+   40
+  ],
+  "cues": [
+   [
+    38,
+    "g8"
+   ],
+   [
+    39,
+    "e5"
+   ],
+   [
+    40,
+    "h6."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "anyway,",
+    "arrow": [
+     "e5",
+     "d6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Finally, the knight on c3 headed toward the kingside, and Benko resigned.",
+  "plies": [
+   41,
+   41
+  ],
+  "cues": [
+   [
+    41,
+    "headed"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "kingside,",
+    "arrow": [
+     "e2",
+     "f4"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Why resign? The pawn on e5 attacked the knight on d6, and Black had no good way out.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "attacked",
+    "arrow": [
+     "e5",
+     "d6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Suppose the knight had run to f5. The queen would take it, Black would capture on f6, and queen to h7 would be mate.",
+  "whatif": "Nf5 Qxf5 Bxf6 Qh7#",
+  "plies": [
+   42,
+   45
+  ],
+  "cues": [
+   [
+    42,
+    "f5."
+   ],
+   [
+    43,
+    "take"
+   ],
+   [
+    44,
+    "capture"
+   ],
+   [
+    45,
+    "h7"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "mate.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "text": "Back in the real game, the best try was c5, but taking on d6 still wins the knight, a full piece for Fischer.",
+  "rewind": true,
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "c5,",
+    "key": [
+     "c5"
+    ]
+   },
+   {
+    "at": "taking",
+    "arrow": [
+     "f6",
+     "d6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "One quiet rook move decided everything. See you next game, darlings.",
+  "plies": [
+   0,
+   0
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "w": "rook",
+  "start": 0.12,
+  "end": 0.36
+ },
+ {
+  "w": "stepped",
+  "start": 0.36,
+  "end": 0.68
+ },
+ {
+  "w": "up",
+  "start": 0.68,
+  "end": 0.94
+ },
+ {
+  "w": "to",
+  "start": 0.94,
+  "end": 1.1
+ },
+ {
+  "w": "e4,",
+  "start": 1.1,
+  "end": 1.78
+ },
+ {
+  "w": "attacking",
+  "start": 2.2,
+  "end": 2.74
+ },
+ {
+  "w": "the",
+  "start": 2.74,
+  "end": 2.98
+ },
+ {
+  "w": "queen",
+  "start": 2.98,
+  "end": 3.26
+ },
+ {
+  "w": "along",
+  "start": 3.26,
+  "end": 3.56
+ },
+ {
+  "w": "the",
+  "start": 3.56,
+  "end": 3.78
+ },
+ {
+  "w": "fourth",
+  "start": 3.78,
+  "end": 4.06
+ },
+ {
+  "w": "rank.",
+  "start": 4.06,
+  "end": 4.42
+ },
+ {
+  "w": "Capturing",
+  "start": 4.98,
+  "end": 5.5
+ },
+ {
+  "w": "it",
+  "start": 5.5,
+  "end": 5.66
+ },
+ {
+  "w": "would",
+  "start": 5.66,
+  "end": 5.78
+ },
+ {
+  "w": "cost",
+  "start": 5.78,
+  "end": 6.14
+ },
+ {
+  "w": "her",
+  "start": 6.14,
+  "end": 6.3
+ },
+ {
+  "w": "for",
+  "start": 6.3,
+  "end": 6.46
+ },
+ {
+  "w": "a",
+  "start": 6.46,
+  "end": 6.6
+ },
+ {
+  "w": "rook,",
+  "start": 6.6,
+  "end": 6.9
+ },
+ {
+  "w": "since",
+  "start": 7.36,
+  "end": 7.6
+ },
+ {
+  "w": "white",
+  "start": 7.6,
+  "end": 7.96
+ },
+ {
+  "w": "recaptured",
+  "start": 7.96,
+  "end": 8.6
+ },
+ {
+  "w": "from",
+  "start": 8.6,
+  "end": 8.78
+ },
+ {
+  "w": "e1,",
+  "start": 8.78,
+  "end": 9.36
+ },
+ {
+  "w": "so",
+  "start": 9.74,
+  "end": 9.9
+ },
+ {
+  "w": "Torre",
+  "start": 9.9,
+  "end": 10.28
+ },
+ {
+  "w": "retreated",
+  "start": 10.28,
+  "end": 10.92
+ },
+ {
+  "w": "to",
+  "start": 10.92,
+  "end": 11.02
+ },
+ {
+  "w": "b5.",
+  "start": 11.02,
+  "end": 11.52
+ }
+]

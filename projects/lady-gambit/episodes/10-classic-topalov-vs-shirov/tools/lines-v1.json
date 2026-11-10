@@ -1,0 +1,1012 @@
+[
+ {
+  "text": "In this game, Shirov gave away his last bishop on h3, and his king walked right through to win.",
+  "plies": [
+   0,
+   0
+  ]
+ },
+ {
+  "text": "Linares, 1998. Topalov opened with d4, and Shirov replied with the knight to f6.",
+  "plies": [
+   1,
+   2
+  ],
+  "cues": [
+   [
+    1,
+    "d4,"
+   ],
+   [
+    2,
+    "f6."
+   ]
+  ]
+ },
+ {
+  "text": "White added c4, and Black played g6.",
+  "plies": [
+   3,
+   4
+  ],
+  "cues": [
+   [
+    3,
+    "c4,"
+   ],
+   [
+    4,
+    "g6."
+   ]
+  ]
+ },
+ {
+  "text": "The knight came to c3, and Black chose the Grunfeld with d5.",
+  "plies": [
+   5,
+   6
+  ],
+  "cues": [
+   [
+    5,
+    "c3,"
+   ],
+   [
+    6,
+    "d5."
+   ]
+  ]
+ },
+ {
+  "text": "White exchanged on d5, and the knight recaptured.",
+  "plies": [
+   7,
+   8
+  ],
+  "cues": [
+   [
+    7,
+    "exchanged"
+   ],
+   [
+    8,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "Topalov pushed e4. The knight took on c3, and White replied with the b-pawn.",
+  "plies": [
+   9,
+   11
+  ],
+  "cues": [
+   [
+    9,
+    "e4."
+   ],
+   [
+    10,
+    "took"
+   ],
+   [
+    11,
+    "replied"
+   ]
+  ]
+ },
+ {
+  "text": "The bishop settled on g7, and White's bishop checked from b5.",
+  "plies": [
+   12,
+   13
+  ],
+  "cues": [
+   [
+    12,
+    "g7,"
+   ],
+   [
+    13,
+    "b5."
+   ]
+  ]
+ },
+ {
+  "text": "Black blocked with c6, and the bishop retreated to a4.",
+  "plies": [
+   14,
+   15
+  ],
+  "cues": [
+   [
+    14,
+    "c6,"
+   ],
+   [
+    15,
+    "a4."
+   ]
+  ]
+ },
+ {
+  "text": "Shirov tucked his king away, and the knight developed to e2.",
+  "plies": [
+   16,
+   17
+  ],
+  "cues": [
+   [
+    16,
+    "tucked"
+   ],
+   [
+    17,
+    "e2."
+   ]
+  ]
+ },
+ {
+  "text": "A knight went to d7, and Topalov castled.",
+  "plies": [
+   18,
+   19
+  ],
+  "cues": [
+   [
+    18,
+    "d7,"
+   ],
+   [
+    19,
+    "castled."
+   ]
+  ]
+ },
+ {
+  "text": "Black struck with e5, and White supported with f3.",
+  "plies": [
+   20,
+   21
+  ],
+  "cues": [
+   [
+    20,
+    "e5,"
+   ],
+   [
+    21,
+    "f3."
+   ]
+  ]
+ },
+ {
+  "text": "The queen came to e7, and the dark bishop developed to e3.",
+  "plies": [
+   22,
+   23
+  ],
+  "cues": [
+   [
+    22,
+    "e7,"
+   ],
+   [
+    23,
+    "e3."
+   ]
+  ]
+ },
+ {
+  "text": "A rook went to d8, and White's queen moved to c2.",
+  "plies": [
+   24,
+   25
+  ],
+  "cues": [
+   [
+    24,
+    "d8,"
+   ],
+   [
+    25,
+    "c2."
+   ]
+  ]
+ },
+ {
+  "text": "The knight jumped to b6, and the bishop dropped back to b3.",
+  "plies": [
+   26,
+   27
+  ],
+  "cues": [
+   [
+    26,
+    "b6,"
+   ],
+   [
+    27,
+    "b3."
+   ]
+  ]
+ },
+ {
+  "text": "Black's bishop came to e6, and a white rook went to d1.",
+  "plies": [
+   28,
+   29
+  ],
+  "cues": [
+   [
+    28,
+    "e6,"
+   ],
+   [
+    29,
+    "d1."
+   ]
+  ]
+ },
+ {
+  "text": "The knight landed on c4, and White's bishop retreated to c1.",
+  "plies": [
+   30,
+   31
+  ],
+  "cues": [
+   [
+    30,
+    "c4,"
+   ],
+   [
+    31,
+    "c1."
+   ]
+  ]
+ },
+ {
+  "text": "Black played b5, and White pushed f4.",
+  "plies": [
+   32,
+   33
+  ],
+  "cues": [
+   [
+    32,
+    "b5,"
+   ],
+   [
+    33,
+    "f4."
+   ]
+  ]
+ },
+ {
+  "text": "Black took on d4, and the knight recaptured.",
+  "plies": [
+   34,
+   35
+  ],
+  "cues": [
+   [
+    34,
+    "took"
+   ],
+   [
+    35,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop came to g4, and a rook moved over to e1.",
+  "plies": [
+   36,
+   37
+  ],
+  "cues": [
+   [
+    36,
+    "g4,"
+   ],
+   [
+    37,
+    "e1."
+   ]
+  ]
+ },
+ {
+  "text": "Black's queen went to c5, pinning the knight, and the king stepped to h1.",
+  "plies": [
+   38,
+   39
+  ],
+  "cues": [
+   [
+    38,
+    "c5,"
+   ],
+   [
+    39,
+    "h1."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pinning",
+    "arrow": [
+     "c5",
+     "g1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Shirov pushed a5, and White made room for his king with h3.",
+  "plies": [
+   40,
+   41
+  ],
+  "cues": [
+   [
+    40,
+    "a5,"
+   ],
+   [
+    41,
+    "h3."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop retreated to d7, and Topalov played a4.",
+  "plies": [
+   42,
+   43
+  ],
+  "cues": [
+   [
+    42,
+    "d7,"
+   ],
+   [
+    43,
+    "a4."
+   ]
+  ]
+ },
+ {
+  "text": "Black captured on a4, and the light bishop went to a2.",
+  "plies": [
+   44,
+   45
+  ],
+  "cues": [
+   [
+    44,
+    "captured"
+   ],
+   [
+    45,
+    "a2."
+   ]
+  ]
+ },
+ {
+  "text": "The black bishop dropped back to e8, and White pushed e5.",
+  "plies": [
+   46,
+   47
+  ],
+  "cues": [
+   [
+    46,
+    "e8,"
+   ],
+   [
+    47,
+    "e5."
+   ]
+  ]
+ },
+ {
+  "text": "The knight returned to b6, and the f-pawn advanced to f5.",
+  "plies": [
+   48,
+   49
+  ],
+  "cues": [
+   [
+    48,
+    "b6,"
+   ],
+   [
+    49,
+    "f5."
+   ]
+  ]
+ },
+ {
+  "text": "The knight jumped into d5, and White's bishop came to d2.",
+  "plies": [
+   50,
+   51
+  ],
+  "cues": [
+   [
+    50,
+    "d5,"
+   ],
+   [
+    51,
+    "d2."
+   ]
+  ]
+ },
+ {
+  "text": "It went on to b4, and the queen collected the pawn on a4.",
+  "plies": [
+   52,
+   53
+  ],
+  "cues": [
+   [
+    52,
+    "b4,"
+   ],
+   [
+    53,
+    "a4."
+   ]
+  ]
+ },
+ {
+  "text": "The knight took the bishop on a2, and the queen recaptured.",
+  "plies": [
+   54,
+   55
+  ],
+  "cues": [
+   [
+    54,
+    "a2,"
+   ],
+   [
+    55,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "Black's bishop grabbed e5, and White took on g6.",
+  "plies": [
+   56,
+   57
+  ],
+  "cues": [
+   [
+    56,
+    "e5,"
+   ],
+   [
+    57,
+    "g6."
+   ]
+  ]
+ },
+ {
+  "text": "The h-pawn recaptured, and the bishop hit the rook from g5.",
+  "plies": [
+   58,
+   59
+  ],
+  "cues": [
+   [
+    58,
+    "recaptured,"
+   ],
+   [
+    59,
+    "g5."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hit",
+    "arrow": [
+     "g5",
+     "d8"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The rook stepped to d5, and White's rook lifted to e3.",
+  "plies": [
+   60,
+   61
+  ],
+  "cues": [
+   [
+    60,
+    "d5,"
+   ],
+   [
+    61,
+    "e3."
+   ]
+  ]
+ },
+ {
+  "text": "Black's queen went to d6, and Topalov's moved to e2.",
+  "plies": [
+   62,
+   63
+  ],
+  "cues": [
+   [
+    62,
+    "d6,"
+   ],
+   [
+    63,
+    "e2."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop came to d7, and White hit the rook with c4.",
+  "plies": [
+   64,
+   65
+  ],
+  "cues": [
+   [
+    64,
+    "d7,"
+   ],
+   [
+    65,
+    "c4."
+   ]
+  ]
+ },
+ {
+  "text": "Shirov took the knight on d4, and White took the rook on d5.",
+  "plies": [
+   66,
+   67
+  ],
+  "cues": [
+   [
+    66,
+    "d4,"
+   ],
+   [
+    67,
+    "d5."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop captured on e3 too, and the queen took back.",
+  "plies": [
+   68,
+   69
+  ],
+  "cues": [
+   [
+    68,
+    "captured"
+   ],
+   [
+    69,
+    "back."
+   ]
+  ]
+ },
+ {
+  "text": "Black's rook went to e8, and the white queen moved to c3.",
+  "plies": [
+   70,
+   71
+  ],
+  "cues": [
+   [
+    70,
+    "e8,"
+   ],
+   [
+    71,
+    "c3."
+   ]
+  ]
+ },
+ {
+  "text": "The black queen picked up d5, and White's bishop went to h6.",
+  "plies": [
+   72,
+   73
+  ],
+  "cues": [
+   [
+    72,
+    "d5,"
+   ],
+   [
+    73,
+    "h6."
+   ]
+  ]
+ },
+ {
+  "text": "The rook came to e5, and White's rook to f3.",
+  "plies": [
+   74,
+   75
+  ],
+  "cues": [
+   [
+    74,
+    "e5,"
+   ],
+   [
+    75,
+    "f3."
+   ]
+  ]
+ },
+ {
+  "text": "Black's queen went to c5, and the white queen to a1.",
+  "plies": [
+   76,
+   77
+  ],
+  "cues": [
+   [
+    76,
+    "c5,"
+   ],
+   [
+    77,
+    "a1."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop came to f5, and the rook moved to e3.",
+  "plies": [
+   78,
+   79
+  ],
+  "cues": [
+   [
+    78,
+    "f5,"
+   ],
+   [
+    79,
+    "e3."
+   ]
+  ]
+ },
+ {
+  "text": "Black played f6, and White exchanged rooks on e5.",
+  "plies": [
+   80,
+   81
+  ],
+  "cues": [
+   [
+    80,
+    "f6,"
+   ],
+   [
+    81,
+    "exchanged"
+   ]
+  ]
+ },
+ {
+  "text": "The queen recaptured, and White checked from a2.",
+  "plies": [
+   82,
+   83
+  ],
+  "cues": [
+   [
+    82,
+    "recaptured,"
+   ],
+   [
+    83,
+    "a2."
+   ]
+  ]
+ },
+ {
+  "text": "Black blocked with the queen, White traded with check, and the c-pawn took back.",
+  "plies": [
+   84,
+   86
+  ],
+  "cues": [
+   [
+    84,
+    "blocked"
+   ],
+   [
+    85,
+    "traded"
+   ],
+   [
+    86,
+    "took"
+   ]
+  ]
+ },
+ {
+  "text": "In the endgame, the bishop went to d2, and Black pushed a4.",
+  "plies": [
+   87,
+   88
+  ],
+  "cues": [
+   [
+    87,
+    "d2,"
+   ],
+   [
+    88,
+    "a4."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop came to c3, and the black king walked to f7.",
+  "plies": [
+   89,
+   90
+  ],
+  "cues": [
+   [
+    89,
+    "c3,"
+   ],
+   [
+    90,
+    "f7."
+   ]
+  ]
+ },
+ {
+  "text": "White played h4, and the king stepped to e6.",
+  "plies": [
+   91,
+   92
+  ],
+  "cues": [
+   [
+    91,
+    "h4,"
+   ],
+   [
+    92,
+    "e6."
+   ]
+  ]
+ },
+ {
+  "text": "The white king went to g1, and then the key move: Shirov put his bishop on h3, where it could simply be taken.",
+  "plies": [
+   93,
+   94
+  ],
+  "cues": [
+   [
+    93,
+    "g1,"
+   ],
+   [
+    94,
+    "h3,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "key",
+    "key": [
+     "h3"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "Topalov took it, and the black king rushed to f5, heading for e4.",
+  "plies": [
+   95,
+   96
+  ],
+  "cues": [
+   [
+    95,
+    "took"
+   ],
+   [
+    96,
+    "f5,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "heading",
+    "arrow": [
+     "f5",
+     "e4"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "White's king came to f2, and Black's reached e4.",
+  "plies": [
+   97,
+   98
+  ],
+  "cues": [
+   [
+    97,
+    "f2,"
+   ],
+   [
+    98,
+    "e4."
+   ]
+  ]
+ },
+ {
+  "text": "White grabbed f6, and the d-pawn advanced to d4.",
+  "plies": [
+   99,
+   100
+  ],
+  "cues": [
+   [
+    99,
+    "f6,"
+   ],
+   [
+    100,
+    "d4."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop went to e7, and the king marched on to d3.",
+  "plies": [
+   101,
+   102
+  ],
+  "cues": [
+   [
+    101,
+    "e7,"
+   ],
+   [
+    102,
+    "d3."
+   ]
+  ]
+ },
+ {
+  "text": "It moved to c5, and the king attacked it from c4.",
+  "plies": [
+   103,
+   104
+  ],
+  "cues": [
+   [
+    103,
+    "c5,"
+   ],
+   [
+    104,
+    "c4."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop retreated to e7, the king reached b3, and Topalov resigned.",
+  "plies": [
+   105,
+   106
+  ],
+  "cues": [
+   [
+    105,
+    "e7,"
+   ],
+   [
+    106,
+    "b3,"
+   ]
+  ]
+ },
+ {
+  "text": "Why resign? Black's a-pawn and d-pawn could not both be stopped.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "stopped.",
+    "key": [
+     "a4",
+     "d4"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "Suppose the king had come to f3. The pawn would push to d3, the king would chase it to e3, and Black's king would go to c2. The bishop would try b4, a3 would deflect it, and once it took that pawn, d2 would run through.",
+  "plies": [
+   107,
+   114
+  ],
+  "cues": [
+   [
+    107,
+    "f3."
+   ],
+   [
+    108,
+    "d3,"
+   ],
+   [
+    109,
+    "e3,"
+   ],
+   [
+    110,
+    "c2."
+   ],
+   [
+    111,
+    "b4,"
+   ],
+   [
+    112,
+    "a3"
+   ],
+   [
+    113,
+    "took"
+   ],
+   [
+    114,
+    "d2"
+   ]
+  ],
+  "whatif": "Kf3 d3 Ke3 Kc2 Bb4 a3 Bxa3 d2"
+ },
+ {
+  "text": "Back in the real game, a new black queen was only moves away, so Topalov ended it there.",
+  "plies": [
+   0,
+   0
+  ],
+  "rewind": true
+ },
+ {
+  "text": "One bishop given away, one king that walked right through. See you next game, darlings.",
+  "plies": [
+   0,
+   0
+  ]
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "came",
+  "start": 0.24,
+  "end": 0.5
+ },
+ {
+  "w": "the",
+  "start": 0.5,
+  "end": 0.64
+ },
+ {
+  "w": "final",
+  "start": 0.64,
+  "end": 0.94
+ },
+ {
+  "w": "sacrifice,",
+  "start": 0.94,
+  "end": 1.56
+ },
+ {
+  "w": "Queen",
+  "start": 2.12,
+  "end": 2.46
+ },
+ {
+  "w": "to",
+  "start": 2.46,
+  "end": 2.66
+ },
+ {
+  "w": "F6.",
+  "start": 2.66,
+  "end": 3.22
+ },
+ {
+  "w": "Check.",
+  "start": 3.66,
+  "end": 4.0
+ },
+ {
+  "w": "Forcing",
+  "start": 4.52,
+  "end": 5.04
+ },
+ {
+  "w": "Black",
+  "start": 5.04,
+  "end": 5.3
+ },
+ {
+  "w": "to",
+  "start": 5.3,
+  "end": 5.5
+ },
+ {
+  "w": "capture",
+  "start": 5.5,
+  "end": 5.84
+ },
+ {
+  "w": "her.",
+  "start": 5.84,
+  "end": 6.1
+ }
+]

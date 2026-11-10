@@ -1,0 +1,1755 @@
+{
+ "total": 141.75,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Kalo besok ada yang niru produkmu. Persis. Plek-ketiplek. Harganya lebih murah pula. Pelangganmu tetap di kamu... atau pindah? Kalo jawabannya pindah, berarti bisnismu belum punya competitive advantage yang beneran.",
+   "start": 0.15,
+   "end": 12.756,
+   "words": [
+    {
+     "w": "Kalo",
+     "start": 0.15,
+     "end": 0.306
+    },
+    {
+     "w": "besok",
+     "start": 0.35,
+     "end": 0.683
+    },
+    {
+     "w": "ada",
+     "start": 0.75,
+     "end": 0.861
+    },
+    {
+     "w": "yang",
+     "start": 0.883,
+     "end": 1.0
+    },
+    {
+     "w": "niru",
+     "start": 1.017,
+     "end": 1.217
+    },
+    {
+     "w": "produkmu.",
+     "start": 1.417,
+     "end": 1.817
+    },
+    {
+     "w": "Persis.",
+     "start": 2.083,
+     "end": 2.783
+    },
+    {
+     "w": "Plek-ketiplek.",
+     "start": 2.883,
+     "end": 3.683
+    },
+    {
+     "w": "Harganya",
+     "start": 3.95,
+     "end": 4.35
+    },
+    {
+     "w": "lebih",
+     "start": 4.383,
+     "end": 4.483
+    },
+    {
+     "w": "murah",
+     "start": 4.55,
+     "end": 4.75
+    },
+    {
+     "w": "pula.",
+     "start": 4.817,
+     "end": 5.217
+    },
+    {
+     "w": "Pelangganmu",
+     "start": 5.55,
+     "end": 6.083
+    },
+    {
+     "w": "tetap",
+     "start": 6.217,
+     "end": 6.417
+    },
+    {
+     "w": "di",
+     "start": 6.45,
+     "end": 6.483
+    },
+    {
+     "w": "kamu...",
+     "start": 6.55,
+     "end": 7.15
+    },
+    {
+     "w": "atau",
+     "start": 7.217,
+     "end": 7.317
+    },
+    {
+     "w": "pindah?",
+     "start": 7.35,
+     "end": 7.683
+    },
+    {
+     "w": "Kalo",
+     "start": 8.15,
+     "end": 8.283
+    },
+    {
+     "w": "jawabannya",
+     "start": 8.35,
+     "end": 8.75
+    },
+    {
+     "w": "pindah,",
+     "start": 8.817,
+     "end": 9.417
+    },
+    {
+     "w": "berarti",
+     "start": 9.483,
+     "end": 9.95
+    },
+    {
+     "w": "bisnismu",
+     "start": 10.017,
+     "end": 10.417
+    },
+    {
+     "w": "belum",
+     "start": 10.483,
+     "end": 10.617
+    },
+    {
+     "w": "punya",
+     "start": 10.683,
+     "end": 10.883
+    },
+    {
+     "w": "competitive",
+     "start": 11.15,
+     "end": 11.417
+    },
+    {
+     "w": "advantage",
+     "start": 11.517,
+     "end": 11.95
+    },
+    {
+     "w": "yang",
+     "start": 12.017,
+     "end": 12.083
+    },
+    {
+     "w": "beneran.",
+     "start": 12.15,
+     "end": 12.75
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Coba perhatikan. Kamu rilis produk baru, minggu depan udah ada versi miripnya. Kamu kasih promo, kompetitor ikut promo. Kamu ganti kemasan yang keren, besoknya ada yang nyontek. Capek? Pasti. Karena yang kamu andalkan itu hal-hal yang kelihatan. Dan yang kelihatan, gampang ditiru.",
+   "start": 13.056,
+   "end": 30.66,
+   "words": [
+    {
+     "w": "Coba",
+     "start": 13.056,
+     "end": 13.256
+    },
+    {
+     "w": "perhatikan.",
+     "start": 13.323,
+     "end": 14.023
+    },
+    {
+     "w": "Kamu",
+     "start": 14.256,
+     "end": 14.456
+    },
+    {
+     "w": "rilis",
+     "start": 14.523,
+     "end": 14.723
+    },
+    {
+     "w": "produk",
+     "start": 14.856,
+     "end": 14.989
+    },
+    {
+     "w": "baru,",
+     "start": 15.156,
+     "end": 15.656
+    },
+    {
+     "w": "minggu",
+     "start": 15.723,
+     "end": 15.856
+    },
+    {
+     "w": "depan",
+     "start": 15.923,
+     "end": 16.189
+    },
+    {
+     "w": "udah",
+     "start": 16.256,
+     "end": 16.423
+    },
+    {
+     "w": "ada",
+     "start": 16.456,
+     "end": 16.656
+    },
+    {
+     "w": "versi",
+     "start": 16.756,
+     "end": 16.889
+    },
+    {
+     "w": "miripnya.",
+     "start": 16.923,
+     "end": 17.623
+    },
+    {
+     "w": "Kamu",
+     "start": 17.856,
+     "end": 17.989
+    },
+    {
+     "w": "kasih",
+     "start": 18.056,
+     "end": 18.256
+    },
+    {
+     "w": "promo,",
+     "start": 18.323,
+     "end": 18.989
+    },
+    {
+     "w": "kompetitor",
+     "start": 19.056,
+     "end": 19.589
+    },
+    {
+     "w": "ikut",
+     "start": 19.723,
+     "end": 19.989
+    },
+    {
+     "w": "promo.",
+     "start": 20.156,
+     "end": 20.523
+    },
+    {
+     "w": "Kamu",
+     "start": 20.723,
+     "end": 20.923
+    },
+    {
+     "w": "ganti",
+     "start": 20.956,
+     "end": 21.189
+    },
+    {
+     "w": "kemasan",
+     "start": 21.223,
+     "end": 21.523
+    },
+    {
+     "w": "yang",
+     "start": 21.589,
+     "end": 21.656
+    },
+    {
+     "w": "keren,",
+     "start": 21.723,
+     "end": 22.323
+    },
+    {
+     "w": "besoknya",
+     "start": 22.389,
+     "end": 22.923
+    },
+    {
+     "w": "ada",
+     "start": 22.989,
+     "end": 23.056
+    },
+    {
+     "w": "yang",
+     "start": 23.123,
+     "end": 23.189
+    },
+    {
+     "w": "nyontek.",
+     "start": 23.223,
+     "end": 23.723
+    },
+    {
+     "w": "Capek?",
+     "start": 24.056,
+     "end": 24.523
+    },
+    {
+     "w": "Pasti.",
+     "start": 24.856,
+     "end": 25.589
+    },
+    {
+     "w": "Karena",
+     "start": 25.789,
+     "end": 25.989
+    },
+    {
+     "w": "yang",
+     "start": 26.056,
+     "end": 26.123
+    },
+    {
+     "w": "kamu",
+     "start": 26.156,
+     "end": 26.323
+    },
+    {
+     "w": "andalkan",
+     "start": 26.389,
+     "end": 26.723
+    },
+    {
+     "w": "itu",
+     "start": 26.889,
+     "end": 27.056
+    },
+    {
+     "w": "hal-hal",
+     "start": 27.189,
+     "end": 27.589
+    },
+    {
+     "w": "yang",
+     "start": 27.656,
+     "end": 27.723
+    },
+    {
+     "w": "kelihatan.",
+     "start": 27.789,
+     "end": 28.389
+    },
+    {
+     "w": "Dan",
+     "start": 28.723,
+     "end": 28.856
+    },
+    {
+     "w": "yang",
+     "start": 28.889,
+     "end": 28.923
+    },
+    {
+     "w": "kelihatan,",
+     "start": 28.989,
+     "end": 29.656
+    },
+    {
+     "w": "gampang",
+     "start": 29.789,
+     "end": 30.123
+    },
+    {
+     "w": "ditiru.",
+     "start": 30.189,
+     "end": 30.656
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Keunggulan yang awet itu justru yang ngga kelihatan dari luar. Orang bisa nyontek produkmu. Tapi ngga bisa nyontek cara kamu menjalankannya.",
+   "start": 31.16,
+   "end": 39.429,
+   "words": [
+    {
+     "w": "Keunggulan",
+     "start": 31.16,
+     "end": 31.627
+    },
+    {
+     "w": "yang",
+     "start": 31.694,
+     "end": 31.76
+    },
+    {
+     "w": "awet",
+     "start": 31.827,
+     "end": 32.027
+    },
+    {
+     "w": "itu",
+     "start": 32.094,
+     "end": 32.427
+    },
+    {
+     "w": "justru",
+     "start": 32.494,
+     "end": 32.86
+    },
+    {
+     "w": "yang",
+     "start": 32.894,
+     "end": 33.027
+    },
+    {
+     "w": "ngga",
+     "start": 33.06,
+     "end": 33.227
+    },
+    {
+     "w": "kelihatan",
+     "start": 33.294,
+     "end": 33.694
+    },
+    {
+     "w": "dari",
+     "start": 33.76,
+     "end": 33.894
+    },
+    {
+     "w": "luar.",
+     "start": 33.96,
+     "end": 34.727
+    },
+    {
+     "w": "Orang",
+     "start": 34.76,
+     "end": 35.027
+    },
+    {
+     "w": "bisa",
+     "start": 35.06,
+     "end": 35.227
+    },
+    {
+     "w": "nyontek",
+     "start": 35.26,
+     "end": 35.56
+    },
+    {
+     "w": "produkmu.",
+     "start": 35.727,
+     "end": 36.46
+    },
+    {
+     "w": "Tapi",
+     "start": 36.494,
+     "end": 36.96
+    },
+    {
+     "w": "ngga",
+     "start": 37.027,
+     "end": 37.16
+    },
+    {
+     "w": "bisa",
+     "start": 37.227,
+     "end": 37.427
+    },
+    {
+     "w": "nyontek",
+     "start": 37.494,
+     "end": 37.76
+    },
+    {
+     "w": "cara",
+     "start": 37.827,
+     "end": 38.027
+    },
+    {
+     "w": "kamu",
+     "start": 38.06,
+     "end": 38.294
+    },
+    {
+     "w": "menjalankannya.",
+     "start": 38.36,
+     "end": 39.494
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Paling ngga, ada empat hal yang susah ditiru. Satu, skill set yang robust. Soft skill, technical skill, dan conceptual skill. Ini yang bikin kamu beda dari orang lain. Sama kayak otot, skill juga bisa dilatih. Makin tinggi skill-mu, makin tinggi value yang ada di dirimu.",
+   "start": 39.879,
+   "end": 56.672,
+   "words": [
+    {
+     "w": "Paling",
+     "start": 39.879,
+     "end": 40.079
+    },
+    {
+     "w": "ngga,",
+     "start": 40.146,
+     "end": 40.546
+    },
+    {
+     "w": "ada",
+     "start": 40.646,
+     "end": 40.746
+    },
+    {
+     "w": "empat",
+     "start": 40.846,
+     "end": 41.012
+    },
+    {
+     "w": "hal",
+     "start": 41.146,
+     "end": 41.346
+    },
+    {
+     "w": "yang",
+     "start": 41.412,
+     "end": 41.479
+    },
+    {
+     "w": "susah",
+     "start": 41.612,
+     "end": 41.879
+    },
+    {
+     "w": "ditiru.",
+     "start": 41.946,
+     "end": 42.746
+    },
+    {
+     "w": "Satu,",
+     "start": 42.879,
+     "end": 43.412
+    },
+    {
+     "w": "skill",
+     "start": 43.479,
+     "end": 43.679
+    },
+    {
+     "w": "set",
+     "start": 43.746,
+     "end": 43.946
+    },
+    {
+     "w": "yang",
+     "start": 44.012,
+     "end": 44.146
+    },
+    {
+     "w": "robust.",
+     "start": 44.212,
+     "end": 45.012
+    },
+    {
+     "w": "Soft",
+     "start": 45.112,
+     "end": 45.212
+    },
+    {
+     "w": "skill,",
+     "start": 45.279,
+     "end": 45.746
+    },
+    {
+     "w": "technical",
+     "start": 45.946,
+     "end": 46.146
+    },
+    {
+     "w": "skill,",
+     "start": 46.212,
+     "end": 46.612
+    },
+    {
+     "w": "dan",
+     "start": 46.679,
+     "end": 46.746
+    },
+    {
+     "w": "conceptual",
+     "start": 46.812,
+     "end": 47.279
+    },
+    {
+     "w": "skill.",
+     "start": 47.346,
+     "end": 48.079
+    },
+    {
+     "w": "Ini",
+     "start": 48.146,
+     "end": 48.346
+    },
+    {
+     "w": "yang",
+     "start": 48.412,
+     "end": 48.479
+    },
+    {
+     "w": "bikin",
+     "start": 48.512,
+     "end": 48.746
+    },
+    {
+     "w": "kamu",
+     "start": 48.779,
+     "end": 48.946
+    },
+    {
+     "w": "beda",
+     "start": 49.012,
+     "end": 49.279
+    },
+    {
+     "w": "dari",
+     "start": 49.346,
+     "end": 49.479
+    },
+    {
+     "w": "orang",
+     "start": 49.579,
+     "end": 49.679
+    },
+    {
+     "w": "lain.",
+     "start": 50.046,
+     "end": 50.446
+    },
+    {
+     "w": "Sama",
+     "start": 50.479,
+     "end": 50.679
+    },
+    {
+     "w": "kayak",
+     "start": 50.712,
+     "end": 50.879
+    },
+    {
+     "w": "otot,",
+     "start": 50.979,
+     "end": 51.479
+    },
+    {
+     "w": "skill",
+     "start": 51.646,
+     "end": 51.812
+    },
+    {
+     "w": "juga",
+     "start": 51.879,
+     "end": 52.012
+    },
+    {
+     "w": "bisa",
+     "start": 52.079,
+     "end": 52.212
+    },
+    {
+     "w": "dilatih.",
+     "start": 52.279,
+     "end": 53.012
+    },
+    {
+     "w": "Makin",
+     "start": 53.046,
+     "end": 53.279
+    },
+    {
+     "w": "tinggi",
+     "start": 53.346,
+     "end": 53.546
+    },
+    {
+     "w": "skill-mu,",
+     "start": 53.612,
+     "end": 54.279
+    },
+    {
+     "w": "makin",
+     "start": 54.368,
+     "end": 54.546
+    },
+    {
+     "w": "tinggi",
+     "start": 54.612,
+     "end": 54.879
+    },
+    {
+     "w": "value",
+     "start": 54.946,
+     "end": 55.212
+    },
+    {
+     "w": "yang",
+     "start": 55.312,
+     "end": 55.412
+    },
+    {
+     "w": "ada",
+     "start": 55.479,
+     "end": 55.612
+    },
+    {
+     "w": "di",
+     "start": 55.679,
+     "end": 55.746
+    },
+    {
+     "w": "dirimu.",
+     "start": 55.812,
+     "end": 56.679
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Dua, sistem. Kompetitor bisa lihat hasilnya, tapi ngga bisa lihat dapurnya. Gimana timmu bekerja, gimana kamu mengelola semua sumber daya, itu prosesnya. Dan proses itu yang susah ditiru.",
+   "start": 56.972,
+   "end": 69.107,
+   "words": [
+    {
+     "w": "Dua,",
+     "start": 56.972,
+     "end": 57.639
+    },
+    {
+     "w": "sistem.",
+     "start": 57.705,
+     "end": 58.639
+    },
+    {
+     "w": "Kompetitor",
+     "start": 58.705,
+     "end": 59.172
+    },
+    {
+     "w": "bisa",
+     "start": 59.205,
+     "end": 59.372
+    },
+    {
+     "w": "lihat",
+     "start": 59.439,
+     "end": 59.639
+    },
+    {
+     "w": "hasilnya,",
+     "start": 59.805,
+     "end": 60.439
+    },
+    {
+     "w": "tapi",
+     "start": 60.472,
+     "end": 60.839
+    },
+    {
+     "w": "ngga",
+     "start": 60.905,
+     "end": 61.039
+    },
+    {
+     "w": "bisa",
+     "start": 61.105,
+     "end": 61.305
+    },
+    {
+     "w": "lihat",
+     "start": 61.372,
+     "end": 61.505
+    },
+    {
+     "w": "dapurnya.",
+     "start": 61.572,
+     "end": 62.472
+    },
+    {
+     "w": "Gimana",
+     "start": 62.505,
+     "end": 62.839
+    },
+    {
+     "w": "timmu",
+     "start": 62.905,
+     "end": 63.072
+    },
+    {
+     "w": "bekerja,",
+     "start": 63.105,
+     "end": 63.861
+    },
+    {
+     "w": "gimana",
+     "start": 63.883,
+     "end": 64.305
+    },
+    {
+     "w": "kamu",
+     "start": 64.372,
+     "end": 64.572
+    },
+    {
+     "w": "mengelola",
+     "start": 64.616,
+     "end": 64.972
+    },
+    {
+     "w": "semua",
+     "start": 65.039,
+     "end": 65.305
+    },
+    {
+     "w": "sumber",
+     "start": 65.339,
+     "end": 65.572
+    },
+    {
+     "w": "daya,",
+     "start": 65.672,
+     "end": 66.139
+    },
+    {
+     "w": "itu",
+     "start": 66.172,
+     "end": 66.372
+    },
+    {
+     "w": "prosesnya.",
+     "start": 66.439,
+     "end": 67.216
+    },
+    {
+     "w": "Dan",
+     "start": 67.261,
+     "end": 67.305
+    },
+    {
+     "w": "proses",
+     "start": 67.372,
+     "end": 67.639
+    },
+    {
+     "w": "itu",
+     "start": 67.705,
+     "end": 67.905
+    },
+    {
+     "w": "yang",
+     "start": 67.972,
+     "end": 68.039
+    },
+    {
+     "w": "susah",
+     "start": 68.105,
+     "end": 68.239
+    },
+    {
+     "w": "ditiru.",
+     "start": 68.305,
+     "end": 69.172
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Tiga, super team. Tim yang isinya orang-orang berkualitas dan tahan banting. Kamu udah tahu soft skill dan technical skill harus ada di dirimu. Nah, hal yang sama juga harus ada di setiap orang dalam timmu.",
+   "start": 69.407,
+   "end": 81.341,
+   "words": [
+    {
+     "w": "Tiga,",
+     "start": 69.407,
+     "end": 70.073
+    },
+    {
+     "w": "super",
+     "start": 70.207,
+     "end": 70.407
+    },
+    {
+     "w": "team.",
+     "start": 70.473,
+     "end": 71.207
+    },
+    {
+     "w": "Tim",
+     "start": 71.307,
+     "end": 71.407
+    },
+    {
+     "w": "yang",
+     "start": 71.473,
+     "end": 71.54
+    },
+    {
+     "w": "isinya",
+     "start": 71.607,
+     "end": 71.873
+    },
+    {
+     "w": "orang-orang",
+     "start": 71.973,
+     "end": 72.207
+    },
+    {
+     "w": "berkualitas",
+     "start": 72.307,
+     "end": 73.007
+    },
+    {
+     "w": "dan",
+     "start": 73.107,
+     "end": 73.207
+    },
+    {
+     "w": "tahan",
+     "start": 73.273,
+     "end": 73.54
+    },
+    {
+     "w": "banting.",
+     "start": 73.573,
+     "end": 74.307
+    },
+    {
+     "w": "Kamu",
+     "start": 74.34,
+     "end": 74.473
+    },
+    {
+     "w": "udah",
+     "start": 74.507,
+     "end": 74.673
+    },
+    {
+     "w": "tahu",
+     "start": 74.707,
+     "end": 74.94
+    },
+    {
+     "w": "soft",
+     "start": 75.007,
+     "end": 75.207
+    },
+    {
+     "w": "skill",
+     "start": 75.273,
+     "end": 75.473
+    },
+    {
+     "w": "dan",
+     "start": 75.54,
+     "end": 75.607
+    },
+    {
+     "w": "technical",
+     "start": 75.773,
+     "end": 75.94
+    },
+    {
+     "w": "skill",
+     "start": 76.007,
+     "end": 76.273
+    },
+    {
+     "w": "harus",
+     "start": 76.34,
+     "end": 76.54
+    },
+    {
+     "w": "ada",
+     "start": 76.607,
+     "end": 76.807
+    },
+    {
+     "w": "di",
+     "start": 76.84,
+     "end": 76.873
+    },
+    {
+     "w": "dirimu.",
+     "start": 76.94,
+     "end": 77.64
+    },
+    {
+     "w": "Nah,",
+     "start": 77.673,
+     "end": 78.117
+    },
+    {
+     "w": "hal",
+     "start": 78.162,
+     "end": 78.207
+    },
+    {
+     "w": "yang",
+     "start": 78.273,
+     "end": 78.407
+    },
+    {
+     "w": "sama",
+     "start": 78.44,
+     "end": 78.94
+    },
+    {
+     "w": "juga",
+     "start": 78.973,
+     "end": 79.14
+    },
+    {
+     "w": "harus",
+     "start": 79.207,
+     "end": 79.407
+    },
+    {
+     "w": "ada",
+     "start": 79.473,
+     "end": 79.673
+    },
+    {
+     "w": "di",
+     "start": 79.707,
+     "end": 79.74
+    },
+    {
+     "w": "setiap",
+     "start": 79.807,
+     "end": 80.007
+    },
+    {
+     "w": "orang",
+     "start": 80.073,
+     "end": 80.273
+    },
+    {
+     "w": "dalam",
+     "start": 80.34,
+     "end": 80.54
+    },
+    {
+     "w": "timmu.",
+     "start": 80.607,
+     "end": 81.407
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Empat, maksimalkan teknologi. Buat monitoring bisnis, buat penetrasi market, buat menekan cost. Yang lain masih ngerjain manual, kamu udah selangkah di depan.",
+   "start": 81.641,
+   "end": 91.375,
+   "words": [
+    {
+     "w": "Empat,",
+     "start": 81.641,
+     "end": 82.308
+    },
+    {
+     "w": "maksimalkan",
+     "start": 82.375,
+     "end": 82.975
+    },
+    {
+     "w": "teknologi.",
+     "start": 83.041,
+     "end": 84.175
+    },
+    {
+     "w": "Buat",
+     "start": 84.208,
+     "end": 84.375
+    },
+    {
+     "w": "monitoring",
+     "start": 84.541,
+     "end": 84.775
+    },
+    {
+     "w": "bisnis,",
+     "start": 84.841,
+     "end": 85.641
+    },
+    {
+     "w": "buat",
+     "start": 85.708,
+     "end": 85.775
+    },
+    {
+     "w": "penetrasi",
+     "start": 85.841,
+     "end": 86.175
+    },
+    {
+     "w": "market,",
+     "start": 86.241,
+     "end": 86.875
+    },
+    {
+     "w": "buat",
+     "start": 86.908,
+     "end": 87.108
+    },
+    {
+     "w": "menekan",
+     "start": 87.141,
+     "end": 87.441
+    },
+    {
+     "w": "cost.",
+     "start": 87.508,
+     "end": 88.285
+    },
+    {
+     "w": "Yang",
+     "start": 88.33,
+     "end": 88.375
+    },
+    {
+     "w": "lain",
+     "start": 88.441,
+     "end": 88.575
+    },
+    {
+     "w": "masih",
+     "start": 88.641,
+     "end": 88.775
+    },
+    {
+     "w": "ngerjain",
+     "start": 88.841,
+     "end": 89.041
+    },
+    {
+     "w": "manual,",
+     "start": 89.375,
+     "end": 89.741
+    },
+    {
+     "w": "kamu",
+     "start": 89.775,
+     "end": 89.975
+    },
+    {
+     "w": "udah",
+     "start": 90.041,
+     "end": 90.175
+    },
+    {
+     "w": "selangkah",
+     "start": 90.241,
+     "end": 90.441
+    },
+    {
+     "w": "di",
+     "start": 90.508,
+     "end": 90.575
+    },
+    {
+     "w": "depan.",
+     "start": 90.641,
+     "end": 91.441
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Nah, kelihatan polanya? Semua itu ngga bisa dibeli instan. Skill dilatih. Sistem dibangun. Tim dibentuk. Teknologi dipelajari. Semuanya butuh waktu dan konsistensi. Justru itu yang bikin dia susah ditiru. Ngga ada jalan pintasnya. Makanya jangan cuma sibuk perang harga. Itu balapan yang ujungnya cuma satu: margin habis. Mbok ya mulai bangun yang ngga kelihatan itu. Pelan-pelan, tapi tiap hari.",
+   "start": 91.975,
+   "end": 117.579,
+   "words": [
+    {
+     "w": "Nah,",
+     "start": 91.975,
+     "end": 92.442
+    },
+    {
+     "w": "kelihatan",
+     "start": 92.509,
+     "end": 92.842
+    },
+    {
+     "w": "polanya?",
+     "start": 92.909,
+     "end": 93.642
+    },
+    {
+     "w": "Semua",
+     "start": 93.709,
+     "end": 93.975
+    },
+    {
+     "w": "itu",
+     "start": 94.109,
+     "end": 94.242
+    },
+    {
+     "w": "ngga",
+     "start": 94.275,
+     "end": 94.375
+    },
+    {
+     "w": "bisa",
+     "start": 94.442,
+     "end": 94.709
+    },
+    {
+     "w": "dibeli",
+     "start": 94.742,
+     "end": 94.975
+    },
+    {
+     "w": "instan.",
+     "start": 95.109,
+     "end": 95.775
+    },
+    {
+     "w": "Skill",
+     "start": 95.842,
+     "end": 96.242
+    },
+    {
+     "w": "dilatih.",
+     "start": 96.375,
+     "end": 97.242
+    },
+    {
+     "w": "Sistem",
+     "start": 97.275,
+     "end": 97.775
+    },
+    {
+     "w": "dibangun.",
+     "start": 97.842,
+     "end": 98.675
+    },
+    {
+     "w": "Tim",
+     "start": 98.709,
+     "end": 99.042
+    },
+    {
+     "w": "dibentuk.",
+     "start": 99.086,
+     "end": 99.809
+    },
+    {
+     "w": "Teknologi",
+     "start": 99.842,
+     "end": 100.442
+    },
+    {
+     "w": "dipelajari.",
+     "start": 100.509,
+     "end": 101.409
+    },
+    {
+     "w": "Semuanya",
+     "start": 101.442,
+     "end": 101.842
+    },
+    {
+     "w": "butuh",
+     "start": 101.909,
+     "end": 102.109
+    },
+    {
+     "w": "waktu",
+     "start": 102.142,
+     "end": 102.509
+    },
+    {
+     "w": "dan",
+     "start": 102.609,
+     "end": 102.709
+    },
+    {
+     "w": "konsistensi.",
+     "start": 102.742,
+     "end": 103.875
+    },
+    {
+     "w": "Justru",
+     "start": 103.909,
+     "end": 104.175
+    },
+    {
+     "w": "itu",
+     "start": 104.242,
+     "end": 104.442
+    },
+    {
+     "w": "yang",
+     "start": 104.509,
+     "end": 104.575
+    },
+    {
+     "w": "bikin",
+     "start": 104.619,
+     "end": 104.775
+    },
+    {
+     "w": "dia",
+     "start": 104.842,
+     "end": 104.909
+    },
+    {
+     "w": "susah",
+     "start": 104.975,
+     "end": 105.175
+    },
+    {
+     "w": "ditiru.",
+     "start": 105.275,
+     "end": 105.942
+    },
+    {
+     "w": "Ngga",
+     "start": 105.975,
+     "end": 106.109
+    },
+    {
+     "w": "ada",
+     "start": 106.175,
+     "end": 106.375
+    },
+    {
+     "w": "jalan",
+     "start": 106.442,
+     "end": 106.642
+    },
+    {
+     "w": "pintasnya.",
+     "start": 106.675,
+     "end": 107.609
+    },
+    {
+     "w": "Makanya",
+     "start": 107.642,
+     "end": 108.242
+    },
+    {
+     "w": "jangan",
+     "start": 108.309,
+     "end": 108.509
+    },
+    {
+     "w": "cuma",
+     "start": 108.575,
+     "end": 108.709
+    },
+    {
+     "w": "sibuk",
+     "start": 108.753,
+     "end": 108.975
+    },
+    {
+     "w": "perang",
+     "start": 109.009,
+     "end": 109.175
+    },
+    {
+     "w": "harga.",
+     "start": 109.542,
+     "end": 109.942
+    },
+    {
+     "w": "Itu",
+     "start": 109.975,
+     "end": 110.142
+    },
+    {
+     "w": "balapan",
+     "start": 110.175,
+     "end": 110.509
+    },
+    {
+     "w": "yang",
+     "start": 110.575,
+     "end": 110.642
+    },
+    {
+     "w": "ujungnya",
+     "start": 110.709,
+     "end": 110.975
+    },
+    {
+     "w": "cuma",
+     "start": 111.042,
+     "end": 111.175
+    },
+    {
+     "w": "satu:",
+     "start": 111.209,
+     "end": 111.875
+    },
+    {
+     "w": "margin",
+     "start": 111.909,
+     "end": 112.309
+    },
+    {
+     "w": "habis.",
+     "start": 112.375,
+     "end": 113.275
+    },
+    {
+     "w": "Mbok",
+     "start": 113.309,
+     "end": 113.442
+    },
+    {
+     "w": "ya",
+     "start": 113.509,
+     "end": 113.575
+    },
+    {
+     "w": "mulai",
+     "start": 113.642,
+     "end": 113.842
+    },
+    {
+     "w": "bangun",
+     "start": 113.942,
+     "end": 114.109
+    },
+    {
+     "w": "yang",
+     "start": 114.175,
+     "end": 114.242
+    },
+    {
+     "w": "ngga",
+     "start": 114.275,
+     "end": 114.375
+    },
+    {
+     "w": "kelihatan",
+     "start": 114.442,
+     "end": 114.775
+    },
+    {
+     "w": "itu.",
+     "start": 115.109,
+     "end": 115.492
+    },
+    {
+     "w": "Pelan-pelan,",
+     "start": 115.542,
+     "end": 116.331
+    },
+    {
+     "w": "tapi",
+     "start": 116.353,
+     "end": 116.709
+    },
+    {
+     "w": "tiap",
+     "start": 116.742,
+     "end": 116.909
+    },
+    {
+     "w": "hari.",
+     "start": 116.975,
+     "end": 117.642
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Coba cek bisnismu sekarang. Dari empat tadi, mana yang udah kuat, mana yang masih bolong?",
+   "start": 118.079,
+   "end": 122.943,
+   "words": [
+    {
+     "w": "Coba",
+     "start": 118.079,
+     "end": 118.279
+    },
+    {
+     "w": "cek",
+     "start": 118.345,
+     "end": 118.479
+    },
+    {
+     "w": "bisnismu",
+     "start": 118.545,
+     "end": 118.879
+    },
+    {
+     "w": "sekarang.",
+     "start": 118.912,
+     "end": 119.679
+    },
+    {
+     "w": "Dari",
+     "start": 119.712,
+     "end": 119.879
+    },
+    {
+     "w": "empat",
+     "start": 119.945,
+     "end": 120.079
+    },
+    {
+     "w": "tadi,",
+     "start": 120.145,
+     "end": 120.745
+    },
+    {
+     "w": "mana",
+     "start": 120.812,
+     "end": 121.012
+    },
+    {
+     "w": "yang",
+     "start": 121.079,
+     "end": 121.145
+    },
+    {
+     "w": "udah",
+     "start": 121.179,
+     "end": 121.345
+    },
+    {
+     "w": "kuat,",
+     "start": 121.412,
+     "end": 121.945
+    },
+    {
+     "w": "mana",
+     "start": 122.045,
+     "end": 122.145
+    },
+    {
+     "w": "yang",
+     "start": 122.212,
+     "end": 122.279
+    },
+    {
+     "w": "masih",
+     "start": 122.345,
+     "end": 122.479
+    },
+    {
+     "w": "bolong?",
+     "start": 122.579,
+     "end": 122.945
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Produk bisa ditiru. Harga bisa dibanting. Tapi skill, sistem, tim, dan cara kamu memaksimalkan teknologi... itu ngga bisa dicontek dalam semalam. Jadi, dari empat tadi, mana yang paling kuat di bisnismu? Tulis nomornya di komentar ya. Semoga bermanfaat.",
+   "start": 124.743,
+   "end": 140.346,
+   "words": [
+    {
+     "w": "Produk",
+     "start": 124.743,
+     "end": 125.077
+    },
+    {
+     "w": "bisa",
+     "start": 125.143,
+     "end": 125.277
+    },
+    {
+     "w": "ditiru.",
+     "start": 125.343,
+     "end": 126.143
+    },
+    {
+     "w": "Harga",
+     "start": 126.21,
+     "end": 126.677
+    },
+    {
+     "w": "bisa",
+     "start": 126.743,
+     "end": 126.877
+    },
+    {
+     "w": "dibanting.",
+     "start": 126.91,
+     "end": 127.877
+    },
+    {
+     "w": "Tapi",
+     "start": 127.943,
+     "end": 128.077
+    },
+    {
+     "w": "skill,",
+     "start": 128.443,
+     "end": 128.833
+    },
+    {
+     "w": "sistem,",
+     "start": 128.854,
+     "end": 129.766
+    },
+    {
+     "w": "tim,",
+     "start": 129.921,
+     "end": 130.143
+    },
+    {
+     "w": "dan",
+     "start": 130.21,
+     "end": 130.277
+    },
+    {
+     "w": "cara",
+     "start": 130.343,
+     "end": 130.61
+    },
+    {
+     "w": "kamu",
+     "start": 130.643,
+     "end": 130.81
+    },
+    {
+     "w": "memaksimalkan",
+     "start": 130.877,
+     "end": 131.41
+    },
+    {
+     "w": "teknologi...",
+     "start": 131.443,
+     "end": 132.51
+    },
+    {
+     "w": "itu",
+     "start": 132.543,
+     "end": 132.677
+    },
+    {
+     "w": "ngga",
+     "start": 132.71,
+     "end": 132.81
+    },
+    {
+     "w": "bisa",
+     "start": 132.877,
+     "end": 133.01
+    },
+    {
+     "w": "dicontek",
+     "start": 133.11,
+     "end": 133.41
+    },
+    {
+     "w": "dalam",
+     "start": 133.477,
+     "end": 133.61
+    },
+    {
+     "w": "semalam.",
+     "start": 133.677,
+     "end": 134.566
+    },
+    {
+     "w": "Jadi,",
+     "start": 134.588,
+     "end": 135.166
+    },
+    {
+     "w": "dari",
+     "start": 135.188,
+     "end": 135.343
+    },
+    {
+     "w": "empat",
+     "start": 135.41,
+     "end": 135.543
+    },
+    {
+     "w": "tadi,",
+     "start": 135.61,
+     "end": 136.21
+    },
+    {
+     "w": "mana",
+     "start": 136.277,
+     "end": 136.343
+    },
+    {
+     "w": "yang",
+     "start": 136.41,
+     "end": 136.477
+    },
+    {
+     "w": "paling",
+     "start": 136.51,
+     "end": 136.677
+    },
+    {
+     "w": "kuat",
+     "start": 136.743,
+     "end": 136.877
+    },
+    {
+     "w": "di",
+     "start": 136.91,
+     "end": 136.943
+    },
+    {
+     "w": "bisnismu?",
+     "start": 137.01,
+     "end": 137.766
+    },
+    {
+     "w": "Tulis",
+     "start": 137.788,
+     "end": 137.943
+    },
+    {
+     "w": "nomornya",
+     "start": 138.01,
+     "end": 138.243
+    },
+    {
+     "w": "di",
+     "start": 138.277,
+     "end": 138.343
+    },
+    {
+     "w": "komentar",
+     "start": 138.433,
+     "end": 138.677
+    },
+    {
+     "w": "ya.",
+     "start": 138.743,
+     "end": 139.21
+    },
+    {
+     "w": "Semoga",
+     "start": 139.277,
+     "end": 139.477
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 139.61,
+     "end": 140.41
+    }
+   ]
+  }
+ ]
+}

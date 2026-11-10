@@ -1,0 +1,47 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "played",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "w": "f6,",
+  "start": 0.8,
+  "end": 1.76
+ },
+ {
+  "w": "and",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "White",
+  "start": 2.0,
+  "end": 2.24
+ },
+ {
+  "w": "exchanged",
+  "start": 2.36,
+  "end": 2.8
+ },
+ {
+  "w": "rooks",
+  "start": 2.88,
+  "end": 3.28
+ },
+ {
+  "w": "on",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "w": "e5.",
+  "start": 3.6,
+  "end": 4.8
+ }
+]

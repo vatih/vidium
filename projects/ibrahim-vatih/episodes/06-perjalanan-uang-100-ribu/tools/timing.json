@@ -1,0 +1,2016 @@
+{
+ "total": 169.5,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Uang seratus ribu di dompetmu itu udah jalan jauh banget. Yuk, kita ikutin perjalanannya. Dari lahir, sampai dimusnahkan.",
+   "start": 0.15,
+   "end": 7.221,
+   "words": [
+    {
+     "w": "Uang",
+     "start": 0.15,
+     "end": 0.35
+    },
+    {
+     "w": "seratus",
+     "start": 0.417,
+     "end": 0.617
+    },
+    {
+     "w": "ribu",
+     "start": 0.75,
+     "end": 0.917
+    },
+    {
+     "w": "di",
+     "start": 0.95,
+     "end": 0.983
+    },
+    {
+     "w": "dompetmu",
+     "start": 1.017,
+     "end": 1.417
+    },
+    {
+     "w": "itu",
+     "start": 1.55,
+     "end": 1.683
+    },
+    {
+     "w": "udah",
+     "start": 1.817,
+     "end": 2.017
+    },
+    {
+     "w": "jalan",
+     "start": 2.05,
+     "end": 2.217
+    },
+    {
+     "w": "jauh",
+     "start": 2.35,
+     "end": 2.683
+    },
+    {
+     "w": "banget.",
+     "start": 2.75,
+     "end": 3.25
+    },
+    {
+     "w": "Yuk,",
+     "start": 3.417,
+     "end": 3.75
+    },
+    {
+     "w": "kita",
+     "start": 3.817,
+     "end": 3.95
+    },
+    {
+     "w": "ikutin",
+     "start": 4.05,
+     "end": 4.217
+    },
+    {
+     "w": "perjalanannya.",
+     "start": 4.283,
+     "end": 4.817
+    },
+    {
+     "w": "Dari",
+     "start": 5.217,
+     "end": 5.35
+    },
+    {
+     "w": "lahir,",
+     "start": 5.417,
+     "end": 5.95
+    },
+    {
+     "w": "sampai",
+     "start": 6.083,
+     "end": 6.417
+    },
+    {
+     "w": "dimusnahkan.",
+     "start": 6.483,
+     "end": 7.217
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Mulai dari aturannya. Di Indonesia, yang berhak mengeluarkan, mengedarkan, sampai memusnahkan Rupiah cuma satu: Bank Indonesia. Ini diatur di Undang-Undang Mata Uang. Makanya di uang kertas ada tanda tangan Gubernur BI dan Menteri Keuangan.",
+   "start": 7.521,
+   "end": 22.778,
+   "words": [
+    {
+     "w": "Mulai",
+     "start": 7.521,
+     "end": 7.788
+    },
+    {
+     "w": "dari",
+     "start": 7.854,
+     "end": 7.988
+    },
+    {
+     "w": "aturannya.",
+     "start": 8.054,
+     "end": 8.988
+    },
+    {
+     "w": "Di",
+     "start": 9.054,
+     "end": 9.088
+    },
+    {
+     "w": "Indonesia,",
+     "start": 9.121,
+     "end": 9.854
+    },
+    {
+     "w": "yang",
+     "start": 9.921,
+     "end": 10.054
+    },
+    {
+     "w": "berhak",
+     "start": 10.154,
+     "end": 10.388
+    },
+    {
+     "w": "mengeluarkan,",
+     "start": 10.421,
+     "end": 11.288
+    },
+    {
+     "w": "mengedarkan,",
+     "start": 11.321,
+     "end": 12.154
+    },
+    {
+     "w": "sampai",
+     "start": 12.188,
+     "end": 12.588
+    },
+    {
+     "w": "memusnahkan",
+     "start": 12.654,
+     "end": 13.121
+    },
+    {
+     "w": "Rupiah",
+     "start": 13.188,
+     "end": 13.654
+    },
+    {
+     "w": "cuma",
+     "start": 13.688,
+     "end": 13.854
+    },
+    {
+     "w": "satu:",
+     "start": 13.921,
+     "end": 14.621
+    },
+    {
+     "w": "Bank",
+     "start": 14.654,
+     "end": 14.854
+    },
+    {
+     "w": "Indonesia.",
+     "start": 14.921,
+     "end": 15.954
+    },
+    {
+     "w": "Ini",
+     "start": 15.988,
+     "end": 16.321
+    },
+    {
+     "w": "diatur",
+     "start": 16.388,
+     "end": 16.721
+    },
+    {
+     "w": "di",
+     "start": 16.788,
+     "end": 16.854
+    },
+    {
+     "w": "Undang-Undang",
+     "start": 16.921,
+     "end": 17.388
+    },
+    {
+     "w": "Mata",
+     "start": 17.421,
+     "end": 17.588
+    },
+    {
+     "w": "Uang.",
+     "start": 17.654,
+     "end": 18.354
+    },
+    {
+     "w": "Makanya",
+     "start": 18.388,
+     "end": 18.921
+    },
+    {
+     "w": "di",
+     "start": 18.954,
+     "end": 18.988
+    },
+    {
+     "w": "uang",
+     "start": 19.054,
+     "end": 19.188
+    },
+    {
+     "w": "kertas",
+     "start": 19.343,
+     "end": 19.654
+    },
+    {
+     "w": "ada",
+     "start": 19.721,
+     "end": 19.921
+    },
+    {
+     "w": "tanda",
+     "start": 19.988,
+     "end": 20.121
+    },
+    {
+     "w": "tangan",
+     "start": 20.154,
+     "end": 20.388
+    },
+    {
+     "w": "Gubernur",
+     "start": 20.421,
+     "end": 20.788
+    },
+    {
+     "w": "BI",
+     "start": 20.854,
+     "end": 21.288
+    },
+    {
+     "w": "dan",
+     "start": 21.321,
+     "end": 21.454
+    },
+    {
+     "w": "Menteri",
+     "start": 21.488,
+     "end": 21.754
+    },
+    {
+     "w": "Keuangan.",
+     "start": 21.788,
+     "end": 22.854
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Berapa banyak yang dicetak? Ngga asal cetak. BI hitung dulu kebutuhannya, dari pertumbuhan ekonomi, inflasi, sampai uang lusuh yang harus diganti. Kebanyakan, harga bisa naik. Kekurangan, transaksi jadi macet.",
+   "start": 23.078,
+   "end": 36.813,
+   "words": [
+    {
+     "w": "Berapa",
+     "start": 23.078,
+     "end": 23.345
+    },
+    {
+     "w": "banyak",
+     "start": 23.412,
+     "end": 23.678
+    },
+    {
+     "w": "yang",
+     "start": 23.745,
+     "end": 23.812
+    },
+    {
+     "w": "dicetak?",
+     "start": 23.878,
+     "end": 24.678
+    },
+    {
+     "w": "Ngga",
+     "start": 24.745,
+     "end": 24.878
+    },
+    {
+     "w": "asal",
+     "start": 24.945,
+     "end": 25.145
+    },
+    {
+     "w": "cetak.",
+     "start": 25.178,
+     "end": 26.078
+    },
+    {
+     "w": "BI",
+     "start": 26.145,
+     "end": 26.412
+    },
+    {
+     "w": "hitung",
+     "start": 26.478,
+     "end": 26.678
+    },
+    {
+     "w": "dulu",
+     "start": 26.745,
+     "end": 26.945
+    },
+    {
+     "w": "kebutuhannya,",
+     "start": 27.012,
+     "end": 27.945
+    },
+    {
+     "w": "dari",
+     "start": 28.012,
+     "end": 28.145
+    },
+    {
+     "w": "pertumbuhan",
+     "start": 28.245,
+     "end": 28.545
+    },
+    {
+     "w": "ekonomi,",
+     "start": 28.612,
+     "end": 29.412
+    },
+    {
+     "w": "inflasi,",
+     "start": 29.512,
+     "end": 30.345
+    },
+    {
+     "w": "sampai",
+     "start": 30.412,
+     "end": 30.745
+    },
+    {
+     "w": "uang",
+     "start": 30.812,
+     "end": 30.945
+    },
+    {
+     "w": "lusuh",
+     "start": 31.045,
+     "end": 31.278
+    },
+    {
+     "w": "yang",
+     "start": 31.345,
+     "end": 31.412
+    },
+    {
+     "w": "harus",
+     "start": 31.478,
+     "end": 31.678
+    },
+    {
+     "w": "diganti.",
+     "start": 31.745,
+     "end": 32.545
+    },
+    {
+     "w": "Kebanyakan,",
+     "start": 32.589,
+     "end": 33.456
+    },
+    {
+     "w": "harga",
+     "start": 33.567,
+     "end": 33.678
+    },
+    {
+     "w": "bisa",
+     "start": 33.712,
+     "end": 33.878
+    },
+    {
+     "w": "naik.",
+     "start": 33.945,
+     "end": 34.567
+    },
+    {
+     "w": "Kekurangan,",
+     "start": 34.589,
+     "end": 35.378
+    },
+    {
+     "w": "transaksi",
+     "start": 35.412,
+     "end": 35.878
+    },
+    {
+     "w": "jadi",
+     "start": 35.978,
+     "end": 36.078
+    },
+    {
+     "w": "macet.",
+     "start": 36.212,
+     "end": 36.878
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Pencetakannya wajib di dalam negeri, oleh BUMN yang ditunjuk, yaitu Peruri. Bahannya bukan kertas biasa, tapi serat kapas. Lebih kuat, dan pas diraba rasanya beda.",
+   "start": 37.263,
+   "end": 48.531,
+   "words": [
+    {
+     "w": "Pencetakannya",
+     "start": 37.263,
+     "end": 37.929
+    },
+    {
+     "w": "wajib",
+     "start": 37.996,
+     "end": 38.329
+    },
+    {
+     "w": "di",
+     "start": 38.396,
+     "end": 38.463
+    },
+    {
+     "w": "dalam",
+     "start": 38.496,
+     "end": 38.663
+    },
+    {
+     "w": "negeri,",
+     "start": 38.696,
+     "end": 39.329
+    },
+    {
+     "w": "oleh",
+     "start": 39.429,
+     "end": 39.596
+    },
+    {
+     "w": "BUMN",
+     "start": 39.663,
+     "end": 40.196
+    },
+    {
+     "w": "yang",
+     "start": 40.263,
+     "end": 40.329
+    },
+    {
+     "w": "ditunjuk,",
+     "start": 40.429,
+     "end": 40.996
+    },
+    {
+     "w": "yaitu",
+     "start": 41.063,
+     "end": 41.396
+    },
+    {
+     "w": "Peruri.",
+     "start": 41.529,
+     "end": 41.996
+    },
+    {
+     "w": "Bahannya",
+     "start": 42.529,
+     "end": 42.929
+    },
+    {
+     "w": "bukan",
+     "start": 42.963,
+     "end": 43.129
+    },
+    {
+     "w": "kertas",
+     "start": 43.196,
+     "end": 43.463
+    },
+    {
+     "w": "biasa,",
+     "start": 43.629,
+     "end": 44.129
+    },
+    {
+     "w": "tapi",
+     "start": 44.196,
+     "end": 44.463
+    },
+    {
+     "w": "serat",
+     "start": 44.529,
+     "end": 44.729
+    },
+    {
+     "w": "kapas.",
+     "start": 44.829,
+     "end": 45.263
+    },
+    {
+     "w": "Lebih",
+     "start": 45.596,
+     "end": 45.796
+    },
+    {
+     "w": "kuat,",
+     "start": 45.863,
+     "end": 46.463
+    },
+    {
+     "w": "dan",
+     "start": 46.563,
+     "end": 46.663
+    },
+    {
+     "w": "pas",
+     "start": 46.863,
+     "end": 46.996
+    },
+    {
+     "w": "diraba",
+     "start": 47.096,
+     "end": 47.463
+    },
+    {
+     "w": "rasanya",
+     "start": 47.663,
+     "end": 47.996
+    },
+    {
+     "w": "beda.",
+     "start": 48.063,
+     "end": 48.529
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Prosesnya berlapis. Gambar dasar dicetak di dua sisi sekaligus, supaya bisa saling isi kalo diterawang. Lalu cetak intaglio, tintanya tebal dan timbul, makanya terasa kasar. Lalu nomor seri, beda di setiap lembar. Ditambah tanda air, benang pengaman, tinta yang berubah warna, dan kode untuk tunanetra. Semua ini yang bikin uang asli susah dipalsukan.",
+   "start": 48.831,
+   "end": 70.826,
+   "words": [
+    {
+     "w": "Prosesnya",
+     "start": 48.831,
+     "end": 49.298
+    },
+    {
+     "w": "berlapis.",
+     "start": 49.398,
+     "end": 50.364
+    },
+    {
+     "w": "Gambar",
+     "start": 50.431,
+     "end": 50.698
+    },
+    {
+     "w": "dasar",
+     "start": 50.831,
+     "end": 51.098
+    },
+    {
+     "w": "dicetak",
+     "start": 51.198,
+     "end": 51.564
+    },
+    {
+     "w": "di",
+     "start": 51.631,
+     "end": 51.698
+    },
+    {
+     "w": "dua",
+     "start": 51.764,
+     "end": 51.898
+    },
+    {
+     "w": "sisi",
+     "start": 51.964,
+     "end": 52.164
+    },
+    {
+     "w": "sekaligus,",
+     "start": 52.231,
+     "end": 52.998
+    },
+    {
+     "w": "supaya",
+     "start": 53.031,
+     "end": 53.298
+    },
+    {
+     "w": "bisa",
+     "start": 53.331,
+     "end": 53.498
+    },
+    {
+     "w": "saling",
+     "start": 53.564,
+     "end": 53.764
+    },
+    {
+     "w": "isi",
+     "start": 53.831,
+     "end": 54.098
+    },
+    {
+     "w": "kalo",
+     "start": 54.131,
+     "end": 54.231
+    },
+    {
+     "w": "diterawang.",
+     "start": 54.298,
+     "end": 55.264
+    },
+    {
+     "w": "Lalu",
+     "start": 55.298,
+     "end": 55.631
+    },
+    {
+     "w": "cetak",
+     "start": 55.698,
+     "end": 55.964
+    },
+    {
+     "w": "intaglio,",
+     "start": 56.064,
+     "end": 56.931
+    },
+    {
+     "w": "tintanya",
+     "start": 56.964,
+     "end": 57.364
+    },
+    {
+     "w": "tebal",
+     "start": 57.464,
+     "end": 57.764
+    },
+    {
+     "w": "dan",
+     "start": 57.864,
+     "end": 57.964
+    },
+    {
+     "w": "timbul,",
+     "start": 58.064,
+     "end": 58.598
+    },
+    {
+     "w": "makanya",
+     "start": 58.631,
+     "end": 58.964
+    },
+    {
+     "w": "terasa",
+     "start": 58.998,
+     "end": 59.231
+    },
+    {
+     "w": "kasar.",
+     "start": 59.364,
+     "end": 60.064
+    },
+    {
+     "w": "Lalu",
+     "start": 60.098,
+     "end": 60.431
+    },
+    {
+     "w": "nomor",
+     "start": 60.498,
+     "end": 60.698
+    },
+    {
+     "w": "seri,",
+     "start": 60.798,
+     "end": 61.331
+    },
+    {
+     "w": "beda",
+     "start": 61.364,
+     "end": 61.631
+    },
+    {
+     "w": "di",
+     "start": 61.664,
+     "end": 61.698
+    },
+    {
+     "w": "setiap",
+     "start": 61.764,
+     "end": 61.898
+    },
+    {
+     "w": "lembar.",
+     "start": 61.964,
+     "end": 62.664
+    },
+    {
+     "w": "Ditambah",
+     "start": 62.698,
+     "end": 63.098
+    },
+    {
+     "w": "tanda",
+     "start": 63.131,
+     "end": 63.364
+    },
+    {
+     "w": "air,",
+     "start": 63.431,
+     "end": 64.009
+    },
+    {
+     "w": "benang",
+     "start": 64.054,
+     "end": 64.231
+    },
+    {
+     "w": "pengaman,",
+     "start": 64.331,
+     "end": 64.987
+    },
+    {
+     "w": "tinta",
+     "start": 65.009,
+     "end": 65.231
+    },
+    {
+     "w": "yang",
+     "start": 65.298,
+     "end": 65.364
+    },
+    {
+     "w": "berubah",
+     "start": 65.431,
+     "end": 65.698
+    },
+    {
+     "w": "warna,",
+     "start": 65.831,
+     "end": 66.364
+    },
+    {
+     "w": "dan",
+     "start": 66.431,
+     "end": 66.498
+    },
+    {
+     "w": "kode",
+     "start": 66.564,
+     "end": 66.831
+    },
+    {
+     "w": "untuk",
+     "start": 66.898,
+     "end": 67.098
+    },
+    {
+     "w": "tunanetra.",
+     "start": 67.131,
+     "end": 68.064
+    },
+    {
+     "w": "Semua",
+     "start": 68.098,
+     "end": 68.364
+    },
+    {
+     "w": "ini",
+     "start": 68.431,
+     "end": 68.564
+    },
+    {
+     "w": "yang",
+     "start": 68.631,
+     "end": 68.698
+    },
+    {
+     "w": "bikin",
+     "start": 68.731,
+     "end": 68.898
+    },
+    {
+     "w": "uang",
+     "start": 68.964,
+     "end": 69.098
+    },
+    {
+     "w": "asli",
+     "start": 69.164,
+     "end": 69.431
+    },
+    {
+     "w": "susah",
+     "start": 69.498,
+     "end": 69.764
+    },
+    {
+     "w": "dipalsukan.",
+     "start": 69.809,
+     "end": 70.898
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Setelah dicetak, lembarannya diperiksa. Yang cacat dimusnahkan. Yang sempurna dipotong per lembar, dikemas, lalu dikirim ke Bank Indonesia.",
+   "start": 71.126,
+   "end": 80.327,
+   "words": [
+    {
+     "w": "Setelah",
+     "start": 71.126,
+     "end": 71.392
+    },
+    {
+     "w": "dicetak,",
+     "start": 71.459,
+     "end": 72.192
+    },
+    {
+     "w": "lembarannya",
+     "start": 72.259,
+     "end": 72.659
+    },
+    {
+     "w": "diperiksa.",
+     "start": 72.726,
+     "end": 73.592
+    },
+    {
+     "w": "Yang",
+     "start": 73.692,
+     "end": 73.792
+    },
+    {
+     "w": "cacat",
+     "start": 73.926,
+     "end": 74.259
+    },
+    {
+     "w": "dimusnahkan.",
+     "start": 74.359,
+     "end": 75.392
+    },
+    {
+     "w": "Yang",
+     "start": 75.459,
+     "end": 75.526
+    },
+    {
+     "w": "sempurna",
+     "start": 75.592,
+     "end": 76.192
+    },
+    {
+     "w": "dipotong",
+     "start": 76.226,
+     "end": 76.726
+    },
+    {
+     "w": "per",
+     "start": 76.792,
+     "end": 76.859
+    },
+    {
+     "w": "lembar,",
+     "start": 76.926,
+     "end": 77.526
+    },
+    {
+     "w": "dikemas,",
+     "start": 77.559,
+     "end": 78.326
+    },
+    {
+     "w": "lalu",
+     "start": 78.392,
+     "end": 78.592
+    },
+    {
+     "w": "dikirim",
+     "start": 78.659,
+     "end": 78.992
+    },
+    {
+     "w": "ke",
+     "start": 79.059,
+     "end": 79.192
+    },
+    {
+     "w": "Bank",
+     "start": 79.259,
+     "end": 79.326
+    },
+    {
+     "w": "Indonesia.",
+     "start": 79.392,
+     "end": 80.326
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Dari BI, uang disebar ke seluruh Indonesia. Pakai truk, kapal, sampai pesawat. Bahkan ke pulau-pulau terluar, lewat ekspedisi kas bareng TNI Angkatan Laut. Lalu bank-bank ambil uangnya, buat isi ATM dan teller.",
+   "start": 80.827,
+   "end": 95.294,
+   "words": [
+    {
+     "w": "Dari",
+     "start": 80.827,
+     "end": 81.094
+    },
+    {
+     "w": "BI,",
+     "start": 81.194,
+     "end": 81.827
+    },
+    {
+     "w": "uang",
+     "start": 81.894,
+     "end": 82.094
+    },
+    {
+     "w": "disebar",
+     "start": 82.183,
+     "end": 82.494
+    },
+    {
+     "w": "ke",
+     "start": 82.561,
+     "end": 82.627
+    },
+    {
+     "w": "seluruh",
+     "start": 82.694,
+     "end": 83.027
+    },
+    {
+     "w": "Indonesia.",
+     "start": 83.094,
+     "end": 84.027
+    },
+    {
+     "w": "Pakai",
+     "start": 84.071,
+     "end": 84.294
+    },
+    {
+     "w": "truk,",
+     "start": 84.361,
+     "end": 84.827
+    },
+    {
+     "w": "kapal,",
+     "start": 84.894,
+     "end": 85.527
+    },
+    {
+     "w": "sampai",
+     "start": 85.561,
+     "end": 85.827
+    },
+    {
+     "w": "pesawat.",
+     "start": 85.894,
+     "end": 86.727
+    },
+    {
+     "w": "Bahkan",
+     "start": 86.761,
+     "end": 87.094
+    },
+    {
+     "w": "ke",
+     "start": 87.127,
+     "end": 87.161
+    },
+    {
+     "w": "pulau-pulau",
+     "start": 87.227,
+     "end": 87.627
+    },
+    {
+     "w": "terluar,",
+     "start": 87.694,
+     "end": 88.338
+    },
+    {
+     "w": "lewat",
+     "start": 88.383,
+     "end": 88.561
+    },
+    {
+     "w": "ekspedisi",
+     "start": 88.627,
+     "end": 89.027
+    },
+    {
+     "w": "kas",
+     "start": 89.094,
+     "end": 89.427
+    },
+    {
+     "w": "bareng",
+     "start": 89.527,
+     "end": 89.761
+    },
+    {
+     "w": "TNI",
+     "start": 89.827,
+     "end": 90.361
+    },
+    {
+     "w": "Angkatan",
+     "start": 90.427,
+     "end": 90.694
+    },
+    {
+     "w": "Laut.",
+     "start": 90.761,
+     "end": 91.594
+    },
+    {
+     "w": "Lalu",
+     "start": 91.627,
+     "end": 92.027
+    },
+    {
+     "w": "bank-bank",
+     "start": 92.127,
+     "end": 92.427
+    },
+    {
+     "w": "ambil",
+     "start": 92.561,
+     "end": 92.694
+    },
+    {
+     "w": "uangnya,",
+     "start": 92.827,
+     "end": 93.427
+    },
+    {
+     "w": "buat",
+     "start": 93.494,
+     "end": 93.561
+    },
+    {
+     "w": "isi",
+     "start": 93.627,
+     "end": 93.827
+    },
+    {
+     "w": "ATM",
+     "start": 93.861,
+     "end": 94.361
+    },
+    {
+     "w": "dan",
+     "start": 94.427,
+     "end": 94.494
+    },
+    {
+     "w": "teller.",
+     "start": 94.561,
+     "end": 95.361
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Nah, baru deh sampai ke kamu. Tarik di ATM, dapet seratus ribu. Kamu belanja di warung. Warung belanja ke distributor. Distributor bayar ke produsen. Produsen bayar gaji karyawan, dan karyawannya belanja lagi. Satu lembar yang sama bisa muter berkali-kali.",
+   "start": 95.744,
+   "end": 111.544,
+   "words": [
+    {
+     "w": "Nah,",
+     "start": 95.744,
+     "end": 96.344
+    },
+    {
+     "w": "baru",
+     "start": 96.477,
+     "end": 96.611
+    },
+    {
+     "w": "deh",
+     "start": 96.677,
+     "end": 96.811
+    },
+    {
+     "w": "sampai",
+     "start": 96.911,
+     "end": 97.044
+    },
+    {
+     "w": "ke",
+     "start": 97.077,
+     "end": 97.144
+    },
+    {
+     "w": "kamu.",
+     "start": 97.177,
+     "end": 97.877
+    },
+    {
+     "w": "Tarik",
+     "start": 97.944,
+     "end": 98.144
+    },
+    {
+     "w": "di",
+     "start": 98.177,
+     "end": 98.211
+    },
+    {
+     "w": "ATM,",
+     "start": 98.277,
+     "end": 98.944
+    },
+    {
+     "w": "dapet",
+     "start": 99.011,
+     "end": 99.277
+    },
+    {
+     "w": "seratus",
+     "start": 99.344,
+     "end": 99.544
+    },
+    {
+     "w": "ribu.",
+     "start": 99.677,
+     "end": 100.277
+    },
+    {
+     "w": "Kamu",
+     "start": 100.311,
+     "end": 100.544
+    },
+    {
+     "w": "belanja",
+     "start": 100.611,
+     "end": 100.877
+    },
+    {
+     "w": "di",
+     "start": 100.911,
+     "end": 100.944
+    },
+    {
+     "w": "warung.",
+     "start": 101.011,
+     "end": 101.677
+    },
+    {
+     "w": "Warung",
+     "start": 101.744,
+     "end": 102.011
+    },
+    {
+     "w": "belanja",
+     "start": 102.077,
+     "end": 102.411
+    },
+    {
+     "w": "ke",
+     "start": 102.444,
+     "end": 102.477
+    },
+    {
+     "w": "distributor.",
+     "start": 102.511,
+     "end": 103.444
+    },
+    {
+     "w": "Distributor",
+     "start": 103.477,
+     "end": 104.077
+    },
+    {
+     "w": "bayar",
+     "start": 104.144,
+     "end": 104.477
+    },
+    {
+     "w": "ke",
+     "start": 104.511,
+     "end": 104.544
+    },
+    {
+     "w": "produsen.",
+     "start": 104.611,
+     "end": 105.477
+    },
+    {
+     "w": "Produsen",
+     "start": 105.544,
+     "end": 105.877
+    },
+    {
+     "w": "bayar",
+     "start": 105.944,
+     "end": 106.211
+    },
+    {
+     "w": "gaji",
+     "start": 106.244,
+     "end": 106.411
+    },
+    {
+     "w": "karyawan,",
+     "start": 106.444,
+     "end": 107.277
+    },
+    {
+     "w": "dan",
+     "start": 107.344,
+     "end": 107.411
+    },
+    {
+     "w": "karyawannya",
+     "start": 107.444,
+     "end": 107.944
+    },
+    {
+     "w": "belanja",
+     "start": 107.977,
+     "end": 108.211
+    },
+    {
+     "w": "lagi.",
+     "start": 108.344,
+     "end": 108.911
+    },
+    {
+     "w": "Satu",
+     "start": 108.944,
+     "end": 109.144
+    },
+    {
+     "w": "lembar",
+     "start": 109.211,
+     "end": 109.411
+    },
+    {
+     "w": "yang",
+     "start": 109.477,
+     "end": 109.544
+    },
+    {
+     "w": "sama",
+     "start": 109.611,
+     "end": 109.944
+    },
+    {
+     "w": "bisa",
+     "start": 110.011,
+     "end": 110.144
+    },
+    {
+     "w": "muter",
+     "start": 110.244,
+     "end": 110.411
+    },
+    {
+     "w": "berkali-kali.",
+     "start": 110.477,
+     "end": 111.611
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Sampai suatu saat, uang itu disetor ke bank. Kalo bank kelebihan uang tunai, disetor balik ke BI. Di sana, uangnya dicek pakai mesin sortir. Asli atau palsu. Masih layak edar, atau udah lusuh.",
+   "start": 111.994,
+   "end": 124.866,
+   "words": [
+    {
+     "w": "Sampai",
+     "start": 111.994,
+     "end": 112.327
+    },
+    {
+     "w": "suatu",
+     "start": 112.36,
+     "end": 112.527
+    },
+    {
+     "w": "saat,",
+     "start": 112.594,
+     "end": 113.194
+    },
+    {
+     "w": "uang",
+     "start": 113.26,
+     "end": 113.46
+    },
+    {
+     "w": "itu",
+     "start": 113.56,
+     "end": 113.66
+    },
+    {
+     "w": "disetor",
+     "start": 113.727,
+     "end": 114.127
+    },
+    {
+     "w": "ke",
+     "start": 114.194,
+     "end": 114.26
+    },
+    {
+     "w": "bank.",
+     "start": 114.394,
+     "end": 114.994
+    },
+    {
+     "w": "Kalo",
+     "start": 115.027,
+     "end": 115.26
+    },
+    {
+     "w": "bank",
+     "start": 115.327,
+     "end": 115.46
+    },
+    {
+     "w": "kelebihan",
+     "start": 115.494,
+     "end": 115.86
+    },
+    {
+     "w": "uang",
+     "start": 115.96,
+     "end": 116.06
+    },
+    {
+     "w": "tunai,",
+     "start": 116.094,
+     "end": 116.727
+    },
+    {
+     "w": "disetor",
+     "start": 116.794,
+     "end": 117.06
+    },
+    {
+     "w": "balik",
+     "start": 117.127,
+     "end": 117.327
+    },
+    {
+     "w": "ke",
+     "start": 117.394,
+     "end": 117.46
+    },
+    {
+     "w": "BI.",
+     "start": 117.527,
+     "end": 118.26
+    },
+    {
+     "w": "Di",
+     "start": 118.327,
+     "end": 118.394
+    },
+    {
+     "w": "sana,",
+     "start": 118.427,
+     "end": 119.027
+    },
+    {
+     "w": "uangnya",
+     "start": 119.06,
+     "end": 119.327
+    },
+    {
+     "w": "dicek",
+     "start": 119.394,
+     "end": 119.727
+    },
+    {
+     "w": "pakai",
+     "start": 119.794,
+     "end": 119.927
+    },
+    {
+     "w": "mesin",
+     "start": 119.994,
+     "end": 120.127
+    },
+    {
+     "w": "sortir.",
+     "start": 120.194,
+     "end": 120.994
+    },
+    {
+     "w": "Asli",
+     "start": 121.06,
+     "end": 121.46
+    },
+    {
+     "w": "atau",
+     "start": 121.527,
+     "end": 121.694
+    },
+    {
+     "w": "palsu.",
+     "start": 121.727,
+     "end": 122.494
+    },
+    {
+     "w": "Masih",
+     "start": 122.527,
+     "end": 122.727
+    },
+    {
+     "w": "layak",
+     "start": 122.794,
+     "end": 122.994
+    },
+    {
+     "w": "edar,",
+     "start": 123.26,
+     "end": 123.56
+    },
+    {
+     "w": "atau",
+     "start": 123.594,
+     "end": 123.827
+    },
+    {
+     "w": "udah",
+     "start": 123.86,
+     "end": 123.994
+    },
+    {
+     "w": "lusuh.",
+     "start": 124.06,
+     "end": 124.927
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Yang masih bagus, diedarkan lagi. Yang lusuh atau rusak, waktunya pensiun. BI memusnahkannya pakai mesin racik, jadi serpihan kecil-kecil. Serpihannya sekarang diolah lagi, ada yang jadi bahan bakar pembangkit listrik. Posisinya digantikan uang baru, dan siklusnya mulai lagi.",
+   "start": 125.166,
+   "end": 141.634,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 125.166,
+     "end": 125.299
+    },
+    {
+     "w": "masih",
+     "start": 125.399,
+     "end": 125.566
+    },
+    {
+     "w": "bagus,",
+     "start": 125.699,
+     "end": 126.166
+    },
+    {
+     "w": "diedarkan",
+     "start": 126.199,
+     "end": 126.632
+    },
+    {
+     "w": "lagi.",
+     "start": 126.732,
+     "end": 127.432
+    },
+    {
+     "w": "Yang",
+     "start": 127.532,
+     "end": 127.632
+    },
+    {
+     "w": "lusuh",
+     "start": 127.766,
+     "end": 128.099
+    },
+    {
+     "w": "atau",
+     "start": 128.166,
+     "end": 128.299
+    },
+    {
+     "w": "rusak,",
+     "start": 128.432,
+     "end": 128.966
+    },
+    {
+     "w": "waktunya",
+     "start": 128.999,
+     "end": 129.299
+    },
+    {
+     "w": "pensiun.",
+     "start": 129.366,
+     "end": 130.299
+    },
+    {
+     "w": "BI",
+     "start": 130.366,
+     "end": 130.632
+    },
+    {
+     "w": "memusnahkannya",
+     "start": 130.732,
+     "end": 131.432
+    },
+    {
+     "w": "pakai",
+     "start": 131.499,
+     "end": 131.632
+    },
+    {
+     "w": "mesin",
+     "start": 131.699,
+     "end": 131.899
+    },
+    {
+     "w": "racik,",
+     "start": 132.032,
+     "end": 132.566
+    },
+    {
+     "w": "jadi",
+     "start": 132.699,
+     "end": 132.832
+    },
+    {
+     "w": "serpihan",
+     "start": 132.932,
+     "end": 133.232
+    },
+    {
+     "w": "kecil-kecil.",
+     "start": 133.299,
+     "end": 134.166
+    },
+    {
+     "w": "Serpihannya",
+     "start": 134.266,
+     "end": 134.766
+    },
+    {
+     "w": "sekarang",
+     "start": 134.832,
+     "end": 135.099
+    },
+    {
+     "w": "diolah",
+     "start": 135.166,
+     "end": 135.366
+    },
+    {
+     "w": "lagi,",
+     "start": 135.432,
+     "end": 135.966
+    },
+    {
+     "w": "ada",
+     "start": 136.032,
+     "end": 136.232
+    },
+    {
+     "w": "yang",
+     "start": 136.299,
+     "end": 136.366
+    },
+    {
+     "w": "jadi",
+     "start": 136.466,
+     "end": 136.566
+    },
+    {
+     "w": "bahan",
+     "start": 136.632,
+     "end": 136.766
+    },
+    {
+     "w": "bakar",
+     "start": 136.832,
+     "end": 137.032
+    },
+    {
+     "w": "pembangkit",
+     "start": 137.099,
+     "end": 137.432
+    },
+    {
+     "w": "listrik.",
+     "start": 137.532,
+     "end": 138.099
+    },
+    {
+     "w": "Posisinya",
+     "start": 138.166,
+     "end": 138.632
+    },
+    {
+     "w": "digantikan",
+     "start": 138.699,
+     "end": 139.166
+    },
+    {
+     "w": "uang",
+     "start": 139.266,
+     "end": 139.366
+    },
+    {
+     "w": "baru,",
+     "start": 139.632,
+     "end": 139.966
+    },
+    {
+     "w": "dan",
+     "start": 140.032,
+     "end": 140.099
+    },
+    {
+     "w": "siklusnya",
+     "start": 140.143,
+     "end": 140.766
+    },
+    {
+     "w": "mulai",
+     "start": 140.866,
+     "end": 141.032
+    },
+    {
+     "w": "lagi.",
+     "start": 141.099,
+     "end": 141.699
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Oh iya, cek keaslian uang dengan tiga D: dilihat, diraba, diterawang. Uang rusak masih bisa ditukar di BI, asal fisiknya lebih dari dua per tiga ukuran aslinya. Dan sengaja merusak Rupiah, itu ada ancaman pidananya.",
+   "start": 142.134,
+   "end": 156.525,
+   "words": [
+    {
+     "w": "Oh",
+     "start": 142.134,
+     "end": 142.267
+    },
+    {
+     "w": "iya,",
+     "start": 142.334,
+     "end": 142.867
+    },
+    {
+     "w": "cek",
+     "start": 142.934,
+     "end": 143.067
+    },
+    {
+     "w": "keaslian",
+     "start": 143.134,
+     "end": 143.534
+    },
+    {
+     "w": "uang",
+     "start": 143.601,
+     "end": 143.801
+    },
+    {
+     "w": "dengan",
+     "start": 143.89,
+     "end": 144.067
+    },
+    {
+     "w": "tiga",
+     "start": 144.101,
+     "end": 144.334
+    },
+    {
+     "w": "D:",
+     "start": 144.701,
+     "end": 145.117
+    },
+    {
+     "w": "dilihat,",
+     "start": 145.167,
+     "end": 145.767
+    },
+    {
+     "w": "diraba,",
+     "start": 145.801,
+     "end": 146.556
+    },
+    {
+     "w": "diterawang.",
+     "start": 146.578,
+     "end": 147.634
+    },
+    {
+     "w": "Uang",
+     "start": 147.667,
+     "end": 147.801
+    },
+    {
+     "w": "rusak",
+     "start": 147.934,
+     "end": 148.201
+    },
+    {
+     "w": "masih",
+     "start": 148.267,
+     "end": 148.401
+    },
+    {
+     "w": "bisa",
+     "start": 148.467,
+     "end": 148.667
+    },
+    {
+     "w": "ditukar",
+     "start": 148.734,
+     "end": 149.001
+    },
+    {
+     "w": "di",
+     "start": 149.034,
+     "end": 149.067
+    },
+    {
+     "w": "BI,",
+     "start": 149.134,
+     "end": 149.767
+    },
+    {
+     "w": "asal",
+     "start": 149.801,
+     "end": 150.201
+    },
+    {
+     "w": "fisiknya",
+     "start": 150.234,
+     "end": 150.601
+    },
+    {
+     "w": "lebih",
+     "start": 150.667,
+     "end": 150.934
+    },
+    {
+     "w": "dari",
+     "start": 151.001,
+     "end": 151.201
+    },
+    {
+     "w": "dua",
+     "start": 151.267,
+     "end": 151.434
+    },
+    {
+     "w": "per",
+     "start": 151.467,
+     "end": 151.601
+    },
+    {
+     "w": "tiga",
+     "start": 151.667,
+     "end": 151.867
+    },
+    {
+     "w": "ukuran",
+     "start": 151.934,
+     "end": 152.201
+    },
+    {
+     "w": "aslinya.",
+     "start": 152.267,
+     "end": 153.034
+    },
+    {
+     "w": "Dan",
+     "start": 153.067,
+     "end": 153.201
+    },
+    {
+     "w": "sengaja",
+     "start": 153.267,
+     "end": 153.601
+    },
+    {
+     "w": "merusak",
+     "start": 153.667,
+     "end": 153.934
+    },
+    {
+     "w": "Rupiah,",
+     "start": 153.967,
+     "end": 154.634
+    },
+    {
+     "w": "itu",
+     "start": 154.667,
+     "end": 155.001
+    },
+    {
+     "w": "ada",
+     "start": 155.101,
+     "end": 155.201
+    },
+    {
+     "w": "ancaman",
+     "start": 155.301,
+     "end": 155.601
+    },
+    {
+     "w": "pidananya.",
+     "start": 155.667,
+     "end": 156.601
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Jadi, kalo nanti pegang uang seratus ribu, inget. Dia udah jalan jauh, dan kamu cuma salah satu persinggahannya. Mau kita bahas apa lagi? Tulis di komentar ya. Semoga bermanfaat.",
+   "start": 157.025,
+   "end": 168.101,
+   "words": [
+    {
+     "w": "Jadi,",
+     "start": 157.025,
+     "end": 157.691
+    },
+    {
+     "w": "kalo",
+     "start": 157.758,
+     "end": 157.958
+    },
+    {
+     "w": "nanti",
+     "start": 157.991,
+     "end": 158.225
+    },
+    {
+     "w": "pegang",
+     "start": 158.325,
+     "end": 158.491
+    },
+    {
+     "w": "uang",
+     "start": 158.558,
+     "end": 158.691
+    },
+    {
+     "w": "seratus",
+     "start": 158.758,
+     "end": 159.025
+    },
+    {
+     "w": "ribu,",
+     "start": 159.091,
+     "end": 159.691
+    },
+    {
+     "w": "inget.",
+     "start": 159.758,
+     "end": 160.425
+    },
+    {
+     "w": "Dia",
+     "start": 160.558,
+     "end": 160.691
+    },
+    {
+     "w": "udah",
+     "start": 160.758,
+     "end": 160.891
+    },
+    {
+     "w": "jalan",
+     "start": 160.958,
+     "end": 161.158
+    },
+    {
+     "w": "jauh,",
+     "start": 161.225,
+     "end": 161.891
+    },
+    {
+     "w": "dan",
+     "start": 161.958,
+     "end": 162.025
+    },
+    {
+     "w": "kamu",
+     "start": 162.091,
+     "end": 162.491
+    },
+    {
+     "w": "cuma",
+     "start": 162.525,
+     "end": 162.691
+    },
+    {
+     "w": "salah",
+     "start": 162.758,
+     "end": 163.025
+    },
+    {
+     "w": "satu",
+     "start": 163.058,
+     "end": 163.291
+    },
+    {
+     "w": "persinggahannya.",
+     "start": 163.358,
+     "end": 164.525
+    },
+    {
+     "w": "Mau",
+     "start": 164.558,
+     "end": 164.625
+    },
+    {
+     "w": "kita",
+     "start": 164.691,
+     "end": 164.825
+    },
+    {
+     "w": "bahas",
+     "start": 164.891,
+     "end": 165.025
+    },
+    {
+     "w": "apa",
+     "start": 165.091,
+     "end": 165.158
+    },
+    {
+     "w": "lagi?",
+     "start": 165.258,
+     "end": 165.791
+    },
+    {
+     "w": "Tulis",
+     "start": 165.825,
+     "end": 165.958
+    },
+    {
+     "w": "di",
+     "start": 166.025,
+     "end": 166.091
+    },
+    {
+     "w": "komentar",
+     "start": 166.181,
+     "end": 166.425
+    },
+    {
+     "w": "ya.",
+     "start": 166.491,
+     "end": 166.991
+    },
+    {
+     "w": "Semoga",
+     "start": 167.025,
+     "end": 167.291
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 167.425,
+     "end": 168.158
+    }
+   ]
+  }
+ ]
+}

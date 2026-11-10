@@ -1,0 +1,85 @@
+<template>
+  <style>
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/cormorant-garamond.woff2") format("woff2"); font-weight: 300 700; }
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora.woff2") format("woff2"); font-weight: 400 700; }
+    @font-face { font-family: "Amiri"; src: url("assets/fonts/amiri-arabic-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #EADBB8; }
+    #pb-paper { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 70% at 50% 48%, #EFE3C4 0%, #EADBB8 45%, #D9C69C 78%, #B9A274 100%); }
+    #pb-tex { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; mix-blend-mode: multiply; }
+    #pb-art { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    .pb-gold { fill: none; stroke: #C9A14A; stroke-linecap: round; stroke-linejoin: round; }
+    .pb-ink { fill: none; stroke: #2A1E14; stroke-linecap: round; stroke-linejoin: round; }
+    #pb-title { position: absolute; left: 0; width: 1920px; top: 700px; text-align: center; font: 600 132px/1 "Cormorant Garamond", serif; letter-spacing: .06em;
+      color: transparent; background-image: linear-gradient(100deg, #2A1E14 0%, #2A1E14 40%, #F1D38A 48%, #C9A14A 52%, #2A1E14 60%, #2A1E14 100%);
+      background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text; }
+    #pb-rule { position: absolute; left: 810px; top: 862px; width: 300px; height: 2px; background: #C9A14A; }
+    #pb-tag { position: absolute; left: 0; width: 1920px; top: 892px; text-align: center; font: 400 34px/1.2 "Lora", serif; letter-spacing: .22em; text-transform: uppercase; color: #A8321E; }
+    #pb-ar { position: absolute; left: 0; width: 1920px; top: 302px; text-align: center; direction: rtl; font: 700 92px/1 "Amiri", serif; color: #C9A14A; }
+  </style>
+  <div data-hf-id="hf-74gu" id="root" data-composition-id="pembuka" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-b4im" id="pb-paper"></div>
+    <svg data-hf-id="hf-xayn" id="pb-tex" viewBox="0 0 1920 1080" aria-hidden="true">
+      <filter data-hf-id="hf-yneg" id="pb-grain"><feTurbulence data-hf-id="hf-2j96" type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="4"/><feColorMatrix data-hf-id="hf-aabu" values="0 0 0 0 .45  0 0 0 0 .34  0 0 0 0 .2  0 0 0 .55 0"/></filter>
+      <filter data-hf-id="hf-pp22" id="pb-stain"><feTurbulence data-hf-id="hf-ou0b" type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="4" seed="9"/><feColorMatrix data-hf-id="hf-uz10" values="0 0 0 0 .55  0 0 0 0 .4  0 0 0 0 .2  0 0 0 1.1 -.45"/></filter>
+      <rect data-hf-id="hf-a05m" width="1920" height="1080" filter="url(#pb-stain)" opacity=".35"/>
+      <rect data-hf-id="hf-xdil" width="1920" height="1080" filter="url(#pb-grain)" opacity=".5"/>
+    </svg>
+
+    <svg data-hf-id="hf-irtz" id="pb-art" viewBox="0 0 1920 1080" aria-hidden="true">
+      <!-- bingkai halaman: garis ganda emas + garis tinta tipis -->
+      <rect data-hf-id="hf-2mnd" id="pb-f1" class="pb-gold" x="56" y="48" width="1808" height="984" stroke-width="5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <rect data-hf-id="hf-i4in" id="pb-f2" class="pb-gold" x="74" y="66" width="1772" height="948" stroke-width="2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <rect data-hf-id="hf-zv75" id="pb-f3" class="pb-ink" x="84" y="76" width="1752" height="928" stroke-width="1.2" opacity=".55" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <!-- bintang sudut -->
+      <g data-hf-id="hf-ofnb" id="pb-c1" transform="translate(65,57)"><rect data-hf-id="hf-6wk7" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3"/><rect data-hf-id="hf-fjph" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3" transform="rotate(45)"/><circle data-hf-id="hf-n980" r="6" fill="#A8321E"/></g>
+      <g data-hf-id="hf-8j14" id="pb-c2" transform="translate(1855,57)"><rect data-hf-id="hf-r68n" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3"/><rect data-hf-id="hf-i4ex" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3" transform="rotate(45)"/><circle data-hf-id="hf-vbrc" r="6" fill="#A8321E"/></g>
+      <g data-hf-id="hf-8c4r" id="pb-c3" transform="translate(65,1023)"><rect data-hf-id="hf-qrxm" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3"/><rect data-hf-id="hf-jbc0" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3" transform="rotate(45)"/><circle data-hf-id="hf-u4u9" r="6" fill="#A8321E"/></g>
+      <g data-hf-id="hf-ukm4" id="pb-c4" transform="translate(1855,1023)"><rect data-hf-id="hf-qdml" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3"/><rect data-hf-id="hf-ix0z" x="-16" y="-16" width="32" height="32" class="pb-gold" stroke-width="3" transform="rotate(45)"/><circle data-hf-id="hf-uj5a" r="6" fill="#A8321E"/></g>
+
+      <!-- medalion bintang-8 (khatam) -->
+      <g data-hf-id="hf-hp5d" transform="translate(960,340)">
+        <circle data-hf-id="hf-802m" id="pb-m0" r="236" fill="#1F3A6B" opacity="0"/>
+        <circle data-hf-id="hf-cl3e" id="pb-m1" r="236" class="pb-gold" stroke-width="4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <circle data-hf-id="hf-g1qm" id="pb-m2" r="222" class="pb-gold" stroke-width="1.5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <rect data-hf-id="hf-u8mo" id="pb-s1" x="-160" y="-160" width="320" height="320" class="pb-gold" stroke-width="4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <rect data-hf-id="hf-bi6f" id="pb-s2" x="-160" y="-160" width="320" height="320" class="pb-gold" stroke-width="4" transform="rotate(45)" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <circle data-hf-id="hf-sw05" id="pb-m3" r="132" class="pb-gold" stroke-width="2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <!-- delapan titik cinnabar di ujung bintang -->
+        <g data-hf-id="hf-xxap" id="pb-dots" opacity="0" fill="#A8321E">
+          <circle data-hf-id="hf-lvq4" cx="0" cy="-226" r="7"/><circle data-hf-id="hf-2j1y" cx="160" cy="-160" r="7"/><circle data-hf-id="hf-rpph" cx="226" cy="0" r="7"/><circle data-hf-id="hf-382t" cx="160" cy="160" r="7"/>
+          <circle data-hf-id="hf-4mox" cx="0" cy="226" r="7"/><circle data-hf-id="hf-vwe4" cx="-160" cy="160" r="7"/><circle data-hf-id="hf-h9vw" cx="-226" cy="0" r="7"/><circle data-hf-id="hf-i0yh" cx="-160" cy="-160" r="7"/>
+        </g>
+      </g>
+    </svg>
+
+    <div data-hf-id="hf-u3dy" id="pb-ar">سَكِينَة</div>
+    <div data-hf-id="hf-rwor" id="pb-title">Riva Sakina</div>
+    <div data-hf-id="hf-0osi" id="pb-rule"></div>
+    <div data-hf-id="hf-dvbq" id="pb-tag">Kisah Sejarah Islam</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // bingkai tergambar seperti ditarik pena
+    tl.fromTo("#pb-f1", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.6, ease: "power2.inOut" }, 0.1);
+    tl.fromTo("#pb-f2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.6, ease: "power2.inOut" }, 0.25);
+    tl.fromTo("#pb-f3", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.6, ease: "power2.inOut" }, 0.4);
+    tl.fromTo(["#pb-c1", "#pb-c2", "#pb-c3", "#pb-c4"], { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out", stagger: 0.08 }, 1.4);
+    // medalion
+    tl.fromTo("#pb-m1", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, 0.5);
+    tl.fromTo("#pb-m2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, 0.65);
+    tl.fromTo("#pb-s1", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.3, ease: "power1.inOut" }, 0.9);
+    tl.fromTo("#pb-s2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.3, ease: "power1.inOut" }, 1.05);
+    tl.fromTo("#pb-m3", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut" }, 1.5);
+    tl.fromTo("#pb-m0", { opacity: 0 }, { opacity: 0.92, duration: 0.9, ease: "power1.out" }, 1.7);
+    tl.fromTo("#pb-dots", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.out" }, 2.0);
+    tl.fromTo("#pb-ar", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 1.0, ease: "power2.out" }, 1.9);
+    // judul + kilau emas
+    tl.fromTo("#pb-title", { opacity: 0, y: 24, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.1, ease: "power2.out" }, 2.3);
+    tl.fromTo("#pb-title", { backgroundPosition: "100% 0" }, { backgroundPosition: "0% 0", duration: 1.6, ease: "power1.inOut" }, 2.9);
+    tl.fromTo("#pb-rule", { scaleX: 0, transformOrigin: "50% 50%" }, { scaleX: 1, duration: 0.8, ease: "power2.inOut" }, 2.9);
+    tl.fromTo("#pb-tag", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 1.2, ease: "power2.out" }, 3.2);
+    // tarikan kamera sangat pelan
+    tl.fromTo("#pb-art", { scale: 1.0, transformOrigin: "50% 40%" }, { scale: 1.025, duration: 5.6, ease: "none" }, 0);
+    window.__timelines["pembuka"] = tl;
+  </script>
+</template>

@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Adams",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "w": "offered",
+  "start": 0.26,
+  "end": 0.6
+ },
+ {
+  "w": "again",
+  "start": 0.6,
+  "end": 0.92
+ },
+ {
+  "w": "on",
+  "start": 0.92,
+  "end": 1.12
+ },
+ {
+  "w": "C4,",
+  "start": 1.12,
+  "end": 1.68
+ },
+ {
+  "w": "attacking",
+  "start": 2.18,
+  "end": 2.64
+ },
+ {
+  "w": "the",
+  "start": 2.64,
+  "end": 2.86
+ },
+ {
+  "w": "queen",
+  "start": 2.86,
+  "end": 3.16
+ },
+ {
+  "w": "and",
+  "start": 3.16,
+  "end": 3.46
+ },
+ {
+  "w": "once",
+  "start": 3.46,
+  "end": 3.76
+ },
+ {
+  "w": "more",
+  "start": 3.76,
+  "end": 4.06
+ },
+ {
+  "w": "daring",
+  "start": 4.06,
+  "end": 4.46
+ },
+ {
+  "w": "her",
+  "start": 4.46,
+  "end": 4.72
+ },
+ {
+  "w": "to",
+  "start": 4.72,
+  "end": 4.82
+ },
+ {
+  "w": "capture.",
+  "start": 4.82,
+  "end": 5.14
+ }
+]

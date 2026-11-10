@@ -1,0 +1,22 @@
+[
+  { "scene": "s1", "cue": "a", "text": "Banyak orang mikir, jualan itu yang mahal marketingnya." },
+  { "scene": "s1", "cue": "b", "text": "Padahal ngga selalu." },
+  { "scene": "s2", "cue": "a", "text": "Ada strategi yang namanya distribusi mendekat ke market." },
+  { "scene": "s2", "cue": "b", "text": "Produknya yang datang ke pembeli, bukan pembeli yang dicari-cari.", "marks": { "not": "bukan" } },
+  { "scene": "s3", "cue": "a", "text": "Contohnya warung kopi di depan kampus." },
+  { "scene": "s3", "cue": "b", "text": "Atau minimarket di ujung gang." },
+  { "scene": "s3", "cue": "c", "text": "Mereka ngga perlu iklan besar-besaran." },
+  { "scene": "s3", "cue": "d", "text": "Kenapa? Karena udah ada di depan mata.", "marks": { "e": "Karena" } },
+  { "scene": "s4", "cue": "a", "text": "Tapi, ini ada harganya." },
+  { "scene": "s4", "cue": "b", "text": "Budget produksinya musti kuat." },
+  { "scene": "s4", "cue": "c", "text": "Buka titik baru, stok barang, sewa tempat, gaji orang.", "end": "cEnd" },
+  { "scene": "s4", "cue": "d", "text": "Semua itu cost di depan." },
+  { "scene": "s5", "cue": "a", "text": "Nah, kuncinya di sini." },
+  { "scene": "s5", "cue": "b", "text": "Begitu produkmu mudah dijangkau, biaya marketingnya jadi minim.", "marks": { "minim": "minim" } },
+  { "scene": "s5", "cue": "c", "text": "Orang lewat, lihat, beli.", "end": "cEnd" },
+  { "scene": "s5", "cue": "d", "text": "Repeat." },
+  { "scene": "s6", "cue": "a", "text": "Jadi intinya, pilih mau bayar di mana." },
+  { "scene": "s6", "cue": "b", "text": "Bayar mahal di iklan, atau bayar di awal, supaya dekat dengan audience.", "marks": { "c2": "atau" } },
+  { "scene": "s7", "cue": "a", "text": "Menurut saya, yang kedua lebih awet." },
+  { "scene": "s7", "cue": "b", "text": "Semoga bermanfaat." }
+]

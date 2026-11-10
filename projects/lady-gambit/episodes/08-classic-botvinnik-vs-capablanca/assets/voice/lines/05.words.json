@@ -1,0 +1,152 @@
+[
+ {
+  "w": "Capablanca",
+  "start": 0.0,
+  "end": 0.72
+ },
+ {
+  "w": "castled.",
+  "start": 0.92,
+  "end": 1.76
+ },
+ {
+  "w": "The",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "knight",
+  "start": 1.96,
+  "end": 2.24
+ },
+ {
+  "w": "went",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "w": "to",
+  "start": 2.56,
+  "end": 2.64
+ },
+ {
+  "w": "e2,",
+  "start": 2.72,
+  "end": 3.6
+ },
+ {
+  "w": "keeping",
+  "start": 3.68,
+  "end": 4.0
+ },
+ {
+  "w": "f3",
+  "start": 4.24,
+  "end": 4.72
+ },
+ {
+  "w": "free",
+  "start": 4.88,
+  "end": 5.12
+ },
+ {
+  "w": "for",
+  "start": 5.2,
+  "end": 5.28
+ },
+ {
+  "w": "a",
+  "start": 5.32,
+  "end": 5.36
+ },
+ {
+  "w": "pawn",
+  "start": 5.44,
+  "end": 5.92
+ },
+ {
+  "w": "so",
+  "start": 6.0,
+  "end": 6.08
+ },
+ {
+  "w": "that",
+  "start": 6.16,
+  "end": 6.32
+ },
+ {
+  "w": "e4",
+  "start": 6.4,
+  "end": 6.88
+ },
+ {
+  "w": "could",
+  "start": 6.96,
+  "end": 7.12
+ },
+ {
+  "w": "follow,",
+  "start": 7.2,
+  "end": 8.04
+ },
+ {
+  "w": "b6",
+  "start": 8.08,
+  "end": 8.64
+ },
+ {
+  "w": "prepared",
+  "start": 8.72,
+  "end": 9.04
+ },
+ {
+  "w": "a",
+  "start": 9.12,
+  "end": 9.2
+ },
+ {
+  "w": "swap",
+  "start": 9.28,
+  "end": 9.52
+ },
+ {
+  "w": "of",
+  "start": 9.6,
+  "end": 9.68
+ },
+ {
+  "w": "bishops,",
+  "start": 9.76,
+  "end": 10.52
+ },
+ {
+  "w": "and",
+  "start": 10.56,
+  "end": 10.72
+ },
+ {
+  "w": "White",
+  "start": 10.92,
+  "end": 11.12
+ },
+ {
+  "w": "tucked",
+  "start": 11.16,
+  "end": 11.36
+ },
+ {
+  "w": "his",
+  "start": 11.44,
+  "end": 11.52
+ },
+ {
+  "w": "king",
+  "start": 11.6,
+  "end": 11.76
+ },
+ {
+  "w": "away.",
+  "start": 12.2,
+  "end": 12.72
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "took",
+  "start": 0.44,
+  "end": 0.56
+ },
+ {
+  "w": "on",
+  "start": 0.64,
+  "end": 0.72
+ },
+ {
+  "w": "f7",
+  "start": 0.88,
+  "end": 1.36
+ },
+ {
+  "w": "with",
+  "start": 1.44,
+  "end": 1.6
+ },
+ {
+  "w": "check",
+  "start": 1.68,
+  "end": 2.0
+ },
+ {
+  "w": "anyway,",
+  "start": 2.08,
+  "end": 2.827
+ },
+ {
+  "w": "and",
+  "start": 2.853,
+  "end": 2.88
+ },
+ {
+  "w": "the",
+  "start": 2.96,
+  "end": 3.12
+ },
+ {
+  "w": "other",
+  "start": 3.2,
+  "end": 3.36
+ },
+ {
+  "w": "rook",
+  "start": 3.44,
+  "end": 3.68
+ },
+ {
+  "w": "recaptured.",
+  "start": 3.84,
+  "end": 4.96
+ },
+ {
+  "w": "That",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "w": "pulled",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "w": "it",
+  "start": 5.52,
+  "end": 5.6
+ },
+ {
+  "w": "onto",
+  "start": 5.68,
+  "end": 5.92
+ },
+ {
+  "w": "f7,",
+  "start": 6.08,
+  "end": 6.84
+ },
+ {
+  "w": "so",
+  "start": 6.88,
+  "end": 6.96
+ },
+ {
+  "w": "the",
+  "start": 7.04,
+  "end": 7.12
+ },
+ {
+  "w": "d6",
+  "start": 7.2,
+  "end": 7.68
+ },
+ {
+  "w": "knight",
+  "start": 7.76,
+  "end": 8.08
+ },
+ {
+  "w": "could",
+  "start": 8.2,
+  "end": 8.32
+ },
+ {
+  "w": "later",
+  "start": 8.48,
+  "end": 8.64
+ },
+ {
+  "w": "capture",
+  "start": 8.72,
+  "end": 9.04
+ },
+ {
+  "w": "it",
+  "start": 9.12,
+  "end": 9.2
+ },
+ {
+  "w": "with",
+  "start": 9.28,
+  "end": 9.44
+ },
+ {
+  "w": "check.",
+  "start": 9.52,
+  "end": 10.4
+ }
+]

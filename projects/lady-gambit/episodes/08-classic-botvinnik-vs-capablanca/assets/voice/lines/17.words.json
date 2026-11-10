@@ -1,0 +1,152 @@
+[
+ {
+  "w": "Botvinnik",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "w": "centralised",
+  "start": 0.64,
+  "end": 1.28
+ },
+ {
+  "w": "on",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "w": "e5,",
+  "start": 1.6,
+  "end": 2.56
+ },
+ {
+  "w": "pinning",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "w": "the",
+  "start": 2.96,
+  "end": 3.04
+ },
+ {
+  "w": "knight",
+  "start": 3.12,
+  "end": 3.36
+ },
+ {
+  "w": "against",
+  "start": 3.44,
+  "end": 3.76
+ },
+ {
+  "w": "the",
+  "start": 3.84,
+  "end": 3.92
+ },
+ {
+  "w": "king.",
+  "start": 4.12,
+  "end": 4.8
+ },
+ {
+  "w": "A",
+  "start": 4.88,
+  "end": 4.96
+ },
+ {
+  "w": "check",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "w": "on",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "w": "c7",
+  "start": 5.52,
+  "end": 6.08
+ },
+ {
+  "w": "was",
+  "start": 6.16,
+  "end": 6.4
+ },
+ {
+  "w": "even",
+  "start": 6.48,
+  "end": 6.72
+ },
+ {
+  "w": "stronger,",
+  "start": 6.8,
+  "end": 7.72
+ },
+ {
+  "w": "but",
+  "start": 7.76,
+  "end": 7.84
+ },
+ {
+  "w": "the",
+  "start": 7.92,
+  "end": 8.08
+ },
+ {
+  "w": "real",
+  "start": 8.16,
+  "end": 8.48
+ },
+ {
+  "w": "error",
+  "start": 8.56,
+  "end": 8.8
+ },
+ {
+  "w": "came",
+  "start": 8.88,
+  "end": 9.12
+ },
+ {
+  "w": "next:",
+  "start": 9.2,
+  "end": 9.96
+ },
+ {
+  "w": "a",
+  "start": 10.0,
+  "end": 10.08
+ },
+ {
+  "w": "blockade",
+  "start": 10.28,
+  "end": 10.72
+ },
+ {
+  "w": "with",
+  "start": 10.8,
+  "end": 10.88
+ },
+ {
+  "w": "the",
+  "start": 10.96,
+  "end": 11.04
+ },
+ {
+  "w": "queen",
+  "start": 11.24,
+  "end": 11.44
+ },
+ {
+  "w": "on",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "w": "e7.",
+  "start": 11.84,
+  "end": 13.04
+ }
+]

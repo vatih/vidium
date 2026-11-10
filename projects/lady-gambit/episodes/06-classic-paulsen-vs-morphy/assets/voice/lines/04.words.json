@@ -1,0 +1,122 @@
+[
+ {
+  "w": "Both",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "w": "kings",
+  "start": 0.2,
+  "end": 0.54
+ },
+ {
+  "w": "castled",
+  "start": 0.54,
+  "end": 1.12
+ },
+ {
+  "w": "to",
+  "start": 1.12,
+  "end": 1.26
+ },
+ {
+  "w": "safety,",
+  "start": 1.26,
+  "end": 1.64
+ },
+ {
+  "w": "then",
+  "start": 2.28,
+  "end": 2.46
+ },
+ {
+  "w": "White's",
+  "start": 2.46,
+  "end": 2.84
+ },
+ {
+  "w": "knight",
+  "start": 2.84,
+  "end": 3.02
+ },
+ {
+  "w": "grabbed",
+  "start": 3.02,
+  "end": 3.34
+ },
+ {
+  "w": "the",
+  "start": 3.34,
+  "end": 3.54
+ },
+ {
+  "w": "E5",
+  "start": 3.54,
+  "end": 3.86
+ },
+ {
+  "w": "pawn",
+  "start": 3.86,
+  "end": 4.24
+ },
+ {
+  "w": "and",
+  "start": 4.24,
+  "end": 4.82
+ },
+ {
+  "w": "Black",
+  "start": 4.82,
+  "end": 5.08
+ },
+ {
+  "w": "answered",
+  "start": 5.08,
+  "end": 5.5
+ },
+ {
+  "w": "with",
+  "start": 5.5,
+  "end": 5.74
+ },
+ {
+  "w": "a",
+  "start": 5.74,
+  "end": 5.84
+ },
+ {
+  "w": "rook",
+  "start": 5.84,
+  "end": 6.12
+ },
+ {
+  "w": "on",
+  "start": 6.12,
+  "end": 6.36
+ },
+ {
+  "w": "E8,",
+  "start": 6.36,
+  "end": 6.88
+ },
+ {
+  "w": "attacking",
+  "start": 7.18,
+  "end": 7.64
+ },
+ {
+  "w": "the",
+  "start": 7.64,
+  "end": 7.88
+ },
+ {
+  "w": "loose",
+  "start": 7.88,
+  "end": 8.1
+ },
+ {
+  "w": "knight.",
+  "start": 8.1,
+  "end": 8.34
+ }
+]

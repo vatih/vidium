@@ -1,0 +1,87 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "w": "the",
+  "start": 0.22,
+  "end": 0.36
+ },
+ {
+  "w": "Queen",
+  "start": 0.36,
+  "end": 0.6
+ },
+ {
+  "w": "slipped",
+  "start": 0.6,
+  "end": 0.92
+ },
+ {
+  "w": "behind",
+  "start": 0.92,
+  "end": 1.32
+ },
+ {
+  "w": "both",
+  "start": 1.32,
+  "end": 1.6
+ },
+ {
+  "w": "rooks",
+  "start": 1.6,
+  "end": 2.06
+ },
+ {
+  "w": "on",
+  "start": 2.06,
+  "end": 2.16
+ },
+ {
+  "w": "C1,",
+  "start": 2.16,
+  "end": 2.76
+ },
+ {
+  "w": "forming",
+  "start": 3.1,
+  "end": 3.36
+ },
+ {
+  "w": "a",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "w": "battery,",
+  "start": 3.52,
+  "end": 3.86
+ },
+ {
+  "w": "and",
+  "start": 4.3,
+  "end": 4.46
+ },
+ {
+  "w": "Black",
+  "start": 4.46,
+  "end": 4.7
+ },
+ {
+  "w": "doubled",
+  "start": 4.7,
+  "end": 5.04
+ },
+ {
+  "w": "on",
+  "start": 5.04,
+  "end": 5.28
+ },
+ {
+  "w": "C8.",
+  "start": 5.28,
+  "end": 5.78
+ }
+]

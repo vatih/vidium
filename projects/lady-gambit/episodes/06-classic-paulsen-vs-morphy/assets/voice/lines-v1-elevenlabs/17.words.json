@@ -1,0 +1,82 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "guarded",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "w": "the",
+  "start": 0.8,
+  "end": 0.88
+ },
+ {
+  "w": "second",
+  "start": 1.04,
+  "end": 1.2
+ },
+ {
+  "w": "rank",
+  "start": 1.28,
+  "end": 1.6
+ },
+ {
+  "w": "with",
+  "start": 1.68,
+  "end": 1.76
+ },
+ {
+  "w": "a",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "rook",
+  "start": 1.96,
+  "end": 2.24
+ },
+ {
+  "w": "on",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "w": "a2,",
+  "start": 2.48,
+  "end": 3.28
+ },
+ {
+  "w": "and",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "w": "Morphy",
+  "start": 3.64,
+  "end": 4.0
+ },
+ {
+  "w": "doubled",
+  "start": 4.08,
+  "end": 4.48
+ },
+ {
+  "w": "on",
+  "start": 4.56,
+  "end": 4.64
+ },
+ {
+  "w": "the",
+  "start": 4.72,
+  "end": 4.8
+ },
+ {
+  "w": "e-file.",
+  "start": 4.88,
+  "end": 6.0
+ }
+]

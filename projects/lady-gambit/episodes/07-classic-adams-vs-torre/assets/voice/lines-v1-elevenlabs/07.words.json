@@ -1,0 +1,52 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "took",
+  "start": 0.44,
+  "end": 0.56
+ },
+ {
+  "w": "the",
+  "start": 0.6,
+  "end": 0.64
+ },
+ {
+  "w": "knight",
+  "start": 0.72,
+  "end": 0.96
+ },
+ {
+  "w": "on",
+  "start": 1.04,
+  "end": 1.2
+ },
+ {
+  "w": "c6,",
+  "start": 1.36,
+  "end": 2.24
+ },
+ {
+  "w": "and",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "w": "Black's",
+  "start": 2.48,
+  "end": 2.8
+ },
+ {
+  "w": "bishop",
+  "start": 2.88,
+  "end": 3.28
+ },
+ {
+  "w": "recaptured.",
+  "start": 3.4,
+  "end": 4.56
+ }
+]

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #EADBB8; }
+      #root { position: relative; width: 100%; height: 100%; background: #EADBB8; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-kbh8" id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1920" data-height="1080">
+      <div data-hf-id="hf-bijc" id="pembuka" class="clip" data-composition-id="pembuka" data-composition-src="compositions/pembuka.html" data-start="0" data-duration="6.2" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div data-hf-id="hf-gwzt" id="baghdad" class="clip" data-composition-id="baghdad" data-composition-src="compositions/baghdad.html" data-start="6" data-duration="9" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div data-hf-id="hf-yhgu" id="tinta" class="clip" data-composition-id="tinta" data-composition-src="compositions/tinta.html" data-start="5" data-duration="2" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:3"></div>
+
+      <audio data-hf-id="hf-rny0" id="sfx-kilau" data-start="2.8" data-duration="2.5" data-track-index="10" data-volume="0.22" data-fade-out="0.8" src="assets/sfx/chime.mp3"></audio>
+      <audio data-hf-id="hf-lt85" id="sfx-tinta" data-start="4.85" data-duration="2.6" data-track-index="11" data-volume="0.3" data-fade-out="1" src="assets/sfx/whoosh-cinematic.mp3"></audio>
+      <audio data-hf-id="hf-eove" id="sfx-kartusy" data-start="7.7" data-duration="1.8" data-track-index="10" data-volume="0.2" src="assets/sfx/sparkle.mp3"></audio>
+      <audio data-hf-id="hf-riqz" id="sfx-arab" data-start="8.9" data-duration="1.8" data-track-index="12" data-volume="0.14" src="assets/sfx/sparkle.mp3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

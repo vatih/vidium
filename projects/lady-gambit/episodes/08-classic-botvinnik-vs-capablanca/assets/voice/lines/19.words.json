@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Capablanca",
+  "start": 0.0,
+  "end": 0.72
+ },
+ {
+  "w": "took",
+  "start": 0.8,
+  "end": 0.96
+ },
+ {
+  "w": "it,",
+  "start": 1.04,
+  "end": 1.573
+ },
+ {
+  "w": "but",
+  "start": 1.627,
+  "end": 1.68
+ },
+ {
+  "w": "that",
+  "start": 1.76,
+  "end": 1.92
+ },
+ {
+  "w": "pulled",
+  "start": 2.0,
+  "end": 2.16
+ },
+ {
+  "w": "his",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "w": "queen",
+  "start": 2.48,
+  "end": 2.88
+ },
+ {
+  "w": "far",
+  "start": 2.96,
+  "end": 3.2
+ },
+ {
+  "w": "from",
+  "start": 3.28,
+  "end": 3.44
+ },
+ {
+  "w": "the",
+  "start": 3.48,
+  "end": 3.52
+ },
+ {
+  "w": "defence",
+  "start": 3.64,
+  "end": 3.92
+ },
+ {
+  "w": "of",
+  "start": 4.0,
+  "end": 4.08
+ },
+ {
+  "w": "his",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "king.",
+  "start": 4.32,
+  "end": 5.2
+ }
+]

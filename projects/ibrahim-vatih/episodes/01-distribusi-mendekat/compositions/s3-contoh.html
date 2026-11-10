@@ -1,0 +1,121 @@
+<!doctype html>
+<!--
+  Scene 3 (3D): one street with two spots. Students cross from the campus to the warung kopi,
+  then the camera flies down the street to the gang, where residents walk out to the minimarket.
+  A giant ad billboard rises, gets struck through and topples; the camera lifts to show both spots.
+  The city, people and camera helpers live in assets/js/world3d.js. Every frame is render(t) from one GSAP clock.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; }
+      #s3-root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; font-family: "Open Sans", sans-serif; }
+      #s3-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      .s3-anchor { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+      .s3-pin { position: absolute; left: -100px; bottom: 18px; width: 200px; padding: 14px 0; border-radius: 18px; background: #d4560a; color: #fff; text-align: center; font: 800 32px/1.1 "Rubik"; box-shadow: 0 10px 0 rgba(43,33,24,.18); transform-origin: 50% 120%; }
+      .s3-pin::after { content: ""; position: absolute; left: 86px; bottom: -22px; border: 14px solid transparent; border-top: 14px solid #d4560a; }
+      .s3-tag { position: absolute; left: -90px; bottom: 10px; width: 180px; padding: 8px 0; border-radius: 12px; background: #2b2118; color: #fff; text-align: center; font: 700 28px "Open Sans"; }
+      #s3-headw { position: absolute; left: 90px; top: 220px; width: 900px; }
+      #s3-big { display: inline-block; padding: 26px 40px 30px; border-radius: 30px; background: #fdf9da; color: #d4560a; font: 900 96px/1 "Rubik"; letter-spacing: -.02em; box-shadow: 0 14px 0 rgba(43,33,24,.12); }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-d2xd" id="s3-root" data-composition-id="s3" data-start="0" data-duration="10.71" data-width="1080" data-height="1920">
+      <canvas data-hf-id="hf-9gke" id="s3-canvas" class="clip" data-start="0" data-duration="10.71" data-track-index="1"></canvas>
+      <div data-hf-id="hf-f2gg" id="s3-a-kampus" class="s3-anchor"><div data-hf-id="hf-ya06" id="s3-tag1" class="s3-tag">Kampus</div></div>
+      <div data-hf-id="hf-ab46" id="s3-a-gang" class="s3-anchor"><div data-hf-id="hf-ym8j" id="s3-tag2" class="s3-tag">Gang</div></div>
+      <div data-hf-id="hf-qlbp" id="s3-a-warung" class="s3-anchor"><div data-hf-id="hf-wl68" id="s3-pin1" class="s3-pin">Warung<br data-hf-id="hf-x5px" />kopi</div></div>
+      <div data-hf-id="hf-o4g6" id="s3-a-mini" class="s3-anchor"><div data-hf-id="hf-y6lj" id="s3-pin2" class="s3-pin">Mini<br data-hf-id="hf-rsrt" />market</div></div>
+      <div data-hf-id="hf-icl1" id="s3-headw"><div data-hf-id="hf-afsc" id="s3-big">Udah di<br data-hf-id="hf-szow" />depan mata.</div></div>
+    </div>
+
+    <script>
+      (function () {
+        const C = { a: 0.2, b: 3.29, c: 5.13, d: 7.39, e: 7.98 };
+        const root = document.getElementById("s3-root");
+        const duration = parseFloat(root.dataset.duration) || 10.71;
+        const clock = { t: 0 };
+        const host = { C: C, duration: duration, clock: clock, render: null };
+        window.__s3 = host;
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["s3"] = new Promise((resolve) => (host.ready = resolve));
+
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(clock, { t: 0 }, { t: duration, duration: duration, ease: "none", onUpdate: () => host.render && host.render(clock.t) }, 0);
+        tl.fromTo("#s3-tag1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, C.a + 0.3);
+        tl.fromTo("#s3-pin1", { opacity: 0, y: -90 }, { opacity: 1, y: 0, duration: 0.5, ease: "bounce.out" }, C.a + 0.9);
+        tl.fromTo("#s3-tag2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, C.b + 0.3);
+        tl.fromTo("#s3-pin2", { opacity: 0, y: -90 }, { opacity: 1, y: 0, duration: 0.5, ease: "bounce.out" }, C.b + 0.7);
+        tl.fromTo(["#s3-tag1", "#s3-tag2"], { opacity: 1 }, { opacity: 0, duration: 0.25, immediateRender: false }, C.c - 0.2);
+        tl.fromTo(".s3-pin", { scale: 1 }, { scale: 1.2, duration: 0.35, ease: "back.out(3)", immediateRender: false }, C.e);
+        tl.fromTo("#s3-big", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, C.e);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s3"] = tl;
+      })();
+    </script>
+
+    <script type="module">
+      import { createWorld, billboard, mount, clamp01, E, v3 } from "./assets/js/world3d.js";
+      const host = window.__s3, C = host.C;
+      const w = await createWorld(document.getElementById("s3-canvas"));
+
+      // Students leave campus, cross the zebra, end up at the warung.
+      const jobs = [];
+      [
+        [[-1.0, -0.5], [-0.6, -0.1], [0.62, -0.1], [0.75, -0.5]],
+        [[-1.0, 0.6], [-0.6, 0.15], [0.62, 0.15], [0.7, 0.6]],
+        [[-1.6, -1.6], [-0.6, -0.05], [0.62, 0.0], [0.62, 0.25]],
+        [[-1.2, 1.9], [-0.6, 0.2], [0.55, 0.3], [0.55, 0.85]],
+        [[-1.0, -2.0], [-0.6, -0.15], [0.55, -0.2], [0.55, -0.7]],
+        [[-0.9, 1.2], [-0.6, 0.05], [0.6, 0.05], [0.95, 0.05]],
+      ].forEach((path, i) => jobs.push(w.person(i, path, -0.6 + i * 0.75, 0.42)));
+      jobs.push(w.person(7, [[1.15, -0.2]], -5, 1, { endAnim: "emote-yes", face: -Math.PI / 2 }));
+      jobs.push(w.person(9, [[1.15, 0.75]], -5, 1, { face: -Math.PI / 2 }));
+      // Residents walk out of the gang, cross, go into the minimarket.
+      [
+        [[5.0, -5.15], [0.4, -5.15], [-0.85, -5]],
+        [[4.2, -4.85], [0.4, -4.85], [-0.85, -4.8]],
+        [[3.3, -4.3], [3.3, -4.95], [0.3, -4.95], [-0.85, -5.25]],
+        [[1.9, -5.7], [1.9, -5.1], [0.3, -5.1], [-0.85, -4.6]],
+        [[6.0, -5], [0.4, -5], [-0.8, -5.4]],
+      ].forEach((path, i) => jobs.push(w.person(i + 3, path, -4 + i * 1.3, 0.55)));
+      jobs.push(w.car("sedan", 0.22, -2.0, -17, 0, host.duration));
+      jobs.push(w.car("taxi", -0.22, -17, -1.3, 0, host.duration));
+      jobs.push(w.car("delivery", 0.22, 5, 0.9, 0, host.duration));
+      await Promise.all(jobs);
+
+      // The ad billboard: rises at c, struck through at c + 1.0, topples backwards at d - 0.1.
+      const bb = await billboard(w, ["IKLAN", "BESAR-BESARAN"], { x: -3.4, z: -3.8, rotY: 0.69, scale: 0.75 });
+      w.tickers.push((t) => {
+        const rise = clamp01((t - C.c) / 0.55);
+        const up = rise === 0 ? 0 : 1 - Math.pow(1 - rise, 3) + Math.sin(rise * Math.PI) * 0.12;
+        bb.board.scale.set(1, Math.max(0.001, up), 1);
+        bb.board.visible = t >= C.c && t < C.d + 0.45;
+        bb.paint(clamp01((t - (C.c + 1.0)) / 0.35));
+        const fall = clamp01((t - (C.d - 0.1)) / 0.55);
+        bb.board.rotation.x = -(Math.PI / 2) * fall * fall;
+      });
+
+      w.keys = [
+        { t: 0.0, pos: v3(-0.3, 12.5, 12.5), look: v3(-0.5, 0.2, -1.0), fov: 44 },
+        { t: 2.9, pos: v3(-0.3, 9.5, 10.0), look: v3(-0.5, 0.2, -1.0), fov: 44 },
+        { t: 3.9, pos: v3(0.4, 10.6, 6.6), look: v3(0.4, 0.2, -5.0), fov: 44 },
+        { t: 5.0, pos: v3(0.4, 10.0, 6.0), look: v3(0.4, 0.2, -5.0), fov: 44 },
+        { t: 5.7, pos: v3(0.0, 5.0, 1.0), look: v3(-3.2, 1.8, -3.8), fov: 42 },
+        { t: 7.6, pos: v3(-0.2, 4.8, 0.6), look: v3(-3.2, 1.8, -3.8), fov: 42 },
+        { t: 8.6, pos: v3(0.8, 8.0, 9.0), look: v3(0.1, 0.0, -3.25), fov: 42 },
+        { t: 10.71, pos: v3(0.8, 7.7, 8.6), look: v3(0.1, 0.0, -3.25), fov: 42 },
+      ];
+      w.anchor("s3-a-kampus", v3(-2.3, 2.3, -0.9));
+      w.anchor("s3-a-warung", v3(1.55, 1.25, 0.1));
+      w.anchor("s3-a-gang", v3(2.3, 1.3, -5));
+      w.anchor("s3-a-mini", v3(-1.55, 1.2, -5));
+      mount(host, w);
+    </script>
+  </body>
+</html>

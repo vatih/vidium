@@ -1,0 +1,113 @@
+<!doctype html>
+<!--
+  Scene 2 (3D concept): buyers gather on the open lot east of the warung. A delivery van drives in
+  with an orange PRODUK crate; the crate hops down into the crowd and becomes a stall; everyone turns to it.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; }
+      #s2-root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; color: #2b2118; font-family: "Open Sans", sans-serif; }
+      #s2-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #s2-card { position: absolute; left: 70px; top: 210px; width: 860px; padding: 34px 40px 38px; border-radius: 32px; background: #fdf9da; box-shadow: 0 14px 0 rgba(43,33,24,.12); }
+      #s2-head { font: 800 88px/1.05 "Rubik"; letter-spacing: -.02em; }
+      #s2-head .hl { position: relative; display: inline-block; color: #d4560a; }
+      #s2-ul { position: absolute; left: 0; right: 0; bottom: -4px; height: 10px; background: #ff7a1a; border-radius: 6px; transform-origin: 0 50%; }
+      #s2-sub { margin-top: 22px; font: 600 38px/1.3 "Open Sans"; }
+      #s2-sub s { opacity: .5; text-decoration-thickness: 4px; }
+      .s2-anchor { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+      .s2-tag { position: absolute; left: -100px; bottom: 14px; width: 200px; padding: 10px 0; border-radius: 14px; background: #2b2118; color: #fff; text-align: center; font: 700 30px "Open Sans"; }
+      #s2-ptag { background: #d4560a; font: 800 32px "Rubik"; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-bkk0" id="s2-root" data-composition-id="s2" data-start="0" data-duration="6.62" data-width="1080" data-height="1920">
+      <canvas data-hf-id="hf-fy9i" id="s2-canvas" class="clip" data-start="0" data-duration="6.62" data-track-index="1"></canvas>
+      <div data-hf-id="hf-neok" id="s2-a-crowd" class="s2-anchor"><div data-hf-id="hf-j7m5" id="s2-ctag" class="s2-tag">Pembeli</div></div>
+      <div data-hf-id="hf-2t8i" id="s2-a-prod" class="s2-anchor"><div data-hf-id="hf-zvqj" id="s2-ptag" class="s2-tag">Produk</div></div>
+      <div data-hf-id="hf-s77h" id="s2-card">
+        <div data-hf-id="hf-gx9l" id="s2-head">Distribusi <span data-hf-id="hf-u6nc" class="hl">mendekat<span data-hf-id="hf-uyh5" id="s2-ul"></span></span><br data-hf-id="hf-x5px" />ke market</div>
+        <div data-hf-id="hf-53x3" id="s2-sub"><span data-hf-id="hf-pceg" id="s2-yes">Produknya yang datang ke pembeli.</span><br data-hf-id="hf-rsrt" /><s data-hf-id="hf-4tig" id="s2-not">Bukan pembeli yang dicari-cari.</s></div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const C = { a: 0.2, b: 2.96, not: 4.61 };
+        const duration = 6.62;
+        const clock = { t: 0 };
+        const host = (window.__s2 = { C, duration, clock, render: null });
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["s2"] = new Promise((resolve) => (host.ready = resolve));
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(clock, { t: 0 }, { t: duration, duration, ease: "none", onUpdate: () => host.render && host.render(clock.t) }, 0);
+        tl.fromTo("#s2-card", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, C.a);
+        tl.fromTo("#s2-ul", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.inOut" }, C.a + 1.1);
+        tl.fromTo("#s2-ctag", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, C.a + 0.8);
+        tl.fromTo("#s2-ctag", { opacity: 1 }, { opacity: 0, duration: 0.25, immediateRender: false }, C.b + 1.4);
+        tl.fromTo("#s2-yes", { opacity: 0 }, { opacity: 1, duration: 0.35 }, C.b);
+        tl.fromTo("#s2-ptag", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.5)" }, C.b + 0.3);
+        tl.fromTo("#s2-not", { opacity: 0 }, { opacity: 1, duration: 0.3 }, C.not);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s2"] = tl;
+      })();
+    </script>
+
+    <script type="module">
+      import { createWorld, crate, mount, clamp01, easeInOut, backOut, v3 } from "./assets/js/world3d.js";
+      const host = window.__s2, C = host.C;
+      const w = await createWorld(document.getElementById("s2-canvas"));
+
+      // The lot: buyers in a loose crowd around where the stall will land.
+      const STALL = [4.0, 1.8];
+      const spots = [[3.3, 1.2], [3.5, 2.4], [4.5, 1.1], [4.6, 2.3], [3.1, 1.8], [4.0, 0.8], [4.1, 2.7], [4.9, 1.7], [3.7, 0.9], [3.4, 2.8], [2.8, 1.3], [5.1, 2.5]];
+      const crowd = await Promise.all(spots.map(([x, z], i) => w.person(i, [[x, z]], -9, 1, { face: (i * 2.4) % 6.28, endAnim: i % 3 ? "idle" : "emote-yes" })));
+      const turnAt = C.b + 1.7;
+      w.tickers.push((t) => {
+        const k = clamp01((t - turnAt) / 0.35);
+        crowd.forEach((p, i) => {
+          const [x, z] = spots[i];
+          const to = Math.atan2(STALL[0] - x, STALL[1] - z);
+          let from = (i * 2.4) % 6.28, d = ((to - from + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
+          p.o.rotation.y = from + d * easeInOut(k);
+        });
+      });
+      await Promise.all([w.person(4, [[-0.75, 3.5], [-0.75, -4]], 0, 0.4), w.car("sedan", -0.22, 5, -6, 0, 6.6)]);
+
+      // Van: drives in along x from the east, stops at x = 6.1 at b + 1.2.
+      const van = await w.put("car/delivery", 11, 1.75, -Math.PI / 2, 0.3);
+      const box = crate(w, 0.45);
+      const parasol = await w.put("com/detail-parasol-a", STALL[0] + 0.45, STALL[1] - 0.35, 0, 1);
+      w.tickers.push((t) => {
+        const k = easeInOut(clamp01((t - (C.b - 0.3)) / 1.5));
+        van.position.x = 11 - (11 - 6.1) * k;
+        // Crate rides on the van roof, then hops to the stall spot.
+        const hop = clamp01((t - (C.b + 1.25)) / 0.45);
+        const roof = v3(van.position.x, 0.62, 1.75);
+        const land = v3(STALL[0], 0, STALL[1]);
+        box.position.lerpVectors(roof, land, hop);
+        box.position.y += Math.sin(hop * Math.PI) * 1.0;
+        const squash = hop >= 1 ? 1 - 0.18 * Math.sin(clamp01((t - (C.b + 1.7)) / 0.3) * Math.PI) : 1;
+        box.scale.set(2 - squash, squash, 2 - squash);
+        box.rotation.y = hop * Math.PI * 1.5;
+        parasol.scale.setScalar(Math.max(0.001, backOut(clamp01((t - (C.b + 1.8)) / 0.35))));
+      });
+
+      w.keys = [
+        { t: 0, pos: v3(3.0, 3.4, 7.6), look: v3(4.1, 0.4, 1.8), fov: 42 },
+        { t: C.b - 0.2, pos: v3(3.1, 3.2, 7.2), look: v3(4.2, 0.4, 1.8), fov: 42 },
+        { t: C.b + 1.2, pos: v3(3.9, 3.2, 7.2), look: v3(5.2, 0.4, 1.8), fov: 42 },
+        { t: C.b + 2.0, pos: v3(3.3, 2.9, 6.6), look: v3(4.2, 0.4, 1.8), fov: 42 },
+        { t: 6.62, pos: v3(3.3, 2.8, 6.3), look: v3(4.1, 0.4, 1.8), fov: 42 },
+      ];
+      w.anchor("s2-a-crowd", v3(4.0, 0.9, 1.8));
+      w.anchor("s2-a-prod", () => box.position.clone().add(v3(0, 0.75, 0)));
+      mount(host, w);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "recaptured,",
+  "start": 0.32,
+  "end": 1.28
+ },
+ {
+  "w": "and",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "w": "the",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "w": "other",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "w": "black",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "w": "rook",
+  "start": 2.24,
+  "end": 2.56
+ },
+ {
+  "w": "came",
+  "start": 2.64,
+  "end": 2.8
+ },
+ {
+  "w": "to",
+  "start": 2.88,
+  "end": 3.04
+ },
+ {
+  "w": "e8.",
+  "start": 3.12,
+  "end": 4.24
+ }
+]

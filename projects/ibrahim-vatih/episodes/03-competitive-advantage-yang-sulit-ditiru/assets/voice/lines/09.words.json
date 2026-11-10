@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Coba",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "cek",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "w": "bisnismu",
+  "start": 0.56,
+  "end": 0.96
+ },
+ {
+  "w": "sekarang.",
+  "start": 1.0,
+  "end": 1.92
+ },
+ {
+  "w": "Dari",
+  "start": 1.96,
+  "end": 2.16
+ },
+ {
+  "w": "empat",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "w": "tadi,",
+  "start": 2.48,
+  "end": 3.2
+ },
+ {
+  "w": "mana",
+  "start": 3.28,
+  "end": 3.52
+ },
+ {
+  "w": "yang",
+  "start": 3.6,
+  "end": 3.68
+ },
+ {
+  "w": "udah",
+  "start": 3.72,
+  "end": 3.92
+ },
+ {
+  "w": "kuat,",
+  "start": 4.0,
+  "end": 4.64
+ },
+ {
+  "w": "mana",
+  "start": 4.76,
+  "end": 4.88
+ },
+ {
+  "w": "yang",
+  "start": 4.96,
+  "end": 5.04
+ },
+ {
+  "w": "masih",
+  "start": 5.12,
+  "end": 5.28
+ },
+ {
+  "w": "bolong?",
+  "start": 5.4,
+  "end": 5.84
+ }
+]

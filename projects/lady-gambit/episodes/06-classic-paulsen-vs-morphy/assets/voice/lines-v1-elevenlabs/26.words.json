@@ -1,0 +1,67 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "king",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "w": "returned",
+  "start": 0.48,
+  "end": 0.96
+ },
+ {
+  "w": "to",
+  "start": 1.0,
+  "end": 1.04
+ },
+ {
+  "w": "the",
+  "start": 1.12,
+  "end": 1.2
+ },
+ {
+  "w": "corner,",
+  "start": 1.28,
+  "end": 1.947
+ },
+ {
+  "w": "and",
+  "start": 1.973,
+  "end": 2.0
+ },
+ {
+  "w": "the",
+  "start": 2.08,
+  "end": 2.16
+ },
+ {
+  "w": "dark",
+  "start": 2.24,
+  "end": 2.48
+ },
+ {
+  "w": "bishop",
+  "start": 2.56,
+  "end": 2.96
+ },
+ {
+  "w": "captured",
+  "start": 3.04,
+  "end": 3.52
+ },
+ {
+  "w": "on",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "w": "f2.",
+  "start": 4.0,
+  "end": 5.04
+ }
+]

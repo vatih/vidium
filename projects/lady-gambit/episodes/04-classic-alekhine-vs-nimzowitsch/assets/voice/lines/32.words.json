@@ -1,0 +1,132 @@
+[
+ {
+  "w": "Suppose",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "the",
+  "start": 0.48,
+  "end": 0.56
+ },
+ {
+  "w": "king",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "w": "had",
+  "start": 1.0,
+  "end": 1.12
+ },
+ {
+  "w": "stepped",
+  "start": 1.2,
+  "end": 1.52
+ },
+ {
+  "w": "back",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "w": "to",
+  "start": 1.92,
+  "end": 2.0
+ },
+ {
+  "w": "e8.",
+  "start": 2.08,
+  "end": 3.12
+ },
+ {
+  "w": "White's",
+  "start": 3.2,
+  "end": 3.6
+ },
+ {
+  "w": "b-pawn",
+  "start": 3.72,
+  "end": 4.16
+ },
+ {
+  "w": "would",
+  "start": 4.24,
+  "end": 4.32
+ },
+ {
+  "w": "advance",
+  "start": 4.4,
+  "end": 4.8
+ },
+ {
+  "w": "to",
+  "start": 4.88,
+  "end": 4.96
+ },
+ {
+  "w": "b5,",
+  "start": 5.08,
+  "end": 6.0
+ },
+ {
+  "w": "a",
+  "start": 6.08,
+  "end": 6.16
+ },
+ {
+  "w": "rook",
+  "start": 6.24,
+  "end": 6.48
+ },
+ {
+  "w": "would",
+  "start": 6.56,
+  "end": 6.64
+ },
+ {
+  "w": "go",
+  "start": 6.72,
+  "end": 6.8
+ },
+ {
+  "w": "to",
+  "start": 6.88,
+  "end": 6.96
+ },
+ {
+  "w": "b8,",
+  "start": 7.08,
+  "end": 7.84
+ },
+ {
+  "w": "and",
+  "start": 7.88,
+  "end": 7.92
+ },
+ {
+  "w": "the",
+  "start": 8.0,
+  "end": 8.08
+ },
+ {
+  "w": "pinned",
+  "start": 8.16,
+  "end": 8.48
+ },
+ {
+  "w": "knight",
+  "start": 8.56,
+  "end": 8.88
+ },
+ {
+  "w": "would",
+  "start": 9.0,
+  "end": 9.12
+ },
+ {
+  "w": "fall.",
+  "start": 9.56,
+  "end": 10.08
+ }
+]

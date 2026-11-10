@@ -1,0 +1,42 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "queen",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "w": "recaptured,",
+  "start": 0.56,
+  "end": 1.52
+ },
+ {
+  "w": "and",
+  "start": 1.6,
+  "end": 1.68
+ },
+ {
+  "w": "White",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "w": "checked",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "w": "from",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "w": "a2.",
+  "start": 2.64,
+  "end": 3.68
+ }
+]

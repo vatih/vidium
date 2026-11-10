@@ -1,0 +1,142 @@
+[
+ {
+  "w": "This",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "w": "endgame",
+  "start": 0.2,
+  "end": 0.66
+ },
+ {
+  "w": "had",
+  "start": 0.66,
+  "end": 0.9
+ },
+ {
+  "w": "bishops",
+  "start": 0.9,
+  "end": 1.22
+ },
+ {
+  "w": "of",
+  "start": 1.22,
+  "end": 1.44
+ },
+ {
+  "w": "opposite",
+  "start": 1.44,
+  "end": 1.82
+ },
+ {
+  "w": "colors.",
+  "start": 1.82,
+  "end": 2.26
+ },
+ {
+  "w": "Those",
+  "start": 2.9,
+  "end": 3.1
+ },
+ {
+  "w": "usually",
+  "start": 3.1,
+  "end": 3.52
+ },
+ {
+  "w": "end",
+  "start": 3.52,
+  "end": 3.84
+ },
+ {
+  "w": "in",
+  "start": 3.84,
+  "end": 3.98
+ },
+ {
+  "w": "a",
+  "start": 3.98,
+  "end": 4.06
+ },
+ {
+  "w": "draw,",
+  "start": 4.06,
+  "end": 4.38
+ },
+ {
+  "w": "even",
+  "start": 4.8,
+  "end": 5.1
+ },
+ {
+  "w": "a",
+  "start": 5.1,
+  "end": 5.28
+ },
+ {
+  "w": "pawn",
+  "start": 5.28,
+  "end": 5.46
+ },
+ {
+  "w": "down,",
+  "start": 5.46,
+  "end": 5.76
+ },
+ {
+  "w": "because",
+  "start": 6.24,
+  "end": 6.52
+ },
+ {
+  "w": "the",
+  "start": 6.52,
+  "end": 6.7
+ },
+ {
+  "w": "defending",
+  "start": 6.7,
+  "end": 7.04
+ },
+ {
+  "w": "bishop",
+  "start": 7.04,
+  "end": 7.5
+ },
+ {
+  "w": "can",
+  "start": 7.5,
+  "end": 7.74
+ },
+ {
+  "w": "sit",
+  "start": 7.74,
+  "end": 8.02
+ },
+ {
+  "w": "in",
+  "start": 8.02,
+  "end": 8.18
+ },
+ {
+  "w": "front",
+  "start": 8.18,
+  "end": 8.32
+ },
+ {
+  "w": "of",
+  "start": 8.32,
+  "end": 8.44
+ },
+ {
+  "w": "the",
+  "start": 8.44,
+  "end": 8.52
+ },
+ {
+  "w": "pawns.",
+  "start": 8.52,
+  "end": 9.06
+ }
+]

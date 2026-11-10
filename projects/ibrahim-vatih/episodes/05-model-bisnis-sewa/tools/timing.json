@@ -1,0 +1,1995 @@
+{
+ "total": 160.47,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Bisnis sewa itu salah satu model bisnis yang paling masuk akal. Kenapa? Karena modal yang sebenernya bukan harga barangnya. Tapi penyusutannya.",
+   "start": 0.15,
+   "end": 8.423,
+   "words": [
+    {
+     "w": "Bisnis",
+     "start": 0.15,
+     "end": 0.417
+    },
+    {
+     "w": "sewa",
+     "start": 0.483,
+     "end": 0.683
+    },
+    {
+     "w": "itu",
+     "start": 0.883,
+     "end": 1.083
+    },
+    {
+     "w": "salah",
+     "start": 1.15,
+     "end": 1.317
+    },
+    {
+     "w": "satu",
+     "start": 1.35,
+     "end": 1.55
+    },
+    {
+     "w": "model",
+     "start": 1.683,
+     "end": 1.817
+    },
+    {
+     "w": "bisnis",
+     "start": 1.883,
+     "end": 2.217
+    },
+    {
+     "w": "yang",
+     "start": 2.317,
+     "end": 2.417
+    },
+    {
+     "w": "paling",
+     "start": 2.483,
+     "end": 2.75
+    },
+    {
+     "w": "masuk",
+     "start": 2.817,
+     "end": 2.95
+    },
+    {
+     "w": "akal.",
+     "start": 3.017,
+     "end": 3.517
+    },
+    {
+     "w": "Kenapa?",
+     "start": 3.683,
+     "end": 4.283
+    },
+    {
+     "w": "Karena",
+     "start": 4.483,
+     "end": 4.683
+    },
+    {
+     "w": "modal",
+     "start": 4.75,
+     "end": 5.017
+    },
+    {
+     "w": "yang",
+     "start": 5.083,
+     "end": 5.15
+    },
+    {
+     "w": "sebenernya",
+     "start": 5.217,
+     "end": 5.683
+    },
+    {
+     "w": "bukan",
+     "start": 5.75,
+     "end": 5.883
+    },
+    {
+     "w": "harga",
+     "start": 5.95,
+     "end": 6.15
+    },
+    {
+     "w": "barangnya.",
+     "start": 6.217,
+     "end": 6.85
+    },
+    {
+     "w": "Tapi",
+     "start": 7.017,
+     "end": 7.417
+    },
+    {
+     "w": "penyusutannya.",
+     "start": 7.483,
+     "end": 8.417
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Gini. Barang yang kamu sewain itu kan ngga hilang. Kapan pun, bisa dijual lagi sesuai harga pasar saat itu. Jadi yang benar-benar kamu keluarin cuma selisihnya. Nilai barang yang menyusut, alias depresiasi.",
+   "start": 8.723,
+   "end": 20.859,
+   "words": [
+    {
+     "w": "Gini.",
+     "start": 8.723,
+     "end": 9.39
+    },
+    {
+     "w": "Barang",
+     "start": 9.457,
+     "end": 9.657
+    },
+    {
+     "w": "yang",
+     "start": 9.723,
+     "end": 9.79
+    },
+    {
+     "w": "kamu",
+     "start": 9.857,
+     "end": 9.99
+    },
+    {
+     "w": "sewain",
+     "start": 10.057,
+     "end": 10.39
+    },
+    {
+     "w": "itu",
+     "start": 10.49,
+     "end": 10.59
+    },
+    {
+     "w": "kan",
+     "start": 10.657,
+     "end": 10.79
+    },
+    {
+     "w": "ngga",
+     "start": 10.823,
+     "end": 10.923
+    },
+    {
+     "w": "hilang.",
+     "start": 11.057,
+     "end": 11.657
+    },
+    {
+     "w": "Kapan",
+     "start": 11.723,
+     "end": 11.99
+    },
+    {
+     "w": "pun,",
+     "start": 12.057,
+     "end": 12.49
+    },
+    {
+     "w": "bisa",
+     "start": 12.523,
+     "end": 12.657
+    },
+    {
+     "w": "dijual",
+     "start": 12.69,
+     "end": 12.99
+    },
+    {
+     "w": "lagi",
+     "start": 13.09,
+     "end": 13.323
+    },
+    {
+     "w": "sesuai",
+     "start": 13.423,
+     "end": 13.657
+    },
+    {
+     "w": "harga",
+     "start": 13.79,
+     "end": 13.923
+    },
+    {
+     "w": "pasar",
+     "start": 14.023,
+     "end": 14.19
+    },
+    {
+     "w": "saat",
+     "start": 14.257,
+     "end": 14.39
+    },
+    {
+     "w": "itu.",
+     "start": 14.457,
+     "end": 15.057
+    },
+    {
+     "w": "Jadi",
+     "start": 15.09,
+     "end": 15.457
+    },
+    {
+     "w": "yang",
+     "start": 15.523,
+     "end": 15.657
+    },
+    {
+     "w": "benar-benar",
+     "start": 15.723,
+     "end": 16.057
+    },
+    {
+     "w": "kamu",
+     "start": 16.123,
+     "end": 16.257
+    },
+    {
+     "w": "keluarin",
+     "start": 16.323,
+     "end": 16.857
+    },
+    {
+     "w": "cuma",
+     "start": 16.923,
+     "end": 17.057
+    },
+    {
+     "w": "selisihnya.",
+     "start": 17.123,
+     "end": 18.023
+    },
+    {
+     "w": "Nilai",
+     "start": 18.057,
+     "end": 18.257
+    },
+    {
+     "w": "barang",
+     "start": 18.323,
+     "end": 18.523
+    },
+    {
+     "w": "yang",
+     "start": 18.59,
+     "end": 18.657
+    },
+    {
+     "w": "menyusut,",
+     "start": 18.723,
+     "end": 19.357
+    },
+    {
+     "w": "alias",
+     "start": 19.39,
+     "end": 19.79
+    },
+    {
+     "w": "depresiasi.",
+     "start": 19.857,
+     "end": 20.923
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Makanya, kalo mau belanja barang buat disewain, mending beli second. Harga barang bekas biasanya udah turun dua puluh sampai tiga puluh persen dari harga baru. Dan setelah itu, turunnya pelan. Rata-rata cuma sekitar sepuluh persen.",
+   "start": 21.159,
+   "end": 33.827,
+   "words": [
+    {
+     "w": "Makanya,",
+     "start": 21.159,
+     "end": 22.026
+    },
+    {
+     "w": "kalo",
+     "start": 22.059,
+     "end": 22.226
+    },
+    {
+     "w": "mau",
+     "start": 22.293,
+     "end": 22.393
+    },
+    {
+     "w": "belanja",
+     "start": 22.426,
+     "end": 22.693
+    },
+    {
+     "w": "barang",
+     "start": 22.759,
+     "end": 22.959
+    },
+    {
+     "w": "buat",
+     "start": 23.059,
+     "end": 23.159
+    },
+    {
+     "w": "disewain,",
+     "start": 23.226,
+     "end": 24.026
+    },
+    {
+     "w": "mending",
+     "start": 24.059,
+     "end": 24.359
+    },
+    {
+     "w": "beli",
+     "start": 24.426,
+     "end": 24.526
+    },
+    {
+     "w": "second.",
+     "start": 24.559,
+     "end": 25.226
+    },
+    {
+     "w": "Harga",
+     "start": 25.426,
+     "end": 25.626
+    },
+    {
+     "w": "barang",
+     "start": 25.693,
+     "end": 25.826
+    },
+    {
+     "w": "bekas",
+     "start": 25.893,
+     "end": 26.226
+    },
+    {
+     "w": "biasanya",
+     "start": 26.293,
+     "end": 26.626
+    },
+    {
+     "w": "udah",
+     "start": 26.693,
+     "end": 26.826
+    },
+    {
+     "w": "turun",
+     "start": 26.893,
+     "end": 27.159
+    },
+    {
+     "w": "dua",
+     "start": 27.293,
+     "end": 27.426
+    },
+    {
+     "w": "puluh",
+     "start": 27.493,
+     "end": 27.693
+    },
+    {
+     "w": "sampai",
+     "start": 27.826,
+     "end": 28.093
+    },
+    {
+     "w": "tiga",
+     "start": 28.226,
+     "end": 28.293
+    },
+    {
+     "w": "puluh",
+     "start": 28.359,
+     "end": 28.493
+    },
+    {
+     "w": "persen",
+     "start": 28.559,
+     "end": 28.826
+    },
+    {
+     "w": "dari",
+     "start": 28.893,
+     "end": 29.026
+    },
+    {
+     "w": "harga",
+     "start": 29.126,
+     "end": 29.226
+    },
+    {
+     "w": "baru.",
+     "start": 29.293,
+     "end": 29.959
+    },
+    {
+     "w": "Dan",
+     "start": 30.026,
+     "end": 30.093
+    },
+    {
+     "w": "setelah",
+     "start": 30.159,
+     "end": 30.359
+    },
+    {
+     "w": "itu,",
+     "start": 30.426,
+     "end": 30.893
+    },
+    {
+     "w": "turunnya",
+     "start": 30.959,
+     "end": 31.226
+    },
+    {
+     "w": "pelan.",
+     "start": 31.293,
+     "end": 31.626
+    },
+    {
+     "w": "Rata-rata",
+     "start": 31.959,
+     "end": 32.359
+    },
+    {
+     "w": "cuma",
+     "start": 32.426,
+     "end": 32.626
+    },
+    {
+     "w": "sekitar",
+     "start": 32.693,
+     "end": 33.026
+    },
+    {
+     "w": "sepuluh",
+     "start": 33.093,
+     "end": 33.259
+    },
+    {
+     "w": "persen.",
+     "start": 33.293,
+     "end": 33.826
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Contoh. Kamera baru harganya dua puluh juta. Second-nya lima belas juta. Setahun disewain, dijual lagi masih laku tiga belas setengah juta. Penyusutannya cuma satu setengah juta. Kalo sewanya dua ratus ribu sehari, delapan kali sewa, penyusutannya udah ketutup. Sisanya, setelah dipotong biaya operasional, itu keuntungan.",
+   "start": 34.277,
+   "end": 54.818,
+   "words": [
+    {
+     "w": "Contoh.",
+     "start": 34.277,
+     "end": 35.144
+    },
+    {
+     "w": "Kamera",
+     "start": 35.177,
+     "end": 35.477
+    },
+    {
+     "w": "baru",
+     "start": 35.544,
+     "end": 35.877
+    },
+    {
+     "w": "harganya",
+     "start": 35.91,
+     "end": 36.344
+    },
+    {
+     "w": "dua",
+     "start": 36.41,
+     "end": 36.544
+    },
+    {
+     "w": "puluh",
+     "start": 36.61,
+     "end": 36.744
+    },
+    {
+     "w": "juta.",
+     "start": 36.81,
+     "end": 37.577
+    },
+    {
+     "w": "Second-nya",
+     "start": 37.61,
+     "end": 38.277
+    },
+    {
+     "w": "lima",
+     "start": 38.344,
+     "end": 38.51
+    },
+    {
+     "w": "belas",
+     "start": 38.544,
+     "end": 38.677
+    },
+    {
+     "w": "juta.",
+     "start": 38.81,
+     "end": 39.644
+    },
+    {
+     "w": "Setahun",
+     "start": 39.677,
+     "end": 39.944
+    },
+    {
+     "w": "disewain,",
+     "start": 40.01,
+     "end": 40.833
+    },
+    {
+     "w": "dijual",
+     "start": 40.855,
+     "end": 41.144
+    },
+    {
+     "w": "lagi",
+     "start": 41.277,
+     "end": 41.544
+    },
+    {
+     "w": "masih",
+     "start": 41.644,
+     "end": 41.81
+    },
+    {
+     "w": "laku",
+     "start": 41.844,
+     "end": 42.144
+    },
+    {
+     "w": "tiga",
+     "start": 42.21,
+     "end": 42.41
+    },
+    {
+     "w": "belas",
+     "start": 42.477,
+     "end": 42.61
+    },
+    {
+     "w": "setengah",
+     "start": 42.677,
+     "end": 42.877
+    },
+    {
+     "w": "juta.",
+     "start": 42.944,
+     "end": 43.71
+    },
+    {
+     "w": "Penyusutannya",
+     "start": 43.744,
+     "end": 44.41
+    },
+    {
+     "w": "cuma",
+     "start": 44.477,
+     "end": 44.677
+    },
+    {
+     "w": "satu",
+     "start": 44.744,
+     "end": 44.944
+    },
+    {
+     "w": "setengah",
+     "start": 45.01,
+     "end": 45.21
+    },
+    {
+     "w": "juta.",
+     "start": 45.277,
+     "end": 46.11
+    },
+    {
+     "w": "Kalo",
+     "start": 46.144,
+     "end": 46.277
+    },
+    {
+     "w": "sewanya",
+     "start": 46.344,
+     "end": 46.677
+    },
+    {
+     "w": "dua",
+     "start": 46.744,
+     "end": 46.844
+    },
+    {
+     "w": "ratus",
+     "start": 46.877,
+     "end": 47.077
+    },
+    {
+     "w": "ribu",
+     "start": 47.144,
+     "end": 47.31
+    },
+    {
+     "w": "sehari,",
+     "start": 47.344,
+     "end": 48.121
+    },
+    {
+     "w": "delapan",
+     "start": 48.166,
+     "end": 48.344
+    },
+    {
+     "w": "kali",
+     "start": 48.41,
+     "end": 48.61
+    },
+    {
+     "w": "sewa,",
+     "start": 48.677,
+     "end": 49.244
+    },
+    {
+     "w": "penyusutannya",
+     "start": 49.277,
+     "end": 49.944
+    },
+    {
+     "w": "udah",
+     "start": 49.977,
+     "end": 50.077
+    },
+    {
+     "w": "ketutup.",
+     "start": 50.144,
+     "end": 50.977
+    },
+    {
+     "w": "Sisanya,",
+     "start": 51.01,
+     "end": 51.721
+    },
+    {
+     "w": "setelah",
+     "start": 51.766,
+     "end": 51.944
+    },
+    {
+     "w": "dipotong",
+     "start": 52.01,
+     "end": 52.344
+    },
+    {
+     "w": "biaya",
+     "start": 52.41,
+     "end": 52.61
+    },
+    {
+     "w": "operasional,",
+     "start": 52.71,
+     "end": 53.51
+    },
+    {
+     "w": "itu",
+     "start": 53.544,
+     "end": 53.81
+    },
+    {
+     "w": "keuntungan.",
+     "start": 53.877,
+     "end": 54.877
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Dan ini bukan cuma untung buat yang nyewain. Penyewanya juga diuntungkan. Daripada keluar belasan, bahkan puluhan juta, buat beli barang yang dipakainya cuma kadang-kadang, mending keluar ratusan ribu per hari. Hitung-hitungan bisnisnya jauh lebih masuk akal. Sama-sama untung.",
+   "start": 55.268,
+   "end": 70.603,
+   "words": [
+    {
+     "w": "Dan",
+     "start": 55.268,
+     "end": 55.468
+    },
+    {
+     "w": "ini",
+     "start": 55.568,
+     "end": 55.668
+    },
+    {
+     "w": "bukan",
+     "start": 55.702,
+     "end": 55.868
+    },
+    {
+     "w": "cuma",
+     "start": 55.935,
+     "end": 56.135
+    },
+    {
+     "w": "untung",
+     "start": 56.235,
+     "end": 56.468
+    },
+    {
+     "w": "buat",
+     "start": 56.568,
+     "end": 56.668
+    },
+    {
+     "w": "yang",
+     "start": 56.735,
+     "end": 56.802
+    },
+    {
+     "w": "nyewain.",
+     "start": 56.835,
+     "end": 57.735
+    },
+    {
+     "w": "Penyewanya",
+     "start": 57.802,
+     "end": 58.268
+    },
+    {
+     "w": "juga",
+     "start": 58.313,
+     "end": 58.402
+    },
+    {
+     "w": "diuntungkan.",
+     "start": 58.468,
+     "end": 59.468
+    },
+    {
+     "w": "Daripada",
+     "start": 59.535,
+     "end": 59.868
+    },
+    {
+     "w": "keluar",
+     "start": 59.935,
+     "end": 60.135
+    },
+    {
+     "w": "belasan,",
+     "start": 60.235,
+     "end": 60.935
+    },
+    {
+     "w": "bahkan",
+     "start": 61.035,
+     "end": 61.335
+    },
+    {
+     "w": "puluhan",
+     "start": 61.402,
+     "end": 61.668
+    },
+    {
+     "w": "juta,",
+     "start": 61.735,
+     "end": 62.268
+    },
+    {
+     "w": "buat",
+     "start": 62.368,
+     "end": 62.468
+    },
+    {
+     "w": "beli",
+     "start": 62.502,
+     "end": 62.602
+    },
+    {
+     "w": "barang",
+     "start": 62.668,
+     "end": 62.935
+    },
+    {
+     "w": "yang",
+     "start": 63.002,
+     "end": 63.068
+    },
+    {
+     "w": "dipakainya",
+     "start": 63.113,
+     "end": 63.535
+    },
+    {
+     "w": "cuma",
+     "start": 63.602,
+     "end": 63.735
+    },
+    {
+     "w": "kadang-kadang,",
+     "start": 63.802,
+     "end": 64.735
+    },
+    {
+     "w": "mending",
+     "start": 64.802,
+     "end": 65.068
+    },
+    {
+     "w": "keluar",
+     "start": 65.135,
+     "end": 65.335
+    },
+    {
+     "w": "ratusan",
+     "start": 65.368,
+     "end": 65.668
+    },
+    {
+     "w": "ribu",
+     "start": 65.768,
+     "end": 65.902
+    },
+    {
+     "w": "per",
+     "start": 65.935,
+     "end": 66.068
+    },
+    {
+     "w": "hari.",
+     "start": 66.202,
+     "end": 66.735
+    },
+    {
+     "w": "Hitung-hitungan",
+     "start": 66.802,
+     "end": 67.202
+    },
+    {
+     "w": "bisnisnya",
+     "start": 67.268,
+     "end": 67.868
+    },
+    {
+     "w": "jauh",
+     "start": 67.935,
+     "end": 68.202
+    },
+    {
+     "w": "lebih",
+     "start": 68.268,
+     "end": 68.402
+    },
+    {
+     "w": "masuk",
+     "start": 68.468,
+     "end": 68.602
+    },
+    {
+     "w": "akal.",
+     "start": 68.668,
+     "end": 69.358
+    },
+    {
+     "w": "Sama-sama",
+     "start": 69.379,
+     "end": 69.735
+    },
+    {
+     "w": "untung.",
+     "start": 69.868,
+     "end": 70.602
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Tapi ngga semua barang cocok. Cari yang harganya stabil di pasar second, dan sering dibutuhin tapi jarang dibeli, karena orang cuma pakai sesekali. Kamera, alat camping, kebaya, stroller, sound system. Kalo gadget yang harganya cepet anjlok, hati-hati.",
+   "start": 70.903,
+   "end": 86.439,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 70.903,
+     "end": 71.103
+    },
+    {
+     "w": "ngga",
+     "start": 71.17,
+     "end": 71.303
+    },
+    {
+     "w": "semua",
+     "start": 71.37,
+     "end": 71.57
+    },
+    {
+     "w": "barang",
+     "start": 71.637,
+     "end": 71.837
+    },
+    {
+     "w": "cocok.",
+     "start": 71.903,
+     "end": 72.703
+    },
+    {
+     "w": "Cari",
+     "start": 72.737,
+     "end": 72.97
+    },
+    {
+     "w": "yang",
+     "start": 73.037,
+     "end": 73.103
+    },
+    {
+     "w": "harganya",
+     "start": 73.137,
+     "end": 73.503
+    },
+    {
+     "w": "stabil",
+     "start": 73.57,
+     "end": 73.903
+    },
+    {
+     "w": "di",
+     "start": 73.97,
+     "end": 74.037
+    },
+    {
+     "w": "pasar",
+     "start": 74.103,
+     "end": 74.303
+    },
+    {
+     "w": "second,",
+     "start": 74.503,
+     "end": 74.97
+    },
+    {
+     "w": "dan",
+     "start": 75.037,
+     "end": 75.17
+    },
+    {
+     "w": "sering",
+     "start": 75.237,
+     "end": 75.37
+    },
+    {
+     "w": "dibutuhin",
+     "start": 75.437,
+     "end": 76.17
+    },
+    {
+     "w": "tapi",
+     "start": 76.259,
+     "end": 76.437
+    },
+    {
+     "w": "jarang",
+     "start": 76.503,
+     "end": 76.703
+    },
+    {
+     "w": "dibeli,",
+     "start": 76.77,
+     "end": 77.392
+    },
+    {
+     "w": "karena",
+     "start": 77.414,
+     "end": 77.637
+    },
+    {
+     "w": "orang",
+     "start": 77.703,
+     "end": 77.903
+    },
+    {
+     "w": "cuma",
+     "start": 77.937,
+     "end": 78.103
+    },
+    {
+     "w": "pakai",
+     "start": 78.17,
+     "end": 78.303
+    },
+    {
+     "w": "sesekali.",
+     "start": 78.403,
+     "end": 79.326
+    },
+    {
+     "w": "Kamera,",
+     "start": 79.347,
+     "end": 80.192
+    },
+    {
+     "w": "alat",
+     "start": 80.214,
+     "end": 80.37
+    },
+    {
+     "w": "camping,",
+     "start": 80.437,
+     "end": 81.214
+    },
+    {
+     "w": "kebaya,",
+     "start": 81.259,
+     "end": 82.014
+    },
+    {
+     "w": "stroller,",
+     "start": 82.059,
+     "end": 82.77
+    },
+    {
+     "w": "sound",
+     "start": 82.837,
+     "end": 82.903
+    },
+    {
+     "w": "system.",
+     "start": 83.303,
+     "end": 83.726
+    },
+    {
+     "w": "Kalo",
+     "start": 83.747,
+     "end": 83.903
+    },
+    {
+     "w": "gadget",
+     "start": 83.937,
+     "end": 84.237
+    },
+    {
+     "w": "yang",
+     "start": 84.27,
+     "end": 84.303
+    },
+    {
+     "w": "harganya",
+     "start": 84.37,
+     "end": 84.703
+    },
+    {
+     "w": "cepet",
+     "start": 84.737,
+     "end": 84.903
+    },
+    {
+     "w": "anjlok,",
+     "start": 84.97,
+     "end": 85.614
+    },
+    {
+     "w": "hati-hati.",
+     "start": 85.659,
+     "end": 86.503
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Terus, yang paling nentuin itu seberapa sering barangnya keluar. Barang yang nganggur di rak ngga ngasilin apa-apa. Jadi pantau, sebulan barang ini kesewa berapa hari. Yang jarang keluar, jual aja. Uangnya pindahin ke barang yang lebih laku.",
+   "start": 86.739,
+   "end": 99.942,
+   "words": [
+    {
+     "w": "Terus,",
+     "start": 86.739,
+     "end": 87.339
+    },
+    {
+     "w": "yang",
+     "start": 87.406,
+     "end": 87.539
+    },
+    {
+     "w": "paling",
+     "start": 87.606,
+     "end": 87.806
+    },
+    {
+     "w": "nentuin",
+     "start": 87.873,
+     "end": 88.139
+    },
+    {
+     "w": "itu",
+     "start": 88.206,
+     "end": 88.539
+    },
+    {
+     "w": "seberapa",
+     "start": 88.606,
+     "end": 89.006
+    },
+    {
+     "w": "sering",
+     "start": 89.106,
+     "end": 89.339
+    },
+    {
+     "w": "barangnya",
+     "start": 89.439,
+     "end": 89.606
+    },
+    {
+     "w": "keluar.",
+     "start": 89.673,
+     "end": 90.473
+    },
+    {
+     "w": "Barang",
+     "start": 90.539,
+     "end": 90.739
+    },
+    {
+     "w": "yang",
+     "start": 90.806,
+     "end": 90.873
+    },
+    {
+     "w": "nganggur",
+     "start": 90.906,
+     "end": 91.139
+    },
+    {
+     "w": "di",
+     "start": 91.206,
+     "end": 91.273
+    },
+    {
+     "w": "rak",
+     "start": 91.339,
+     "end": 91.606
+    },
+    {
+     "w": "ngga",
+     "start": 91.639,
+     "end": 91.739
+    },
+    {
+     "w": "ngasilin",
+     "start": 91.773,
+     "end": 92.073
+    },
+    {
+     "w": "apa-apa.",
+     "start": 92.139,
+     "end": 93.006
+    },
+    {
+     "w": "Jadi",
+     "start": 93.073,
+     "end": 93.273
+    },
+    {
+     "w": "pantau,",
+     "start": 93.306,
+     "end": 93.983
+    },
+    {
+     "w": "sebulan",
+     "start": 94.028,
+     "end": 94.406
+    },
+    {
+     "w": "barang",
+     "start": 94.506,
+     "end": 94.606
+    },
+    {
+     "w": "ini",
+     "start": 94.673,
+     "end": 94.806
+    },
+    {
+     "w": "kesewa",
+     "start": 94.906,
+     "end": 95.139
+    },
+    {
+     "w": "berapa",
+     "start": 95.273,
+     "end": 95.406
+    },
+    {
+     "w": "hari.",
+     "start": 95.773,
+     "end": 96.183
+    },
+    {
+     "w": "Yang",
+     "start": 96.228,
+     "end": 96.273
+    },
+    {
+     "w": "jarang",
+     "start": 96.339,
+     "end": 96.539
+    },
+    {
+     "w": "keluar,",
+     "start": 96.606,
+     "end": 97.139
+    },
+    {
+     "w": "jual",
+     "start": 97.206,
+     "end": 97.273
+    },
+    {
+     "w": "aja.",
+     "start": 97.339,
+     "end": 97.906
+    },
+    {
+     "w": "Uangnya",
+     "start": 97.939,
+     "end": 98.273
+    },
+    {
+     "w": "pindahin",
+     "start": 98.306,
+     "end": 98.673
+    },
+    {
+     "w": "ke",
+     "start": 98.706,
+     "end": 98.739
+    },
+    {
+     "w": "barang",
+     "start": 98.806,
+     "end": 99.006
+    },
+    {
+     "w": "yang",
+     "start": 99.039,
+     "end": 99.073
+    },
+    {
+     "w": "lebih",
+     "start": 99.139,
+     "end": 99.273
+    },
+    {
+     "w": "laku.",
+     "start": 99.306,
+     "end": 100.006
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Risikonya? Barang rusak atau hilang, itu pasti ada. Tapi coba lihat rental yang udah bertahan belasan tahun. Artinya ada pola buat ngamanin risiko. Jaminan identitas, deposit, foto kondisi sebelum dan sesudah sewa, denda telat, sampai daftar hitam penyewa nakal. Perketat sistem, perkuat SOP.",
+   "start": 100.442,
+   "end": 119.644,
+   "words": [
+    {
+     "w": "Risikonya?",
+     "start": 100.442,
+     "end": 101.442
+    },
+    {
+     "w": "Barang",
+     "start": 101.509,
+     "end": 101.709
+    },
+    {
+     "w": "rusak",
+     "start": 101.776,
+     "end": 102.109
+    },
+    {
+     "w": "atau",
+     "start": 102.176,
+     "end": 102.309
+    },
+    {
+     "w": "hilang,",
+     "start": 102.442,
+     "end": 102.909
+    },
+    {
+     "w": "itu",
+     "start": 103.009,
+     "end": 103.109
+    },
+    {
+     "w": "pasti",
+     "start": 103.209,
+     "end": 103.376
+    },
+    {
+     "w": "ada.",
+     "start": 103.442,
+     "end": 104.142
+    },
+    {
+     "w": "Tapi",
+     "start": 104.176,
+     "end": 104.309
+    },
+    {
+     "w": "coba",
+     "start": 104.376,
+     "end": 104.509
+    },
+    {
+     "w": "lihat",
+     "start": 104.576,
+     "end": 104.909
+    },
+    {
+     "w": "rental",
+     "start": 105.042,
+     "end": 105.242
+    },
+    {
+     "w": "yang",
+     "start": 105.309,
+     "end": 105.376
+    },
+    {
+     "w": "udah",
+     "start": 105.409,
+     "end": 105.509
+    },
+    {
+     "w": "bertahan",
+     "start": 105.576,
+     "end": 105.976
+    },
+    {
+     "w": "belasan",
+     "start": 106.042,
+     "end": 106.309
+    },
+    {
+     "w": "tahun.",
+     "start": 106.676,
+     "end": 107.076
+    },
+    {
+     "w": "Artinya",
+     "start": 107.109,
+     "end": 107.709
+    },
+    {
+     "w": "ada",
+     "start": 107.776,
+     "end": 107.976
+    },
+    {
+     "w": "pola",
+     "start": 108.009,
+     "end": 108.309
+    },
+    {
+     "w": "buat",
+     "start": 108.409,
+     "end": 108.509
+    },
+    {
+     "w": "ngamanin",
+     "start": 108.542,
+     "end": 108.842
+    },
+    {
+     "w": "risiko.",
+     "start": 108.942,
+     "end": 109.798
+    },
+    {
+     "w": "Jaminan",
+     "start": 109.82,
+     "end": 110.109
+    },
+    {
+     "w": "identitas,",
+     "start": 110.176,
+     "end": 111.376
+    },
+    {
+     "w": "deposit,",
+     "start": 111.642,
+     "end": 111.998
+    },
+    {
+     "w": "foto",
+     "start": 112.087,
+     "end": 112.176
+    },
+    {
+     "w": "kondisi",
+     "start": 112.209,
+     "end": 112.576
+    },
+    {
+     "w": "sebelum",
+     "start": 112.642,
+     "end": 113.042
+    },
+    {
+     "w": "dan",
+     "start": 113.109,
+     "end": 113.176
+    },
+    {
+     "w": "sesudah",
+     "start": 113.276,
+     "end": 113.509
+    },
+    {
+     "w": "sewa,",
+     "start": 113.576,
+     "end": 114.209
+    },
+    {
+     "w": "denda",
+     "start": 114.242,
+     "end": 114.442
+    },
+    {
+     "w": "telat,",
+     "start": 114.509,
+     "end": 115.065
+    },
+    {
+     "w": "sampai",
+     "start": 115.153,
+     "end": 115.376
+    },
+    {
+     "w": "daftar",
+     "start": 115.442,
+     "end": 115.709
+    },
+    {
+     "w": "hitam",
+     "start": 115.809,
+     "end": 116.042
+    },
+    {
+     "w": "penyewa",
+     "start": 116.109,
+     "end": 116.309
+    },
+    {
+     "w": "nakal.",
+     "start": 116.376,
+     "end": 117.287
+    },
+    {
+     "w": "Perketat",
+     "start": 117.332,
+     "end": 117.576
+    },
+    {
+     "w": "sistem,",
+     "start": 117.642,
+     "end": 118.376
+    },
+    {
+     "w": "perkuat",
+     "start": 118.442,
+     "end": 118.776
+    },
+    {
+     "w": "SOP.",
+     "start": 118.909,
+     "end": 119.709
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Kalo mau risikonya lebih kecil dan cuannya lebih besar, bidik entitas. Perusahaan, lembaga, production house. Saya pernah diceritain langsung sama owner sewa kamera yang udah bertahan belasan tahun. Untungnya banyak datang dari production house. Sekali sewa, barangnya banyak, dan dipakai berhari-hari selama masa shooting.",
+   "start": 120.094,
+   "end": 139.04,
+   "words": [
+    {
+     "w": "Kalo",
+     "start": 120.094,
+     "end": 120.294
+    },
+    {
+     "w": "mau",
+     "start": 120.361,
+     "end": 120.494
+    },
+    {
+     "w": "risikonya",
+     "start": 120.561,
+     "end": 120.927
+    },
+    {
+     "w": "lebih",
+     "start": 120.961,
+     "end": 121.094
+    },
+    {
+     "w": "kecil",
+     "start": 121.161,
+     "end": 121.627
+    },
+    {
+     "w": "dan",
+     "start": 121.727,
+     "end": 121.827
+    },
+    {
+     "w": "cuannya",
+     "start": 121.894,
+     "end": 122.161
+    },
+    {
+     "w": "lebih",
+     "start": 122.194,
+     "end": 122.361
+    },
+    {
+     "w": "besar,",
+     "start": 122.494,
+     "end": 123.061
+    },
+    {
+     "w": "bidik",
+     "start": 123.094,
+     "end": 123.427
+    },
+    {
+     "w": "entitas.",
+     "start": 123.527,
+     "end": 124.405
+    },
+    {
+     "w": "Perusahaan,",
+     "start": 124.45,
+     "end": 125.261
+    },
+    {
+     "w": "lembaga,",
+     "start": 125.294,
+     "end": 126.183
+    },
+    {
+     "w": "production",
+     "start": 126.338,
+     "end": 126.494
+    },
+    {
+     "w": "house.",
+     "start": 126.894,
+     "end": 127.316
+    },
+    {
+     "w": "Saya",
+     "start": 127.338,
+     "end": 127.494
+    },
+    {
+     "w": "pernah",
+     "start": 127.561,
+     "end": 127.694
+    },
+    {
+     "w": "diceritain",
+     "start": 127.761,
+     "end": 128.161
+    },
+    {
+     "w": "langsung",
+     "start": 128.227,
+     "end": 128.561
+    },
+    {
+     "w": "sama",
+     "start": 128.627,
+     "end": 128.827
+    },
+    {
+     "w": "owner",
+     "start": 128.961,
+     "end": 129.094
+    },
+    {
+     "w": "sewa",
+     "start": 129.161,
+     "end": 129.294
+    },
+    {
+     "w": "kamera",
+     "start": 129.361,
+     "end": 129.761
+    },
+    {
+     "w": "yang",
+     "start": 129.827,
+     "end": 129.961
+    },
+    {
+     "w": "udah",
+     "start": 130.027,
+     "end": 130.227
+    },
+    {
+     "w": "bertahan",
+     "start": 130.294,
+     "end": 130.627
+    },
+    {
+     "w": "belasan",
+     "start": 130.694,
+     "end": 130.961
+    },
+    {
+     "w": "tahun.",
+     "start": 131.027,
+     "end": 131.794
+    },
+    {
+     "w": "Untungnya",
+     "start": 131.827,
+     "end": 132.561
+    },
+    {
+     "w": "banyak",
+     "start": 132.594,
+     "end": 132.894
+    },
+    {
+     "w": "datang",
+     "start": 132.994,
+     "end": 133.227
+    },
+    {
+     "w": "dari",
+     "start": 133.261,
+     "end": 133.427
+    },
+    {
+     "w": "production",
+     "start": 133.627,
+     "end": 133.827
+    },
+    {
+     "w": "house.",
+     "start": 134.227,
+     "end": 134.65
+    },
+    {
+     "w": "Sekali",
+     "start": 134.671,
+     "end": 134.894
+    },
+    {
+     "w": "sewa,",
+     "start": 134.961,
+     "end": 135.527
+    },
+    {
+     "w": "barangnya",
+     "start": 135.561,
+     "end": 135.894
+    },
+    {
+     "w": "banyak,",
+     "start": 135.927,
+     "end": 136.538
+    },
+    {
+     "w": "dan",
+     "start": 136.583,
+     "end": 136.627
+    },
+    {
+     "w": "dipakai",
+     "start": 136.661,
+     "end": 137.027
+    },
+    {
+     "w": "berhari-hari",
+     "start": 137.127,
+     "end": 137.694
+    },
+    {
+     "w": "selama",
+     "start": 137.761,
+     "end": 138.027
+    },
+    {
+     "w": "masa",
+     "start": 138.094,
+     "end": 138.227
+    },
+    {
+     "w": "shooting.",
+     "start": 138.261,
+     "end": 139.094
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Enaknya lagi, bisnis ini bisa mulai dari satu barang. Untungnya diputar buat unit kedua, lalu ketiga. Dan kalo suatu saat mau berhenti, barangnya masih bisa dijual. Jadi, modal bisnis sewa itu bukan harga barang, tapi penyusutannya. Menurut kamu, barang apa yang paling cocok disewain? Tulis di komentar ya. Semoga bermanfaat.",
+   "start": 139.54,
+   "end": 159.073,
+   "words": [
+    {
+     "w": "Enaknya",
+     "start": 139.54,
+     "end": 139.873
+    },
+    {
+     "w": "lagi,",
+     "start": 140.007,
+     "end": 140.473
+    },
+    {
+     "w": "bisnis",
+     "start": 140.54,
+     "end": 140.807
+    },
+    {
+     "w": "ini",
+     "start": 140.873,
+     "end": 141.007
+    },
+    {
+     "w": "bisa",
+     "start": 141.073,
+     "end": 141.273
+    },
+    {
+     "w": "mulai",
+     "start": 141.34,
+     "end": 141.607
+    },
+    {
+     "w": "dari",
+     "start": 141.673,
+     "end": 141.807
+    },
+    {
+     "w": "satu",
+     "start": 141.84,
+     "end": 142.007
+    },
+    {
+     "w": "barang.",
+     "start": 142.073,
+     "end": 142.84
+    },
+    {
+     "w": "Untungnya",
+     "start": 142.873,
+     "end": 143.407
+    },
+    {
+     "w": "diputar",
+     "start": 143.473,
+     "end": 143.873
+    },
+    {
+     "w": "buat",
+     "start": 143.973,
+     "end": 144.073
+    },
+    {
+     "w": "unit",
+     "start": 144.173,
+     "end": 144.273
+    },
+    {
+     "w": "kedua,",
+     "start": 144.373,
+     "end": 144.963
+    },
+    {
+     "w": "lalu",
+     "start": 144.984,
+     "end": 145.14
+    },
+    {
+     "w": "ketiga.",
+     "start": 145.24,
+     "end": 145.973
+    },
+    {
+     "w": "Dan",
+     "start": 146.007,
+     "end": 146.207
+    },
+    {
+     "w": "kalo",
+     "start": 146.24,
+     "end": 146.407
+    },
+    {
+     "w": "suatu",
+     "start": 146.44,
+     "end": 146.673
+    },
+    {
+     "w": "saat",
+     "start": 146.707,
+     "end": 146.873
+    },
+    {
+     "w": "mau",
+     "start": 146.94,
+     "end": 147.007
+    },
+    {
+     "w": "berhenti,",
+     "start": 147.073,
+     "end": 147.896
+    },
+    {
+     "w": "barangnya",
+     "start": 147.984,
+     "end": 148.14
+    },
+    {
+     "w": "masih",
+     "start": 148.207,
+     "end": 148.373
+    },
+    {
+     "w": "bisa",
+     "start": 148.407,
+     "end": 148.54
+    },
+    {
+     "w": "dijual.",
+     "start": 148.573,
+     "end": 149.44
+    },
+    {
+     "w": "Jadi,",
+     "start": 149.473,
+     "end": 150.163
+    },
+    {
+     "w": "modal",
+     "start": 150.251,
+     "end": 150.34
+    },
+    {
+     "w": "bisnis",
+     "start": 150.407,
+     "end": 150.607
+    },
+    {
+     "w": "sewa",
+     "start": 150.673,
+     "end": 150.873
+    },
+    {
+     "w": "itu",
+     "start": 151.04,
+     "end": 151.207
+    },
+    {
+     "w": "bukan",
+     "start": 151.296,
+     "end": 151.473
+    },
+    {
+     "w": "harga",
+     "start": 151.607,
+     "end": 151.74
+    },
+    {
+     "w": "barang,",
+     "start": 152.04,
+     "end": 152.363
+    },
+    {
+     "w": "tapi",
+     "start": 152.384,
+     "end": 152.807
+    },
+    {
+     "w": "penyusutannya.",
+     "start": 152.873,
+     "end": 154.051
+    },
+    {
+     "w": "Menurut",
+     "start": 154.096,
+     "end": 154.34
+    },
+    {
+     "w": "kamu,",
+     "start": 154.373,
+     "end": 154.963
+    },
+    {
+     "w": "barang",
+     "start": 155.051,
+     "end": 155.14
+    },
+    {
+     "w": "apa",
+     "start": 155.24,
+     "end": 155.34
+    },
+    {
+     "w": "yang",
+     "start": 155.407,
+     "end": 155.473
+    },
+    {
+     "w": "paling",
+     "start": 155.54,
+     "end": 155.673
+    },
+    {
+     "w": "cocok",
+     "start": 155.74,
+     "end": 155.873
+    },
+    {
+     "w": "disewain?",
+     "start": 155.973,
+     "end": 156.763
+    },
+    {
+     "w": "Tulis",
+     "start": 156.784,
+     "end": 156.94
+    },
+    {
+     "w": "di",
+     "start": 156.973,
+     "end": 157.007
+    },
+    {
+     "w": "komentar",
+     "start": 157.04,
+     "end": 157.34
+    },
+    {
+     "w": "ya.",
+     "start": 157.407,
+     "end": 157.907
+    },
+    {
+     "w": "Semoga",
+     "start": 157.94,
+     "end": 158.207
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 158.34,
+     "end": 159.14
+    }
+   ]
+  }
+ ]
+}

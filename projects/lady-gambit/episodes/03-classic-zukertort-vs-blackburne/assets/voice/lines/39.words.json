@@ -1,0 +1,62 @@
+[
+ {
+  "w": "One",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "queen",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "w": "offer",
+  "start": 0.72,
+  "end": 0.96
+ },
+ {
+  "w": "that",
+  "start": 1.04,
+  "end": 1.28
+ },
+ {
+  "w": "nobody",
+  "start": 1.44,
+  "end": 1.84
+ },
+ {
+  "w": "could",
+  "start": 1.92,
+  "end": 2.0
+ },
+ {
+  "w": "accept.",
+  "start": 2.08,
+  "end": 3.04
+ },
+ {
+  "w": "See",
+  "start": 3.12,
+  "end": 3.2
+ },
+ {
+  "w": "you",
+  "start": 3.24,
+  "end": 3.28
+ },
+ {
+  "w": "next",
+  "start": 3.36,
+  "end": 3.6
+ },
+ {
+  "w": "game,",
+  "start": 3.72,
+  "end": 3.88
+ },
+ {
+  "w": "darlings.",
+  "start": 3.92,
+  "end": 4.88
+ }
+]

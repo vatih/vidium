@@ -1,0 +1,42 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "w": "took",
+  "start": 0.18,
+  "end": 0.44
+ },
+ {
+  "w": "them",
+  "start": 0.44,
+  "end": 0.62
+ },
+ {
+  "w": "both,",
+  "start": 0.62,
+  "end": 0.9
+ },
+ {
+  "w": "the",
+  "start": 1.4,
+  "end": 1.56
+ },
+ {
+  "w": "second",
+  "start": 1.56,
+  "end": 1.96
+ },
+ {
+  "w": "with",
+  "start": 1.96,
+  "end": 2.34
+ },
+ {
+  "w": "Czech.",
+  "start": 2.34,
+  "end": 2.66
+ }
+]

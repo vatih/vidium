@@ -1,0 +1,187 @@
+[
+ {
+  "w": "Stockfish",
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "w": "puts",
+  "start": 0.58,
+  "end": 0.84
+ },
+ {
+  "w": "it",
+  "start": 0.84,
+  "end": 0.96
+ },
+ {
+  "w": "plainly.",
+  "start": 0.96,
+  "end": 1.5
+ },
+ {
+  "w": "Just",
+  "start": 1.88,
+  "end": 2.02
+ },
+ {
+  "w": "before",
+  "start": 2.02,
+  "end": 2.34
+ },
+ {
+  "w": "that",
+  "start": 2.34,
+  "end": 2.56
+ },
+ {
+  "w": "move,",
+  "start": 2.56,
+  "end": 2.8
+ },
+ {
+  "w": "the",
+  "start": 2.96,
+  "end": 3.0
+ },
+ {
+  "w": "game",
+  "start": 3.0,
+  "end": 3.24
+ },
+ {
+  "w": "was",
+  "start": 3.24,
+  "end": 3.42
+ },
+ {
+  "w": "close",
+  "start": 3.42,
+  "end": 3.68
+ },
+ {
+  "w": "to",
+  "start": 3.68,
+  "end": 3.88
+ },
+ {
+  "w": "equal.",
+  "start": 3.88,
+  "end": 4.14
+ },
+ {
+  "w": "And",
+  "start": 4.78,
+  "end": 4.96
+ },
+ {
+  "w": "right",
+  "start": 4.96,
+  "end": 5.26
+ },
+ {
+  "w": "after",
+  "start": 5.26,
+  "end": 5.62
+ },
+ {
+  "w": "it,",
+  "start": 5.62,
+  "end": 5.84
+ },
+ {
+  "w": "Black",
+  "start": 6.06,
+  "end": 6.22
+ },
+ {
+  "w": "was",
+  "start": 6.22,
+  "end": 6.5
+ },
+ {
+  "w": "winning.",
+  "start": 6.5,
+  "end": 6.72
+ },
+ {
+  "w": "The",
+  "start": 7.34,
+  "end": 7.44
+ },
+ {
+  "w": "bishop",
+  "start": 7.44,
+  "end": 7.74
+ },
+ {
+  "w": "could",
+  "start": 7.74,
+  "end": 7.98
+ },
+ {
+  "w": "never",
+  "start": 7.98,
+  "end": 8.34
+ },
+ {
+  "w": "stop",
+  "start": 8.34,
+  "end": 8.64
+ },
+ {
+  "w": "pawns",
+  "start": 8.64,
+  "end": 9.08
+ },
+ {
+  "w": "on",
+  "start": 9.08,
+  "end": 9.16
+ },
+ {
+  "w": "the",
+  "start": 9.16,
+  "end": 9.28
+ },
+ {
+  "w": "other",
+  "start": 9.28,
+  "end": 9.4
+ },
+ {
+  "w": "color,",
+  "start": 9.4,
+  "end": 9.74
+ },
+ {
+  "w": "so",
+  "start": 10.02,
+  "end": 10.16
+ },
+ {
+  "w": "Shirov",
+  "start": 10.16,
+  "end": 10.68
+ },
+ {
+  "w": "traded",
+  "start": 10.68,
+  "end": 10.92
+ },
+ {
+  "w": "it",
+  "start": 10.92,
+  "end": 11.14
+ },
+ {
+  "w": "for",
+  "start": 11.14,
+  "end": 11.28
+ },
+ {
+  "w": "time.",
+  "start": 11.28,
+  "end": 11.64
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Two",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "exchanges",
+  "start": 0.36,
+  "end": 0.88
+ },
+ {
+  "w": "given,",
+  "start": 0.96,
+  "end": 1.68
+ },
+ {
+  "w": "then",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "w": "a",
+  "start": 1.88,
+  "end": 1.92
+ },
+ {
+  "w": "queen",
+  "start": 2.0,
+  "end": 2.24
+ },
+ {
+  "w": "offer",
+  "start": 2.32,
+  "end": 2.56
+ },
+ {
+  "w": "to",
+  "start": 2.64,
+  "end": 2.8
+ },
+ {
+  "w": "end",
+  "start": 2.88,
+  "end": 3.04
+ },
+ {
+  "w": "it.",
+  "start": 3.12,
+  "end": 3.68
+ },
+ {
+  "w": "See",
+  "start": 3.76,
+  "end": 3.84
+ },
+ {
+  "w": "you",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "w": "next",
+  "start": 4.12,
+  "end": 4.24
+ },
+ {
+  "w": "game,",
+  "start": 4.32,
+  "end": 4.6
+ },
+ {
+  "w": "darlings.",
+  "start": 4.64,
+  "end": 5.52
+ }
+]

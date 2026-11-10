@@ -1,0 +1,132 @@
+[
+ {
+  "w": "Spassky",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "w": "brought",
+  "start": 0.64,
+  "end": 0.8
+ },
+ {
+  "w": "a",
+  "start": 0.88,
+  "end": 0.92
+ },
+ {
+  "w": "knight",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "w": "to",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "w": "c6",
+  "start": 1.52,
+  "end": 2.16
+ },
+ {
+  "w": "to",
+  "start": 2.24,
+  "end": 2.32
+ },
+ {
+  "w": "watch",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "w": "the",
+  "start": 2.72,
+  "end": 2.8
+ },
+ {
+  "w": "d4",
+  "start": 2.88,
+  "end": 3.36
+ },
+ {
+  "w": "square,",
+  "start": 3.44,
+  "end": 4.32
+ },
+ {
+  "w": "White",
+  "start": 4.4,
+  "end": 4.56
+ },
+ {
+  "w": "developed",
+  "start": 4.64,
+  "end": 5.0
+ },
+ {
+  "w": "his",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "w": "own",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "w": "to",
+  "start": 5.52,
+  "end": 5.6
+ },
+ {
+  "w": "c3,",
+  "start": 5.68,
+  "end": 6.68
+ },
+ {
+  "w": "and",
+  "start": 6.72,
+  "end": 6.88
+ },
+ {
+  "w": "d6",
+  "start": 6.96,
+  "end": 7.6
+ },
+ {
+  "w": "opened",
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "w": "the",
+  "start": 8.0,
+  "end": 8.08
+ },
+ {
+  "w": "way",
+  "start": 8.2,
+  "end": 8.32
+ },
+ {
+  "w": "for",
+  "start": 8.4,
+  "end": 8.56
+ },
+ {
+  "w": "Black's",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "w": "light",
+  "start": 9.04,
+  "end": 9.28
+ },
+ {
+  "w": "bishop.",
+  "start": 9.76,
+  "end": 10.32
+ }
+]

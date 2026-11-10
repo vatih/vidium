@@ -1,0 +1,112 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "w": "struck",
+  "start": 0.18,
+  "end": 0.52
+ },
+ {
+  "w": "at",
+  "start": 0.52,
+  "end": 0.68
+ },
+ {
+  "w": "the",
+  "start": 0.68,
+  "end": 0.78
+ },
+ {
+  "w": "center",
+  "start": 0.78,
+  "end": 1.08
+ },
+ {
+  "w": "with",
+  "start": 1.08,
+  "end": 1.3
+ },
+ {
+  "w": "D4,",
+  "start": 1.3,
+  "end": 1.86
+ },
+ {
+  "w": "black",
+  "start": 2.38,
+  "end": 2.7
+ },
+ {
+  "w": "exchanged",
+  "start": 2.7,
+  "end": 3.06
+ },
+ {
+  "w": "pawns",
+  "start": 3.06,
+  "end": 3.92
+ },
+ {
+  "w": "and",
+  "start": 3.92,
+  "end": 4.3
+ },
+ {
+  "w": "Adams",
+  "start": 4.3,
+  "end": 4.62
+ },
+ {
+  "w": "recaptured",
+  "start": 4.62,
+  "end": 5.32
+ },
+ {
+  "w": "with",
+  "start": 5.32,
+  "end": 5.48
+ },
+ {
+  "w": "his",
+  "start": 5.48,
+  "end": 5.62
+ },
+ {
+  "w": "queen,",
+  "start": 5.62,
+  "end": 5.92
+ },
+ {
+  "w": "accepting",
+  "start": 6.26,
+  "end": 6.76
+ },
+ {
+  "w": "that",
+  "start": 6.76,
+  "end": 7.06
+ },
+ {
+  "w": "she",
+  "start": 7.06,
+  "end": 7.22
+ },
+ {
+  "w": "could",
+  "start": 7.22,
+  "end": 7.38
+ },
+ {
+  "w": "be",
+  "start": 7.38,
+  "end": 7.5
+ },
+ {
+  "w": "chased.",
+  "start": 7.5,
+  "end": 7.78
+ }
+]

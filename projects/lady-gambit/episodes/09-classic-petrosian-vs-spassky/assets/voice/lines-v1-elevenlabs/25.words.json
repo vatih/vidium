@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Petrosian",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "gave",
+  "start": 0.72,
+  "end": 0.88
+ },
+ {
+  "w": "up",
+  "start": 0.96,
+  "end": 1.04
+ },
+ {
+  "w": "a",
+  "start": 1.12,
+  "end": 1.2
+ },
+ {
+  "w": "second",
+  "start": 1.28,
+  "end": 1.52
+ },
+ {
+  "w": "exchange,",
+  "start": 1.6,
+  "end": 2.48
+ },
+ {
+  "w": "capturing",
+  "start": 2.6,
+  "end": 2.96
+ },
+ {
+  "w": "the",
+  "start": 3.0,
+  "end": 3.04
+ },
+ {
+  "w": "knight,",
+  "start": 3.12,
+  "end": 3.6
+ },
+ {
+  "w": "and",
+  "start": 3.68,
+  "end": 3.84
+ },
+ {
+  "w": "Black",
+  "start": 3.92,
+  "end": 4.24
+ },
+ {
+  "w": "took",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "w": "the",
+  "start": 4.52,
+  "end": 4.56
+ },
+ {
+  "w": "rook.",
+  "start": 4.64,
+  "end": 5.52
+ }
+]

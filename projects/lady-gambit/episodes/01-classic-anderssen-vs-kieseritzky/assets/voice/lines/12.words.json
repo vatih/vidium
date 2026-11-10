@@ -1,0 +1,107 @@
+[
+ {
+  "w": "Bishop",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "w": "to",
+  "start": 0.22,
+  "end": 0.48
+ },
+ {
+  "w": "E7",
+  "start": 0.48,
+  "end": 0.94
+ },
+ {
+  "w": "was",
+  "start": 0.94,
+  "end": 1.2
+ },
+ {
+  "w": "checkmate.",
+  "start": 1.2,
+  "end": 1.88
+ },
+ {
+  "w": "Three",
+  "start": 2.42,
+  "end": 2.66
+ },
+ {
+  "w": "minor",
+  "start": 2.66,
+  "end": 2.98
+ },
+ {
+  "w": "pieces",
+  "start": 2.98,
+  "end": 3.4
+ },
+ {
+  "w": "had",
+  "start": 3.4,
+  "end": 3.66
+ },
+ {
+  "w": "beaten",
+  "start": 3.66,
+  "end": 3.98
+ },
+ {
+  "w": "a",
+  "start": 3.98,
+  "end": 4.2
+ },
+ {
+  "w": "full",
+  "start": 4.2,
+  "end": 4.52
+ },
+ {
+  "w": "army.",
+  "start": 4.52,
+  "end": 4.9
+ },
+ {
+  "w": "That",
+  "start": 5.42,
+  "end": 5.62
+ },
+ {
+  "w": "is",
+  "start": 5.62,
+  "end": 5.76
+ },
+ {
+  "w": "why",
+  "start": 5.76,
+  "end": 5.96
+ },
+ {
+  "w": "it's",
+  "start": 5.96,
+  "end": 6.14
+ },
+ {
+  "w": "called",
+  "start": 6.14,
+  "end": 6.36
+ },
+ {
+  "w": "the",
+  "start": 6.36,
+  "end": 6.56
+ },
+ {
+  "w": "immortal",
+  "start": 6.56,
+  "end": 6.94
+ },
+ {
+  "w": "game.",
+  "start": 6.94,
+  "end": 7.36
+ }
+]

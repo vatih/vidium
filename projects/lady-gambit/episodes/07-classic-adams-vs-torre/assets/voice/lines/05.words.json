@@ -1,0 +1,147 @@
+[
+ {
+  "w": "Torre",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "w": "broke",
+  "start": 0.36,
+  "end": 0.6
+ },
+ {
+  "w": "the",
+  "start": 0.6,
+  "end": 0.76
+ },
+ {
+  "w": "pin",
+  "start": 0.76,
+  "end": 1.04
+ },
+ {
+  "w": "with",
+  "start": 1.04,
+  "end": 1.24
+ },
+ {
+  "w": "his",
+  "start": 1.24,
+  "end": 1.36
+ },
+ {
+  "w": "bishop",
+  "start": 1.36,
+  "end": 1.66
+ },
+ {
+  "w": "on",
+  "start": 1.66,
+  "end": 1.86
+ },
+ {
+  "w": "d7,",
+  "start": 1.86,
+  "end": 2.32
+ },
+ {
+  "w": "renewing",
+  "start": 2.62,
+  "end": 3.08
+ },
+ {
+  "w": "the",
+  "start": 3.08,
+  "end": 3.18
+ },
+ {
+  "w": "threat",
+  "start": 3.18,
+  "end": 3.46
+ },
+ {
+  "w": "to",
+  "start": 3.46,
+  "end": 3.62
+ },
+ {
+  "w": "the",
+  "start": 3.62,
+  "end": 3.72
+ },
+ {
+  "w": "queen.",
+  "start": 3.72,
+  "end": 3.98
+ },
+ {
+  "w": "Adam",
+  "start": 4.64,
+  "end": 4.86
+ },
+ {
+  "w": "simply",
+  "start": 4.86,
+  "end": 5.26
+ },
+ {
+  "w": "traded",
+  "start": 5.26,
+  "end": 5.62
+ },
+ {
+  "w": "bishop",
+  "start": 5.62,
+  "end": 5.96
+ },
+ {
+  "w": "for",
+  "start": 5.96,
+  "end": 6.2
+ },
+ {
+  "w": "knight,",
+  "start": 6.2,
+  "end": 6.44
+ },
+ {
+  "w": "and",
+  "start": 6.84,
+  "end": 6.98
+ },
+ {
+  "w": "black's",
+  "start": 6.98,
+  "end": 7.42
+ },
+ {
+  "w": "recapture",
+  "start": 7.42,
+  "end": 7.92
+ },
+ {
+  "w": "pointed",
+  "start": 7.92,
+  "end": 8.3
+ },
+ {
+  "w": "his",
+  "start": 8.3,
+  "end": 8.52
+ },
+ {
+  "w": "bishop",
+  "start": 8.52,
+  "end": 8.84
+ },
+ {
+  "w": "at",
+  "start": 8.84,
+  "end": 9.02
+ },
+ {
+  "w": "e4.",
+  "start": 9.02,
+  "end": 9.5
+ }
+]

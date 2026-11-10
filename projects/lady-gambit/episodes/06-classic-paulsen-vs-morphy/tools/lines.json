@@ -1,0 +1,673 @@
+[
+ {
+  "text": "In this game, Morphy gave his queen away for a bishop, and his two bishops chased the white king to its end.",
+  "plies": [
+   0,
+   0
+  ]
+ },
+ {
+  "text": "New York, 1857. Paulsen opened with e4 and Black replied e5. Both sides then brought out their knights to fight for the centre, with Black's c6 knight defending the pawn.",
+  "plies": [
+   1,
+   6
+  ],
+  "cues": [
+   [
+    1,
+    "e4"
+   ],
+   [
+    2,
+    "e5."
+   ],
+   [
+    4,
+    "knights"
+   ],
+   [
+    6,
+    "defending"
+   ]
+  ]
+ },
+ {
+  "text": "Paulsen's bishop went to b5 to pressure that knight. Morphy put his on c5 instead, aiming at f2, the weak point beside the king.",
+  "plies": [
+   7,
+   8
+  ],
+  "cues": [
+   [
+    7,
+    "b5"
+   ],
+   [
+    8,
+    "c5"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "aiming",
+    "arrow": [
+     "c5",
+     "f2"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Both kings castled to safety. Then White's knight grabbed the e5 pawn, and Black answered with a rook on e8, attacking the loose knight.",
+  "plies": [
+   9,
+   12
+  ],
+  "cues": [
+   [
+    9,
+    "castled"
+   ],
+   [
+    10,
+    "safety."
+   ],
+   [
+    11,
+    "grabbed"
+   ],
+   [
+    12,
+    "e8,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attacking",
+    "arrow": [
+     "e8",
+     "e5"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Paulsen traded it on c6, and Morphy recaptured with the d-pawn. That opened the way for his light bishop and hit the bishop on b5.",
+  "plies": [
+   13,
+   14
+  ],
+  "cues": [
+   [
+    13,
+    "c6,"
+   ],
+   [
+    14,
+    "recaptured"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hit",
+    "arrow": [
+     "c6",
+     "b5"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "White's bishop retreated to c4 to eye f7, but b5 kicked it again, so it dropped back to e2.",
+  "plies": [
+   15,
+   17
+  ],
+  "cues": [
+   [
+    15,
+    "c4"
+   ],
+   [
+    16,
+    "kicked"
+   ],
+   [
+    17,
+    "e2."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "eye",
+    "arrow": [
+     "c4",
+     "f7"
+    ],
+    "kind": "plan"
+   },
+   {
+    "at": "kicked",
+    "arrow": [
+     "b5",
+     "c4"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "With that bishop gone from the diagonal, Morphy's knight took back the pawn on e4. After the knight trade, his rook recaptured and stood actively in the centre.",
+  "plies": [
+   18,
+   20
+  ],
+  "cues": [
+   [
+    18,
+    "took"
+   ],
+   [
+    19,
+    "trade,"
+   ],
+   [
+    20,
+    "recaptured"
+   ]
+  ]
+ },
+ {
+  "text": "Paulsen attacked that rook from f3, so it stepped to e6. His c3 prepared d4 to free his game, but the black queen jumped into d3.",
+  "plies": [
+   21,
+   24
+  ],
+  "cues": [
+   [
+    21,
+    "f3,"
+   ],
+   [
+    22,
+    "e6."
+   ],
+   [
+    23,
+    "c3"
+   ],
+   [
+    24,
+    "jumped"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "jumped",
+    "key": [
+     "d3"
+    ]
+   },
+   {
+    "at": "attacked",
+    "arrow": [
+     "f3",
+     "e4"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "That queen froze White's d-pawn, so the bishop on c1 and the rook on a1 could not join the game.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "froze",
+    "arrow": [
+     "d3",
+     "d2"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "White tried to break out on the queenside. b4 chased the dark bishop to b6, and a4 aimed to open the a-file for the rook.",
+  "plies": [
+   25,
+   27
+  ],
+  "cues": [
+   [
+    25,
+    "b4"
+   ],
+   [
+    26,
+    "b6,"
+   ],
+   [
+    27,
+    "a4"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "chased",
+    "arrow": [
+     "b4",
+     "c5"
+    ],
+    "kind": "threat"
+   },
+   {
+    "at": "aimed",
+    "arrow": [
+     "a4",
+     "b5"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Black captured on a4, and the queen took back, now hitting the c6 pawn. The bishop guarded it from d7 and freed the rook.",
+  "plies": [
+   28,
+   30
+  ],
+  "cues": [
+   [
+    28,
+    "captured"
+   ],
+   [
+    29,
+    "took"
+   ],
+   [
+    30,
+    "guarded"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hitting",
+    "arrow": [
+     "a4",
+     "c6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Paulsen lifted a rook to a2 to cover his second rank. Morphy brought his last rook to e8, so both rooks now pointed down the e-file.",
+  "plies": [
+   31,
+   32
+  ],
+  "cues": [
+   [
+    31,
+    "a2"
+   ],
+   [
+    32,
+    "brought"
+   ]
+  ]
+ },
+ {
+  "text": "Then White's queen went to a6 to attack the black queen. It was a mistake, because it pulled her far away from her own king.",
+  "plies": [
+   33,
+   33
+  ],
+  "cues": [
+   [
+    33,
+    "a6"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attack",
+    "arrow": [
+     "a6",
+     "d3"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Now the key move: Morphy gave up his queen on f3, taking the bishop that shielded the king.",
+  "plies": [
+   34,
+   34
+  ],
+  "cues": [
+   [
+    34,
+    "f3,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "shielded",
+    "key": [
+     "f3"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "White took the queen, but the g-file was open. The rook checked from g6, and the king had to hide on h1.",
+  "plies": [
+   35,
+   37
+  ],
+  "cues": [
+   [
+    35,
+    "took"
+   ],
+   [
+    36,
+    "checked"
+   ],
+   [
+    37,
+    "h1."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "open.",
+    "arrow": [
+     "g6",
+     "g1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "A bishop came to h3, threatening a check on g2 followed by mate on f3.",
+  "plies": [
+   38,
+   38
+  ],
+  "cues": [
+   [
+    38,
+    "h3,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "threatening",
+    "arrow": [
+     "h3",
+     "g2"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Paulsen moved his rook to d1 to give his king an escape square on f1. That was the losing error, because it allowed a forced mate.",
+  "plies": [
+   39,
+   39
+  ],
+  "cues": [
+   [
+    39,
+    "d1"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "escape",
+    "key": [
+     "f1"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "The bishop checked on g2, the king went to g1, and the bishop took f3 with a discovered check from the rook on g6, also attacking the rook on d1.",
+  "plies": [
+   40,
+   42
+  ],
+  "cues": [
+   [
+    40,
+    "checked"
+   ],
+   [
+    41,
+    "g1,"
+   ],
+   [
+    42,
+    "took"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "discovered",
+    "arrow": [
+     "g6",
+     "g1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The king ran to f1, and Morphy kept it on the move with more checks from g2 and then h3, so it never escaped and went back into the corner.",
+  "plies": [
+   43,
+   47
+  ],
+  "cues": [
+   [
+    43,
+    "f1,"
+   ],
+   [
+    44,
+    "g2"
+   ],
+   [
+    46,
+    "h3,"
+   ],
+   [
+    47,
+    "corner."
+   ]
+  ]
+ },
+ {
+  "text": "Instead of continuing that chase, his dark bishop captured on f2, threatening mate on g2. The engine found a faster finish, but this still won easily.",
+  "plies": [
+   48,
+   48
+  ],
+  "cues": [
+   [
+    48,
+    "f2,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "threatening",
+    "arrow": [
+     "h3",
+     "g2"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "To stop it, Paulsen had to give his queen back on f1. Black took it, and the rook recaptured.",
+  "plies": [
+   49,
+   51
+  ],
+  "cues": [
+   [
+    49,
+    "f1."
+   ],
+   [
+    50,
+    "Black"
+   ],
+   [
+    51,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "Black's rook invaded e2, White moved a rook to a1, and the other rook swung to h6, pinning the h2 pawn to the king.",
+  "plies": [
+   52,
+   54
+  ],
+  "cues": [
+   [
+    52,
+    "invaded"
+   ],
+   [
+    53,
+    "a1,"
+   ],
+   [
+    54,
+    "h6,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pinning",
+    "arrow": [
+     "h6",
+     "h1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Paulsen tried d4 to open his bishop, but the dark bishop went to e3. That cleared the second rank for the rook on e2, and he resigned.",
+  "plies": [
+   55,
+   56
+  ],
+  "cues": [
+   [
+    55,
+    "d4"
+   ],
+   [
+    56,
+    "e3."
+   ]
+  ]
+ },
+ {
+  "text": "Why resign? Both black rooks now hit h2, and mate was coming.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "h2,",
+    "key": [
+     "h2"
+    ]
+   },
+   {
+    "at": "hit",
+    "arrow": [
+     "e2",
+     "h2"
+    ],
+    "kind": "threat"
+   },
+   {
+    "at": "hit",
+    "arrow": [
+     "h6",
+     "h2"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "If White had taken the bishop on e3, a rook would take h2 with check, the king would go to g1, and the other rook would mate on g2.",
+  "plies": [
+   57,
+   60
+  ],
+  "cues": [
+   [
+    57,
+    "e3,"
+   ],
+   [
+    58,
+    "h2"
+   ],
+   [
+    59,
+    "g1,"
+   ],
+   [
+    60,
+    "g2."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "mate",
+    "mate": true
+   }
+  ],
+  "whatif": "Bxe3 Rhxh2+ Kg1 Reg2#"
+ },
+ {
+  "text": "The best defence, a rook to f2, only gave back a whole rook, so Paulsen ended it there.",
+  "plies": [
+   0,
+   0
+  ],
+  "rewind": true
+ },
+ {
+  "text": "One queen given away, two bishops that never stopped checking. See you next game, darlings.",
+  "plies": [
+   0,
+   0
+  ]
+ }
+]

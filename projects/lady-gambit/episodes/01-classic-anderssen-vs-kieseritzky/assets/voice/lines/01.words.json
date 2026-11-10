@@ -1,0 +1,82 @@
+[
+ {
+  "w": "In",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "w": "this",
+  "start": 0.22,
+  "end": 0.4
+ },
+ {
+  "w": "game,",
+  "start": 0.4,
+  "end": 0.62
+ },
+ {
+  "w": "Anderson",
+  "start": 0.68,
+  "end": 1.04
+ },
+ {
+  "w": "gave",
+  "start": 1.04,
+  "end": 1.36
+ },
+ {
+  "w": "away",
+  "start": 1.36,
+  "end": 1.58
+ },
+ {
+  "w": "both",
+  "start": 1.58,
+  "end": 1.88
+ },
+ {
+  "w": "Rooks,",
+  "start": 1.88,
+  "end": 2.48
+ },
+ {
+  "w": "a",
+  "start": 2.64,
+  "end": 2.68
+ },
+ {
+  "w": "Bishop,",
+  "start": 2.68,
+  "end": 2.98
+ },
+ {
+  "w": "and",
+  "start": 3.28,
+  "end": 3.54
+ },
+ {
+  "w": "his",
+  "start": 3.54,
+  "end": 3.66
+ },
+ {
+  "w": "Queen,",
+  "start": 3.66,
+  "end": 3.96
+ },
+ {
+  "w": "and",
+  "start": 4.36,
+  "end": 4.46
+ },
+ {
+  "w": "still",
+  "start": 4.46,
+  "end": 4.7
+ },
+ {
+  "w": "won.",
+  "start": 4.7,
+  "end": 4.96
+ }
+]

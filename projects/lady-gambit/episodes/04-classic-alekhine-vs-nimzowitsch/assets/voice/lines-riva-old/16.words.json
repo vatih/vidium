@@ -1,0 +1,92 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "w": "knight",
+  "start": 0.12,
+  "end": 0.38
+ },
+ {
+  "w": "on",
+  "start": 0.38,
+  "end": 0.52
+ },
+ {
+  "w": "e7",
+  "start": 0.52,
+  "end": 1.0
+ },
+ {
+  "w": "dropped",
+  "start": 1.0,
+  "end": 1.36
+ },
+ {
+  "w": "back",
+  "start": 1.36,
+  "end": 1.7
+ },
+ {
+  "w": "to",
+  "start": 1.7,
+  "end": 1.86
+ },
+ {
+  "w": "c8.",
+  "start": 1.86,
+  "end": 2.38
+ },
+ {
+  "w": "White",
+  "start": 2.78,
+  "end": 3.12
+ },
+ {
+  "w": "took",
+  "start": 3.12,
+  "end": 3.38
+ },
+ {
+  "w": "the",
+  "start": 3.38,
+  "end": 3.52
+ },
+ {
+  "w": "bishop",
+  "start": 3.52,
+  "end": 3.8
+ },
+ {
+  "w": "on",
+  "start": 3.8,
+  "end": 4.0
+ },
+ {
+  "w": "b7",
+  "start": 4.0,
+  "end": 4.58
+ },
+ {
+  "w": "and",
+  "start": 4.58,
+  "end": 5.06
+ },
+ {
+  "w": "the",
+  "start": 5.06,
+  "end": 5.16
+ },
+ {
+  "w": "queen",
+  "start": 5.16,
+  "end": 5.54
+ },
+ {
+  "w": "recaptured.",
+  "start": 5.54,
+  "end": 6.36
+ }
+]

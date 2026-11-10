@@ -1,0 +1,52 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "the",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "w": "quiet",
+  "start": 0.56,
+  "end": 0.96
+ },
+ {
+  "w": "h4,",
+  "start": 1.2,
+  "end": 2.04
+ },
+ {
+  "w": "a",
+  "start": 2.08,
+  "end": 2.16
+ },
+ {
+  "w": "waiting",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "w": "move,",
+  "start": 2.56,
+  "end": 3.24
+ },
+ {
+  "w": "and",
+  "start": 3.28,
+  "end": 3.44
+ },
+ {
+  "w": "Nimzowitsch",
+  "start": 3.52,
+  "end": 4.0
+ },
+ {
+  "w": "resigned.",
+  "start": 4.16,
+  "end": 5.2
+ }
+]

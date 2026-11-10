@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "blocked",
+  "start": 0.48,
+  "end": 0.88
+ },
+ {
+  "w": "with",
+  "start": 0.96,
+  "end": 1.04
+ },
+ {
+  "w": "the",
+  "start": 1.08,
+  "end": 1.12
+ },
+ {
+  "w": "queen,",
+  "start": 1.2,
+  "end": 2.0
+ },
+ {
+  "w": "White",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "w": "traded",
+  "start": 2.4,
+  "end": 2.8
+ },
+ {
+  "w": "with",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "w": "check,",
+  "start": 3.04,
+  "end": 3.76
+ },
+ {
+  "w": "and",
+  "start": 3.84,
+  "end": 3.92
+ },
+ {
+  "w": "the",
+  "start": 3.96,
+  "end": 4.0
+ },
+ {
+  "w": "c-pawn",
+  "start": 4.08,
+  "end": 4.64
+ },
+ {
+  "w": "took",
+  "start": 4.72,
+  "end": 4.88
+ },
+ {
+  "w": "back.",
+  "start": 4.96,
+  "end": 5.52
+ }
+]

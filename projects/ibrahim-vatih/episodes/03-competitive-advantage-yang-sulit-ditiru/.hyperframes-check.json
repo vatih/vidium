@@ -1,0 +1,316 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 5 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\User\\Documents\\AMANO\\Projects\\Vidium\\projects\\ibrahim-vatih\\episodes\\03-competitive-advantage-yang-sulit-ditiru\\compositions\\s4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 4 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\User\\Documents\\AMANO\\Projects\\Vidium\\projects\\ibrahim-vatih\\episodes\\03-competitive-advantage-yang-sulit-ditiru\\compositions\\s5.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 8
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 102.375,
+        "selector": "#s5-day1",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 493.13,
+          "top": 1290,
+          "right": 586.88,
+          "bottom": 1468,
+          "width": 93.75,
+          "height": 178
+        },
+        "containerSelector": "#s5-day2",
+        "text": "7",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 493.13,
+          "y": 1290,
+          "width": 93.75,
+          "height": 178
+        },
+        "firstSeen": 102.375,
+        "lastSeen": 102.375,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          102.375
+        ]
+      }
+    ],
+    "duration": 141.75,
+    "samples": [
+      7.875,
+      23.625,
+      39.375,
+      55.125,
+      70.875,
+      86.625,
+      102.375,
+      118.125,
+      133.875
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.45:1; WCAG AA requires 3:1.",
+        "text": "PRODUK",
+        "fg": "rgb(253,249,218)",
+        "bg": "rgb(255,122,26)",
+        "ratio": 2.45,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(83,82,72)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > svg > g:nth-of-type(1) > g > text",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 108.85546112060547,
+          "y": 1339.97119140625,
+          "width": 95.03998565673828,
+          "height": 72.585205078125
+        },
+        "time": 7.875,
+        "times": [
+          7.875
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.45:1; WCAG AA requires 3:1.",
+        "text": "PRODUK",
+        "fg": "rgb(253,249,218)",
+        "bg": "rgb(255,122,26)",
+        "ratio": 2.45,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(83,82,72)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > svg > g:nth-of-type(2) > g > text",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 768.85546875,
+          "y": 1339.97119140625,
+          "width": 95.03997802734375,
+          "height": 72.585205078125
+        },
+        "time": 7.875,
+        "times": [
+          7.875
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.75:1; WCAG AA requires 3:1.",
+        "text": "35rb",
+        "fg": "rgb(224,64,42)",
+        "bg": "rgb(255,200,61)",
+        "ratio": 2.75,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(212,60,40)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > svg > g:nth-of-type(4) > g > text",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 803.4375,
+          "y": 1057,
+          "width": 103.125,
+          "height": 47
+        },
+        "time": 7.875,
+        "times": [
+          7.875
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.22:1; WCAG AA requires 3:1.",
+        "text": "dalam semalam",
+        "fg": "rgb(255,200,61)",
+        "bg": "rgb(143,195,232)",
+        "ratio": 1.22,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(126,99,30)",
+        "large": true,
+        "selector": "div > div:nth-of-type(7) > div > div:nth-of-type(1) > div:nth-of-type(5) > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s7.html",
+        "bbox": {
+          "x": 381.328125,
+          "y": 1594,
+          "width": 582.71875,
+          "height": 147.625
+        },
+        "time": 133.875,
+        "times": [
+          133.875
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      7.875,
+      39.375,
+      70.875,
+      102.375,
+      133.875
+    ],
+    "checked": 37,
+    "passed": 33
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"PRODUK\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "PRODUK",
+        "selector": "#s1-o2 > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 108.86,
+          "y": 1339.97,
+          "width": 94.28,
+          "height": 72.21
+        },
+        "time": 5.443,
+        "times": [
+          5.443,
+          5.443
+        ],
+        "fontPx": 21.6,
+        "floorPx": 28,
+        "seconds": 7.573,
+        "elements": [
+          {
+            "selector": "#s1-o2 > text:nth-of-type(1)",
+            "text": "PRODUK",
+            "fontPx": 21.6,
+            "time": 5.443,
+            "seconds": 7.573
+          },
+          {
+            "selector": "#s1-c2 > text:nth-of-type(1)",
+            "text": "PRODUK",
+            "fontPx": 21.6,
+            "time": 5.443,
+            "seconds": 7.573
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.23699999999999477,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "b51e762c-71ba-4862-9d41-01adb5e1c973",
+    "revision": "22cbe6ea-d3c1-4de7-8ba2-36de28c03a6c",
+    "report": "C:\\Users\\User\\Documents\\AMANO\\Projects\\Vidium\\projects\\ibrahim-vatih\\episodes\\03-competitive-advantage-yang-sulit-ditiru\\.hyperframes\\artifacts\\checks\\b51e762c-71ba-4862-9d41-01adb5e1c973.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.10",
+    "latestVersion": "0.9.26",
+    "updateAvailable": true
+  }
+}

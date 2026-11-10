@@ -1,0 +1,137 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "w": "F4",
+  "start": 0.26,
+  "end": 0.8
+ },
+ {
+  "w": "threatened",
+  "start": 0.8,
+  "end": 1.14
+ },
+ {
+  "w": "F5,",
+  "start": 1.14,
+  "end": 1.84
+ },
+ {
+  "w": "black",
+  "start": 2.42,
+  "end": 2.74
+ },
+ {
+  "w": "blocked",
+  "start": 2.74,
+  "end": 3.08
+ },
+ {
+  "w": "with",
+  "start": 3.08,
+  "end": 3.34
+ },
+ {
+  "w": "his",
+  "start": 3.34,
+  "end": 3.46
+ },
+ {
+  "w": "own",
+  "start": 3.46,
+  "end": 3.78
+ },
+ {
+  "w": "pawn",
+  "start": 3.78,
+  "end": 4.12
+ },
+ {
+  "w": "on",
+  "start": 4.12,
+  "end": 4.32
+ },
+ {
+  "w": "F5,",
+  "start": 4.32,
+  "end": 4.94
+ },
+ {
+  "w": "but",
+  "start": 5.28,
+  "end": 5.5
+ },
+ {
+  "w": "white",
+  "start": 5.5,
+  "end": 5.76
+ },
+ {
+  "w": "captured",
+  "start": 5.76,
+  "end": 6.22
+ },
+ {
+  "w": "N",
+  "start": 6.22,
+  "end": 6.48
+ },
+ {
+  "w": "-Passant,",
+  "start": 6.48,
+  "end": 6.98
+ },
+ {
+  "w": "opening",
+  "start": 7.34,
+  "end": 7.72
+ },
+ {
+  "w": "the",
+  "start": 7.72,
+  "end": 7.92
+ },
+ {
+  "w": "E",
+  "start": 7.92,
+  "end": 8.08
+ },
+ {
+  "w": "-file,",
+  "start": 8.08,
+  "end": 8.5
+ },
+ {
+  "w": "and",
+  "start": 8.82,
+  "end": 8.88
+ },
+ {
+  "w": "the",
+  "start": 8.88,
+  "end": 8.96
+ },
+ {
+  "w": "knight",
+  "start": 8.96,
+  "end": 9.16
+ },
+ {
+  "w": "returned",
+  "start": 9.16,
+  "end": 9.58
+ },
+ {
+  "w": "to",
+  "start": 9.58,
+  "end": 9.74
+ },
+ {
+  "w": "F6.",
+  "start": 9.74,
+  "end": 10.22
+ }
+]

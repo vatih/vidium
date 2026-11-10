@@ -1,0 +1,177 @@
+[
+ {
+  "w": "Shiro",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "w": "struck",
+  "start": 0.42,
+  "end": 0.74
+ },
+ {
+  "w": "first.",
+  "start": 0.74,
+  "end": 1.12
+ },
+ {
+  "w": "His",
+  "start": 1.6,
+  "end": 1.72
+ },
+ {
+  "w": "bishop",
+  "start": 1.72,
+  "end": 2.0
+ },
+ {
+  "w": "took",
+  "start": 2.0,
+  "end": 2.24
+ },
+ {
+  "w": "the",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "w": "knight",
+  "start": 2.4,
+  "end": 2.62
+ },
+ {
+  "w": "on",
+  "start": 2.62,
+  "end": 2.82
+ },
+ {
+  "w": "d4.",
+  "start": 2.82,
+  "end": 3.34
+ },
+ {
+  "w": "White",
+  "start": 3.78,
+  "end": 4.1
+ },
+ {
+  "w": "captured",
+  "start": 4.1,
+  "end": 4.54
+ },
+ {
+  "w": "the",
+  "start": 4.54,
+  "end": 4.74
+ },
+ {
+  "w": "rook",
+  "start": 4.74,
+  "end": 4.96
+ },
+ {
+  "w": "on",
+  "start": 4.96,
+  "end": 5.16
+ },
+ {
+  "w": "d5,",
+  "start": 5.16,
+  "end": 5.7
+ },
+ {
+  "w": "the",
+  "start": 6.16,
+  "end": 6.26
+ },
+ {
+  "w": "bishop",
+  "start": 6.26,
+  "end": 6.54
+ },
+ {
+  "w": "removed",
+  "start": 6.54,
+  "end": 6.9
+ },
+ {
+  "w": "the",
+  "start": 6.9,
+  "end": 7.14
+ },
+ {
+  "w": "other",
+  "start": 7.14,
+  "end": 7.36
+ },
+ {
+  "w": "rook",
+  "start": 7.36,
+  "end": 7.66
+ },
+ {
+  "w": "on",
+  "start": 7.66,
+  "end": 7.82
+ },
+ {
+  "w": "e3,",
+  "start": 7.82,
+  "end": 8.4
+ },
+ {
+  "w": "and",
+  "start": 8.72,
+  "end": 8.86
+ },
+ {
+  "w": "the",
+  "start": 8.86,
+  "end": 8.96
+ },
+ {
+  "w": "queen",
+  "start": 8.96,
+  "end": 9.18
+ },
+ {
+  "w": "recaptured.",
+  "start": 9.18,
+  "end": 9.86
+ },
+ {
+  "w": "Those",
+  "start": 10.36,
+  "end": 10.56
+ },
+ {
+  "w": "trades",
+  "start": 10.56,
+  "end": 10.84
+ },
+ {
+  "w": "left",
+  "start": 10.84,
+  "end": 11.08
+ },
+ {
+  "w": "the",
+  "start": 11.08,
+  "end": 11.24
+ },
+ {
+  "w": "d5",
+  "start": 11.24,
+  "end": 11.7
+ },
+ {
+  "w": "pawn",
+  "start": 11.7,
+  "end": 12.0
+ },
+ {
+  "w": "weak.",
+  "start": 12.0,
+  "end": 12.28
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "w": "bishop",
+  "start": 0.12,
+  "end": 0.4
+ },
+ {
+  "w": "came",
+  "start": 0.4,
+  "end": 0.68
+ },
+ {
+  "w": "to",
+  "start": 0.68,
+  "end": 0.84
+ },
+ {
+  "w": "A6",
+  "start": 0.84,
+  "end": 1.28
+ },
+ {
+  "w": "to",
+  "start": 1.28,
+  "end": 1.48
+ },
+ {
+  "w": "trade",
+  "start": 1.48,
+  "end": 1.78
+ },
+ {
+  "w": "off",
+  "start": 1.78,
+  "end": 1.96
+ },
+ {
+  "w": "White's",
+  "start": 1.96,
+  "end": 2.5
+ },
+ {
+  "w": "best",
+  "start": 2.5,
+  "end": 2.62
+ },
+ {
+  "w": "attacking",
+  "start": 2.62,
+  "end": 3.1
+ },
+ {
+  "w": "piece.",
+  "start": 3.1,
+  "end": 3.46
+ },
+ {
+  "w": "Botvinnik",
+  "start": 4.2,
+  "end": 4.68
+ },
+ {
+  "w": "agreed,",
+  "start": 4.68,
+  "end": 5.04
+ },
+ {
+  "w": "and",
+  "start": 5.46,
+  "end": 5.56
+ },
+ {
+  "w": "the",
+  "start": 5.56,
+  "end": 5.66
+ },
+ {
+  "w": "knight",
+  "start": 5.66,
+  "end": 5.92
+ },
+ {
+  "w": "recaptured,",
+  "start": 5.92,
+  "end": 6.68
+ },
+ {
+  "w": "though",
+  "start": 6.9,
+  "end": 7.06
+ },
+ {
+  "w": "it",
+  "start": 7.06,
+  "end": 7.2
+ },
+ {
+  "w": "stood",
+  "start": 7.2,
+  "end": 7.44
+ },
+ {
+  "w": "offside",
+  "start": 7.44,
+  "end": 8.0
+ },
+ {
+  "w": "on",
+  "start": 8.0,
+  "end": 8.14
+ },
+ {
+  "w": "the",
+  "start": 8.14,
+  "end": 8.26
+ },
+ {
+  "w": "edge.",
+  "start": 8.26,
+  "end": 8.46
+ }
+]

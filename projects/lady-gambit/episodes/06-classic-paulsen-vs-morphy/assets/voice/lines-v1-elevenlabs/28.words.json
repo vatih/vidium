@@ -1,0 +1,42 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "rook",
+  "start": 0.24,
+  "end": 0.4
+ },
+ {
+  "w": "recaptured,",
+  "start": 0.48,
+  "end": 1.52
+ },
+ {
+  "w": "and",
+  "start": 1.6,
+  "end": 1.68
+ },
+ {
+  "w": "Black's",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "w": "rook",
+  "start": 2.16,
+  "end": 2.4
+ },
+ {
+  "w": "invaded",
+  "start": 2.48,
+  "end": 3.04
+ },
+ {
+  "w": "e2.",
+  "start": 3.12,
+  "end": 4.32
+ }
+]

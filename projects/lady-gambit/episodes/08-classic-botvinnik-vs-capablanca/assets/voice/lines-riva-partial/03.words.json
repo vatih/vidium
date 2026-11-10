@@ -1,0 +1,147 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "w": "played",
+  "start": 0.18,
+  "end": 0.48
+ },
+ {
+  "w": "E3",
+  "start": 0.48,
+  "end": 0.96
+ },
+ {
+  "w": "and",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "w": "questioned",
+  "start": 1.28,
+  "end": 1.64
+ },
+ {
+  "w": "that",
+  "start": 1.64,
+  "end": 1.88
+ },
+ {
+  "w": "bishop",
+  "start": 1.88,
+  "end": 2.16
+ },
+ {
+  "w": "with",
+  "start": 2.16,
+  "end": 2.38
+ },
+ {
+  "w": "A3.",
+  "start": 2.38,
+  "end": 2.86
+ },
+ {
+  "w": "Black",
+  "start": 3.38,
+  "end": 3.66
+ },
+ {
+  "w": "gave",
+  "start": 3.66,
+  "end": 3.88
+ },
+ {
+  "w": "it",
+  "start": 3.88,
+  "end": 4.0
+ },
+ {
+  "w": "up",
+  "start": 4.0,
+  "end": 4.1
+ },
+ {
+  "w": "for",
+  "start": 4.1,
+  "end": 4.26
+ },
+ {
+  "w": "the",
+  "start": 4.26,
+  "end": 4.36
+ },
+ {
+  "w": "knight,",
+  "start": 4.36,
+  "end": 4.6
+ },
+ {
+  "w": "and",
+  "start": 4.98,
+  "end": 5.08
+ },
+ {
+  "w": "the",
+  "start": 5.08,
+  "end": 5.18
+ },
+ {
+  "w": "recapture",
+  "start": 5.18,
+  "end": 5.66
+ },
+ {
+  "w": "left",
+  "start": 5.66,
+  "end": 5.88
+ },
+ {
+  "w": "White",
+  "start": 5.88,
+  "end": 6.12
+ },
+ {
+  "w": "with",
+  "start": 6.12,
+  "end": 6.3
+ },
+ {
+  "w": "doubled",
+  "start": 6.3,
+  "end": 6.6
+ },
+ {
+  "w": "pawns,",
+  "start": 6.6,
+  "end": 7.26
+ },
+ {
+  "w": "but",
+  "start": 7.36,
+  "end": 7.48
+ },
+ {
+  "w": "also",
+  "start": 7.48,
+  "end": 7.86
+ },
+ {
+  "w": "the",
+  "start": 7.86,
+  "end": 8.04
+ },
+ {
+  "w": "bishop",
+  "start": 8.04,
+  "end": 8.3
+ },
+ {
+  "w": "pair.",
+  "start": 8.3,
+  "end": 8.54
+ }
+]

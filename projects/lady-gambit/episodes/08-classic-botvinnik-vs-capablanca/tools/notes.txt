@@ -1,0 +1,83 @@
+Mikhail Botvinnik vs Jose Raul Capablanca · Nimzo-Indian Defense: Normal Variation
+ply  move       eval   engine-best (swing)      facts
+  1  1.d4         +0.2                          opens line for bishop c1, queen d1
+  2  1...Nf6      +0.2                          
+  3  2.c4         +0.2                          opens line for queen d1
+  4  2...e6       +0.2                          opens line for bishop f8
+  5  3.Nc3        +0.2                          
+  6  3...Bb4      +0.2                          pins knight c3 to king
+  7  4.e3         +0.2                          opens line for bishop f1, queen d1
+  8  4...d5       +0.2                          pawn break; opens line for queen d8
+  9  5.a3         +0.2                          hits bishop b4 (loose); threat axb4
+ 10  5...Bxc3+    +0.2                          takes knight; check
+ 11  6.bxc3       +0.2                          takes bishop
+ 12  6...c5       +0.1                          pawn break; opens line for queen d8
+ 13  7.cxd5       +0.3                          takes pawn; opens line for bishop f1; threat dxe6
+ 14  7...exd5     +0.3                          takes pawn; opens line for bishop c8
+ 15  8.Bd3        +0.3                          
+ 16  8...O-O      +0.3                          castles short
+ 17  9.Ne2        +0.2                          opens line for rook h1
+ 18  9...b6       +0.3                          
+ 19  10.O-O       +0.3                          castles short
+ 20  10...Ba6     +0.3                          
+ 21  11.Bxa6      +0.3                          takes bishop; threat Bd3
+ 22  11...Nxa6    +0.3                          takes bishop; opens line for rook a8
+ 23  12.Bb2       +0.1                          opens line for queen d1
+ 24  12...Qd7     +0.1                          opens line for rook a8, rook f8
+ 25  13.a4        +0.0                          
+ 26  13...Rfe8    -0.0                          
+ 27  14.Qd3       -0.2                          hits knight a6 (loose); opens line for rook a1, rook f1; threat Qxa6
+ 28  14...c4      -0.3                          hits queen d3 (loose); threat cxd3
+ 29  15.Qc2       -0.3                          
+ 30  15...Nb8     +0.5  Nc7 (-0.8)              
+ 31  16.Rae1      +0.3                          
+ 32  16...Nc6     +0.3                          opens line for rook a8
+ 33  17.Ng3       +0.4                          threat f3
+ 34  17...Na5     +1.9  Ne4 (-1.4)              opens line for queen d7; threat Ne4
+ 35  18.f3        +2.0                          
+ 36  18...Nb3     +2.3                          threat Qxa4
+ 37  19.e4        +2.3                          pawn break; threat e5
+ 38  19...Qxa4    +2.5                          takes pawn; threat dxe4
+ 39  20.e5        +2.6                          hits knight f6; opens line for queen c2; threat exf6
+ 40  20...Nd7     +2.7                          threat Nbc5
+ 41  21.Qf2       +2.3                          threat Nf5
+ 42  21...g6      +2.3                          threat Qc6
+ 43  22.f4        +1.9                          threat f5
+ 44  22...f5      +2.2                          threat Qc6
+ 45  23.exf6      +2.1                          takes pawn; opens line for rook e1; threat f5
+ 46  23...Nxf6    +1.9                          takes pawn; threat Rxe1
+ 47  24.f5        +2.9                          pawn break; threat fxg6
+ 48  24...Rxe1    +3.2                          takes rook; pins rook f1 to king; opens line for rook a8; threat Rxf1+
+ 49  25.Rxe1      +3.1                          takes rook; threat fxg6
+ 50  25...Re8     +3.6                          threat Ng4
+ 51  26.Re6       +3.9                          hits knight f6 (loose); threat Rxf6
+ 52  26...Rxe6    +3.8                          takes rook; threat Ng4
+ 53  27.fxe6      +4.2                          takes rook; threat Qxf6
+ 54  27...Kg7     +4.0                          threat Qe8
+ 55  28.Qf4       +4.4                          threat Qc7+
+ 56  28...Qe8     +5.1                          hits pawn e6 (loose); threat Qxe6
+ 57  29.Qe5       +1.9  Qc7+ (-3.2)             pins knight f6 to king; threat Qc7+
+ 58  29...Qe7     +6.2  h5 (-4.3)               threat h6
+ 59  30.Ba3       +6.3                          hits queen e7 (loose); threat Bxe7 (mate)
+ 60  30...Qxa3    +8.1  Nc5 (-1.8)              takes bishop; threat Qe7
+ 61  31.Nh5+      +8.4                          check
+ 62  31...gxh5    +8.1                          takes knight; threat Qe7
+ 63  32.Qg5+      +9.4                          check
+ 64  32...Kf8     +9.4                          threat Qa1+
+ 65  33.Qxf6+     +9.4                          takes knight; check
+ 66  33...Kg8     +9.4                          threat Qc1+
+ 67  34.e7        +9.5                          opens line for queen f6; threat Qf8# (mate)
+ 68  34...Qc1+    +9.6                          check; hits pawn c3 (loose)
+ 69  35.Kf2       +9.6                          threat e8=Q# (mate)
+ 70  35...Qc2+    +9.6                          check; hits pawn c3 (loose)
+ 71  36.Kg3       +9.7                          threat e8=Q# (mate)
+ 72  36...Qd3+   +10.3  Qxc3+ (-0.6)            check; hits pawn c3 (loose)
+ 73  37.Kh4      +10.8                          hits pawn h5 (loose); threat e8=Q# (mate)
+ 74  37...Qe4+   +11.0                          check; hits pawn g2 (loose)
+ 75  38.Kxh5     +11.4                          takes pawn; threat Qf8# (mate)
+ 76  38...Qe2+   +11.2                          check; hits pawn g2 (loose)
+ 77  39.Kh4      +11.9                          threat Qf8# (mate)
+ 78  39...Qe4+   +13.9  Qe1+ (-2.0)             check; hits pawn g2 (loose)
+ 79  40.g4       +15.7                          threat Qf8# (mate)
+ 80  40...Qe1+      #7                          check; hits pawn c3 (loose)
+ 81  41.Kh5         #6                          

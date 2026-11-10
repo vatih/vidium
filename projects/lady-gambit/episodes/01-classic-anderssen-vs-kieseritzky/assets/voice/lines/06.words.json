@@ -1,0 +1,92 @@
+[
+ {
+  "w": "Black's",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "w": "queen",
+  "start": 0.38,
+  "end": 0.58
+ },
+ {
+  "w": "was",
+  "start": 0.58,
+  "end": 0.8
+ },
+ {
+  "w": "chased",
+  "start": 0.8,
+  "end": 1.1
+ },
+ {
+  "w": "across",
+  "start": 1.1,
+  "end": 1.42
+ },
+ {
+  "w": "the",
+  "start": 1.42,
+  "end": 1.66
+ },
+ {
+  "w": "board,",
+  "start": 1.66,
+  "end": 1.98
+ },
+ {
+  "w": "and",
+  "start": 2.2,
+  "end": 2.48
+ },
+ {
+  "w": "a",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "w": "knight",
+  "start": 2.56,
+  "end": 2.8
+ },
+ {
+  "w": "even",
+  "start": 2.8,
+  "end": 3.06
+ },
+ {
+  "w": "had",
+  "start": 3.06,
+  "end": 3.26
+ },
+ {
+  "w": "to",
+  "start": 3.26,
+  "end": 3.4
+ },
+ {
+  "w": "retreat",
+  "start": 3.4,
+  "end": 3.78
+ },
+ {
+  "w": "to",
+  "start": 3.78,
+  "end": 3.98
+ },
+ {
+  "w": "its",
+  "start": 3.98,
+  "end": 4.08
+ },
+ {
+  "w": "starting",
+  "start": 4.08,
+  "end": 4.38
+ },
+ {
+  "w": "square.",
+  "start": 4.38,
+  "end": 4.68
+ }
+]

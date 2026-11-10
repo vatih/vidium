@@ -1,0 +1,122 @@
+[
+ {
+  "w": "Taking",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "it",
+  "start": 0.4,
+  "end": 0.56
+ },
+ {
+  "w": "would",
+  "start": 0.64,
+  "end": 0.72
+ },
+ {
+  "w": "have",
+  "start": 0.8,
+  "end": 0.88
+ },
+ {
+  "w": "lost",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "w": "at",
+  "start": 1.4,
+  "end": 1.52
+ },
+ {
+  "w": "once:",
+  "start": 1.6,
+  "end": 2.4
+ },
+ {
+  "w": "bishop",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "w": "takes",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "w": "on",
+  "start": 3.12,
+  "end": 3.28
+ },
+ {
+  "w": "e5",
+  "start": 3.36,
+  "end": 3.92
+ },
+ {
+  "w": "with",
+  "start": 4.04,
+  "end": 4.16
+ },
+ {
+  "w": "check,",
+  "start": 4.52,
+  "end": 4.92
+ },
+ {
+  "w": "and",
+  "start": 4.96,
+  "end": 5.04
+ },
+ {
+  "w": "the",
+  "start": 5.12,
+  "end": 5.2
+ },
+ {
+  "w": "rooks",
+  "start": 5.28,
+  "end": 5.52
+ },
+ {
+  "w": "would",
+  "start": 5.6,
+  "end": 5.76
+ },
+ {
+  "w": "drive",
+  "start": 5.84,
+  "end": 6.16
+ },
+ {
+  "w": "the",
+  "start": 6.24,
+  "end": 6.32
+ },
+ {
+  "w": "king",
+  "start": 6.44,
+  "end": 6.56
+ },
+ {
+  "w": "into",
+  "start": 6.64,
+  "end": 6.88
+ },
+ {
+  "w": "a",
+  "start": 6.96,
+  "end": 7.04
+ },
+ {
+  "w": "mating",
+  "start": 7.08,
+  "end": 7.44
+ },
+ {
+  "w": "net.",
+  "start": 7.84,
+  "end": 8.32
+ }
+]

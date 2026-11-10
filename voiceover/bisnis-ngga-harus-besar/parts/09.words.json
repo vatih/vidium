@@ -1,0 +1,27 @@
+[
+ {
+  "w": "Besar",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "itu",
+  "start": 0.48,
+  "end": 0.72
+ },
+ {
+  "w": "pilihan.",
+  "start": 0.76,
+  "end": 1.56
+ },
+ {
+  "w": "Bukan",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "w": "kewajiban.",
+  "start": 2.12,
+  "end": 3.04
+ }
+]

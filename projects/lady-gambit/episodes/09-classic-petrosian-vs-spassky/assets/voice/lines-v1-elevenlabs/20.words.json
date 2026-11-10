@@ -1,0 +1,52 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "light",
+  "start": 0.24,
+  "end": 0.48
+ },
+ {
+  "w": "bishop",
+  "start": 0.56,
+  "end": 0.88
+ },
+ {
+  "w": "retreated",
+  "start": 1.0,
+  "end": 1.44
+ },
+ {
+  "w": "to",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "w": "e2,",
+  "start": 1.8,
+  "end": 2.64
+ },
+ {
+  "w": "and",
+  "start": 2.72,
+  "end": 2.8
+ },
+ {
+  "w": "Black",
+  "start": 2.88,
+  "end": 3.2
+ },
+ {
+  "w": "pushed",
+  "start": 3.28,
+  "end": 3.6
+ },
+ {
+  "w": "f4.",
+  "start": 3.76,
+  "end": 4.64
+ }
+]

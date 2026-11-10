@@ -1,0 +1,12 @@
+{
+ "theme": "lavender",
+ "piece_set": "kosal",
+ "head": {
+  "tag": "AVRO · 1938",
+  "title": "The Pawn on e7",
+  "end_tag": "FINAL POSITION",
+  "end_line": "Capablanca resigns",
+  "hook": "In this game, Botvinnik *gave away his bishop on a3,* and a single *pawn on e7* decided everything."
+ },
+ "voice": "elevenlabs"
+}

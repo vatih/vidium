@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "began",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "w": "checking",
+  "start": 0.8,
+  "end": 1.2
+ },
+ {
+  "w": "from",
+  "start": 1.28,
+  "end": 1.44
+ },
+ {
+  "w": "c1,",
+  "start": 1.6,
+  "end": 2.56
+ },
+ {
+  "w": "and",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "w": "the",
+  "start": 2.76,
+  "end": 2.8
+ },
+ {
+  "w": "white",
+  "start": 2.88,
+  "end": 3.12
+ },
+ {
+  "w": "king",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "w": "walked",
+  "start": 3.6,
+  "end": 4.0
+ },
+ {
+  "w": "to",
+  "start": 4.08,
+  "end": 4.16
+ },
+ {
+  "w": "f2.",
+  "start": 4.32,
+  "end": 5.36
+ }
+]

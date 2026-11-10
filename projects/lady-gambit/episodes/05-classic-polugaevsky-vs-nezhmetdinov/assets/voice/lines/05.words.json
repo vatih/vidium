@@ -1,0 +1,47 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "pushed",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "w": "e4,",
+  "start": 0.8,
+  "end": 1.68
+ },
+ {
+  "w": "and",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "w": "Black",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "w": "exchanged",
+  "start": 2.24,
+  "end": 2.88
+ },
+ {
+  "w": "in",
+  "start": 2.96,
+  "end": 3.04
+ },
+ {
+  "w": "the",
+  "start": 3.08,
+  "end": 3.12
+ },
+ {
+  "w": "centre.",
+  "start": 3.2,
+  "end": 4.08
+ }
+]

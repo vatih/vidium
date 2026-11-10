@@ -1,0 +1,187 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "w": "started",
+  "start": 0.18,
+  "end": 0.56
+ },
+ {
+  "w": "rolling",
+  "start": 0.56,
+  "end": 0.86
+ },
+ {
+  "w": "the",
+  "start": 0.86,
+  "end": 1.08
+ },
+ {
+  "w": "queen",
+  "start": 1.08,
+  "end": 1.28
+ },
+ {
+  "w": "-side",
+  "start": 1.28,
+  "end": 1.54
+ },
+ {
+  "w": "pawns",
+  "start": 1.54,
+  "end": 2.04
+ },
+ {
+  "w": "with",
+  "start": 2.04,
+  "end": 2.12
+ },
+ {
+  "w": "a5.",
+  "start": 2.12,
+  "end": 2.7
+ },
+ {
+  "w": "h3",
+  "start": 3.36,
+  "end": 3.88
+ },
+ {
+  "w": "chased",
+  "start": 3.88,
+  "end": 4.26
+ },
+ {
+  "w": "the",
+  "start": 4.26,
+  "end": 4.44
+ },
+ {
+  "w": "bishop",
+  "start": 4.44,
+  "end": 4.7
+ },
+ {
+  "w": "back",
+  "start": 4.7,
+  "end": 5.0
+ },
+ {
+  "w": "to",
+  "start": 5.0,
+  "end": 5.18
+ },
+ {
+  "w": "d7.",
+  "start": 5.18,
+  "end": 5.68
+ },
+ {
+  "w": "And",
+  "start": 6.3,
+  "end": 6.58
+ },
+ {
+  "w": "when",
+  "start": 6.58,
+  "end": 6.72
+ },
+ {
+  "w": "White",
+  "start": 6.72,
+  "end": 6.98
+ },
+ {
+  "w": "tried",
+  "start": 6.98,
+  "end": 7.22
+ },
+ {
+  "w": "a4",
+  "start": 7.22,
+  "end": 7.64
+ },
+ {
+  "w": "to",
+  "start": 7.64,
+  "end": 7.8
+ },
+ {
+  "w": "stop",
+  "start": 7.8,
+  "end": 8.04
+ },
+ {
+  "w": "them,",
+  "start": 8.04,
+  "end": 8.32
+ },
+ {
+  "w": "Shearov",
+  "start": 8.66,
+  "end": 8.9
+ },
+ {
+  "w": "captured",
+  "start": 8.9,
+  "end": 9.3
+ },
+ {
+  "w": "and",
+  "start": 9.3,
+  "end": 9.6
+ },
+ {
+  "w": "hit",
+  "start": 9.6,
+  "end": 9.82
+ },
+ {
+  "w": "the",
+  "start": 9.82,
+  "end": 9.94
+ },
+ {
+  "w": "bishop",
+  "start": 9.94,
+  "end": 10.2
+ },
+ {
+  "w": "on",
+  "start": 10.2,
+  "end": 10.38
+ },
+ {
+  "w": "b3.",
+  "start": 10.38,
+  "end": 10.86
+ },
+ {
+  "w": "So",
+  "start": 11.38,
+  "end": 11.62
+ },
+ {
+  "w": "it",
+  "start": 11.62,
+  "end": 11.76
+ },
+ {
+  "w": "retreated",
+  "start": 11.76,
+  "end": 12.3
+ },
+ {
+  "w": "to",
+  "start": 12.3,
+  "end": 12.4
+ },
+ {
+  "w": "a2.",
+  "start": 12.4,
+  "end": 12.86
+ }
+]

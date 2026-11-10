@@ -1,0 +1,122 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "w": "came",
+  "start": 0.22,
+  "end": 0.52
+ },
+ {
+  "w": "the",
+  "start": 0.52,
+  "end": 0.68
+ },
+ {
+  "w": "danger.",
+  "start": 0.68,
+  "end": 1.0
+ },
+ {
+  "w": "The",
+  "start": 1.62,
+  "end": 1.72
+ },
+ {
+  "w": "bishop",
+  "start": 1.72,
+  "end": 2.04
+ },
+ {
+  "w": "went",
+  "start": 2.04,
+  "end": 2.32
+ },
+ {
+  "w": "to",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "w": "H6,",
+  "start": 2.48,
+  "end": 3.14
+ },
+ {
+  "w": "threatening",
+  "start": 3.5,
+  "end": 3.82
+ },
+ {
+  "w": "queen",
+  "start": 3.82,
+  "end": 4.16
+ },
+ {
+  "w": "to",
+  "start": 4.16,
+  "end": 4.36
+ },
+ {
+  "w": "G7",
+  "start": 4.36,
+  "end": 4.92
+ },
+ {
+  "w": "mate.",
+  "start": 4.92,
+  "end": 5.2
+ },
+ {
+  "w": "Shearov",
+  "start": 5.82,
+  "end": 6.34
+ },
+ {
+  "w": "blocked",
+  "start": 6.34,
+  "end": 6.66
+ },
+ {
+  "w": "the",
+  "start": 6.66,
+  "end": 6.9
+ },
+ {
+  "w": "long",
+  "start": 6.9,
+  "end": 7.08
+ },
+ {
+  "w": "diagonal",
+  "start": 7.08,
+  "end": 7.56
+ },
+ {
+  "w": "with",
+  "start": 7.56,
+  "end": 7.84
+ },
+ {
+  "w": "the",
+  "start": 7.84,
+  "end": 7.98
+ },
+ {
+  "w": "rook",
+  "start": 7.98,
+  "end": 8.24
+ },
+ {
+  "w": "on",
+  "start": 8.24,
+  "end": 8.48
+ },
+ {
+  "w": "E5.",
+  "start": 8.48,
+  "end": 8.96
+ }
+]

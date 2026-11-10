@@ -1,0 +1,37 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "fianchettoed",
+  "start": 0.4,
+  "end": 1.12
+ },
+ {
+  "w": "to",
+  "start": 1.16,
+  "end": 1.2
+ },
+ {
+  "w": "g2,",
+  "start": 1.36,
+  "end": 2.24
+ },
+ {
+  "w": "and",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "w": "Black",
+  "start": 2.48,
+  "end": 2.8
+ },
+ {
+  "w": "castled.",
+  "start": 2.88,
+  "end": 3.92
+ }
+]

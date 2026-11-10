@@ -1,0 +1,137 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "w": "was",
+  "start": 0.2,
+  "end": 0.4
+ },
+ {
+  "w": "close",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "w": "to",
+  "start": 0.64,
+  "end": 0.86
+ },
+ {
+  "w": "winning",
+  "start": 0.86,
+  "end": 1.06
+ },
+ {
+  "w": "here,",
+  "start": 1.06,
+  "end": 1.4
+ },
+ {
+  "w": "but",
+  "start": 2.04,
+  "end": 2.28
+ },
+ {
+  "w": "Topolov",
+  "start": 2.28,
+  "end": 2.86
+ },
+ {
+  "w": "missed",
+  "start": 2.86,
+  "end": 3.16
+ },
+ {
+  "w": "the",
+  "start": 3.16,
+  "end": 3.36
+ },
+ {
+  "w": "engine's",
+  "start": 3.36,
+  "end": 3.74
+ },
+ {
+  "w": "plan,",
+  "start": 3.74,
+  "end": 4.02
+ },
+ {
+  "w": "queen",
+  "start": 4.44,
+  "end": 4.6
+ },
+ {
+  "w": "to",
+  "start": 4.6,
+  "end": 4.78
+ },
+ {
+  "w": "F2,",
+  "start": 4.78,
+  "end": 5.2
+ },
+ {
+  "w": "and",
+  "start": 5.66,
+  "end": 5.8
+ },
+ {
+  "w": "played",
+  "start": 5.8,
+  "end": 6.0
+ },
+ {
+  "w": "the",
+  "start": 6.0,
+  "end": 6.16
+ },
+ {
+  "w": "bishop",
+  "start": 6.16,
+  "end": 6.4
+ },
+ {
+  "w": "to",
+  "start": 6.4,
+  "end": 6.58
+ },
+ {
+  "w": "D2",
+  "start": 6.58,
+  "end": 7.0
+ },
+ {
+  "w": "instead,",
+  "start": 7.0,
+  "end": 7.32
+ },
+ {
+  "w": "and",
+  "start": 7.82,
+  "end": 7.98
+ },
+ {
+  "w": "the",
+  "start": 7.98,
+  "end": 8.08
+ },
+ {
+  "w": "advantage",
+  "start": 8.08,
+  "end": 8.54
+ },
+ {
+  "w": "was",
+  "start": 8.54,
+  "end": 9.0
+ },
+ {
+  "w": "gone.",
+  "start": 9.0,
+  "end": 9.28
+ }
+]

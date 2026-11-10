@@ -1,0 +1,82 @@
+[
+ {
+  "w": "Botvinnik",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "questioned",
+  "start": 0.84,
+  "end": 1.12
+ },
+ {
+  "w": "the",
+  "start": 1.16,
+  "end": 1.2
+ },
+ {
+  "w": "bishop",
+  "start": 1.28,
+  "end": 1.68
+ },
+ {
+  "w": "with",
+  "start": 1.8,
+  "end": 1.92
+ },
+ {
+  "w": "a3.",
+  "start": 2.0,
+  "end": 3.12
+ },
+ {
+  "w": "It",
+  "start": 3.2,
+  "end": 3.28
+ },
+ {
+  "w": "took",
+  "start": 3.36,
+  "end": 3.52
+ },
+ {
+  "w": "on",
+  "start": 3.6,
+  "end": 3.76
+ },
+ {
+  "w": "c3",
+  "start": 3.92,
+  "end": 4.4
+ },
+ {
+  "w": "with",
+  "start": 4.52,
+  "end": 4.64
+ },
+ {
+  "w": "check,",
+  "start": 4.96,
+  "end": 5.32
+ },
+ {
+  "w": "and",
+  "start": 5.36,
+  "end": 5.44
+ },
+ {
+  "w": "the",
+  "start": 5.52,
+  "end": 5.6
+ },
+ {
+  "w": "b-pawn",
+  "start": 5.68,
+  "end": 6.16
+ },
+ {
+  "w": "recaptured.",
+  "start": 6.32,
+  "end": 7.44
+ }
+]

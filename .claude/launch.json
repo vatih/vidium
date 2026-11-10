@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lady-gambit-voices",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "C:/Users/User/Documents/AMANO/Projects/Vidium/projects/lady-gambit/assets/voice/samples"],
+      "port": 8765
+    }
+  ]
+}

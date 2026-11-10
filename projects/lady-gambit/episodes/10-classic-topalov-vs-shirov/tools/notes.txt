@@ -1,0 +1,108 @@
+Veselin Topalov vs Alexei Shirov · Grunfeld Defense: Exchange Variation
+ply  move       eval   engine-best (swing)      facts
+  1  1.d4         +0.2                          opens line for bishop c1, queen d1
+  2  1...Nf6      +0.2                          
+  3  2.c4         +0.2                          opens line for queen d1
+  4  2...g6       +0.4                          
+  5  3.Nc3        +0.3                          
+  6  3...d5       +0.4                          hits pawn c4 (loose); pawn break; opens line for bishop c8, queen d8
+  7  4.cxd5       +0.4                          takes pawn; threat e4
+  8  4...Nxd5     +0.3                          takes pawn
+  9  5.e4         +0.3                          hits knight d5; opens line for bishop f1, queen d1; threat Nxd5
+ 10  5...Nxc3     +0.3                          takes knight; hits queen d1, pawn e4 (loose); threat Nxd1
+ 11  6.bxc3       +0.3                          takes knight
+ 12  6...Bg7      +0.3                          
+ 13  7.Bb5+       +0.2                          check
+ 14  7...c6       +0.2                          hits bishop b5 (loose); opens line for queen d8; threat cxb5
+ 15  8.Ba4        +0.1                          
+ 16  8...O-O      +0.1                          castles short
+ 17  9.Ne2        +0.0                          opens line for rook h1
+ 18  9...Nd7      +0.2                          
+ 19  10.O-O       +0.2                          castles short
+ 20  10...e5      +0.3                          pawn break; opens line for queen d8
+ 21  11.f3        -0.1                          
+ 22  11...Qe7     +0.0                          
+ 23  12.Be3       -0.0                          opens line for queen d1
+ 24  12...Rd8     +0.2                          
+ 25  13.Qc2       +0.0                          opens line for rook a1, rook f1
+ 26  13...Nb6     +0.1                          opens line for bishop c8, queen e7, rook d8; threat Nc4
+ 27  14.Bb3       +0.2                          pins pawn f7 to king
+ 28  14...Be6     +0.2                          opens line for rook d8
+ 29  15.Rad1      -0.0                          
+ 30  15...Nc4     +0.0                          hits bishop e3 (loose); threat Nxe3
+ 31  16.Bc1       +0.2                          
+ 32  16...b5      +0.3                          
+ 33  17.f4        +0.3                          pawn break; threat fxe5
+ 34  17...exd4    +0.6                          takes pawn; threat dxc3
+ 35  18.Nxd4      +0.4                          takes pawn; hits pawn c6 (loose); opens line for queen c2
+ 36  18...Bg4     +0.6                          hits rook d1; opens line for queen e7; threat Bxd1
+ 37  19.Rde1      +0.7                          
+ 38  19...Qc5     +0.8                          pins knight d4 to king; threat b4
+ 39  20.Kh1       +0.9                          threat f5
+ 40  20...a5      +1.3                          opens line for rook a8; threat a4
+ 41  21.h3        +1.0                          hits bishop g4 (loose); threat hxg4
+ 42  21...Bd7     +1.3                          threat a4
+ 43  22.a4        +1.3                          pawn break
+ 44  22...bxa4    +1.3                          takes pawn; hits bishop b3; threat axb3
+ 45  23.Ba2       +1.4                          threat e5
+ 46  23...Be8     +2.6  Nd6 (-1.1)              opens line for rook d8; threat Na3
+ 47  24.e5        +3.2                          opens line for queen c2
+ 48  24...Nb6     +4.1  a3 (-0.8)               threat Nd5
+ 49  25.f5        +3.4                          pawn break; opens line for bishop c1; threat fxg6
+ 50  25...Nd5     +3.4                          threat Nxc3
+ 51  26.Bd2       -0.3  Qf2 (-3.7)              opens line for rook e1; threat Re2
+ 52  26...Nb4     -0.3                          hits queen c2; threat Nxc2
+ 53  27.Qxa4      -0.3                          takes pawn; threat Ne6
+ 54  27...Nxa2    -0.3                          takes bishop; threat Nxc3
+ 55  28.Qxa2      -0.1                          takes knight; pins pawn f7 to king; threat f6
+ 56  28...Bxe5    -0.1                          takes pawn; threat Qd5
+ 57  29.fxg6      -0.5                          takes pawn; opens line for rook f1; threat gxf7+
+ 58  29...hxg6    -0.3                          takes pawn; threat Qd5
+ 59  30.Bg5       -0.7                          hits rook d8; opens line for queen a2; threat Bxd8
+ 60  30...Rd5     -0.5                          threat Qxc3
+ 61  31.Re3       -0.6                          opens line for rook f1; threat Qe2
+ 62  31...Qd6     +0.1  a4 (-0.8)               opens line for rook d5; threat c5
+ 63  32.Qe2       -0.1                          threat Nf3
+ 64  32...Bd7     +0.5  Bxd4 (-0.6)             opens line for rook a8
+ 65  33.c4        +0.0                          hits rook d5; opens line for rook e3; threat Nf3
+ 66  33...Bxd4    +0.1                          takes knight; hits rook e3; opens line for queen d6, rook d5; threat Rxg5
+ 67  34.cxd5      -0.5  Be7 (-0.7)              takes rook; opens line for queen e2; threat Re7
+ 68  34...Bxe3    -0.4                          takes rook; hits bishop g5 (loose); threat Bxg5
+ 69  35.Qxe3      -0.5                          takes bishop; threat Bf6
+ 70  35...Re8     -0.5                          hits queen e3; threat Rxe3
+ 71  36.Qc3       -0.5                          hits pawn a5 (loose); opens line for bishop g5
+ 72  36...Qxd5    +0.0                          takes pawn; hits bishop g5 (loose); pins pawn g2 to king; threat Qxg5
+ 73  37.Bh6       -1.4  Bf6 (-1.4)              threat Qg7# (mate)
+ 74  37...Re5     -0.9                          threat Bxh3
+ 75  38.Rf3       -1.2                          threat Rd3
+ 76  38...Qc5     -1.1                          threat g5
+ 77  39.Qa1       -0.8                          opens line for rook f3
+ 78  39...Bf5     -0.7                          
+ 79  40.Re3       -0.1                          threat Rxe5
+ 80  40...f6      -0.1                          threat Rxe3
+ 81  41.Rxe5      -0.1                          takes rook; hits queen c5 (loose); opens line for bishop h6; threat Rxc5
+ 82  41...Qxe5    -0.1                          takes rook; hits queen a1 (loose); threat Qxa1+
+ 83  42.Qa2+      -0.8  Qa3 (-0.7)              check
+ 84  42...Qd5     -0.8                          hits queen a2 (loose); pins pawn g2 to king; threat Qxa2
+ 85  43.Qxd5+     -1.6  Qa3 (-0.8)              takes queen; check; hits pawn a5 (loose), pawn c6 (loose)
+ 86  43...cxd5    -1.0                          takes queen; threat g5
+ 87  44.Bd2       -1.0                          hits pawn a5 (loose)
+ 88  44...a4      -1.1                          threat d4
+ 89  45.Bc3       -0.7                          hits pawn f6 (loose)
+ 90  45...Kf7     -0.6                          threat g5
+ 91  46.h4        -0.5                          
+ 92  46...Ke6     -0.5                          threat Bg4
+ 93  47.Kg1       -0.5                          
+ 94  47...Bh3     -4.6                          
+ 95  48.gxh3      -3.9                          takes bishop; threat Kf2
+ 96  48...Kf5     -5.3                          threat Ke4
+ 97  49.Kf2       -5.4                          threat Kf3
+ 98  49...Ke4     -6.0                          
+ 99  50.Bxf6      -6.4                          takes pawn; threat Bb2
+100  50...d4      -6.4                          
+101  51.Be7       -6.5                          threat Ke2
+102  51...Kd3     -6.9                          
+103  52.Bc5       -7.0                          threat Ke1
+104  52...Kc4     -6.8                          hits bishop c5 (loose)
+105  53.Be7       -6.6                          threat Ke2
+106  53...Kb3     -7.0                          

@@ -1,0 +1,57 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "blocked",
+  "start": 0.4,
+  "end": 0.8
+ },
+ {
+  "w": "with",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "w": "g3.",
+  "start": 1.12,
+  "end": 2.32
+ },
+ {
+  "w": "Black",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "w": "captured,",
+  "start": 2.72,
+  "end": 3.44
+ },
+ {
+  "w": "and",
+  "start": 3.48,
+  "end": 3.52
+ },
+ {
+  "w": "the",
+  "start": 3.6,
+  "end": 3.76
+ },
+ {
+  "w": "h-pawn",
+  "start": 3.92,
+  "end": 4.4
+ },
+ {
+  "w": "took",
+  "start": 4.48,
+  "end": 4.64
+ },
+ {
+  "w": "back.",
+  "start": 4.72,
+  "end": 5.6
+ }
+]

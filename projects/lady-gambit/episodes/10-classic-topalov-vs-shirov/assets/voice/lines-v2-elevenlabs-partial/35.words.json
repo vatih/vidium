@@ -1,0 +1,77 @@
+[
+ {
+  "w": "One",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "bishop",
+  "start": 0.32,
+  "end": 0.72
+ },
+ {
+  "w": "given",
+  "start": 0.8,
+  "end": 0.96
+ },
+ {
+  "w": "away,",
+  "start": 1.04,
+  "end": 1.92
+ },
+ {
+  "w": "one",
+  "start": 2.0,
+  "end": 2.16
+ },
+ {
+  "w": "king",
+  "start": 2.24,
+  "end": 2.56
+ },
+ {
+  "w": "that",
+  "start": 2.64,
+  "end": 2.8
+ },
+ {
+  "w": "walked",
+  "start": 2.92,
+  "end": 3.2
+ },
+ {
+  "w": "right",
+  "start": 3.28,
+  "end": 3.52
+ },
+ {
+  "w": "through.",
+  "start": 3.96,
+  "end": 4.48
+ },
+ {
+  "w": "See",
+  "start": 4.56,
+  "end": 4.64
+ },
+ {
+  "w": "you",
+  "start": 4.68,
+  "end": 4.72
+ },
+ {
+  "w": "next",
+  "start": 4.8,
+  "end": 5.04
+ },
+ {
+  "w": "game,",
+  "start": 5.2,
+  "end": 5.44
+ },
+ {
+  "w": "darlings.",
+  "start": 5.52,
+  "end": 6.32
+ }
+]

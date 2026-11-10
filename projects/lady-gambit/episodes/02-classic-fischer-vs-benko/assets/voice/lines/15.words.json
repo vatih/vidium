@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "w": "Fisher",
+  "start": 0.18,
+  "end": 0.46
+ },
+ {
+  "w": "swapped",
+  "start": 0.46,
+  "end": 0.88
+ },
+ {
+  "w": "off",
+  "start": 0.88,
+  "end": 1.18
+ },
+ {
+  "w": "on",
+  "start": 1.18,
+  "end": 1.36
+ },
+ {
+  "w": "D4",
+  "start": 1.36,
+  "end": 1.82
+ },
+ {
+  "w": "and",
+  "start": 1.82,
+  "end": 2.42
+ },
+ {
+  "w": "Black",
+  "start": 2.42,
+  "end": 2.7
+ },
+ {
+  "w": "recaptured",
+  "start": 2.7,
+  "end": 3.42
+ },
+ {
+  "w": "with",
+  "start": 3.42,
+  "end": 3.6
+ },
+ {
+  "w": "a",
+  "start": 3.6,
+  "end": 3.72
+ },
+ {
+  "w": "pawn.",
+  "start": 3.72,
+  "end": 3.92
+ }
+]

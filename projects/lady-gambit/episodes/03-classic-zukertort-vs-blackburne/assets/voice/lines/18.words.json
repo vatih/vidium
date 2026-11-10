@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "prepared",
+  "start": 0.32,
+  "end": 0.72
+ },
+ {
+  "w": "to",
+  "start": 0.8,
+  "end": 0.96
+ },
+ {
+  "w": "double",
+  "start": 1.04,
+  "end": 1.28
+ },
+ {
+  "w": "on",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "w": "the",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "w": "c-file,",
+  "start": 1.68,
+  "end": 2.56
+ },
+ {
+  "w": "and",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "w": "White",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "w": "pushed",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "w": "e4",
+  "start": 3.52,
+  "end": 4.08
+ },
+ {
+  "w": "to",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "open",
+  "start": 4.32,
+  "end": 4.56
+ },
+ {
+  "w": "lines.",
+  "start": 4.64,
+  "end": 5.6
+ }
+]

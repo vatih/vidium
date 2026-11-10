@@ -1,0 +1,102 @@
+[
+ {
+  "w": "Why",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "resign",
+  "start": 0.24,
+  "end": 0.6
+ },
+ {
+  "w": "the",
+  "start": 0.6,
+  "end": 0.8
+ },
+ {
+  "w": "night",
+  "start": 0.8,
+  "end": 1.02
+ },
+ {
+  "w": "on",
+  "start": 1.02,
+  "end": 1.16
+ },
+ {
+  "w": "C6",
+  "start": 1.16,
+  "end": 1.66
+ },
+ {
+  "w": "was",
+  "start": 1.66,
+  "end": 1.86
+ },
+ {
+  "w": "pinned",
+  "start": 1.86,
+  "end": 2.2
+ },
+ {
+  "w": "and",
+  "start": 2.2,
+  "end": 2.38
+ },
+ {
+  "w": "attacked",
+  "start": 2.38,
+  "end": 2.68
+ },
+ {
+  "w": "again",
+  "start": 2.68,
+  "end": 3.18
+ },
+ {
+  "w": "and",
+  "start": 3.18,
+  "end": 3.48
+ },
+ {
+  "w": "again,",
+  "start": 3.48,
+  "end": 3.82
+ },
+ {
+  "w": "and",
+  "start": 4.2,
+  "end": 4.34
+ },
+ {
+  "w": "almost",
+  "start": 4.34,
+  "end": 4.76
+ },
+ {
+  "w": "every",
+  "start": 4.76,
+  "end": 5.3
+ },
+ {
+  "w": "black",
+  "start": 5.3,
+  "end": 5.62
+ },
+ {
+  "w": "move",
+  "start": 5.62,
+  "end": 5.94
+ },
+ {
+  "w": "lost",
+  "start": 5.94,
+  "end": 6.26
+ },
+ {
+  "w": "material.",
+  "start": 6.26,
+  "end": 6.74
+ }
+]

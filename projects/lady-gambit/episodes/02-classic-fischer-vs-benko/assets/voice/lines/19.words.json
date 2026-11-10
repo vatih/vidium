@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Finally,",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "the",
+  "start": 0.64,
+  "end": 0.72
+ },
+ {
+  "w": "knight",
+  "start": 0.72,
+  "end": 1.02
+ },
+ {
+  "w": "on",
+  "start": 1.02,
+  "end": 1.22
+ },
+ {
+  "w": "C3",
+  "start": 1.22,
+  "end": 1.82
+ },
+ {
+  "w": "headed",
+  "start": 1.82,
+  "end": 2.14
+ },
+ {
+  "w": "toward",
+  "start": 2.14,
+  "end": 2.4
+ },
+ {
+  "w": "the",
+  "start": 2.4,
+  "end": 2.56
+ },
+ {
+  "w": "kingside,",
+  "start": 2.56,
+  "end": 3.16
+ },
+ {
+  "w": "and",
+  "start": 3.46,
+  "end": 3.5
+ },
+ {
+  "w": "Benko",
+  "start": 3.5,
+  "end": 3.86
+ },
+ {
+  "w": "resigned.",
+  "start": 3.86,
+  "end": 4.14
+ }
+]

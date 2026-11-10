@@ -1,0 +1,87 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "a",
+  "start": 0.56,
+  "end": 0.6
+ },
+ {
+  "w": "surprise:",
+  "start": 0.64,
+  "end": 1.84
+ },
+ {
+  "w": "White's",
+  "start": 1.92,
+  "end": 2.32
+ },
+ {
+  "w": "knight",
+  "start": 2.36,
+  "end": 2.72
+ },
+ {
+  "w": "jumped",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "w": "to",
+  "start": 3.08,
+  "end": 3.12
+ },
+ {
+  "w": "b5,",
+  "start": 3.28,
+  "end": 4.24
+ },
+ {
+  "w": "and",
+  "start": 4.32,
+  "end": 4.4
+ },
+ {
+  "w": "Black",
+  "start": 4.48,
+  "end": 4.8
+ },
+ {
+  "w": "traded",
+  "start": 4.88,
+  "end": 5.12
+ },
+ {
+  "w": "his",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "w": "bishop",
+  "start": 5.44,
+  "end": 5.76
+ },
+ {
+  "w": "on",
+  "start": 5.84,
+  "end": 6.0
+ },
+ {
+  "w": "d2",
+  "start": 6.08,
+  "end": 6.64
+ },
+ {
+  "w": "with",
+  "start": 6.72,
+  "end": 6.88
+ },
+ {
+  "w": "check.",
+  "start": 7.04,
+  "end": 7.92
+ }
+]

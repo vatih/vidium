@@ -1,0 +1,62 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "reinforced",
+  "start": 0.4,
+  "end": 1.04
+ },
+ {
+  "w": "d4",
+  "start": 1.2,
+  "end": 1.76
+ },
+ {
+  "w": "with",
+  "start": 1.84,
+  "end": 2.0
+ },
+ {
+  "w": "c3,",
+  "start": 2.16,
+  "end": 3.2
+ },
+ {
+  "w": "and",
+  "start": 3.28,
+  "end": 3.36
+ },
+ {
+  "w": "Black",
+  "start": 3.44,
+  "end": 3.68
+ },
+ {
+  "w": "prepared",
+  "start": 3.76,
+  "end": 4.08
+ },
+ {
+  "w": "a",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "fianchetto",
+  "start": 4.28,
+  "end": 4.96
+ },
+ {
+  "w": "with",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "w": "b6.",
+  "start": 5.36,
+  "end": 6.32
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Petrosian",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "ignored",
+  "start": 0.72,
+  "end": 1.2
+ },
+ {
+  "w": "it,",
+  "start": 1.28,
+  "end": 1.68
+ },
+ {
+  "w": "moving",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "w": "his",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "w": "knight",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "w": "to",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "w": "e3,",
+  "start": 2.8,
+  "end": 3.72
+ },
+ {
+  "w": "and",
+  "start": 3.76,
+  "end": 3.92
+ },
+ {
+  "w": "Black",
+  "start": 4.0,
+  "end": 4.32
+ },
+ {
+  "w": "won",
+  "start": 4.48,
+  "end": 4.64
+ },
+ {
+  "w": "the",
+  "start": 4.68,
+  "end": 4.72
+ },
+ {
+  "w": "exchange",
+  "start": 4.8,
+  "end": 5.36
+ },
+ {
+  "w": "on",
+  "start": 5.44,
+  "end": 5.6
+ },
+ {
+  "w": "f1.",
+  "start": 5.76,
+  "end": 6.8
+ }
+]

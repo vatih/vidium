@@ -1,0 +1,1 @@
+ini melakukan update feed dari berbagai situs berita setiap lima belas menit, disimpan ke dalam database selama tiga hari. Ini akan digunakan sebagai data bagi topik yang dipilih user.

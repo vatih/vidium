@@ -1,0 +1,52 @@
+[
+ {
+  "w": "Zukertort",
+  "start": 0.0,
+  "end": 0.72
+ },
+ {
+  "w": "played",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "w": "b3,",
+  "start": 1.12,
+  "end": 2.08
+ },
+ {
+  "w": "and",
+  "start": 2.12,
+  "end": 2.16
+ },
+ {
+  "w": "the",
+  "start": 2.24,
+  "end": 2.32
+ },
+ {
+  "w": "queen's",
+  "start": 2.4,
+  "end": 2.72
+ },
+ {
+  "w": "knight",
+  "start": 2.8,
+  "end": 3.12
+ },
+ {
+  "w": "stepped",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "w": "to",
+  "start": 3.6,
+  "end": 3.68
+ },
+ {
+  "w": "d7.",
+  "start": 3.8,
+  "end": 4.88
+ }
+]

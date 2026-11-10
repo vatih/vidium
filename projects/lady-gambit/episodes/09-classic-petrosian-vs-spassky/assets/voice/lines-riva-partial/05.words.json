@@ -1,0 +1,87 @@
+[
+ {
+  "w": "Petrosian",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "claimed",
+  "start": 0.64,
+  "end": 0.94
+ },
+ {
+  "w": "the",
+  "start": 0.94,
+  "end": 1.18
+ },
+ {
+  "w": "center",
+  "start": 1.18,
+  "end": 1.46
+ },
+ {
+  "w": "with",
+  "start": 1.46,
+  "end": 1.74
+ },
+ {
+  "w": "D4.",
+  "start": 1.74,
+  "end": 2.34
+ },
+ {
+  "w": "Black",
+  "start": 2.9,
+  "end": 3.2
+ },
+ {
+  "w": "answered",
+  "start": 3.2,
+  "end": 3.66
+ },
+ {
+  "w": "with",
+  "start": 3.66,
+  "end": 3.88
+ },
+ {
+  "w": "A6,",
+  "start": 3.88,
+  "end": 4.5
+ },
+ {
+  "w": "preparing",
+  "start": 5.0,
+  "end": 5.36
+ },
+ {
+  "w": "B5",
+  "start": 5.36,
+  "end": 6.02
+ },
+ {
+  "w": "to",
+  "start": 6.02,
+  "end": 6.26
+ },
+ {
+  "w": "attack",
+  "start": 6.26,
+  "end": 6.64
+ },
+ {
+  "w": "the",
+  "start": 6.64,
+  "end": 6.84
+ },
+ {
+  "w": "C4",
+  "start": 6.84,
+  "end": 7.36
+ },
+ {
+  "w": "pawn.",
+  "start": 7.36,
+  "end": 7.68
+ }
+]

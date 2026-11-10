@@ -1,0 +1,87 @@
+[
+ {
+  "w": "Now",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "the",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "w": "key",
+  "start": 0.56,
+  "end": 0.8
+ },
+ {
+  "w": "move:",
+  "start": 0.88,
+  "end": 1.68
+ },
+ {
+  "w": "bishop",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "w": "to",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "w": "a3,",
+  "start": 2.4,
+  "end": 3.28
+ },
+ {
+  "w": "attacking",
+  "start": 3.4,
+  "end": 3.76
+ },
+ {
+  "w": "the",
+  "start": 3.84,
+  "end": 3.92
+ },
+ {
+  "w": "queen,",
+  "start": 4.0,
+  "end": 4.72
+ },
+ {
+  "w": "the",
+  "start": 4.84,
+  "end": 4.96
+ },
+ {
+  "w": "only",
+  "start": 5.04,
+  "end": 5.36
+ },
+ {
+  "w": "piece",
+  "start": 5.52,
+  "end": 5.68
+ },
+ {
+  "w": "holding",
+  "start": 5.76,
+  "end": 6.08
+ },
+ {
+  "w": "back",
+  "start": 6.16,
+  "end": 6.24
+ },
+ {
+  "w": "the",
+  "start": 6.32,
+  "end": 6.4
+ },
+ {
+  "w": "pawn.",
+  "start": 6.64,
+  "end": 7.36
+ }
+]

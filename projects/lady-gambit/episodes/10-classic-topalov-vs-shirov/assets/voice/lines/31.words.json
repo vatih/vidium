@@ -1,0 +1,87 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "w": "bishop",
+  "start": 0.12,
+  "end": 0.38
+ },
+ {
+  "w": "retreated",
+  "start": 0.38,
+  "end": 0.98
+ },
+ {
+  "w": "to",
+  "start": 0.98,
+  "end": 1.1
+ },
+ {
+  "w": "e7,",
+  "start": 1.1,
+  "end": 1.7
+ },
+ {
+  "w": "the",
+  "start": 2.26,
+  "end": 2.32
+ },
+ {
+  "w": "king",
+  "start": 2.32,
+  "end": 2.54
+ },
+ {
+  "w": "reached",
+  "start": 2.54,
+  "end": 2.84
+ },
+ {
+  "w": "b3",
+  "start": 2.84,
+  "end": 3.4
+ },
+ {
+  "w": "to",
+  "start": 3.4,
+  "end": 3.58
+ },
+ {
+  "w": "escort",
+  "start": 3.58,
+  "end": 3.9
+ },
+ {
+  "w": "the",
+  "start": 3.9,
+  "end": 4.1
+ },
+ {
+  "w": "a4",
+  "start": 4.1,
+  "end": 4.5
+ },
+ {
+  "w": "pawn,",
+  "start": 4.5,
+  "end": 4.78
+ },
+ {
+  "w": "and",
+  "start": 5.38,
+  "end": 5.48
+ },
+ {
+  "w": "Topolov",
+  "start": 5.48,
+  "end": 6.08
+ },
+ {
+  "w": "resigned.",
+  "start": 6.08,
+  "end": 6.32
+ }
+]

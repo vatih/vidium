@@ -1,0 +1,77 @@
+[
+ {
+  "w": "If",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "w": "Black",
+  "start": 0.14,
+  "end": 0.42
+ },
+ {
+  "w": "had",
+  "start": 0.42,
+  "end": 0.62
+ },
+ {
+  "w": "taken",
+  "start": 0.62,
+  "end": 0.9
+ },
+ {
+  "w": "that",
+  "start": 0.9,
+  "end": 1.12
+ },
+ {
+  "w": "pawn",
+  "start": 1.12,
+  "end": 1.4
+ },
+ {
+  "w": "with",
+  "start": 1.4,
+  "end": 1.66
+ },
+ {
+  "w": "his",
+  "start": 1.66,
+  "end": 1.78
+ },
+ {
+  "w": "queen,",
+  "start": 1.78,
+  "end": 2.22
+ },
+ {
+  "w": "White's",
+  "start": 2.54,
+  "end": 2.92
+ },
+ {
+  "w": "queen",
+  "start": 2.92,
+  "end": 3.12
+ },
+ {
+  "w": "would",
+  "start": 3.12,
+  "end": 3.32
+ },
+ {
+  "w": "simply",
+  "start": 3.32,
+  "end": 3.76
+ },
+ {
+  "w": "take",
+  "start": 3.76,
+  "end": 4.1
+ },
+ {
+  "w": "back.",
+  "start": 4.1,
+  "end": 4.4
+ }
+]

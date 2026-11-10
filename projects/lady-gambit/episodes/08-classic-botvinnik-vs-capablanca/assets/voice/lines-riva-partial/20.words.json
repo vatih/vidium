@@ -1,0 +1,117 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "w": "knight",
+  "start": 0.12,
+  "end": 0.36
+ },
+ {
+  "w": "sacrificed",
+  "start": 0.36,
+  "end": 0.88
+ },
+ {
+  "w": "itself",
+  "start": 0.88,
+  "end": 1.36
+ },
+ {
+  "w": "on",
+  "start": 1.36,
+  "end": 1.6
+ },
+ {
+  "w": "H5",
+  "start": 1.6,
+  "end": 2.12
+ },
+ {
+  "w": "with",
+  "start": 2.12,
+  "end": 2.32
+ },
+ {
+  "w": "Czech,",
+  "start": 2.32,
+  "end": 2.66
+ },
+ {
+  "w": "and",
+  "start": 3.2,
+  "end": 3.3
+ },
+ {
+  "w": "the",
+  "start": 3.3,
+  "end": 3.4
+ },
+ {
+  "w": "G",
+  "start": 3.4,
+  "end": 3.6
+ },
+ {
+  "w": "-pawn",
+  "start": 3.6,
+  "end": 3.9
+ },
+ {
+  "w": "had",
+  "start": 3.9,
+  "end": 4.04
+ },
+ {
+  "w": "to",
+  "start": 4.04,
+  "end": 4.2
+ },
+ {
+  "w": "take,",
+  "start": 4.2,
+  "end": 4.5
+ },
+ {
+  "w": "which",
+  "start": 4.82,
+  "end": 4.96
+ },
+ {
+  "w": "opened",
+  "start": 4.96,
+  "end": 5.3
+ },
+ {
+  "w": "the",
+  "start": 5.3,
+  "end": 5.5
+ },
+ {
+  "w": "G",
+  "start": 5.5,
+  "end": 5.68
+ },
+ {
+  "w": "-file",
+  "start": 5.68,
+  "end": 6.04
+ },
+ {
+  "w": "for",
+  "start": 6.04,
+  "end": 6.22
+ },
+ {
+  "w": "White's",
+  "start": 6.22,
+  "end": 6.66
+ },
+ {
+  "w": "queen.",
+  "start": 6.66,
+  "end": 6.92
+ }
+]

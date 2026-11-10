@@ -1,0 +1,127 @@
+[
+ {
+  "w": "Paulson",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "w": "traded",
+  "start": 0.38,
+  "end": 0.72
+ },
+ {
+  "w": "it",
+  "start": 0.72,
+  "end": 0.94
+ },
+ {
+  "w": "on",
+  "start": 0.94,
+  "end": 1.1
+ },
+ {
+  "w": "C6,",
+  "start": 1.1,
+  "end": 1.68
+ },
+ {
+  "w": "and",
+  "start": 2.26,
+  "end": 2.36
+ },
+ {
+  "w": "Morphy",
+  "start": 2.36,
+  "end": 2.76
+ },
+ {
+  "w": "recaptured",
+  "start": 2.76,
+  "end": 3.42
+ },
+ {
+  "w": "with",
+  "start": 3.42,
+  "end": 3.66
+ },
+ {
+  "w": "the",
+  "start": 3.66,
+  "end": 3.8
+ },
+ {
+  "w": "deepon.",
+  "start": 3.8,
+  "end": 4.34
+ },
+ {
+  "w": "That",
+  "start": 5.0,
+  "end": 5.18
+ },
+ {
+  "w": "opened",
+  "start": 5.18,
+  "end": 5.46
+ },
+ {
+  "w": "the",
+  "start": 5.46,
+  "end": 5.66
+ },
+ {
+  "w": "way",
+  "start": 5.66,
+  "end": 5.86
+ },
+ {
+  "w": "for",
+  "start": 5.86,
+  "end": 6.06
+ },
+ {
+  "w": "his",
+  "start": 6.06,
+  "end": 6.18
+ },
+ {
+  "w": "light",
+  "start": 6.18,
+  "end": 6.42
+ },
+ {
+  "w": "bishop",
+  "start": 6.42,
+  "end": 6.78
+ },
+ {
+  "w": "and",
+  "start": 6.78,
+  "end": 7.18
+ },
+ {
+  "w": "hit",
+  "start": 7.18,
+  "end": 7.42
+ },
+ {
+  "w": "the",
+  "start": 7.42,
+  "end": 7.54
+ },
+ {
+  "w": "bishop",
+  "start": 7.54,
+  "end": 7.86
+ },
+ {
+  "w": "on",
+  "start": 7.86,
+  "end": 8.12
+ },
+ {
+  "w": "B5.",
+  "start": 8.12,
+  "end": 8.58
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Benko",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "brought",
+  "start": 0.32,
+  "end": 0.58
+ },
+ {
+  "w": "his",
+  "start": 0.58,
+  "end": 0.72
+ },
+ {
+  "w": "second",
+  "start": 0.72,
+  "end": 1.02
+ },
+ {
+  "w": "night",
+  "start": 1.02,
+  "end": 1.26
+ },
+ {
+  "w": "to",
+  "start": 1.26,
+  "end": 1.42
+ },
+ {
+  "w": "C6,",
+  "start": 1.42,
+  "end": 1.94
+ },
+ {
+  "w": "and",
+  "start": 2.46,
+  "end": 2.62
+ },
+ {
+  "w": "White's",
+  "start": 2.62,
+  "end": 3.06
+ },
+ {
+  "w": "dark",
+  "start": 3.06,
+  "end": 3.28
+ },
+ {
+  "w": "-squared",
+  "start": 3.28,
+  "end": 3.64
+ },
+ {
+  "w": "bishop",
+  "start": 3.64,
+  "end": 3.96
+ },
+ {
+  "w": "arrived",
+  "start": 3.96,
+  "end": 4.44
+ },
+ {
+  "w": "on",
+  "start": 4.44,
+  "end": 4.66
+ },
+ {
+  "w": "E3.",
+  "start": 4.66,
+  "end": 5.14
+ }
+]

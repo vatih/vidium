@@ -1,0 +1,67 @@
+[
+ {
+  "w": "One",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "quiet",
+  "start": 0.4,
+  "end": 0.8
+ },
+ {
+  "w": "squeeze,",
+  "start": 0.96,
+  "end": 1.76
+ },
+ {
+  "w": "and",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "not",
+  "start": 2.0,
+  "end": 2.16
+ },
+ {
+  "w": "a",
+  "start": 2.2,
+  "end": 2.24
+ },
+ {
+  "w": "single",
+  "start": 2.4,
+  "end": 2.72
+ },
+ {
+  "w": "check.",
+  "start": 2.88,
+  "end": 3.84
+ },
+ {
+  "w": "See",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "w": "you",
+  "start": 4.08,
+  "end": 4.16
+ },
+ {
+  "w": "next",
+  "start": 4.28,
+  "end": 4.4
+ },
+ {
+  "w": "game,",
+  "start": 4.48,
+  "end": 4.72
+ },
+ {
+  "w": "darlings.",
+  "start": 4.84,
+  "end": 5.68
+ }
+]

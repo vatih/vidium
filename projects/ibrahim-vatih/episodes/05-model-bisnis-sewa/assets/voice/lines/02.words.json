@@ -1,0 +1,162 @@
+[
+ {
+  "w": "Gini.",
+  "start": 0.0,
+  "end": 0.8
+ },
+ {
+  "w": "Barang",
+  "start": 0.88,
+  "end": 1.12
+ },
+ {
+  "w": "yang",
+  "start": 1.2,
+  "end": 1.28
+ },
+ {
+  "w": "kamu",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "w": "sewain",
+  "start": 1.6,
+  "end": 2.0
+ },
+ {
+  "w": "itu",
+  "start": 2.12,
+  "end": 2.24
+ },
+ {
+  "w": "kan",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "w": "ngga",
+  "start": 2.52,
+  "end": 2.64
+ },
+ {
+  "w": "hilang.",
+  "start": 2.8,
+  "end": 3.52
+ },
+ {
+  "w": "Kapan",
+  "start": 3.6,
+  "end": 3.92
+ },
+ {
+  "w": "pun,",
+  "start": 4.0,
+  "end": 4.52
+ },
+ {
+  "w": "bisa",
+  "start": 4.56,
+  "end": 4.72
+ },
+ {
+  "w": "dijual",
+  "start": 4.76,
+  "end": 5.12
+ },
+ {
+  "w": "lagi",
+  "start": 5.24,
+  "end": 5.52
+ },
+ {
+  "w": "sesuai",
+  "start": 5.64,
+  "end": 5.92
+ },
+ {
+  "w": "harga",
+  "start": 6.08,
+  "end": 6.24
+ },
+ {
+  "w": "pasar",
+  "start": 6.36,
+  "end": 6.56
+ },
+ {
+  "w": "saat",
+  "start": 6.64,
+  "end": 6.8
+ },
+ {
+  "w": "itu.",
+  "start": 6.88,
+  "end": 7.6
+ },
+ {
+  "w": "Jadi",
+  "start": 7.64,
+  "end": 8.08
+ },
+ {
+  "w": "yang",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "w": "benar-benar",
+  "start": 8.4,
+  "end": 8.8
+ },
+ {
+  "w": "kamu",
+  "start": 8.88,
+  "end": 9.04
+ },
+ {
+  "w": "keluarin",
+  "start": 9.12,
+  "end": 9.76
+ },
+ {
+  "w": "cuma",
+  "start": 9.84,
+  "end": 10.0
+ },
+ {
+  "w": "selisihnya.",
+  "start": 10.08,
+  "end": 11.16
+ },
+ {
+  "w": "Nilai",
+  "start": 11.2,
+  "end": 11.44
+ },
+ {
+  "w": "barang",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "w": "yang",
+  "start": 11.84,
+  "end": 11.92
+ },
+ {
+  "w": "menyusut,",
+  "start": 12.0,
+  "end": 12.76
+ },
+ {
+  "w": "alias",
+  "start": 12.8,
+  "end": 13.28
+ },
+ {
+  "w": "depresiasi.",
+  "start": 13.36,
+  "end": 14.64
+ }
+]

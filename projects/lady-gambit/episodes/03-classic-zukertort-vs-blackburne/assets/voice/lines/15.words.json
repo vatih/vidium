@@ -1,0 +1,47 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "captured",
+  "start": 0.4,
+  "end": 0.8
+ },
+ {
+  "w": "on",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "w": "c4,",
+  "start": 1.12,
+  "end": 1.96
+ },
+ {
+  "w": "and",
+  "start": 2.0,
+  "end": 2.16
+ },
+ {
+  "w": "White",
+  "start": 2.28,
+  "end": 2.4
+ },
+ {
+  "w": "took",
+  "start": 2.48,
+  "end": 2.64
+ },
+ {
+  "w": "back",
+  "start": 2.72,
+  "end": 2.96
+ },
+ {
+  "w": "immediately.",
+  "start": 3.04,
+  "end": 4.32
+ }
+]

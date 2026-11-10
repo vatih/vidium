@@ -1,0 +1,12 @@
+{
+ "theme": "lavender",
+ "piece_set": "kosal",
+ "head": {
+  "tag": "LONDON · 1883",
+  "title": "The Queen on b4",
+  "end_tag": "FINAL POSITION",
+  "end_line": "Blackburne resigns",
+  "hook": "This is the game where Zukertort *offered his queen on b4,* and taking it would have *lost on the spot.*"
+ },
+ "voice": "elevenlabs"
+}

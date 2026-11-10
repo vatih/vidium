@@ -1,0 +1,688 @@
+[
+ {
+  "text": "In this game, Petrosian gave up two exchanges, then offered his queen on h8 to finish it.",
+  "plies": [
+   0,
+   0
+  ]
+ },
+ {
+  "text": "Moscow, 1966, game ten of the world championship. Both sides chose quiet setups, knights to f3 and f6, pawns to g3 and g6, preparing fianchettos on the long diagonals.",
+  "plies": [
+   1,
+   4
+  ],
+  "cues": [
+   [
+    1,
+    "Both"
+   ],
+   [
+    4,
+    "g6,"
+   ]
+  ]
+ },
+ {
+  "text": "Petrosian added c4 to grab queenside space, the bishops settled on g7 and g2, and each king castled into safety.",
+  "plies": [
+   5,
+   9
+  ],
+  "cues": [
+   [
+    5,
+    "c4"
+   ],
+   [
+    7,
+    "settled"
+   ],
+   [
+    9,
+    "castled"
+   ]
+  ]
+ },
+ {
+  "text": "Spassky brought a knight to c6 to watch the d4 square, White developed his own to c3, and d6 opened the way for Black's light bishop.",
+  "plies": [
+   10,
+   12
+  ],
+  "cues": [
+   [
+    10,
+    "c6"
+   ],
+   [
+    11,
+    "c3,"
+   ],
+   [
+    12,
+    "d6"
+   ]
+  ]
+ },
+ {
+  "text": "Petrosian claimed the centre with d4. Black answered with a6, preparing b5 to attack the c4 pawn.",
+  "plies": [
+   13,
+   14
+  ],
+  "cues": [
+   [
+    13,
+    "d4."
+   ],
+   [
+    14,
+    "a6,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "preparing",
+    "arrow": [
+     "b7",
+     "b5"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Then d5 chased the knight away and gained space. It went to the edge on a5, but from there it eyed the same c4 pawn.",
+  "plies": [
+   15,
+   16
+  ],
+  "cues": [
+   [
+    15,
+    "d5"
+   ],
+   [
+    16,
+    "a5,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "chased",
+    "arrow": [
+     "d5",
+     "c6"
+    ],
+    "kind": "threat"
+   },
+   {
+    "at": "eyed",
+    "arrow": [
+     "a5",
+     "c4"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The knight dropped to d2 to guard c4, and it also threatened b4 to trap the black knight. Spassky stopped that with c5, which covered the b4 square.",
+  "plies": [
+   17,
+   18
+  ],
+  "cues": [
+   [
+    17,
+    "d2"
+   ],
+   [
+    18,
+    "c5,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "trap",
+    "arrow": [
+     "b2",
+     "b4"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The queen came to c2 to cover e4. Black locked the centre with e5, planning f5, and b3 made c4 fully secure, so the a5 knight had nothing left to attack.",
+  "plies": [
+   19,
+   21
+  ],
+  "cues": [
+   [
+    19,
+    "c2"
+   ],
+   [
+    20,
+    "e5,"
+   ],
+   [
+    21,
+    "b3"
+   ]
+  ]
+ },
+ {
+  "text": "Spassky's knight jumped to g4, clearing the way for his f-pawn. Petrosian grabbed more space with e4.",
+  "plies": [
+   22,
+   23
+  ],
+  "cues": [
+   [
+    22,
+    "g4,"
+   ],
+   [
+    23,
+    "e4."
+   ]
+  ]
+ },
+ {
+  "text": "Then came the planned break, f5. White took, and Black recaptured with the g-pawn, keeping two strong central pawns, though his king became more exposed.",
+  "plies": [
+   24,
+   26
+  ],
+  "cues": [
+   [
+    24,
+    "f5."
+   ],
+   [
+    25,
+    "took,"
+   ],
+   [
+    26,
+    "recaptured"
+   ]
+  ]
+ },
+ {
+  "text": "Petrosian rerouted a knight through d1, heading for e3 to blockade that pair. Spassky hit the queenside with b5 to open lines there.",
+  "plies": [
+   27,
+   28
+  ],
+  "cues": [
+   [
+    27,
+    "d1,"
+   ],
+   [
+    28,
+    "b5"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "heading",
+    "arrow": [
+     "d1",
+     "e3"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Next, f3 attacked the knight on g4. Instead of retreating, Black pushed e4, unleashing the bishop on g7 and threatening a check from d4.",
+  "plies": [
+   29,
+   30
+  ],
+  "cues": [
+   [
+    29,
+    "f3"
+   ],
+   [
+    30,
+    "e4,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "threatening",
+    "arrow": [
+     "g7",
+     "d4"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Petrosian answered with b2, offering to swap the dark-squared bishops. Black captured on f3, hitting the piece on g2, and it simply recaptured.",
+  "plies": [
+   31,
+   33
+  ],
+  "cues": [
+   [
+    31,
+    "b2,"
+   ],
+   [
+    32,
+    "captured"
+   ],
+   [
+    33,
+    "recaptured."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hitting",
+    "arrow": [
+     "f3",
+     "g2"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Black accepted the swap on b2, and White's queen landed on the long diagonal, aiming at Black's king. The knight jumped to e5 to hit f3.",
+  "plies": [
+   34,
+   36
+  ],
+  "cues": [
+   [
+    34,
+    "accepted"
+   ],
+   [
+    35,
+    "landed"
+   ],
+   [
+    36,
+    "e5"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "aiming",
+    "arrow": [
+     "b2",
+     "h8"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "The light bishop stepped back to e2. Spassky then pushed f4 to attack the kingside, but Stockfish preferred queen to f6, and the push handed White the edge.",
+  "plies": [
+   37,
+   38
+  ],
+  "cues": [
+   [
+    37,
+    "e2."
+   ],
+   [
+    38,
+    "f4"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attack",
+    "arrow": [
+     "f4",
+     "g3"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Petrosian captured on f4, hitting the knight on e5, though taking with the rook was stronger. The bishop came to h3, attacking the rook on f1.",
+  "plies": [
+   39,
+   40
+  ],
+  "cues": [
+   [
+    39,
+    "captured"
+   ],
+   [
+    40,
+    "h3,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attacking",
+    "arrow": [
+     "h3",
+     "f1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "He let the rook go and brought his knight to e3, keeping his threat to take on e5. Black grabbed the exchange on f1, the rook recaptured, and White got the better game anyway.",
+  "plies": [
+   41,
+   43
+  ],
+  "cues": [
+   [
+    41,
+    "e3,"
+   ],
+   [
+    42,
+    "grabbed"
+   ],
+   [
+    43,
+    "recaptured,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "threat",
+    "arrow": [
+     "f4",
+     "e5"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The knight retreated to g6 to escape the f-pawn. White's bishop headed to g4, aiming for e6 and a check on the king.",
+  "plies": [
+   44,
+   45
+  ],
+  "cues": [
+   [
+    44,
+    "g6"
+   ],
+   [
+    45,
+    "g4,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "aiming",
+    "arrow": [
+     "g4",
+     "e6"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Spassky then took the f4 pawn with his knight. That was the decisive mistake: queen to f6 would have held, and now White was close to winning.",
+  "plies": [
+   46,
+   46
+  ],
+  "cues": [
+   [
+    46,
+    "took"
+   ]
+  ]
+ },
+ {
+  "text": "Petrosian gave back a second exchange, capturing the knight with his rook, and Black recaptured. This cleared the way for the bishop check on e6.",
+  "plies": [
+   47,
+   48
+  ],
+  "cues": [
+   [
+    47,
+    "capturing"
+   ],
+   [
+    48,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop checked from e6, and Black blocked with the rook on f7, where it was now pinned to the king.",
+  "plies": [
+   49,
+   50
+  ],
+  "cues": [
+   [
+    49,
+    "checked"
+   ],
+   [
+    50,
+    "blocked"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pinned",
+    "arrow": [
+     "e6",
+     "g8"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The knight headed to e4, planning to jump to d6 or g5 and pile onto that stuck rook. Black's queen came to h4 to attack it.",
+  "plies": [
+   51,
+   52
+  ],
+  "cues": [
+   [
+    51,
+    "e4,"
+   ],
+   [
+    52,
+    "h4"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "planning",
+    "arrow": [
+     "e4",
+     "d6"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "White's knight took d6 and attacked the rook a second time. The queen checked from g5, also hitting the knight on e3.",
+  "plies": [
+   53,
+   54
+  ],
+  "cues": [
+   [
+    53,
+    "took"
+   ],
+   [
+    54,
+    "checked"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attacked",
+    "arrow": [
+     "d6",
+     "f7"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The king stepped into the corner on h1. Now White threatened to take on f7 with a mating attack, so Black added a defender with the rook on a7.",
+  "plies": [
+   55,
+   56
+  ],
+  "cues": [
+   [
+    55,
+    "h1."
+   ],
+   [
+    56,
+    "a7."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "threatened",
+    "arrow": [
+     "e6",
+     "f7"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "White took on f7 with check anyway, and the other rook recaptured. That pulled it onto f7, so the d6 knight could later capture it with check.",
+  "plies": [
+   57,
+   58
+  ],
+  "cues": [
+   [
+    57,
+    "f7"
+   ],
+   [
+    58,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "Then the final blow: queen to h8, check, offered along the long diagonal. Spassky resigned.",
+  "plies": [
+   59,
+   59
+  ],
+  "cues": [
+   [
+    59,
+    "h8,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "blow:",
+    "key": [
+     "h8"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "Why resign? Taking the queen walked straight into a knight fork.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "fork",
+    "arrow": [
+     "d6",
+     "f7"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "If the king had captured on h8, the knight would check from f7, hitting the queen too. The king would step aside, and the knight would win her on g5.",
+  "plies": [
+   60,
+   63
+  ],
+  "cues": [
+   [
+    60,
+    "h8,"
+   ],
+   [
+    61,
+    "f7,"
+   ],
+   [
+    62,
+    "aside,"
+   ],
+   [
+    63,
+    "g5."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hitting",
+    "arrow": [
+     "f7",
+     "g5"
+    ],
+    "kind": "threat"
+   }
+  ],
+  "whatif": "Kxh8 Nxf7+ Kg7 Nxg5"
+ },
+ {
+  "text": "Back in the real game, White would end up a whole piece ahead, so Spassky stopped there.",
+  "plies": [
+   0,
+   0
+  ],
+  "rewind": true
+ },
+ {
+  "text": "Two exchanges given, then a queen offer to end it. See you next game, darlings.",
+  "plies": [
+   0,
+   0
+  ]
+ }
+]

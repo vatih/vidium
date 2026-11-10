@@ -1,0 +1,142 @@
+[
+ {
+  "w": "She",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "w": "stepped",
+  "start": 0.28,
+  "end": 0.6
+ },
+ {
+  "w": "back",
+  "start": 0.6,
+  "end": 0.9
+ },
+ {
+  "w": "to",
+  "start": 0.9,
+  "end": 1.1
+ },
+ {
+  "w": "C2,",
+  "start": 1.1,
+  "end": 1.6
+ },
+ {
+  "w": "the",
+  "start": 2.22,
+  "end": 2.38
+ },
+ {
+  "w": "knight",
+  "start": 2.38,
+  "end": 2.64
+ },
+ {
+  "w": "retreated",
+  "start": 2.64,
+  "end": 3.2
+ },
+ {
+  "w": "to",
+  "start": 3.2,
+  "end": 3.34
+ },
+ {
+  "w": "B8",
+  "start": 3.34,
+  "end": 3.9
+ },
+ {
+  "w": "to",
+  "start": 3.9,
+  "end": 4.12
+ },
+ {
+  "w": "reroute,",
+  "start": 4.12,
+  "end": 4.64
+ },
+ {
+  "w": "a",
+  "start": 5.24,
+  "end": 5.34
+ },
+ {
+  "w": "rook",
+  "start": 5.34,
+  "end": 5.62
+ },
+ {
+  "w": "moved",
+  "start": 5.62,
+  "end": 5.9
+ },
+ {
+  "w": "to",
+  "start": 5.9,
+  "end": 6.12
+ },
+ {
+  "w": "E1",
+  "start": 6.12,
+  "end": 6.56
+ },
+ {
+  "w": "to",
+  "start": 6.56,
+  "end": 6.76
+ },
+ {
+  "w": "support",
+  "start": 6.76,
+  "end": 7.04
+ },
+ {
+  "w": "the",
+  "start": 7.04,
+  "end": 7.24
+ },
+ {
+  "w": "coming",
+  "start": 7.24,
+  "end": 7.46
+ },
+ {
+  "w": "break,",
+  "start": 7.46,
+  "end": 7.8
+ },
+ {
+  "w": "and",
+  "start": 8.28,
+  "end": 8.46
+ },
+ {
+  "w": "the",
+  "start": 8.46,
+  "end": 8.56
+ },
+ {
+  "w": "knight",
+  "start": 8.56,
+  "end": 8.88
+ },
+ {
+  "w": "reappeared",
+  "start": 8.88,
+  "end": 9.6
+ },
+ {
+  "w": "on",
+  "start": 9.6,
+  "end": 9.76
+ },
+ {
+  "w": "C6.",
+  "start": 9.76,
+  "end": 10.46
+ }
+]

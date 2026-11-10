@@ -1,0 +1,87 @@
+[
+ {
+  "w": "Back",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "in",
+  "start": 0.32,
+  "end": 0.36
+ },
+ {
+  "w": "the",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "w": "real",
+  "start": 0.56,
+  "end": 0.72
+ },
+ {
+  "w": "game,",
+  "start": 0.8,
+  "end": 1.36
+ },
+ {
+  "w": "White",
+  "start": 1.44,
+  "end": 1.6
+ },
+ {
+  "w": "would",
+  "start": 1.68,
+  "end": 1.76
+ },
+ {
+  "w": "end",
+  "start": 1.84,
+  "end": 2.0
+ },
+ {
+  "w": "up",
+  "start": 2.08,
+  "end": 2.16
+ },
+ {
+  "w": "a",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "w": "whole",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "w": "piece",
+  "start": 2.8,
+  "end": 2.96
+ },
+ {
+  "w": "ahead,",
+  "start": 3.04,
+  "end": 3.8
+ },
+ {
+  "w": "so",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "w": "Spassky",
+  "start": 4.08,
+  "end": 4.64
+ },
+ {
+  "w": "stopped",
+  "start": 4.72,
+  "end": 5.04
+ },
+ {
+  "w": "there.",
+  "start": 5.12,
+  "end": 5.92
+ }
+]

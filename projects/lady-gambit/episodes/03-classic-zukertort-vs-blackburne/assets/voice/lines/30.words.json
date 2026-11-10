@@ -1,0 +1,97 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "covered",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "w": "e5",
+  "start": 0.88,
+  "end": 1.44
+ },
+ {
+  "w": "with",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "w": "a",
+  "start": 1.68,
+  "end": 1.76
+ },
+ {
+  "w": "rook",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "w": "from",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "w": "c8,",
+  "start": 2.48,
+  "end": 3.36
+ },
+ {
+  "w": "and",
+  "start": 3.44,
+  "end": 3.52
+ },
+ {
+  "w": "White",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "w": "crashed",
+  "start": 3.92,
+  "end": 4.32
+ },
+ {
+  "w": "into",
+  "start": 4.4,
+  "end": 4.64
+ },
+ {
+  "w": "f8",
+  "start": 4.8,
+  "end": 5.12
+ },
+ {
+  "w": "with",
+  "start": 5.16,
+  "end": 5.2
+ },
+ {
+  "w": "the",
+  "start": 5.28,
+  "end": 5.36
+ },
+ {
+  "w": "other",
+  "start": 5.44,
+  "end": 5.6
+ },
+ {
+  "w": "one,",
+  "start": 5.68,
+  "end": 6.12
+ },
+ {
+  "w": "giving",
+  "start": 6.16,
+  "end": 6.4
+ },
+ {
+  "w": "check.",
+  "start": 6.48,
+  "end": 7.36
+ }
+]

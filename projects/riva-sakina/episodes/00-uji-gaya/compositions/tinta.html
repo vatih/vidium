@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    #tn-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+  </style>
+  <div data-hf-id="hf-9bm0" id="root" data-composition-id="tinta" data-width="1920" data-height="1080" data-layout-allow-overflow>
+    <svg data-hf-id="hf-4llu" id="tn-svg" viewBox="0 0 1920 1080" aria-hidden="true">
+      <defs data-hf-id="hf-mh0t">
+        <!-- tepi tinta yang meresap ke serat kertas -->
+        <filter data-hf-id="hf-2hbx" id="tn-bleed" x="-30%" y="-30%" width="160%" height="160%">
+          <feTurbulence data-hf-id="hf-d3eh" type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="12" result="n"/>
+          <feDisplacementMap data-hf-id="hf-ia7d" in="SourceGraphic" in2="n" scale="90" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+      <g data-hf-id="hf-qsvz" filter="url(#tn-bleed)" fill="#2A1E14">
+        <circle data-hf-id="hf-wkfo" id="tn-b1" cx="1240" cy="420" r="520"/>
+        <circle data-hf-id="hf-q7vc" id="tn-b2" cx="640" cy="640" r="560"/>
+        <circle data-hf-id="hf-xqm2" id="tn-b3" cx="1560" cy="860" r="420"/>
+        <circle data-hf-id="hf-l863" id="tn-b4" cx="300" cy="200" r="380"/>
+        <circle data-hf-id="hf-e662" id="tn-b5" cx="980" cy="980" r="400"/>
+      </g>
+      <!-- tetesan kecil di depan tinta -->
+      <g data-hf-id="hf-sjg4" fill="#2A1E14">
+        <circle data-hf-id="hf-iplr" id="tn-d1" cx="1420" cy="250" r="18"/>
+        <circle data-hf-id="hf-69xx" id="tn-d2" cx="520" cy="860" r="12"/>
+        <circle data-hf-id="hf-6dn2" id="tn-d3" cx="1720" cy="560" r="9"/>
+      </g>
+    </svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const blobs = ["#tn-b1", "#tn-b2", "#tn-b3", "#tn-b4", "#tn-b5"];
+    const drops = ["#tn-d1", "#tn-d2", "#tn-d3"];
+    tl.fromTo(drops, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.25, ease: "power2.out", stagger: 0.06 }, 0);
+    // tinta menyebar menutup halaman
+    tl.fromTo(blobs, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1.7, duration: 0.95, ease: "power2.in", stagger: 0.07 }, 0.05);
+    tl.to(drops, { opacity: 0, duration: 0.2 }, 0.9);
+    // lalu surut, membuka halaman berikutnya
+    tl.fromTo(blobs, { scale: 1.7 }, { immediateRender: false, scale: 0, duration: 0.85, ease: "power2.inOut", stagger: { each: 0.06, from: "end" } }, 1.1);
+    window.__timelines["tinta"] = tl;
+  </script>
+</template>

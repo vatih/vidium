@@ -1,0 +1,207 @@
+<template>
+  <style>
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/cormorant-garamond.woff2") format("woff2"); font-weight: 300 700; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/cormorant-garamond-italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; }
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora.woff2") format("woff2"); font-weight: 400 700; }
+    @font-face { font-family: "Amiri"; src: url("assets/fonts/amiri-arabic-700.woff2") format("woff2"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #EADBB8; }
+    #bg-paper { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 70% at 50% 48%, #EFE3C4 0%, #EADBB8 45%, #D9C69C 78%, #B9A274 100%); }
+    .bg-full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    #bg-tex { mix-blend-mode: multiply; }
+    #bg-win { position: absolute; left: 140px; top: 100px; width: 1640px; height: 700px; overflow: hidden; }
+    #bg-scene { position: absolute; left: 0; top: 0; width: 1640px; height: 700px; overflow: visible; }
+    #bg-wintex { position: absolute; left: 0; top: 0; width: 1640px; height: 700px; mix-blend-mode: multiply; opacity: .55; }
+    #bg-ar { position: absolute; right: 70px; top: 46px; direction: rtl; font: 700 64px/1 "Amiri", serif; color: #F1D38A; }
+    #bg-arlat { position: absolute; right: 72px; top: 128px; font: italic 500 30px/1 "Cormorant Garamond", serif; color: #E7D3A0; letter-spacing: .04em; }
+    #bg-name { position: absolute; left: 0; width: 1920px; top: 846px; text-align: center; font: 600 66px/1 "Cormorant Garamond", serif; color: #2A1E14; letter-spacing: .08em; }
+    #bg-date { position: absolute; left: 0; width: 1920px; top: 926px; text-align: center; font: 600 25px/1 "Lora", serif; color: #A8321E; letter-spacing: .28em; }
+    .bg-gold { fill: none; stroke: #C9A14A; stroke-linejoin: round; stroke-linecap: round; }
+    .bg-ink { stroke: #2A1E14; stroke-width: 2; stroke-linejoin: round; }
+  </style>
+  <div data-hf-id="hf-ul8a" id="root" data-composition-id="baghdad" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-0cx5" id="bg-paper"></div>
+    <svg data-hf-id="hf-5bwi" id="bg-tex" class="bg-full" viewBox="0 0 1920 1080" aria-hidden="true">
+      <filter data-hf-id="hf-yszb" id="bg-grain"><feTurbulence data-hf-id="hf-2j96" type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="4"/><feColorMatrix data-hf-id="hf-aabu" values="0 0 0 0 .45  0 0 0 0 .34  0 0 0 0 .2  0 0 0 .55 0"/></filter>
+      <filter data-hf-id="hf-dak1" id="bg-stain"><feTurbulence data-hf-id="hf-ou0b" type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="4" seed="9"/><feColorMatrix data-hf-id="hf-uz10" values="0 0 0 0 .55  0 0 0 0 .4  0 0 0 0 .2  0 0 0 1.1 -.45"/></filter>
+      <rect data-hf-id="hf-awp1" width="1920" height="1080" filter="url(#bg-stain)" opacity=".35"/>
+      <rect data-hf-id="hf-7cxg" width="1920" height="1080" filter="url(#bg-grain)" opacity=".5"/>
+    </svg>
+
+    <!-- bingkai halaman (sudah tergambar di pembuka) -->
+    <svg data-hf-id="hf-2dci" id="bg-frame" class="bg-full" viewBox="0 0 1920 1080" aria-hidden="true">
+      <rect data-hf-id="hf-0sk3" class="bg-gold" x="56" y="48" width="1808" height="984" stroke-width="5"/>
+      <rect data-hf-id="hf-wdpe" class="bg-gold" x="74" y="66" width="1772" height="948" stroke-width="2"/>
+      <rect data-hf-id="hf-fgec" x="84" y="76" width="1752" height="928" fill="none" stroke="#2A1E14" stroke-width="1.2" opacity=".55"/>
+    </svg>
+
+    <!-- jendela ilustrasi berlapis -->
+    <div data-hf-id="hf-nkql" id="bg-win">
+      <svg data-hf-id="hf-nmv6" id="bg-scene" viewBox="0 0 1640 700" aria-hidden="true">
+        <defs data-hf-id="hf-mh0t">
+          <linearGradient data-hf-id="hf-5zoz" id="bg-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop data-hf-id="hf-weo5" offset="0" stop-color="#141A2B"/><stop data-hf-id="hf-e9i1" offset=".42" stop-color="#1F3A6B"/>
+            <stop data-hf-id="hf-cqqz" offset=".72" stop-color="#6F6A8C"/><stop data-hf-id="hf-h64q" offset=".9" stop-color="#D8A866"/>
+          </linearGradient>
+          <pattern data-hf-id="hf-4nam" id="bg-merlon" width="26" height="16" patternUnits="userSpaceOnUse">
+            <rect data-hf-id="hf-p9pq" x="0" y="0" width="15" height="16" fill="#C9A26A" stroke="#2A1E14" stroke-width="1.5"/>
+          </pattern>
+          <pattern data-hf-id="hf-rmbg" id="bg-merlon2" width="22" height="12" patternUnits="userSpaceOnUse">
+            <rect data-hf-id="hf-qu77" x="0" y="0" width="12" height="12" fill="#B38A55" stroke="#2A1E14" stroke-width="1.3"/>
+          </pattern>
+        </defs>
+
+        <!-- L1 langit -->
+        <g data-hf-id="hf-shry" id="bg-l1">
+          <rect data-hf-id="hf-smu3" x="-60" y="0" width="1800" height="560" fill="url(#bg-sky)"/>
+          <g data-hf-id="hf-jowb" fill="#F1D38A">
+            <path data-hf-id="hf-yly4" id="bg-st1" d="M220 90 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+            <path data-hf-id="hf-c7qu" id="bg-st2" d="M470 160 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+            <path data-hf-id="hf-vfsd" id="bg-st3" d="M760 70 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+            <path data-hf-id="hf-5hcv" id="bg-st4" d="M1180 300 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+            <path data-hf-id="hf-0qbp" id="bg-st5" d="M120 230 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+            <path data-hf-id="hf-58n2" id="bg-st6" d="M640 240 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+            <path data-hf-id="hf-bywt" id="bg-st7" d="M890 210 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+            <path data-hf-id="hf-m5fw" id="bg-st8" d="M330 40 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+          </g>
+          <!-- bulan sabit -->
+          <path data-hf-id="hf-i4r2" transform="translate(1250,190)" d="M0 -46 A46 46 0 1 0 0 46 A58 58 0 0 1 0 -46 Z" fill="#F1D38A" stroke="#C9A14A" stroke-width="2"/>
+        </g>
+
+        <!-- L2 bukit jauh -->
+        <g data-hf-id="hf-ojnx" id="bg-l2">
+          <path data-hf-id="hf-dov4" d="M-80 470 C 80 410, 200 430, 330 395 S 600 420, 760 380 S 1060 410, 1220 372 S 1520 405, 1760 380 L1760 560 L-80 560 Z" fill="#53607E" stroke="#2A1E14" stroke-width="1.5" opacity=".9"/>
+          <path data-hf-id="hf-cq77" d="M-80 500 C 140 460, 300 480, 480 450 S 820 480, 1000 452 S 1380 478, 1760 448 L1760 560 L-80 560 Z" fill="#6D6A7E" stroke="#2A1E14" stroke-width="1.5"/>
+        </g>
+
+        <!-- L3 Kota Bundar: istana Kubah Hijau di tengah, tembok berlapis -->
+        <g data-hf-id="hf-ns04" id="bg-l3">
+          <!-- bangunan di balik tembok -->
+          <rect data-hf-id="hf-99i6" class="bg-ink" x="560" y="402" width="120" height="80" fill="#D4B27A"/>
+          <rect data-hf-id="hf-mann" class="bg-ink" x="690" y="380" width="90" height="102" fill="#B98F57"/>
+          <rect data-hf-id="hf-zfva" class="bg-ink" x="1090" y="392" width="110" height="90" fill="#B98F57"/>
+          <rect data-hf-id="hf-l5u4" class="bg-ink" x="1210" y="412" width="130" height="70" fill="#D4B27A"/>
+          <!-- masjid al-Manshur (atap datar) di samping istana -->
+          <rect data-hf-id="hf-koh7" class="bg-ink" x="790" y="372" width="96" height="110" fill="#E3C995"/>
+          <g data-hf-id="hf-8qax" fill="none" stroke="#2A1E14" stroke-width="1.5"><path data-hf-id="hf-hyi6" d="M808 482 v-44 a12 12 0 0 1 24 0 v44"/><path data-hf-id="hf-jzwk" d="M846 482 v-44 a12 12 0 0 1 24 0 v44"/></g>
+          <!-- istana + Kubah Hijau -->
+          <rect data-hf-id="hf-yclk" class="bg-ink" x="896" y="300" width="186" height="182" fill="#E3C995"/>
+          <path data-hf-id="hf-uvu7" class="bg-ink" d="M896 300 h186 v-18 h-186 z" fill="#C9A14A"/>
+          <path data-hf-id="hf-z48t" class="bg-ink" d="M902 282 C 902 180, 1076 180, 1076 282 Z" fill="#3E6B4E"/>
+          <path data-hf-id="hf-1ply" d="M930 268 C 940 214, 990 196, 1010 200" fill="none" stroke="#7FA486" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+          <path data-hf-id="hf-f19f" class="bg-ink" d="M989 190 v-34" stroke-width="3" fill="none"/>
+          <circle data-hf-id="hf-yt58" cx="989" cy="150" r="8" fill="#F1D38A" stroke="#2A1E14" stroke-width="1.5"/>
+          <g data-hf-id="hf-ipjr" fill="#1F3A6B" stroke="#2A1E14" stroke-width="1.5"><path data-hf-id="hf-03jz" d="M922 400 v-46 a14 14 0 0 1 28 0 v46z"/><path data-hf-id="hf-ng9v" d="M975 400 v-46 a14 14 0 0 1 28 0 v46z"/><path data-hf-id="hf-txdt" d="M1028 400 v-46 a14 14 0 0 1 28 0 v46z"/></g>
+          <!-- tembok dalam -->
+          <rect data-hf-id="hf-6hp7" x="-80" y="466" width="1840" height="16" fill="url(#bg-merlon)"/>
+          <rect data-hf-id="hf-jg5n" class="bg-ink" x="-80" y="482" width="1840" height="78" fill="#C9A26A"/>
+          <path data-hf-id="hf-6moc" d="M-80 520 H1760" stroke="#A9834F" stroke-width="1.5" stroke-dasharray="40 18"/>
+          <!-- menara berbenteng (puncak bergerigi) -->
+          <g data-hf-id="hf-rtlk" fill="#BC965E" stroke="#2A1E14" stroke-width="2">
+            <rect data-hf-id="hf-4gzm" x="120" y="450" width="68" height="110"/><rect data-hf-id="hf-j7n6" x="380" y="450" width="68" height="110"/>
+            <rect data-hf-id="hf-adxf" x="640" y="450" width="68" height="110"/><rect data-hf-id="hf-g4j1" x="1270" y="450" width="68" height="110"/>
+            <rect data-hf-id="hf-u8nm" x="1530" y="450" width="68" height="110"/>
+          </g>
+          <g data-hf-id="hf-275r" fill="url(#bg-merlon)">
+            <rect data-hf-id="hf-b3qc" x="116" y="434" width="80" height="16"/><rect data-hf-id="hf-fpj8" x="376" y="434" width="80" height="16"/>
+            <rect data-hf-id="hf-mx0x" x="636" y="434" width="80" height="16"/><rect data-hf-id="hf-v05v" x="1266" y="434" width="80" height="16"/>
+            <rect data-hf-id="hf-2rs0" x="1526" y="434" width="80" height="16"/>
+          </g>
+          <g data-hf-id="hf-sjg4" fill="#2A1E14">
+            <path data-hf-id="hf-2v1x" d="M148 500 v-16 a6 6 0 0 1 12 0 v16z"/><path data-hf-id="hf-1qzo" d="M408 500 v-16 a6 6 0 0 1 12 0 v16z"/>
+            <path data-hf-id="hf-hvfk" d="M668 500 v-16 a6 6 0 0 1 12 0 v16z"/><path data-hf-id="hf-0hd0" d="M1298 500 v-16 a6 6 0 0 1 12 0 v16z"/>
+            <path data-hf-id="hf-dran" d="M1558 500 v-16 a6 6 0 0 1 12 0 v16z"/>
+          </g>
+          <!-- gerbang -->
+          <path data-hf-id="hf-w1qp" class="bg-ink" d="M920 560 v-128 h140 v128 z" fill="#D4B27A"/>
+          <path data-hf-id="hf-fyz7" class="bg-ink" d="M920 432 h140 v-14 h-140z" fill="#C9A14A"/>
+          <path data-hf-id="hf-nekf" class="bg-ink" d="M958 560 v-62 a32 32 0 0 1 64 0 v62z" fill="#2A1E14"/>
+          <path data-hf-id="hf-1dxs" d="M948 560 v-64 a42 42 0 0 1 84 0 v64" fill="none" stroke="#C9A14A" stroke-width="3"/>
+          <!-- tembok luar, lebih rendah -->
+          <rect data-hf-id="hf-bm16" x="-80" y="548" width="1840" height="12" fill="url(#bg-merlon2)"/>
+          <rect data-hf-id="hf-mos5" class="bg-ink" x="-80" y="560" width="1840" height="40" fill="#B38A55"/>
+        </g>
+
+        <!-- L4 Sungai Tigris + perahu -->
+        <g data-hf-id="hf-b9hn" id="bg-l4">
+          <rect data-hf-id="hf-2y5x" x="-80" y="598" width="1900" height="110" fill="#1F3A6B" stroke="#2A1E14" stroke-width="2"/>
+          <g data-hf-id="hf-c8fn" id="bg-rip" fill="none" stroke="#C9A14A" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="34 46" opacity=".85">
+            <path data-hf-id="hf-lnjb" d="M-80 626 H1820"/><path data-hf-id="hf-omsc" d="M-40 652 H1820" stroke-dasharray="22 58"/><path data-hf-id="hf-n0pe" d="M-80 680 H1820" stroke-dasharray="46 40"/>
+          </g>
+          <g data-hf-id="hf-k2g4" id="bg-boat" transform="translate(420,610)">
+            <g data-hf-id="hf-vera">
+              <path data-hf-id="hf-ivbh" d="M-70 18 Q 0 44 70 18 L58 34 Q 0 52 -58 34 Z" fill="#7A4A2A" stroke="#2A1E14" stroke-width="2"/>
+              <path data-hf-id="hf-76fj" d="M-4 22 V-74" stroke="#2A1E14" stroke-width="3"/>
+              <path data-hf-id="hf-mpr2" d="M-2 -70 Q 52 -30 46 14 L-2 14 Z" fill="#F3E8CC" stroke="#2A1E14" stroke-width="2"/>
+              <path data-hf-id="hf-aabw" d="M-2 -70 Q 52 -30 46 14" fill="none" stroke="#A8321E" stroke-width="3"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- L5 pohon kurma di depan -->
+        <g data-hf-id="hf-n51d" id="bg-l5" fill="#24402F" stroke="#2A1E14" stroke-width="2" stroke-linejoin="round">
+          <g data-hf-id="hf-br93" transform="translate(70,700)">
+            <path data-hf-id="hf-0mse" d="M-6 0 C -2 -120, 8 -240, 18 -330 L30 -330 C 22 -240, 14 -120, 12 0 Z" fill="#5B3E25"/>
+            <path data-hf-id="hf-rkjj" d="M24 -330 C -40 -360, -100 -330, -140 -280 C -80 -320, -30 -330, 24 -326 Z"/>
+            <path data-hf-id="hf-d022" d="M24 -330 C 80 -370, 150 -350, 190 -300 C 130 -330, 80 -334, 24 -326 Z"/>
+            <path data-hf-id="hf-k1xz" d="M24 -330 C -20 -400, -70 -420, -120 -410 C -60 -390, -20 -370, 24 -328 Z"/>
+            <path data-hf-id="hf-3bcc" d="M24 -330 C 60 -410, 120 -430, 160 -420 C 110 -400, 70 -370, 24 -328 Z"/>
+            <path data-hf-id="hf-k7fz" d="M24 -330 C 10 -380, 30 -430, 40 -450 C 44 -410, 40 -370, 26 -328 Z"/>
+          </g>
+          <g data-hf-id="hf-i2ip" transform="translate(1590,700) scale(-1.1,1.1)">
+            <path data-hf-id="hf-4v9e" d="M-6 0 C -2 -120, 8 -240, 18 -330 L30 -330 C 22 -240, 14 -120, 12 0 Z" fill="#5B3E25"/>
+            <path data-hf-id="hf-rglb" d="M24 -330 C -40 -360, -100 -330, -140 -280 C -80 -320, -30 -330, 24 -326 Z"/>
+            <path data-hf-id="hf-j6mm" d="M24 -330 C 80 -370, 150 -350, 190 -300 C 130 -330, 80 -334, 24 -326 Z"/>
+            <path data-hf-id="hf-re8n" d="M24 -330 C -20 -400, -70 -420, -120 -410 C -60 -390, -20 -370, 24 -328 Z"/>
+            <path data-hf-id="hf-bwzo" d="M24 -330 C 60 -410, 120 -430, 160 -420 C 110 -400, 70 -370, 24 -328 Z"/>
+          </g>
+        </g>
+      </svg>
+      <svg data-hf-id="hf-sqkr" id="bg-wintex" viewBox="0 0 1640 700" aria-hidden="true">
+        <filter data-hf-id="hf-hee7" id="bg-grain2"><feTurbulence data-hf-id="hf-hn5c" type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="21"/><feColorMatrix data-hf-id="hf-mfqh" values="0 0 0 0 .5  0 0 0 0 .4  0 0 0 0 .25  0 0 0 .5 0"/></filter>
+        <rect data-hf-id="hf-nycg" width="1640" height="700" filter="url(#bg-grain2)"/>
+      </svg>
+      <div data-hf-id="hf-l1ox" id="bg-ar">مدينة السلام</div>
+      <div data-hf-id="hf-oatg" id="bg-arlat">Madinat as-Salam</div>
+    </div>
+
+    <!-- bingkai jendela + kartusy -->
+    <svg data-hf-id="hf-i3pz" id="bg-fr2" class="bg-full" viewBox="0 0 1920 1080" aria-hidden="true">
+      <rect data-hf-id="hf-blub" class="bg-gold" x="134" y="94" width="1652" height="712" stroke-width="5"/>
+      <rect data-hf-id="hf-vsfq" class="bg-gold" x="124" y="84" width="1672" height="732" stroke-width="1.5"/>
+      <path data-hf-id="hf-usac" id="bg-cart" d="M600 912 L652 846 H1268 L1320 912 L1268 978 H652 Z" fill="#F3E8CC" stroke="#C9A14A" stroke-width="3.5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <path data-hf-id="hf-tksh" id="bg-cart2" d="M622 912 L664 858 H1256 L1298 912 L1256 966 H664 Z" fill="none" stroke="#2A1E14" stroke-width="1.2" opacity=".6" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <g data-hf-id="hf-cncr" id="bg-cdots" fill="#A8321E" opacity="0"><circle data-hf-id="hf-v9x8" cx="600" cy="912" r="6"/><circle data-hf-id="hf-0430" cx="1320" cy="912" r="6"/></g>
+    </svg>
+    <div data-hf-id="hf-hcrv" id="bg-name">Baghdad</div>
+    <div data-hf-id="hf-45i0" id="bg-date">145 H · 762 M</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 9.0;
+    // parallax: makin dekat, makin jauh bergeser
+    tl.fromTo("#bg-l1", { x: 0 }, { x: -18, duration: D, ease: "none" }, 0);
+    tl.fromTo("#bg-l2", { x: 0 }, { x: -40, duration: D, ease: "none" }, 0);
+    tl.fromTo("#bg-l3", { x: 0 }, { x: -72, duration: D, ease: "none" }, 0);
+    tl.fromTo("#bg-l4", { x: 0 }, { x: -110, duration: D, ease: "none" }, 0);
+    tl.fromTo("#bg-l5", { x: 30 }, { x: -150, duration: D, ease: "none" }, 0);
+    tl.fromTo("#bg-scene", { scale: 1.05, transformOrigin: "50% 70%" }, { scale: 1.0, duration: D, ease: "power1.out" }, 0);
+    // air & perahu
+    tl.fromTo("#bg-rip", { strokeDashoffset: 0 }, { strokeDashoffset: -160, duration: D, ease: "none" }, 0);
+    tl.fromTo("#bg-boat", { x: 0 }, { x: 260, duration: D, ease: "none" }, 0);
+    tl.fromTo("#bg-boat > g", { rotation: -2, transformOrigin: "50% 100%" }, { rotation: 2, duration: 1.5, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0);
+    // bintang berkelip
+    ["#bg-st1", "#bg-st3", "#bg-st5", "#bg-st7"].forEach((s, i) => {
+      tl.fromTo(s, { opacity: 1 }, { opacity: 0.35, duration: 0.9 + i * 0.15, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0.2 * i);
+    });
+    // kartusy tergambar, lalu nama kota
+    tl.fromTo("#bg-cart", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut" }, 1.3);
+    tl.fromTo("#bg-cart2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut" }, 1.45);
+    tl.fromTo("#bg-cdots", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 2.2);
+    tl.fromTo("#bg-name", { opacity: 0, y: 14, filter: "blur(4px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.9, ease: "power2.out" }, 1.7);
+    tl.fromTo("#bg-date", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 1.0, ease: "power2.out" }, 2.1);
+    // nama Arab di langit
+    tl.fromTo("#bg-ar", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 1.2, ease: "power2.out" }, 2.9);
+    tl.fromTo("#bg-arlat", { opacity: 0 }, { opacity: 0.9, duration: 1.0, ease: "power1.out" }, 3.4);
+    window.__timelines["baghdad"] = tl;
+  </script>
+</template>

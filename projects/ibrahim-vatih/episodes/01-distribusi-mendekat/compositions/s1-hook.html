@@ -1,0 +1,110 @@
+<!doctype html>
+<!--
+  Scene 1 (3D hook): the warung at dusk, three glowing ad billboards behind it, coins streaming
+  from the shop into the billboards. On "Ngga selalu." the stamp slams, the coins drop, the camera jolts.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #10131c; }
+      #s1-root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #10131c; font-family: "Open Sans", sans-serif; }
+      #s1-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #s1-shade { position: absolute; left: 0; right: 0; top: 0; height: 1080px; background: linear-gradient(#10131c 0%, rgba(16,19,28,.92) 45%, rgba(16,19,28,0) 100%); }
+      #s1-grid { position: absolute; inset: -60px; background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 60px 60px; }
+      #s1-kicker { position: absolute; left: 90px; top: 240px; color: #ff7a1a; font: 700 30px "Open Sans"; letter-spacing: .32em; }
+      #s1-head { position: absolute; left: 90px; top: 300px; width: 900px; color: #fff; font: 900 120px/1.02 "Rubik"; letter-spacing: -.02em; text-transform: uppercase; }
+      #s1-head .acc { color: #ff7a1a; }
+      #s1-stamp { position: absolute; left: 90px; top: 720px; padding: 22px 44px; background: #ffc83d; color: #10131c; font: 900 88px/1 "Rubik"; border-radius: 18px; transform-origin: 20% 50%; box-shadow: 0 14px 0 rgba(0,0,0,.35); }
+      #s1-foot { position: absolute; left: 0; right: 0; top: 1254px; text-align: center; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+      #s1-foot b { display: block; font: 700 30px/1.2 "Rubik"; }
+      #s1-foot span { display: block; font: 400 28px/1.2 "Open Sans"; opacity: .85; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-wxob" id="s1-root" data-composition-id="s1" data-start="0" data-duration="4.52" data-width="1080" data-height="1920">
+      <canvas data-hf-id="hf-ek32" id="s1-canvas" class="clip" data-start="0" data-duration="4.52" data-track-index="1"></canvas>
+      <div data-hf-id="hf-1pst" id="s1-shade"></div>
+      <div data-hf-id="hf-9btm" id="s1-grid"></div>
+      <div data-hf-id="hf-tkq3" id="s1-kicker">CATATAN BISNIS</div>
+      <div data-hf-id="hf-adz5" id="s1-head">Jualan itu<br data-hf-id="hf-x5px" />mahalnya di<br data-hf-id="hf-rsrt" /><span data-hf-id="hf-nou5" class="acc">marketing?</span></div>
+      <div data-hf-id="hf-ig1u" id="s1-stamp">Ngga selalu.</div>
+      <div data-hf-id="hf-t00i" id="s1-foot"><b data-hf-id="hf-i8ph">Ibrahim Vatih</b><span data-hf-id="hf-w28n">vatih.com / @vatih</span></div>
+    </div>
+
+    <script>
+      (function () {
+        const C = { a: 0.2, b: 3.22 };
+        const duration = 4.52;
+        const clock = { t: 0 };
+        const host = (window.__s1 = { C, duration, clock, render: null });
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["s1"] = new Promise((resolve) => (host.ready = resolve));
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(clock, { t: 0 }, { t: duration, duration, ease: "none", onUpdate: () => host.render && host.render(clock.t) }, 0);
+        tl.fromTo("#s1-grid", { y: 0 }, { y: 60, duration: 6, ease: "none" }, 0);
+        tl.fromTo("#s1-head", { scale: 1.04 }, { scale: 1, duration: 0.8, ease: "power3.out" }, 0);
+        tl.fromTo("#s1-head", { opacity: 1 }, { opacity: 0.45, duration: 0.3, ease: "power2.out", immediateRender: false }, C.b);
+        tl.fromTo("#s1-stamp", { opacity: 0, scale: 1.7, rotation: -8 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.35, ease: "back.out(2.2)" }, C.b);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s1"] = tl;
+      })();
+    </script>
+
+    <script type="module">
+      import { createWorld, billboard, coin, mount, clamp01, hash, v3 } from "./assets/js/world3d.js";
+      const host = window.__s1, C = host.C;
+      const w = await createWorld(document.getElementById("s1-canvas"), { theme: "dusk" });
+      const cam = v3(-1.4, 4.6, 8.0);
+      const boards = [];
+      for (const [x, z, s, lines] of [[3.6, -1.6, 0.62, ["IKLAN", "BESAR-BESARAN"]], [4.4, 0.4, 0.7, ["PROMO", "TIAP BULAN"]], [3.4, 2.2, 0.56, ["ADS", "BOOST LAGI"]]])
+        boards.push(await billboard(w, lines, { x, z, rotY: Math.atan2(cam.x - x, cam.z - z), scale: s }));
+      await Promise.all([
+        w.person(0, [[0.85, -0.2]], -9, 1, { face: Math.PI / 2 }),
+        w.person(3, [[0.9, 0.6]], -9, 1, { endAnim: "emote-yes", face: Math.PI / 2 }),
+        w.person(5, [[-0.75, 2.6], [-0.75, -3]], 0, 0.4),
+        w.car("taxi", -0.22, 4, -4, 0, 5),
+      ]);
+
+      // Coins: each flies from the warung roof to one billboard on a loop; after b they drop where they are.
+      const src = v3(1.45, 1.2, 0.1);
+      const coins = [];
+      for (let k = 0; k < 27; k++) coins.push({ m: coin(w.scene), b: boards[k % 3], off: hash(k) });
+      const P = 1.1;
+      function flight(c, t) {
+        const u = (((t + c.off * P) % P) + P) % P / P;
+        const dst = c.b.pivot.localToWorld(v3(0, 2.9, 0.2));
+        const p = v3().lerpVectors(src, dst, u);
+        p.y += Math.sin(u * Math.PI) * 1.1;
+        return { p, u };
+      }
+      w.tickers.push((t) => {
+        for (const c of coins) {
+          const tf = Math.min(t, C.b);
+          const { p, u } = flight(c, tf);
+          if (t > C.b) p.y = Math.max(0.03, p.y - 4.9 * (t - C.b) * (t - C.b) * 3);
+          c.m.position.copy(p);
+          c.m.rotation.set(tf * 9 + c.off * 6, 0, tf * 5);
+          c.m.scale.setScalar(t > C.b ? 1 : clamp01(u * 8) * clamp01((1 - u) * 8));
+        }
+      });
+      // A short jolt on the stamp.
+      w.shake = (t, camera) => {
+        const k = clamp01((t - C.b) / 0.35);
+        if (k <= 0 || k >= 1) return;
+        const a = (1 - k) * 0.06;
+        camera.position.x += Math.sin(t * 90) * a;
+        camera.position.y += Math.cos(t * 77) * a;
+      };
+      w.keys = [
+        { t: 0, pos: v3(-2.0, 5.0, 9.0), look: v3(3.0, 3.0, 0.4), fov: 40 },
+        { t: 4.52, pos: cam, look: v3(3.0, 2.8, 0.4), fov: 40 },
+      ];
+      mount(host, w);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+ "theme": "sky",
+ "piece_set": "kosal",
+ "head": {
+  "tag": "LINARES · 1998",
+  "title": "Bishop to h3",
+  "end_tag": "FINAL POSITION",
+  "end_line": "Topalov resigns",
+  "hook": "In this game, Shirov *gave away his last bishop on h3,* and his king *walked right through* to win."
+ },
+ "voice": "riva"
+}

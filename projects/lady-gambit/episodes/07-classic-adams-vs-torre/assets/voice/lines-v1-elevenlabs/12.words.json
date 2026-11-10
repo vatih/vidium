@@ -1,0 +1,77 @@
+[
+ {
+  "w": "A",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "bishop",
+  "start": 0.16,
+  "end": 0.56
+ },
+ {
+  "w": "came",
+  "start": 0.68,
+  "end": 0.8
+ },
+ {
+  "w": "to",
+  "start": 0.88,
+  "end": 0.96
+ },
+ {
+  "w": "g5,",
+  "start": 1.04,
+  "end": 1.96
+ },
+ {
+  "w": "eyeing",
+  "start": 2.0,
+  "end": 2.32
+ },
+ {
+  "w": "the",
+  "start": 2.4,
+  "end": 2.48
+ },
+ {
+  "w": "knight,",
+  "start": 2.52,
+  "end": 3.16
+ },
+ {
+  "w": "and",
+  "start": 3.2,
+  "end": 3.36
+ },
+ {
+  "w": "Black",
+  "start": 3.52,
+  "end": 3.68
+ },
+ {
+  "w": "challenged",
+  "start": 3.76,
+  "end": 4.16
+ },
+ {
+  "w": "the",
+  "start": 4.24,
+  "end": 4.32
+ },
+ {
+  "w": "centre",
+  "start": 4.52,
+  "end": 4.72
+ },
+ {
+  "w": "with",
+  "start": 4.8,
+  "end": 4.96
+ },
+ {
+  "w": "c6.",
+  "start": 5.04,
+  "end": 6.32
+ }
+]

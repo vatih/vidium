@@ -1,0 +1,62 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "w": "unpinned",
+  "start": 0.2,
+  "end": 0.94
+ },
+ {
+  "w": "with",
+  "start": 0.94,
+  "end": 1.16
+ },
+ {
+  "w": "the",
+  "start": 1.16,
+  "end": 1.28
+ },
+ {
+  "w": "bishop",
+  "start": 1.28,
+  "end": 1.6
+ },
+ {
+  "w": "on",
+  "start": 1.6,
+  "end": 1.84
+ },
+ {
+  "w": "d2,",
+  "start": 1.84,
+  "end": 2.34
+ },
+ {
+  "w": "and",
+  "start": 2.72,
+  "end": 2.94
+ },
+ {
+  "w": "black",
+  "start": 2.94,
+  "end": 3.18
+ },
+ {
+  "w": "developed",
+  "start": 3.18,
+  "end": 3.64
+ },
+ {
+  "w": "to",
+  "start": 3.64,
+  "end": 4.06
+ },
+ {
+  "w": "e7.",
+  "start": 4.06,
+  "end": 4.74
+ }
+]

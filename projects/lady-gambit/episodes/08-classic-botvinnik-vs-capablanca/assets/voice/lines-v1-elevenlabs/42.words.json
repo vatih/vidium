@@ -1,0 +1,67 @@
+[
+ {
+  "w": "A",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "final",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "w": "check",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "w": "on",
+  "start": 0.96,
+  "end": 1.12
+ },
+ {
+  "w": "e1,",
+  "start": 1.28,
+  "end": 2.24
+ },
+ {
+  "w": "the",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "w": "king",
+  "start": 2.52,
+  "end": 2.64
+ },
+ {
+  "w": "returned",
+  "start": 2.88,
+  "end": 3.12
+ },
+ {
+  "w": "to",
+  "start": 3.2,
+  "end": 3.28
+ },
+ {
+  "w": "h5,",
+  "start": 3.44,
+  "end": 4.24
+ },
+ {
+  "w": "and",
+  "start": 4.32,
+  "end": 4.4
+ },
+ {
+  "w": "Capablanca",
+  "start": 4.48,
+  "end": 5.12
+ },
+ {
+  "w": "resigned.",
+  "start": 5.28,
+  "end": 6.4
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "lady-gambit-07-classic-adams-vs-torre",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.9.10 preview",
+    "check": "npx --yes hyperframes@0.9.10 check",
+    "render": "npx --yes hyperframes@0.9.10 render",
+    "publish": "npx --yes hyperframes@0.9.10 publish"
+  }
+}

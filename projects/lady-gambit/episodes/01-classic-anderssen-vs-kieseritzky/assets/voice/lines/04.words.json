@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Next",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "came",
+  "start": 0.24,
+  "end": 0.48
+ },
+ {
+  "w": "B5,",
+  "start": 0.48,
+  "end": 1.0
+ },
+ {
+  "w": "offering",
+  "start": 1.4,
+  "end": 1.7
+ },
+ {
+  "w": "a",
+  "start": 1.7,
+  "end": 1.88
+ },
+ {
+  "w": "pawn",
+  "start": 1.88,
+  "end": 2.12
+ },
+ {
+  "w": "back,",
+  "start": 2.12,
+  "end": 2.4
+ },
+ {
+  "w": "and",
+  "start": 2.8,
+  "end": 2.84
+ },
+ {
+  "w": "White's",
+  "start": 2.84,
+  "end": 3.24
+ },
+ {
+  "w": "bishop",
+  "start": 3.24,
+  "end": 3.5
+ },
+ {
+  "w": "captured",
+  "start": 3.5,
+  "end": 3.94
+ },
+ {
+  "w": "it.",
+  "start": 3.94,
+  "end": 4.16
+ }
+]

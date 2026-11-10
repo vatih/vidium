@@ -1,0 +1,57 @@
+[
+ {
+  "w": "Why",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "resign?",
+  "start": 0.48,
+  "end": 1.44
+ },
+ {
+  "w": "Taking",
+  "start": 1.52,
+  "end": 1.84
+ },
+ {
+  "w": "the",
+  "start": 1.92,
+  "end": 2.0
+ },
+ {
+  "w": "queen",
+  "start": 2.08,
+  "end": 2.4
+ },
+ {
+  "w": "walked",
+  "start": 2.48,
+  "end": 2.8
+ },
+ {
+  "w": "straight",
+  "start": 2.96,
+  "end": 3.28
+ },
+ {
+  "w": "into",
+  "start": 3.36,
+  "end": 3.6
+ },
+ {
+  "w": "a",
+  "start": 3.68,
+  "end": 3.72
+ },
+ {
+  "w": "knight",
+  "start": 3.76,
+  "end": 4.0
+ },
+ {
+  "w": "fork.",
+  "start": 4.08,
+  "end": 4.88
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "w": "Avro,",
+  "start": 0.0,
+  "end": 0.5
+ },
+ {
+  "w": "1938.",
+  "start": 0.74,
+  "end": 1.5
+ },
+ {
+  "w": "White",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "w": "claimed",
+  "start": 2.64,
+  "end": 3.06
+ },
+ {
+  "w": "the",
+  "start": 3.06,
+  "end": 3.26
+ },
+ {
+  "w": "center",
+  "start": 3.26,
+  "end": 3.58
+ },
+ {
+  "w": "with",
+  "start": 3.58,
+  "end": 3.86
+ },
+ {
+  "w": "D4",
+  "start": 3.86,
+  "end": 4.56
+ },
+ {
+  "w": "and",
+  "start": 4.56,
+  "end": 4.88
+ },
+ {
+  "w": "C4.",
+  "start": 4.88,
+  "end": 5.48
+ },
+ {
+  "w": "Capablanca",
+  "start": 6.04,
+  "end": 6.7
+ },
+ {
+  "w": "chose",
+  "start": 6.7,
+  "end": 7.04
+ },
+ {
+  "w": "the",
+  "start": 7.04,
+  "end": 7.2
+ },
+ {
+  "w": "Nimzo",
+  "start": 7.2,
+  "end": 7.72
+ },
+ {
+  "w": "Indian,",
+  "start": 7.72,
+  "end": 8.18
+ },
+ {
+  "w": "pinning",
+  "start": 8.52,
+  "end": 8.8
+ },
+ {
+  "w": "the",
+  "start": 8.8,
+  "end": 8.94
+ },
+ {
+  "w": "knight",
+  "start": 8.94,
+  "end": 9.2
+ },
+ {
+  "w": "on",
+  "start": 9.2,
+  "end": 9.4
+ },
+ {
+  "w": "C3",
+  "start": 9.4,
+  "end": 10.08
+ },
+ {
+  "w": "with",
+  "start": 10.08,
+  "end": 10.36
+ },
+ {
+  "w": "his",
+  "start": 10.36,
+  "end": 10.5
+ },
+ {
+  "w": "bishop",
+  "start": 10.5,
+  "end": 10.94
+ },
+ {
+  "w": "from",
+  "start": 10.94,
+  "end": 11.18
+ },
+ {
+  "w": "B4.",
+  "start": 11.18,
+  "end": 11.66
+ }
+]

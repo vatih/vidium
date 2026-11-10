@@ -1,0 +1,87 @@
+[
+ {
+  "w": "In",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "w": "this",
+  "start": 0.14,
+  "end": 0.34
+ },
+ {
+  "w": "game,",
+  "start": 0.34,
+  "end": 0.66
+ },
+ {
+  "w": "Petrosian",
+  "start": 0.86,
+  "end": 1.48
+ },
+ {
+  "w": "gave",
+  "start": 1.48,
+  "end": 1.7
+ },
+ {
+  "w": "up",
+  "start": 1.7,
+  "end": 1.9
+ },
+ {
+  "w": "two",
+  "start": 1.9,
+  "end": 2.28
+ },
+ {
+  "w": "exchanges,",
+  "start": 2.28,
+  "end": 2.98
+ },
+ {
+  "w": "then",
+  "start": 3.38,
+  "end": 3.5
+ },
+ {
+  "w": "offered",
+  "start": 3.5,
+  "end": 3.84
+ },
+ {
+  "w": "his",
+  "start": 3.84,
+  "end": 4.04
+ },
+ {
+  "w": "queen",
+  "start": 4.04,
+  "end": 4.36
+ },
+ {
+  "w": "on",
+  "start": 4.36,
+  "end": 4.64
+ },
+ {
+  "w": "H8",
+  "start": 4.64,
+  "end": 5.1
+ },
+ {
+  "w": "to",
+  "start": 5.1,
+  "end": 5.3
+ },
+ {
+  "w": "finish",
+  "start": 5.3,
+  "end": 5.56
+ },
+ {
+  "w": "it.",
+  "start": 5.56,
+  "end": 5.76
+ }
+]

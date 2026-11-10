@@ -1,0 +1,12 @@
+{
+ "theme": "mint",
+ "piece_set": "kosal",
+ "head": {
+  "tag": "SAN REMO · 1930",
+  "title": "Out of Moves",
+  "end_tag": "FINAL POSITION",
+  "end_line": "Nimzowitsch resigns",
+  "hook": "In this game, Nimzowitsch lost *without a single check,* because *every move* he had left *made things worse.*"
+ },
+ "voice": "elevenlabs"
+}

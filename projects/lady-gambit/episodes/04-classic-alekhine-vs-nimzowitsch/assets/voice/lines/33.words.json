@@ -1,0 +1,97 @@
+[
+ {
+  "w": "Back",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "in",
+  "start": 0.32,
+  "end": 0.4
+ },
+ {
+  "w": "the",
+  "start": 0.44,
+  "end": 0.48
+ },
+ {
+  "w": "real",
+  "start": 0.56,
+  "end": 0.8
+ },
+ {
+  "w": "game,",
+  "start": 0.88,
+  "end": 1.44
+ },
+ {
+  "w": "Black",
+  "start": 1.52,
+  "end": 1.84
+ },
+ {
+  "w": "was",
+  "start": 1.92,
+  "end": 2.0
+ },
+ {
+  "w": "in",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "w": "zugzwang:",
+  "start": 2.32,
+  "end": 3.44
+ },
+ {
+  "w": "any",
+  "start": 3.52,
+  "end": 3.76
+ },
+ {
+  "w": "move",
+  "start": 3.84,
+  "end": 4.16
+ },
+ {
+  "w": "made",
+  "start": 4.24,
+  "end": 4.4
+ },
+ {
+  "w": "his",
+  "start": 4.48,
+  "end": 4.56
+ },
+ {
+  "w": "position",
+  "start": 4.64,
+  "end": 5.04
+ },
+ {
+  "w": "worse,",
+  "start": 5.12,
+  "end": 5.84
+ },
+ {
+  "w": "so",
+  "start": 5.92,
+  "end": 6.32
+ },
+ {
+  "w": "he",
+  "start": 6.4,
+  "end": 6.48
+ },
+ {
+  "w": "gave",
+  "start": 6.56,
+  "end": 6.72
+ },
+ {
+  "w": "up.",
+  "start": 6.88,
+  "end": 7.6
+ }
+]

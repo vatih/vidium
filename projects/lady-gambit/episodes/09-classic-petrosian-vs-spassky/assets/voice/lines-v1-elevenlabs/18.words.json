@@ -1,0 +1,57 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "recaptured",
+  "start": 0.32,
+  "end": 1.04
+ },
+ {
+  "w": "with",
+  "start": 1.12,
+  "end": 1.2
+ },
+ {
+  "w": "the",
+  "start": 1.24,
+  "end": 1.28
+ },
+ {
+  "w": "bishop,",
+  "start": 1.36,
+  "end": 2.08
+ },
+ {
+  "w": "and",
+  "start": 2.16,
+  "end": 2.24
+ },
+ {
+  "w": "the",
+  "start": 2.28,
+  "end": 2.32
+ },
+ {
+  "w": "bishops",
+  "start": 2.4,
+  "end": 2.8
+ },
+ {
+  "w": "met",
+  "start": 2.88,
+  "end": 3.2
+ },
+ {
+  "w": "on",
+  "start": 3.28,
+  "end": 3.36
+ },
+ {
+  "w": "b2.",
+  "start": 3.44,
+  "end": 4.56
+ }
+]

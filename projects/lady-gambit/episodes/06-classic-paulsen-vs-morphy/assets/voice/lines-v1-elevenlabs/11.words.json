@@ -1,0 +1,72 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "traded",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "w": "knights",
+  "start": 0.76,
+  "end": 1.04
+ },
+ {
+  "w": "there,",
+  "start": 1.12,
+  "end": 1.653
+ },
+ {
+  "w": "and",
+  "start": 1.707,
+  "end": 1.76
+ },
+ {
+  "w": "the",
+  "start": 1.8,
+  "end": 1.84
+ },
+ {
+  "w": "rook",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "w": "took",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "w": "back,",
+  "start": 2.48,
+  "end": 3.08
+ },
+ {
+  "w": "now",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "w": "active",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "w": "in",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "w": "the",
+  "start": 4.04,
+  "end": 4.08
+ },
+ {
+  "w": "centre.",
+  "start": 4.16,
+  "end": 5.12
+ }
+]

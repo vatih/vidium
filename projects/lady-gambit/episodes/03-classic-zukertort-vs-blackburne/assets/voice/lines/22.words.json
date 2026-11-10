@@ -1,0 +1,77 @@
+[
+ {
+  "w": "Blackburne",
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "w": "struck",
+  "start": 0.64,
+  "end": 0.96
+ },
+ {
+  "w": "with",
+  "start": 1.04,
+  "end": 1.28
+ },
+ {
+  "w": "f5.",
+  "start": 1.36,
+  "end": 2.56
+ },
+ {
+  "w": "White",
+  "start": 2.72,
+  "end": 2.88
+ },
+ {
+  "w": "took",
+  "start": 3.0,
+  "end": 3.12
+ },
+ {
+  "w": "en",
+  "start": 3.2,
+  "end": 3.28
+ },
+ {
+  "w": "passant,",
+  "start": 3.4,
+  "end": 4.08
+ },
+ {
+  "w": "and",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "the",
+  "start": 4.28,
+  "end": 4.32
+ },
+ {
+  "w": "knight",
+  "start": 4.4,
+  "end": 4.64
+ },
+ {
+  "w": "came",
+  "start": 4.72,
+  "end": 4.88
+ },
+ {
+  "w": "back",
+  "start": 4.96,
+  "end": 5.2
+ },
+ {
+  "w": "to",
+  "start": 5.28,
+  "end": 5.36
+ },
+ {
+  "w": "f6.",
+  "start": 5.44,
+  "end": 6.64
+ }
+]

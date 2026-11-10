@@ -1,0 +1,22 @@
+<template>
+  <style>
+    @font-face{font-family:'Bitter';font-weight:400;src:url('assets/fonts/bitter-400.woff2') format('woff2')}
+@font-face{font-family:'Bitter';font-weight:700;src:url('assets/fonts/bitter-700.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-weight:400;src:url('assets/fonts/work-sans-400.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-weight:600;src:url('assets/fonts/work-sans-600.woff2') format('woff2')}
+@font-face{font-family:'DM Mono';font-weight:500;src:url('assets/fonts/dm-mono-500.woff2') format('woff2')}
+    #root { position:absolute; inset:0; --ground:#3A2531;--ground2:#4A2F3E;--frame:#5A3B4B;--lab:#B97F93;--light:#FDEFF2;--dark:#EFB6C5;--hl:#93C9A6;--ink:#FBF3F5;--accent:#F49AB4;--planline:#5FA987;--threat:#E2506F;--trap:#9A7BD0 }
+    #ec-box { position:absolute; left:90px; right:90px; top:1444px; text-align:center }
+    #ec-tag { margin:0; font:500 28px 'DM Mono', monospace; letter-spacing:.14em; color:var(--accent) }
+    #ec-line { margin:4px 0 0; font:700 42px 'Bitter', serif; color:var(--ink) }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920" data-layout-allow-caption-zone>
+    <div id="ec-box"><p id="ec-tag">FINAL POSITION</p><p id="ec-line">Torre resigns</p></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ec-box", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.1);
+    tl.set({}, {}, 2.801);
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>

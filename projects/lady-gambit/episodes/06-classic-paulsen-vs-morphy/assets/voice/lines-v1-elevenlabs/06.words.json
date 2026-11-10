@@ -1,0 +1,32 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "castled",
+  "start": 0.32,
+  "end": 0.72
+ },
+ {
+  "w": "first,",
+  "start": 0.88,
+  "end": 1.44
+ },
+ {
+  "w": "and",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "w": "Black",
+  "start": 1.68,
+  "end": 2.0
+ },
+ {
+  "w": "followed.",
+  "start": 2.08,
+  "end": 3.04
+ }
+]

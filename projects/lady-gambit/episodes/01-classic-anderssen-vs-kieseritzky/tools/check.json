@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 94.5,
+    "samples": [
+      5.25,
+      15.75,
+      26.25,
+      36.75,
+      47.25,
+      57.75,
+      68.25,
+      78.75,
+      89.25
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      5.25,
+      26.25,
+      47.25,
+      68.25,
+      89.25
+    ],
+    "checked": 48,
+    "passed": 48
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.15800000000000125,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "cac3b3dc-272c-4fe6-bcea-2fb8802151e9",
+    "revision": null,
+    "report": "C:\\Users\\User\\Documents\\AMANO\\Projects\\Vidium\\projects\\lady-gambit\\episodes\\01-classic-anderssen-vs-kieseritzky\\.hyperframes\\artifacts\\checks\\cac3b3dc-272c-4fe6-bcea-2fb8802151e9.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.9.10",
+    "latestVersion": "0.9.10",
+    "updateAvailable": false
+  }
+}

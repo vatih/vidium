@@ -1,0 +1,162 @@
+[
+ {
+  "w": "Black's",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "w": "bishop",
+  "start": 0.38,
+  "end": 0.64
+ },
+ {
+  "w": "on",
+  "start": 0.64,
+  "end": 0.94
+ },
+ {
+  "w": "g7",
+  "start": 0.94,
+  "end": 1.44
+ },
+ {
+  "w": "now",
+  "start": 1.44,
+  "end": 1.8
+ },
+ {
+  "w": "aimed",
+  "start": 1.8,
+  "end": 2.12
+ },
+ {
+  "w": "straight",
+  "start": 2.12,
+  "end": 2.66
+ },
+ {
+  "w": "at",
+  "start": 2.66,
+  "end": 2.88
+ },
+ {
+  "w": "that",
+  "start": 2.88,
+  "end": 3.0
+ },
+ {
+  "w": "center.",
+  "start": 3.0,
+  "end": 3.32
+ },
+ {
+  "w": "Topolov",
+  "start": 3.78,
+  "end": 4.38
+ },
+ {
+  "w": "checked",
+  "start": 4.38,
+  "end": 4.62
+ },
+ {
+  "w": "from",
+  "start": 4.62,
+  "end": 4.86
+ },
+ {
+  "w": "b5,",
+  "start": 4.86,
+  "end": 5.34
+ },
+ {
+  "w": "and",
+  "start": 5.7,
+  "end": 5.86
+ },
+ {
+  "w": "after",
+  "start": 5.86,
+  "end": 6.16
+ },
+ {
+  "w": "c6,",
+  "start": 6.16,
+  "end": 6.7
+ },
+ {
+  "w": "he",
+  "start": 6.8,
+  "end": 6.9
+ },
+ {
+  "w": "dropped",
+  "start": 6.9,
+  "end": 7.2
+ },
+ {
+  "w": "back",
+  "start": 7.2,
+  "end": 7.52
+ },
+ {
+  "w": "to",
+  "start": 7.52,
+  "end": 7.66
+ },
+ {
+  "w": "a4,",
+  "start": 7.66,
+  "end": 8.2
+ },
+ {
+  "w": "heading",
+  "start": 8.46,
+  "end": 8.66
+ },
+ {
+  "w": "for",
+  "start": 8.66,
+  "end": 8.88
+ },
+ {
+  "w": "b3",
+  "start": 8.88,
+  "end": 9.36
+ },
+ {
+  "w": "to",
+  "start": 9.36,
+  "end": 9.52
+ },
+ {
+  "w": "if7.",
+  "start": 9.52,
+  "end": 10.26
+ },
+ {
+  "w": "Shirov",
+  "start": 10.7,
+  "end": 11.22
+ },
+ {
+  "w": "tucked",
+  "start": 11.22,
+  "end": 11.38
+ },
+ {
+  "w": "his",
+  "start": 11.38,
+  "end": 11.6
+ },
+ {
+  "w": "king",
+  "start": 11.6,
+  "end": 11.84
+ },
+ {
+  "w": "away.",
+  "start": 11.84,
+  "end": 12.18
+ }
+]

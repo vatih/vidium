@@ -1,0 +1,102 @@
+[
+ {
+  "w": "This",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "is",
+  "start": 0.32,
+  "end": 0.4
+ },
+ {
+  "w": "the",
+  "start": 0.44,
+  "end": 0.48
+ },
+ {
+  "w": "game",
+  "start": 0.56,
+  "end": 0.8
+ },
+ {
+  "w": "where",
+  "start": 0.88,
+  "end": 0.96
+ },
+ {
+  "w": "Zukertort",
+  "start": 1.12,
+  "end": 1.76
+ },
+ {
+  "w": "offered",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "w": "his",
+  "start": 2.16,
+  "end": 2.24
+ },
+ {
+  "w": "queen",
+  "start": 2.32,
+  "end": 2.64
+ },
+ {
+  "w": "on",
+  "start": 2.72,
+  "end": 2.88
+ },
+ {
+  "w": "b4,",
+  "start": 2.96,
+  "end": 3.92
+ },
+ {
+  "w": "and",
+  "start": 4.04,
+  "end": 4.16
+ },
+ {
+  "w": "taking",
+  "start": 4.24,
+  "end": 4.56
+ },
+ {
+  "w": "it",
+  "start": 4.64,
+  "end": 4.8
+ },
+ {
+  "w": "would",
+  "start": 4.88,
+  "end": 4.96
+ },
+ {
+  "w": "have",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "w": "lost",
+  "start": 5.4,
+  "end": 5.6
+ },
+ {
+  "w": "on",
+  "start": 5.64,
+  "end": 5.68
+ },
+ {
+  "w": "the",
+  "start": 5.76,
+  "end": 5.84
+ },
+ {
+  "w": "spot.",
+  "start": 5.92,
+  "end": 6.56
+ }
+]

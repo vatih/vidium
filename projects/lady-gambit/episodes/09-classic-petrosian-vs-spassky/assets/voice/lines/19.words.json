@@ -1,0 +1,137 @@
+[
+ {
+  "w": "Spassky",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "then",
+  "start": 0.72,
+  "end": 0.96
+ },
+ {
+  "w": "took",
+  "start": 1.08,
+  "end": 1.2
+ },
+ {
+  "w": "the",
+  "start": 1.32,
+  "end": 1.44
+ },
+ {
+  "w": "f4",
+  "start": 1.6,
+  "end": 2.0
+ },
+ {
+  "w": "pawn",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "w": "with",
+  "start": 2.4,
+  "end": 2.48
+ },
+ {
+  "w": "his",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "w": "knight.",
+  "start": 2.76,
+  "end": 3.68
+ },
+ {
+  "w": "That",
+  "start": 3.76,
+  "end": 4.08
+ },
+ {
+  "w": "was",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "the",
+  "start": 4.32,
+  "end": 4.4
+ },
+ {
+  "w": "decisive",
+  "start": 4.56,
+  "end": 5.04
+ },
+ {
+  "w": "mistake:",
+  "start": 5.2,
+  "end": 6.04
+ },
+ {
+  "w": "queen",
+  "start": 6.08,
+  "end": 6.32
+ },
+ {
+  "w": "to",
+  "start": 6.4,
+  "end": 6.48
+ },
+ {
+  "w": "f6",
+  "start": 6.64,
+  "end": 7.12
+ },
+ {
+  "w": "would",
+  "start": 7.2,
+  "end": 7.28
+ },
+ {
+  "w": "have",
+  "start": 7.36,
+  "end": 7.44
+ },
+ {
+  "w": "held,",
+  "start": 7.76,
+  "end": 8.12
+ },
+ {
+  "w": "and",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "w": "now",
+  "start": 8.56,
+  "end": 8.8
+ },
+ {
+  "w": "White",
+  "start": 8.88,
+  "end": 9.12
+ },
+ {
+  "w": "was",
+  "start": 9.2,
+  "end": 9.36
+ },
+ {
+  "w": "close",
+  "start": 9.52,
+  "end": 9.68
+ },
+ {
+  "w": "to",
+  "start": 9.76,
+  "end": 9.84
+ },
+ {
+  "w": "winning.",
+  "start": 9.92,
+  "end": 10.8
+ }
+]

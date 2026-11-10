@@ -1,0 +1,107 @@
+[
+ {
+  "w": "Bisnis",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "sewa",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "w": "itu",
+  "start": 0.88,
+  "end": 1.12
+ },
+ {
+  "w": "salah",
+  "start": 1.2,
+  "end": 1.4
+ },
+ {
+  "w": "satu",
+  "start": 1.44,
+  "end": 1.68
+ },
+ {
+  "w": "model",
+  "start": 1.84,
+  "end": 2.0
+ },
+ {
+  "w": "bisnis",
+  "start": 2.08,
+  "end": 2.48
+ },
+ {
+  "w": "yang",
+  "start": 2.6,
+  "end": 2.72
+ },
+ {
+  "w": "paling",
+  "start": 2.8,
+  "end": 3.12
+ },
+ {
+  "w": "masuk",
+  "start": 3.2,
+  "end": 3.36
+ },
+ {
+  "w": "akal.",
+  "start": 3.44,
+  "end": 4.04
+ },
+ {
+  "w": "Kenapa?",
+  "start": 4.24,
+  "end": 4.96
+ },
+ {
+  "w": "Karena",
+  "start": 5.2,
+  "end": 5.44
+ },
+ {
+  "w": "modal",
+  "start": 5.52,
+  "end": 5.84
+ },
+ {
+  "w": "yang",
+  "start": 5.92,
+  "end": 6.0
+ },
+ {
+  "w": "sebenernya",
+  "start": 6.08,
+  "end": 6.64
+ },
+ {
+  "w": "bukan",
+  "start": 6.72,
+  "end": 6.88
+ },
+ {
+  "w": "harga",
+  "start": 6.96,
+  "end": 7.2
+ },
+ {
+  "w": "barangnya.",
+  "start": 7.28,
+  "end": 8.04
+ },
+ {
+  "w": "Tapi",
+  "start": 8.24,
+  "end": 8.72
+ },
+ {
+  "w": "penyusutannya.",
+  "start": 8.8,
+  "end": 9.92
+ }
+]

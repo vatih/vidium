@@ -1,0 +1,94 @@
+<!doctype html>
+<!--
+  Scene 6 (3D choice): option 1, the ad billboard that keeps swallowing coins month after month;
+  option 2, the warung kopi in the middle of its crowd. The camera visits one, then the other.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; }
+      #s6-root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; color: #fff; font-family: "Open Sans", sans-serif; }
+      #s6-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #s6-head { position: absolute; left: 70px; top: 210px; width: 860px; padding: 30px 40px 34px; border-radius: 32px; background: #10131c; font: 800 80px/1.05 "Rubik"; letter-spacing: -.02em; box-shadow: 0 14px 0 rgba(0,0,0,.18); }
+      .s6-card { position: absolute; left: 70px; width: 860px; padding: 24px 40px 28px; border-radius: 26px; box-shadow: 0 12px 0 rgba(43,33,24,.15); }
+      #s6-c1 { top: 470px; background: #2b2118; }
+      #s6-c2 { top: 690px; background: #d4560a; }
+      .s6-k { font: 700 28px "Open Sans"; opacity: .8; letter-spacing: .12em; }
+      .s6-t { margin-top: 6px; font: 900 64px/1.05 "Rubik"; }
+      .s6-d { margin-top: 4px; font: 600 32px "Open Sans"; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-a9za" id="s6-root" data-composition-id="s6" data-start="0" data-duration="8.22" data-width="1080" data-height="1920">
+      <canvas data-hf-id="hf-ompw" id="s6-canvas" class="clip" data-start="0" data-duration="8.22" data-track-index="1"></canvas>
+      <div data-hf-id="hf-z5mu" id="s6-head">Pilih, mau bayar di mana?</div>
+      <div data-hf-id="hf-1a9c" id="s6-c1" class="s6-card"><div data-hf-id="hf-m0z3" class="s6-k">OPSI 1</div><div data-hf-id="hf-64y9" class="s6-t">Mahal di iklan</div><div data-hf-id="hf-79s6" class="s6-d">Terus-terusan, tiap bulan.</div></div>
+      <div data-hf-id="hf-c5qz" id="s6-c2" class="s6-card"><div data-hf-id="hf-lmo2" class="s6-k">OPSI 2</div><div data-hf-id="hf-ff5s" class="s6-t">Di awal</div><div data-hf-id="hf-dwlb" class="s6-d">Supaya dekat dengan audience.</div></div>
+    </div>
+
+    <script>
+      (function () {
+        const C = { a: 0.2, b: 2.88, c2: 4.38 };
+        const duration = 8.22;
+        const clock = { t: 0 };
+        const host = (window.__s6 = { C, duration, clock, render: null });
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["s6"] = new Promise((resolve) => (host.ready = resolve));
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(clock, { t: 0 }, { t: duration, duration, ease: "none", onUpdate: () => host.render && host.render(clock.t) }, 0);
+        tl.fromTo("#s6-head", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, C.a);
+        tl.fromTo("#s6-c1", { opacity: 0, x: -120 }, { opacity: 1, x: 0, duration: 0.45, ease: "power4.out" }, C.b);
+        tl.fromTo("#s6-c2", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.45, ease: "power4.out" }, C.c2);
+        tl.fromTo("#s6-c1 > div", { opacity: 1 }, { opacity: 0.4, duration: 0.3, immediateRender: false }, C.c2 + 0.5);
+        tl.fromTo("#s6-c2", { scale: 1 }, { scale: 1.04, duration: 0.3, ease: "back.out(3)", immediateRender: false }, C.c2 + 0.5);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s6"] = tl;
+      })();
+    </script>
+
+    <script type="module">
+      import { createWorld, billboard, coin, mount, hash, v3 } from "./assets/js/world3d.js";
+      const host = window.__s6, C = host.C;
+      const w = await createWorld(document.getElementById("s6-canvas"));
+
+      // Option 1: the billboard swallows a steady stream of coins rising from the ground.
+      const bb = await billboard(w, ["IKLAN", "TIAP BULAN"], { x: -3.4, z: -3.8, rotY: 0.69, scale: 0.75 });
+      const mouth = bb.pivot.localToWorld(v3(0, 2.9, 0.15));
+      const coins = [];
+      for (let k = 0; k < 22; k++) coins.push({ m: coin(w.scene), off: hash(k + 40), sx: -2.2 + hash(k) * 1.2, sz: -2.6 + hash(k + 9) * 1.0 });
+      const P = 1.3;
+      w.tickers.push((t) => {
+        for (const c of coins) {
+          const u = (((t + c.off * P) % P) + P) % P / P;
+          c.m.position.set(c.sx + (mouth.x - c.sx) * u, Math.sin(u * Math.PI * 0.5) * mouth.y, c.sz + (mouth.z - c.sz) * u);
+          c.m.rotation.set(t * 8 + c.off * 6, 0, t * 4);
+          c.m.scale.setScalar(Math.min(1, u * 6, (1 - u) * 6));
+        }
+      });
+
+      // Option 2: the warung, busy.
+      const jobs = [];
+      [[0.75, -0.5], [0.7, 0.6], [0.62, 0.25], [0.55, 0.85], [0.55, -0.7], [0.95, 0.05]].forEach(([x, z], i) => jobs.push(w.person(i, [[x, z]], -9, 1, { face: Math.PI / 2, endAnim: i % 2 ? "idle" : "emote-yes" })));
+      jobs.push(w.person(7, [[1.15, -0.2]], -9, 1, { endAnim: "emote-yes", face: -Math.PI / 2 }));
+      jobs.push(w.person(9, [[0.62, 3.4], [0.62, 1.1]], C.c2 - 1, 0.5, { face: Math.PI / 2 }));
+      jobs.push(w.person(10, [[-0.7, -3], [-0.7, 4]], 0, 0.45));
+      jobs.push(w.car("sedan", 0.22, 4, -9, 0, 8.2), w.car("taxi", -0.22, -12, 3, 0, 8.2));
+      await Promise.all(jobs);
+
+      w.keys = [
+        { t: 0, pos: v3(1.4, 9.5, 7.5), look: v3(-1.2, 2.4, -1.8), fov: 44 },
+        { t: C.b - 0.3, pos: v3(1.2, 9.0, 7.0), look: v3(-1.2, 2.4, -1.8), fov: 44 },
+        { t: C.b + 0.4, pos: v3(0.6, 4.6, 2.0), look: v3(-3.2, 2.0, -3.8), fov: 44 },
+        { t: C.c2 - 0.1, pos: v3(0.4, 4.4, 1.6), look: v3(-3.2, 2.0, -3.8), fov: 44 },
+        { t: C.c2 + 0.6, pos: v3(-1.6, 4.2, 4.8), look: v3(1.1, 0.8, 0.1), fov: 42 },
+        { t: 8.22, pos: v3(-1.4, 3.8, 4.2), look: v3(1.1, 0.8, 0.1), fov: 42 },
+      ];
+      mount(host, w);
+    </script>
+  </body>
+</html>

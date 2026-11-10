@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "d5",
+  "start": 0.48,
+  "end": 1.12
+ },
+ {
+  "w": "with",
+  "start": 1.2,
+  "end": 1.36
+ },
+ {
+  "w": "check.",
+  "start": 1.44,
+  "end": 2.32
+ },
+ {
+  "w": "White",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "w": "captured,",
+  "start": 2.72,
+  "end": 3.52
+ },
+ {
+  "w": "Black",
+  "start": 3.68,
+  "end": 3.84
+ },
+ {
+  "w": "took",
+  "start": 3.96,
+  "end": 4.08
+ },
+ {
+  "w": "back,",
+  "start": 4.28,
+  "end": 4.72
+ },
+ {
+  "w": "and",
+  "start": 4.76,
+  "end": 4.8
+ },
+ {
+  "w": "it",
+  "start": 4.88,
+  "end": 4.92
+ },
+ {
+  "w": "was",
+  "start": 4.96,
+  "end": 5.12
+ },
+ {
+  "w": "check",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "w": "again.",
+  "start": 5.44,
+  "end": 6.4
+ }
+]

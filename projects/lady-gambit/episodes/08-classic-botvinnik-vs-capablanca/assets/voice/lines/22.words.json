@@ -1,0 +1,82 @@
+[
+ {
+  "w": "Then",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "the",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "w": "e-pawn",
+  "start": 0.56,
+  "end": 1.04
+ },
+ {
+  "w": "reached",
+  "start": 1.12,
+  "end": 1.44
+ },
+ {
+  "w": "e7,",
+  "start": 1.52,
+  "end": 2.36
+ },
+ {
+  "w": "threatening",
+  "start": 2.4,
+  "end": 2.88
+ },
+ {
+  "w": "to",
+  "start": 2.92,
+  "end": 2.96
+ },
+ {
+  "w": "promote,",
+  "start": 3.04,
+  "end": 3.88
+ },
+ {
+  "w": "while",
+  "start": 3.92,
+  "end": 4.0
+ },
+ {
+  "w": "the",
+  "start": 4.08,
+  "end": 4.16
+ },
+ {
+  "w": "queen",
+  "start": 4.24,
+  "end": 4.64
+ },
+ {
+  "w": "also",
+  "start": 4.8,
+  "end": 5.12
+ },
+ {
+  "w": "eyed",
+  "start": 5.2,
+  "end": 5.44
+ },
+ {
+  "w": "mate",
+  "start": 5.6,
+  "end": 5.76
+ },
+ {
+  "w": "on",
+  "start": 5.88,
+  "end": 6.0
+ },
+ {
+  "w": "f8.",
+  "start": 6.16,
+  "end": 7.12
+ }
+]

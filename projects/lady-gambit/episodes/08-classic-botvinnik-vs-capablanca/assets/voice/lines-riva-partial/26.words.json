@@ -1,0 +1,97 @@
+[
+ {
+  "w": "A",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "w": "last",
+  "start": 0.12,
+  "end": 0.42
+ },
+ {
+  "w": "check",
+  "start": 0.42,
+  "end": 0.68
+ },
+ {
+  "w": "on",
+  "start": 0.68,
+  "end": 0.9
+ },
+ {
+  "w": "E1",
+  "start": 0.9,
+  "end": 1.36
+ },
+ {
+  "w": "sent",
+  "start": 1.36,
+  "end": 1.68
+ },
+ {
+  "w": "the",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "w": "king",
+  "start": 1.84,
+  "end": 2.06
+ },
+ {
+  "w": "back",
+  "start": 2.06,
+  "end": 2.44
+ },
+ {
+  "w": "to",
+  "start": 2.44,
+  "end": 2.6
+ },
+ {
+  "w": "H5,",
+  "start": 2.6,
+  "end": 3.14
+ },
+ {
+  "w": "where",
+  "start": 3.42,
+  "end": 3.52
+ },
+ {
+  "w": "nothing",
+  "start": 3.52,
+  "end": 3.82
+ },
+ {
+  "w": "more",
+  "start": 3.82,
+  "end": 4.14
+ },
+ {
+  "w": "was",
+  "start": 4.14,
+  "end": 4.3
+ },
+ {
+  "w": "possible.",
+  "start": 4.3,
+  "end": 4.76
+ },
+ {
+  "w": "So",
+  "start": 5.36,
+  "end": 5.46
+ },
+ {
+  "w": "Capablanca",
+  "start": 5.46,
+  "end": 6.16
+ },
+ {
+  "w": "resigned.",
+  "start": 6.16,
+  "end": 6.46
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "text": "In this game, Nimzowitsch lost without a single check, because every move he had left made things worse.",
+  "plies": [
+   0,
+   0
+  ]
+ },
+ {
+  "text": "San Remo, 1930. Alekhine opened with e4, and Nimzowitsch chose the French with e6.",
+  "plies": [
+   1,
+   2
+  ],
+  "cues": [
+   [
+    1,
+    "e4,"
+   ],
+   [
+    2,
+    "e6."
+   ]
+  ]
+ },
+ {
+  "text": "White took the centre with d4, and Black challenged it at once with d5.",
+  "plies": [
+   3,
+   4
+  ],
+  "cues": [
+   [
+    3,
+    "d4,"
+   ],
+   [
+    4,
+    "d5."
+   ]
+  ]
+ },
+ {
+  "text": "The knight came to c3, and the bishop pinned it from b4.",
+  "plies": [
+   5,
+   6
+  ],
+  "cues": [
+   [
+    5,
+    "c3,"
+   ],
+   [
+    6,
+    "b4."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pinned",
+    "arrow": [
+     "b4",
+     "e1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Alekhine pushed past with e5, and Black hit back at the base with c5.",
+  "plies": [
+   7,
+   8
+  ],
+  "cues": [
+   [
+    7,
+    "e5,"
+   ],
+   [
+    8,
+    "c5."
+   ]
+  ]
+ },
+ {
+  "text": "White unpinned with the bishop on d2, and Black developed to e7.",
+  "plies": [
+   9,
+   10
+  ],
+  "cues": [
+   [
+    9,
+    "d2,"
+   ],
+   [
+    10,
+    "e7."
+   ]
+  ]
+ },
+ {
+  "text": "Then a surprise: White's knight jumped to b5, and Black traded his bishop on d2 with check.",
+  "plies": [
+   11,
+   12
+  ],
+  "cues": [
+   [
+    11,
+    "b5,"
+   ],
+   [
+    12,
+    "traded"
+   ]
+  ]
+ },
+ {
+  "text": "Alekhine's queen recaptured, and Black castled, hoping for counterplay later.",
+  "plies": [
+   13,
+   14
+  ],
+  "cues": [
+   [
+    13,
+    "recaptured,"
+   ],
+   [
+    14,
+    "castled,"
+   ]
+  ]
+ },
+ {
+  "text": "White reinforced d4 with c3, and Black prepared a fianchetto with b6.",
+  "plies": [
+   15,
+   16
+  ],
+  "cues": [
+   [
+    15,
+    "c3,"
+   ],
+   [
+    16,
+    "b6."
+   ]
+  ]
+ },
+ {
+  "text": "The f-pawn advanced to f4, and that bishop appeared on a6, eyeing White's king.",
+  "plies": [
+   17,
+   18
+  ],
+  "cues": [
+   [
+    17,
+    "f4,"
+   ],
+   [
+    18,
+    "a6,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "eyeing",
+    "arrow": [
+     "a6",
+     "f1"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "A knight went to f3, and the black queen stepped up to d7.",
+  "plies": [
+   19,
+   20
+  ],
+  "cues": [
+   [
+    19,
+    "f3,"
+   ],
+   [
+    20,
+    "d7."
+   ]
+  ]
+ },
+ {
+  "text": "Alekhine grabbed space with a4, and the second knight came to c6.",
+  "plies": [
+   21,
+   22
+  ],
+  "cues": [
+   [
+    21,
+    "a4,"
+   ],
+   [
+    22,
+    "c6."
+   ]
+  ]
+ },
+ {
+  "text": "Then b4. Black took it, and White recaptured with the c-pawn, opening the c-file.",
+  "plies": [
+   23,
+   25
+  ],
+  "cues": [
+   [
+    23,
+    "b4."
+   ],
+   [
+    24,
+    "took"
+   ],
+   [
+    25,
+    "recaptured"
+   ]
+  ]
+ },
+ {
+  "text": "The bishop went back to b7, and the knight landed on d6, deep in Black's camp.",
+  "plies": [
+   26,
+   27
+  ],
+  "cues": [
+   [
+    26,
+    "b7,"
+   ],
+   [
+    27,
+    "d6,"
+   ]
+  ]
+ },
+ {
+  "text": "Black played f5 to close the kingside, and the a-pawn marched on to a5.",
+  "plies": [
+   28,
+   29
+  ],
+  "cues": [
+   [
+    28,
+    "f5"
+   ],
+   [
+    29,
+    "a5."
+   ]
+  ]
+ },
+ {
+  "text": "The knight on e7 dropped back to c8, White took the bishop on b7, and the queen recaptured.",
+  "plies": [
+   30,
+   32
+  ],
+  "cues": [
+   [
+    30,
+    "c8,"
+   ],
+   [
+    31,
+    "b7,"
+   ],
+   [
+    32,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "Then a6 fixed Black's queenside, and Black regrouped on f7.",
+  "plies": [
+   33,
+   34
+  ],
+  "cues": [
+   [
+    33,
+    "a6"
+   ],
+   [
+    34,
+    "f7."
+   ]
+  ]
+ },
+ {
+  "text": "The light-squared bishop arrived on b5, and the knight returned to e7.",
+  "plies": [
+   35,
+   36
+  ],
+  "cues": [
+   [
+    35,
+    "b5,"
+   ],
+   [
+    36,
+    "e7."
+   ]
+  ]
+ },
+ {
+  "text": "Only now did Alekhine castle, and Black made room for his king with h6.",
+  "plies": [
+   37,
+   38
+  ],
+  "cues": [
+   [
+    37,
+    "castle,"
+   ],
+   [
+    38,
+    "h6."
+   ]
+  ]
+ },
+ {
+  "text": "White put a rook on c1, and Black mirrored it on c8.",
+  "plies": [
+   39,
+   40
+  ],
+  "cues": [
+   [
+    39,
+    "c1,"
+   ],
+   [
+    40,
+    "c8."
+   ]
+  ]
+ },
+ {
+  "text": "White moved up to c2, and the black queen dropped back to e8.",
+  "plies": [
+   41,
+   42
+  ],
+  "cues": [
+   [
+    41,
+    "c2,"
+   ],
+   [
+    42,
+    "e8."
+   ]
+  ]
+ },
+ {
+  "text": "The other white rook joined on c1, and Black brought his own to b8.",
+  "plies": [
+   43,
+   44
+  ],
+  "cues": [
+   [
+    43,
+    "c1,"
+   ],
+   [
+    44,
+    "b8."
+   ]
+  ]
+ },
+ {
+  "text": "Alekhine's queen went to e3, and Black defended from c7.",
+  "plies": [
+   45,
+   46
+  ],
+  "cues": [
+   [
+    45,
+    "e3,"
+   ],
+   [
+    46,
+    "c7."
+   ]
+  ]
+ },
+ {
+  "text": "White's rook stepped forward to c3, and the queen moved to d7.",
+  "plies": [
+   47,
+   48
+  ],
+  "cues": [
+   [
+    47,
+    "c3,"
+   ],
+   [
+    48,
+    "d7."
+   ]
+  ]
+ },
+ {
+  "text": "The second rook settled behind it on c2, and Black's king walked to f8.",
+  "plies": [
+   49,
+   50
+  ],
+  "cues": [
+   [
+    49,
+    "c2,"
+   ],
+   [
+    50,
+    "f8."
+   ]
+  ]
+ },
+ {
+  "text": "Then the queen slipped behind both rooks on c1, forming a battery, and Black doubled on c8.",
+  "plies": [
+   51,
+   52
+  ],
+  "cues": [
+   [
+    51,
+    "c1,"
+   ],
+   [
+    52,
+    "doubled"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "battery,",
+    "arrow": [
+     "c1",
+     "c6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The bishop moved to a4, and Black tried to break free with b5.",
+  "plies": [
+   53,
+   54
+  ],
+  "cues": [
+   [
+    53,
+    "a4,"
+   ],
+   [
+    54,
+    "b5."
+   ]
+  ]
+ },
+ {
+  "text": "Alekhine simply took that pawn, and the black king stepped to e8.",
+  "plies": [
+   55,
+   56
+  ],
+  "cues": [
+   [
+    55,
+    "took"
+   ],
+   [
+    56,
+    "e8."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop returned to a4, and Black continued to d8.",
+  "plies": [
+   57,
+   58
+  ],
+  "cues": [
+   [
+    57,
+    "a4,"
+   ],
+   [
+    58,
+    "d8."
+   ]
+  ]
+ },
+ {
+  "text": "Then the quiet h4, a waiting move, and Nimzowitsch resigned.",
+  "plies": [
+   59,
+   59
+  ],
+  "cues": [
+   [
+    59,
+    "h4,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "waiting",
+    "key": [
+     "h4"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "Why resign? The knight on c6 was pinned and attacked again and again, and almost every black move lost material.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "pinned",
+    "arrow": [
+     "c3",
+     "c6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Suppose the king had stepped back to e8. White's b-pawn would advance to b5, a rook would go to b8, and the pinned knight would fall.",
+  "plies": [
+   60,
+   63
+  ],
+  "cues": [
+   [
+    60,
+    "e8."
+   ],
+   [
+    61,
+    "b5,"
+   ],
+   [
+    62,
+    "b8,"
+   ],
+   [
+    63,
+    "fall."
+   ]
+  ],
+  "whatif": "Ke8 b5 Rb8 bxc6"
+ },
+ {
+  "text": "Back in the real game, Black was in zugzwang: any move made his position worse, so he gave up.",
+  "plies": [
+   0,
+   0
+  ],
+  "rewind": true
+ },
+ {
+  "text": "One quiet squeeze, and not a single check. See you next game, darlings.",
+  "plies": [
+   0,
+   0
+  ]
+ }
+]

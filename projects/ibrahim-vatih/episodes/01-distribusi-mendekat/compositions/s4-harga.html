@@ -1,0 +1,122 @@
+<!doctype html>
+<!--
+  Scene 4 (3D cost): an empty lot behind the gang fills up as each cost is named: the new shop rises,
+  stock piles up, a rent sign goes up, staff arrive. Then coin towers shoot up: all of it is cost up front.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; }
+      #s4-root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; font-family: "Open Sans", sans-serif; }
+      #s4-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #s4-card { position: absolute; left: 70px; top: 210px; width: 860px; padding: 34px 40px 38px; border-radius: 32px; background: #173a2b; color: #fff; box-shadow: 0 14px 0 rgba(23,58,43,.25); overflow: hidden; }
+      #s4-card::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 40px 40px; }
+      #s4-head { position: relative; font: 800 88px/1.05 "Rubik"; letter-spacing: -.02em; }
+      #s4-head .acc { color: #ffc83d; }
+      #s4-sub { position: relative; margin-top: 16px; font: 600 42px "Open Sans"; opacity: .9; }
+      .s4-anchor { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+      .s4-tag { position: absolute; left: -130px; bottom: 12px; width: 260px; padding: 10px 0; border-radius: 14px; background: #2b2118; color: #fff; text-align: center; font: 700 30px "Open Sans"; box-shadow: 0 8px 0 rgba(0,0,0,.15); }
+      #s4-total { position: absolute; left: -220px; bottom: 16px; width: 440px; padding: 18px 0; border-radius: 20px; background: #d4560a; color: #fff; text-align: center; font: 900 52px "Rubik"; letter-spacing: .02em; box-shadow: 0 10px 0 rgba(43,33,24,.2); }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-jexv" id="s4-root" data-composition-id="s4" data-start="0" data-duration="10.59" data-width="1080" data-height="1920">
+      <canvas data-hf-id="hf-0no5" id="s4-canvas" class="clip" data-start="0" data-duration="10.59" data-track-index="1"></canvas>
+      <div data-hf-id="hf-grp0" id="s4-a0" class="s4-anchor"><div data-hf-id="hf-x6oa" id="s4-t0" class="s4-tag">Buka titik baru</div></div>
+      <div data-hf-id="hf-hjct" id="s4-a1" class="s4-anchor"><div data-hf-id="hf-yxxt" id="s4-t1" class="s4-tag">Stok barang</div></div>
+      <div data-hf-id="hf-lhgu" id="s4-a2" class="s4-anchor"><div data-hf-id="hf-z8vb" id="s4-t2" class="s4-tag">Sewa tempat</div></div>
+      <div data-hf-id="hf-pfkv" id="s4-a3" class="s4-anchor"><div data-hf-id="hf-9m1j" id="s4-t3" class="s4-tag">Gaji orang</div></div>
+      <div data-hf-id="hf-19ow" id="s4-at" class="s4-anchor"><div data-hf-id="hf-y0qx" id="s4-total">COST DI DEPAN</div></div>
+      <div data-hf-id="hf-dm8r" id="s4-card">
+        <div data-hf-id="hf-eddn" id="s4-head">Tapi, ini ada <span data-hf-id="hf-26qh" class="acc">harganya.</span></div>
+        <div data-hf-id="hf-cv30" id="s4-sub">Budget produksi musti kuat.</div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const C = { a: 0.2, b: 2.35, c: 4.57, cEnd: 8.73, d: 9.01 };
+        const duration = 10.59;
+        const clock = { t: 0 };
+        const host = (window.__s4 = { C, duration, clock, render: null });
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["s4"] = new Promise((resolve) => (host.ready = resolve));
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(clock, { t: 0 }, { t: duration, duration, ease: "none", onUpdate: () => host.render && host.render(clock.t) }, 0);
+        tl.fromTo("#s4-card", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, C.a);
+        tl.fromTo("#s4-sub", { opacity: 0, x: -30 }, { opacity: 0.9, x: 0, duration: 0.35, ease: "power3.out" }, C.b);
+        const step = (C.cEnd - C.c) / 4;
+        for (let i = 0; i < 4; i++)
+          tl.fromTo("#s4-t" + i, { opacity: 0, y: 20, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(2.2)" }, C.c + i * step + 0.15);
+        tl.fromTo(["#s4-t0", "#s4-t1", "#s4-t2", "#s4-t3"], { opacity: 1 }, { opacity: 0, duration: 0.25, immediateRender: false }, C.d - 0.1);
+        tl.fromTo("#s4-total", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)" }, C.d + 0.05);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s4"] = tl;
+      })();
+    </script>
+
+    <script type="module">
+      import { THREE, createWorld, billboard, crate, coinStack, mount, clamp01, backOut, v3 } from "./assets/js/world3d.js";
+      const host = window.__s4, C = host.C;
+      const step = (C.cEnd - C.c) / 4;
+      const at = (i) => C.c + i * step;
+      const w = await createWorld(document.getElementById("s4-canvas"));
+      const pop = (t, t0, len = 0.4) => Math.max(0.001, backOut(clamp01((t - t0) / len)));
+
+      // The lot: a concrete pad that appears first.
+      const pad = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.04, 2.6), new THREE.MeshStandardMaterial({ color: "#c9c2b2", roughness: 0.9 }));
+      pad.position.set(3.9, 0.02, -8.7);
+      pad.receiveShadow = true;
+      w.scene.add(pad);
+
+      // 0: the new shop rises out of the pad.
+      const shop = await w.put("com/building-e", 3.4, -9.3, 0, 1.0);
+      // 1: stock piles up, crate by crate.
+      const crates = [[4.75, -8.2, 0], [5.15, -8.2, 0], [4.95, -7.85, 0], [4.85, -8.2, 1], [5.05, -8.05, 1], [4.95, -8.15, 2]].map(([x, z, lvl]) => {
+        const c = crate(w, 0.34);
+        c.position.set(x, lvl * 0.34, z);
+        return c;
+      });
+      // 2: the rent sign.
+      const sign = await billboard(w, ["SEWA", "TEMPAT"], { x: 2.45, z: -7.9, rotY: 0.35, scale: 0.32, color: "#173a2b" });
+      // 3: the staff.
+      const staff = await Promise.all([[3.0, -8.1], [3.45, -7.95], [3.9, -8.1]].map(([x, z], i) => w.person(6 + i, [[x, z]], -9, 1, { endAnim: "emote-yes", face: 0.2 })));
+      // d: coin towers.
+      const towers = [[5.6, -9.4, 22], [5.95, -9.0, 30], [5.6, -8.6, 18], [6.0, -8.2, 26]].map(([x, z, n]) => coinStack(w, n, x, z));
+
+      await Promise.all([w.car("van", 0.22, -16, 2, 0, 10.6), w.person(1, [[-0.75, -12], [-0.75, 0]], 0, 0.4), w.person(2, [[6, -5.1], [0.5, -5.1]], 1, 0.5)]);
+
+      w.tickers.push((t) => {
+        pad.scale.set(clamp01((t - C.a) / 0.4) || 0.001, 1, clamp01((t - C.a) / 0.4) || 0.001);
+        shop.scale.set(1, pop(t, at(0), 0.55), 1);
+        crates.forEach((c, k) => { c.scale.setScalar(pop(t, at(1) + k * 0.1, 0.3)); });
+        sign.board.scale.set(1, pop(t, at(2), 0.45), 1);
+        staff.forEach((p, k) => { p.o.scale.setScalar(0.5 * pop(t, at(3) + k * 0.12, 0.35)); });
+        towers.forEach((coins, k) => coins.forEach((m, i) => {
+          const t0 = C.d + k * 0.12 + i * 0.018;
+          const k1 = clamp01((t - t0) / 0.25);
+          m.visible = k1 > 0;
+          m.position.y = 0.03 + i * 0.052 + (1 - k1) * 1.2;
+        }));
+      });
+
+      w.keys = [
+        { t: 0, pos: v3(4.8, 7.0, 2.4), look: v3(3.8, 1.2, -8.7), fov: 42 },
+        { t: C.c, pos: v3(4.6, 6.2, 1.2), look: v3(3.8, 1.4, -8.7), fov: 42 },
+        { t: C.d, pos: v3(4.4, 5.8, 0.6), look: v3(3.9, 1.5, -8.7), fov: 42 },
+        { t: 10.59, pos: v3(5.0, 5.4, 0.2), look: v3(4.2, 1.6, -8.7), fov: 42 },
+      ];
+      w.anchor("s4-a0", v3(3.4, 1.15, -9.3));
+      w.anchor("s4-a1", v3(4.95, 1.15, -8.1));
+      w.anchor("s4-a2", () => sign.top());
+      w.anchor("s4-a3", v3(3.45, 0.45, -7.7));
+      w.anchor("s4-at", v3(5.8, 1.9, -8.8));
+      mount(host, w);
+    </script>
+  </body>
+</html>

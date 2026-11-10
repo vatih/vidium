@@ -1,0 +1,167 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "w": "rook",
+  "start": 0.12,
+  "end": 0.36
+ },
+ {
+  "w": "went",
+  "start": 0.36,
+  "end": 0.58
+ },
+ {
+  "w": "to",
+  "start": 0.58,
+  "end": 0.7
+ },
+ {
+  "w": "e6,",
+  "start": 0.7,
+  "end": 1.22
+ },
+ {
+  "w": "hitting",
+  "start": 1.48,
+  "end": 1.66
+ },
+ {
+  "w": "the",
+  "start": 1.66,
+  "end": 1.82
+ },
+ {
+  "w": "knight",
+  "start": 1.82,
+  "end": 2.02
+ },
+ {
+  "w": "on",
+  "start": 2.02,
+  "end": 2.22
+ },
+ {
+  "w": "f6.",
+  "start": 2.22,
+  "end": 2.78
+ },
+ {
+  "w": "Black",
+  "start": 3.3,
+  "end": 3.56
+ },
+ {
+  "w": "exchanged",
+  "start": 3.56,
+  "end": 3.98
+ },
+ {
+  "w": "it,",
+  "start": 3.98,
+  "end": 4.38
+ },
+ {
+  "w": "but",
+  "start": 4.62,
+  "end": 4.72
+ },
+ {
+  "w": "the",
+  "start": 4.72,
+  "end": 4.84
+ },
+ {
+  "w": "recapture",
+  "start": 4.84,
+  "end": 5.36
+ },
+ {
+  "w": "gave",
+  "start": 5.36,
+  "end": 5.6
+ },
+ {
+  "w": "White",
+  "start": 5.6,
+  "end": 5.88
+ },
+ {
+  "w": "a",
+  "start": 5.88,
+  "end": 6.08
+ },
+ {
+  "w": "passed",
+  "start": 6.08,
+  "end": 6.4
+ },
+ {
+  "w": "pawn",
+  "start": 6.4,
+  "end": 6.68
+ },
+ {
+  "w": "on",
+  "start": 6.68,
+  "end": 6.86
+ },
+ {
+  "w": "e6,",
+  "start": 6.86,
+  "end": 7.38
+ },
+ {
+  "w": "and",
+  "start": 7.7,
+  "end": 7.86
+ },
+ {
+  "w": "the",
+  "start": 7.86,
+  "end": 7.98
+ },
+ {
+  "w": "king",
+  "start": 7.98,
+  "end": 8.24
+ },
+ {
+  "w": "moved",
+  "start": 8.24,
+  "end": 8.5
+ },
+ {
+  "w": "to",
+  "start": 8.5,
+  "end": 8.68
+ },
+ {
+  "w": "g7",
+  "start": 8.68,
+  "end": 9.2
+ },
+ {
+  "w": "to",
+  "start": 9.2,
+  "end": 9.46
+ },
+ {
+  "w": "guard",
+  "start": 9.46,
+  "end": 9.76
+ },
+ {
+  "w": "the",
+  "start": 9.76,
+  "end": 9.94
+ },
+ {
+  "w": "knight.",
+  "start": 9.94,
+  "end": 10.14
+ }
+]

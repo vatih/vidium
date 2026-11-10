@@ -1,0 +1,47 @@
+[
+ {
+  "w": "White's",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "knight",
+  "start": 0.48,
+  "end": 0.72
+ },
+ {
+  "w": "retreated",
+  "start": 0.8,
+  "end": 1.36
+ },
+ {
+  "w": "to",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "w": "d2,",
+  "start": 1.6,
+  "end": 2.56
+ },
+ {
+  "w": "and",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "w": "Black",
+  "start": 2.8,
+  "end": 3.12
+ },
+ {
+  "w": "pushed",
+  "start": 3.2,
+  "end": 3.6
+ },
+ {
+  "w": "c5.",
+  "start": 3.68,
+  "end": 4.88
+ }
+]

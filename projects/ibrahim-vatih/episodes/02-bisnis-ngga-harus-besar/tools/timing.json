@@ -1,0 +1,991 @@
+{
+ "total": 79.81,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Kamu tim mana? A, bisnis dengan seratus cabang. Atau B, satu usaha yang laris, dan waktumu tetap longgar.",
+   "start": 0.15,
+   "end": 7.491,
+   "words": [
+    {
+     "w": "Kamu",
+     "start": 0.15,
+     "end": 0.35
+    },
+    {
+     "w": "tim",
+     "start": 0.417,
+     "end": 0.483
+    },
+    {
+     "w": "mana?",
+     "start": 0.55,
+     "end": 1.05
+    },
+    {
+     "w": "A,",
+     "start": 1.283,
+     "end": 1.683
+    },
+    {
+     "w": "bisnis",
+     "start": 1.883,
+     "end": 2.217
+    },
+    {
+     "w": "dengan",
+     "start": 2.283,
+     "end": 2.483
+    },
+    {
+     "w": "seratus",
+     "start": 2.55,
+     "end": 2.883
+    },
+    {
+     "w": "cabang.",
+     "start": 2.95,
+     "end": 3.517
+    },
+    {
+     "w": "Atau",
+     "start": 3.683,
+     "end": 4.017
+    },
+    {
+     "w": "B,",
+     "start": 4.15,
+     "end": 4.417
+    },
+    {
+     "w": "satu",
+     "start": 4.683,
+     "end": 4.817
+    },
+    {
+     "w": "usaha",
+     "start": 4.883,
+     "end": 5.217
+    },
+    {
+     "w": "yang",
+     "start": 5.283,
+     "end": 5.35
+    },
+    {
+     "w": "laris,",
+     "start": 5.417,
+     "end": 5.95
+    },
+    {
+     "w": "dan",
+     "start": 6.05,
+     "end": 6.15
+    },
+    {
+     "w": "waktumu",
+     "start": 6.217,
+     "end": 6.617
+    },
+    {
+     "w": "tetap",
+     "start": 6.683,
+     "end": 6.95
+    },
+    {
+     "w": "longgar.",
+     "start": 7.05,
+     "end": 7.483
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Banyak yang mikir, bisnis itu baru dianggap berhasil kalau udah besar. Cabangnya di mana-mana, karyawannya ratusan, omzetnya miliaran.",
+   "start": 7.791,
+   "end": 15.997,
+   "words": [
+    {
+     "w": "Banyak",
+     "start": 7.791,
+     "end": 8.058
+    },
+    {
+     "w": "yang",
+     "start": 8.125,
+     "end": 8.191
+    },
+    {
+     "w": "mikir,",
+     "start": 8.258,
+     "end": 8.991
+    },
+    {
+     "w": "bisnis",
+     "start": 9.091,
+     "end": 9.325
+    },
+    {
+     "w": "itu",
+     "start": 9.391,
+     "end": 9.658
+    },
+    {
+     "w": "baru",
+     "start": 9.791,
+     "end": 9.925
+    },
+    {
+     "w": "dianggap",
+     "start": 9.991,
+     "end": 10.258
+    },
+    {
+     "w": "berhasil",
+     "start": 10.358,
+     "end": 10.858
+    },
+    {
+     "w": "kalau",
+     "start": 10.925,
+     "end": 11.058
+    },
+    {
+     "w": "udah",
+     "start": 11.125,
+     "end": 11.258
+    },
+    {
+     "w": "besar.",
+     "start": 11.358,
+     "end": 11.725
+    },
+    {
+     "w": "Cabangnya",
+     "start": 12.058,
+     "end": 12.391
+    },
+    {
+     "w": "di",
+     "start": 12.458,
+     "end": 12.491
+    },
+    {
+     "w": "mana-mana,",
+     "start": 12.525,
+     "end": 13.325
+    },
+    {
+     "w": "karyawannya",
+     "start": 13.358,
+     "end": 13.858
+    },
+    {
+     "w": "ratusan,",
+     "start": 13.891,
+     "end": 14.725
+    },
+    {
+     "w": "omzetnya",
+     "start": 14.825,
+     "end": 15.191
+    },
+    {
+     "w": "miliaran.",
+     "start": 15.258,
+     "end": 15.991
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Padahal... ngga harus begitu.",
+   "start": 16.447,
+   "end": 18.654,
+   "words": [
+    {
+     "w": "Padahal...",
+     "start": 16.447,
+     "end": 17.58
+    },
+    {
+     "w": "ngga",
+     "start": 17.614,
+     "end": 17.714
+    },
+    {
+     "w": "harus",
+     "start": 17.78,
+     "end": 17.914
+    },
+    {
+     "w": "begitu.",
+     "start": 17.98,
+     "end": 18.647
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Ada pemilik bisnis yang memang punya mimpi buka ratusan cabang. Bagus. Silakan dikejar.",
+   "start": 18.954,
+   "end": 24.422,
+   "words": [
+    {
+     "w": "Ada",
+     "start": 18.954,
+     "end": 19.088
+    },
+    {
+     "w": "pemilik",
+     "start": 19.154,
+     "end": 19.488
+    },
+    {
+     "w": "bisnis",
+     "start": 19.588,
+     "end": 19.888
+    },
+    {
+     "w": "yang",
+     "start": 19.954,
+     "end": 20.021
+    },
+    {
+     "w": "memang",
+     "start": 20.121,
+     "end": 20.288
+    },
+    {
+     "w": "punya",
+     "start": 20.354,
+     "end": 20.554
+    },
+    {
+     "w": "mimpi",
+     "start": 20.588,
+     "end": 20.888
+    },
+    {
+     "w": "buka",
+     "start": 20.954,
+     "end": 21.154
+    },
+    {
+     "w": "ratusan",
+     "start": 21.221,
+     "end": 21.621
+    },
+    {
+     "w": "cabang.",
+     "start": 21.721,
+     "end": 22.421
+    },
+    {
+     "w": "Bagus.",
+     "start": 22.554,
+     "end": 23.188
+    },
+    {
+     "w": "Silakan",
+     "start": 23.221,
+     "end": 23.554
+    },
+    {
+     "w": "dikejar.",
+     "start": 23.621,
+     "end": 24.488
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Tapi ada juga yang cukup punya satu usaha yang laris, pelanggannya setia, dan dia masih bisa jemput anaknya sekolah tiap sore.",
+   "start": 24.722,
+   "end": 31.528,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 24.722,
+     "end": 25.055
+    },
+    {
+     "w": "ada",
+     "start": 25.255,
+     "end": 25.388
+    },
+    {
+     "w": "juga",
+     "start": 25.455,
+     "end": 25.655
+    },
+    {
+     "w": "yang",
+     "start": 25.722,
+     "end": 25.788
+    },
+    {
+     "w": "cukup",
+     "start": 25.855,
+     "end": 26.055
+    },
+    {
+     "w": "punya",
+     "start": 26.122,
+     "end": 26.322
+    },
+    {
+     "w": "satu",
+     "start": 26.355,
+     "end": 26.588
+    },
+    {
+     "w": "usaha",
+     "start": 26.655,
+     "end": 26.922
+    },
+    {
+     "w": "yang",
+     "start": 26.988,
+     "end": 27.055
+    },
+    {
+     "w": "laris,",
+     "start": 27.122,
+     "end": 27.788
+    },
+    {
+     "w": "pelanggannya",
+     "start": 27.822,
+     "end": 28.188
+    },
+    {
+     "w": "setia,",
+     "start": 28.288,
+     "end": 28.988
+    },
+    {
+     "w": "dan",
+     "start": 29.055,
+     "end": 29.188
+    },
+    {
+     "w": "dia",
+     "start": 29.255,
+     "end": 29.388
+    },
+    {
+     "w": "masih",
+     "start": 29.488,
+     "end": 29.655
+    },
+    {
+     "w": "bisa",
+     "start": 29.722,
+     "end": 29.922
+    },
+    {
+     "w": "jemput",
+     "start": 29.988,
+     "end": 30.188
+    },
+    {
+     "w": "anaknya",
+     "start": 30.255,
+     "end": 30.522
+    },
+    {
+     "w": "sekolah",
+     "start": 30.588,
+     "end": 30.922
+    },
+    {
+     "w": "tiap",
+     "start": 30.988,
+     "end": 31.122
+    },
+    {
+     "w": "sore.",
+     "start": 31.155,
+     "end": 31.522
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Dua-duanya sama-sama berhasil. Karena ukurannya beda.",
+   "start": 31.828,
+   "end": 35.366,
+   "words": [
+    {
+     "w": "Dua-duanya",
+     "start": 31.828,
+     "end": 32.428
+    },
+    {
+     "w": "sama-sama",
+     "start": 32.461,
+     "end": 32.828
+    },
+    {
+     "w": "berhasil.",
+     "start": 32.895,
+     "end": 33.828
+    },
+    {
+     "w": "Karena",
+     "start": 33.895,
+     "end": 34.161
+    },
+    {
+     "w": "ukurannya",
+     "start": 34.228,
+     "end": 34.628
+    },
+    {
+     "w": "beda.",
+     "start": 34.761,
+     "end": 35.428
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Setiap bisnis owner punya visi dan skalanya masing-masing.",
+   "start": 35.966,
+   "end": 39.434,
+   "words": [
+    {
+     "w": "Setiap",
+     "start": 35.966,
+     "end": 36.299
+    },
+    {
+     "w": "bisnis",
+     "start": 36.366,
+     "end": 36.632
+    },
+    {
+     "w": "owner",
+     "start": 36.699,
+     "end": 37.032
+    },
+    {
+     "w": "punya",
+     "start": 37.099,
+     "end": 37.366
+    },
+    {
+     "w": "visi",
+     "start": 37.499,
+     "end": 37.766
+    },
+    {
+     "w": "dan",
+     "start": 37.832,
+     "end": 37.966
+    },
+    {
+     "w": "skalanya",
+     "start": 38.032,
+     "end": 38.432
+    },
+    {
+     "w": "masing-masing.",
+     "start": 38.499,
+     "end": 39.432
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Masalahnya muncul kalau kita pakai penggaris orang lain untuk ngukur bisnis kita sendiri. Lihat yang lain buka cabang, ikut buka cabang. Lihat yang lain cari investor, ikut cari investor. Ujung-ujungnya capek, dan malah lupa kenapa dulu mulai.",
+   "start": 39.734,
+   "end": 53.801,
+   "words": [
+    {
+     "w": "Masalahnya",
+     "start": 39.734,
+     "end": 40.267
+    },
+    {
+     "w": "muncul",
+     "start": 40.3,
+     "end": 40.8
+    },
+    {
+     "w": "kalau",
+     "start": 40.934,
+     "end": 41.134
+    },
+    {
+     "w": "kita",
+     "start": 41.2,
+     "end": 41.4
+    },
+    {
+     "w": "pakai",
+     "start": 41.467,
+     "end": 41.667
+    },
+    {
+     "w": "penggaris",
+     "start": 41.734,
+     "end": 42.0
+    },
+    {
+     "w": "orang",
+     "start": 42.067,
+     "end": 42.267
+    },
+    {
+     "w": "lain",
+     "start": 42.467,
+     "end": 42.667
+    },
+    {
+     "w": "untuk",
+     "start": 42.734,
+     "end": 43.0
+    },
+    {
+     "w": "ngukur",
+     "start": 43.034,
+     "end": 43.334
+    },
+    {
+     "w": "bisnis",
+     "start": 43.4,
+     "end": 43.6
+    },
+    {
+     "w": "kita",
+     "start": 43.634,
+     "end": 43.8
+    },
+    {
+     "w": "sendiri.",
+     "start": 43.9,
+     "end": 44.7
+    },
+    {
+     "w": "Lihat",
+     "start": 44.734,
+     "end": 44.934
+    },
+    {
+     "w": "yang",
+     "start": 45.0,
+     "end": 45.067
+    },
+    {
+     "w": "lain",
+     "start": 45.134,
+     "end": 45.267
+    },
+    {
+     "w": "buka",
+     "start": 45.3,
+     "end": 45.467
+    },
+    {
+     "w": "cabang,",
+     "start": 45.534,
+     "end": 46.167
+    },
+    {
+     "w": "ikut",
+     "start": 46.2,
+     "end": 46.4
+    },
+    {
+     "w": "buka",
+     "start": 46.444,
+     "end": 46.534
+    },
+    {
+     "w": "cabang.",
+     "start": 46.6,
+     "end": 47.367
+    },
+    {
+     "w": "Lihat",
+     "start": 47.4,
+     "end": 47.6
+    },
+    {
+     "w": "yang",
+     "start": 47.667,
+     "end": 47.8
+    },
+    {
+     "w": "lain",
+     "start": 47.9,
+     "end": 48.0
+    },
+    {
+     "w": "cari",
+     "start": 48.034,
+     "end": 48.134
+    },
+    {
+     "w": "investor,",
+     "start": 48.2,
+     "end": 49.034
+    },
+    {
+     "w": "ikut",
+     "start": 49.067,
+     "end": 49.334
+    },
+    {
+     "w": "cari",
+     "start": 49.367,
+     "end": 49.467
+    },
+    {
+     "w": "investor.",
+     "start": 49.534,
+     "end": 50.367
+    },
+    {
+     "w": "Ujung-ujungnya",
+     "start": 50.4,
+     "end": 51.0
+    },
+    {
+     "w": "capek,",
+     "start": 51.067,
+     "end": 51.778
+    },
+    {
+     "w": "dan",
+     "start": 51.8,
+     "end": 51.934
+    },
+    {
+     "w": "malah",
+     "start": 52.0,
+     "end": 52.2
+    },
+    {
+     "w": "lupa",
+     "start": 52.234,
+     "end": 52.534
+    },
+    {
+     "w": "kenapa",
+     "start": 52.6,
+     "end": 52.8
+    },
+    {
+     "w": "dulu",
+     "start": 52.867,
+     "end": 53.0
+    },
+    {
+     "w": "mulai.",
+     "start": 53.067,
+     "end": 53.867
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Jadi sebelum nanya, gimana caranya biar bisnis saya besar? Mbok ya tanya dulu: sebenernya, saya mau bisnis ini jadi seperti apa?",
+   "start": 54.101,
+   "end": 61.901,
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 54.101,
+     "end": 54.434
+    },
+    {
+     "w": "sebelum",
+     "start": 54.501,
+     "end": 54.767
+    },
+    {
+     "w": "nanya,",
+     "start": 54.801,
+     "end": 55.434
+    },
+    {
+     "w": "gimana",
+     "start": 55.501,
+     "end": 55.767
+    },
+    {
+     "w": "caranya",
+     "start": 55.834,
+     "end": 56.167
+    },
+    {
+     "w": "biar",
+     "start": 56.201,
+     "end": 56.301
+    },
+    {
+     "w": "bisnis",
+     "start": 56.367,
+     "end": 56.567
+    },
+    {
+     "w": "saya",
+     "start": 56.601,
+     "end": 56.767
+    },
+    {
+     "w": "besar?",
+     "start": 56.901,
+     "end": 57.567
+    },
+    {
+     "w": "Mbok",
+     "start": 57.601,
+     "end": 57.701
+    },
+    {
+     "w": "ya",
+     "start": 57.767,
+     "end": 57.834
+    },
+    {
+     "w": "tanya",
+     "start": 57.901,
+     "end": 58.034
+    },
+    {
+     "w": "dulu:",
+     "start": 58.101,
+     "end": 58.878
+    },
+    {
+     "w": "sebenernya,",
+     "start": 58.923,
+     "end": 59.734
+    },
+    {
+     "w": "saya",
+     "start": 59.767,
+     "end": 59.901
+    },
+    {
+     "w": "mau",
+     "start": 59.967,
+     "end": 60.067
+    },
+    {
+     "w": "bisnis",
+     "start": 60.101,
+     "end": 60.367
+    },
+    {
+     "w": "ini",
+     "start": 60.434,
+     "end": 60.567
+    },
+    {
+     "w": "jadi",
+     "start": 60.634,
+     "end": 60.767
+    },
+    {
+     "w": "seperti",
+     "start": 60.834,
+     "end": 61.101
+    },
+    {
+     "w": "apa?",
+     "start": 61.167,
+     "end": 61.967
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Besar itu pilihan. Bukan kewajiban.",
+   "start": 63.701,
+   "end": 66.24,
+   "words": [
+    {
+     "w": "Besar",
+     "start": 63.701,
+     "end": 64.034
+    },
+    {
+     "w": "itu",
+     "start": 64.101,
+     "end": 64.301
+    },
+    {
+     "w": "pilihan.",
+     "start": 64.334,
+     "end": 65.001
+    },
+    {
+     "w": "Bukan",
+     "start": 65.168,
+     "end": 65.434
+    },
+    {
+     "w": "kewajiban.",
+     "start": 65.468,
+     "end": 66.234
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Yang penting, bisnismu tumbuh sesuai visimu sendiri. Sehat, berkah, dan bikin kamu tetap waras.",
+   "start": 66.84,
+   "end": 73.243,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 66.84,
+     "end": 67.04
+    },
+    {
+     "w": "penting,",
+     "start": 67.173,
+     "end": 67.773
+    },
+    {
+     "w": "bisnismu",
+     "start": 67.84,
+     "end": 68.306
+    },
+    {
+     "w": "tumbuh",
+     "start": 68.396,
+     "end": 68.706
+    },
+    {
+     "w": "sesuai",
+     "start": 68.773,
+     "end": 69.106
+    },
+    {
+     "w": "visimu",
+     "start": 69.206,
+     "end": 69.44
+    },
+    {
+     "w": "sendiri.",
+     "start": 69.54,
+     "end": 70.306
+    },
+    {
+     "w": "Sehat,",
+     "start": 70.406,
+     "end": 71.006
+    },
+    {
+     "w": "berkah,",
+     "start": 71.04,
+     "end": 71.706
+    },
+    {
+     "w": "dan",
+     "start": 71.773,
+     "end": 71.84
+    },
+    {
+     "w": "bikin",
+     "start": 71.873,
+     "end": 72.106
+    },
+    {
+     "w": "kamu",
+     "start": 72.173,
+     "end": 72.373
+    },
+    {
+     "w": "tetap",
+     "start": 72.44,
+     "end": 72.64
+    },
+    {
+     "w": "waras.",
+     "start": 72.706,
+     "end": 73.306
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Jadi, kamu tim A atau tim B? Tulis di komentar ya. Semoga bermanfaat.",
+   "start": 73.743,
+   "end": 78.413,
+   "words": [
+    {
+     "w": "Jadi,",
+     "start": 73.743,
+     "end": 74.343
+    },
+    {
+     "w": "kamu",
+     "start": 74.41,
+     "end": 74.61
+    },
+    {
+     "w": "tim",
+     "start": 74.676,
+     "end": 74.81
+    },
+    {
+     "w": "A",
+     "start": 74.943,
+     "end": 75.076
+    },
+    {
+     "w": "atau",
+     "start": 75.21,
+     "end": 75.376
+    },
+    {
+     "w": "tim",
+     "start": 75.41,
+     "end": 75.543
+    },
+    {
+     "w": "B?",
+     "start": 75.61,
+     "end": 76.143
+    },
+    {
+     "w": "Tulis",
+     "start": 76.176,
+     "end": 76.343
+    },
+    {
+     "w": "di",
+     "start": 76.41,
+     "end": 76.443
+    },
+    {
+     "w": "komentar",
+     "start": 76.476,
+     "end": 76.81
+    },
+    {
+     "w": "ya.",
+     "start": 76.876,
+     "end": 77.343
+    },
+    {
+     "w": "Semoga",
+     "start": 77.41,
+     "end": 77.676
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 77.81,
+     "end": 78.476
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "theme": "sky",
+ "piece_set": "kosal",
+ "head": {
+  "tag": "SOCHI · 1958",
+  "title": "The Queen in the Trap",
+  "end_tag": "FINAL POSITION",
+  "end_line": "Polugaevsky resigns",
+  "hook": "In this game, Nezhmetdinov *let his queen go,* then chased the white king *across the whole board.*"
+ },
+ "voice": "elevenlabs"
+}

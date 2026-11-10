@@ -1,0 +1,42 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "took",
+  "start": 0.4,
+  "end": 0.56
+ },
+ {
+  "w": "on",
+  "start": 0.64,
+  "end": 0.8
+ },
+ {
+  "w": "d4,",
+  "start": 0.88,
+  "end": 1.76
+ },
+ {
+  "w": "and",
+  "start": 1.8,
+  "end": 1.84
+ },
+ {
+  "w": "the",
+  "start": 1.92,
+  "end": 2.0
+ },
+ {
+  "w": "knight",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "w": "recaptured.",
+  "start": 2.4,
+  "end": 3.68
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "w": "Topalov",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "w": "pushed",
+  "start": 0.64,
+  "end": 1.04
+ },
+ {
+  "w": "e4.",
+  "start": 1.12,
+  "end": 2.2
+ },
+ {
+  "w": "The",
+  "start": 2.24,
+  "end": 2.32
+ },
+ {
+  "w": "knight",
+  "start": 2.36,
+  "end": 2.64
+ },
+ {
+  "w": "took",
+  "start": 2.72,
+  "end": 2.8
+ },
+ {
+  "w": "on",
+  "start": 2.88,
+  "end": 3.12
+ },
+ {
+  "w": "c3,",
+  "start": 3.2,
+  "end": 4.133
+ },
+ {
+  "w": "and",
+  "start": 4.187,
+  "end": 4.24
+ },
+ {
+  "w": "White",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "w": "replied",
+  "start": 4.56,
+  "end": 5.04
+ },
+ {
+  "w": "with",
+  "start": 5.12,
+  "end": 5.2
+ },
+ {
+  "w": "the",
+  "start": 5.28,
+  "end": 5.36
+ },
+ {
+  "w": "b-pawn.",
+  "start": 5.44,
+  "end": 6.56
+ }
+]

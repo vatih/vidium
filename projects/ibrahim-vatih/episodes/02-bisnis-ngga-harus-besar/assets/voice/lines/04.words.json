@@ -1,0 +1,67 @@
+[
+ {
+  "w": "Ada",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "pemilik",
+  "start": 0.24,
+  "end": 0.64
+ },
+ {
+  "w": "bisnis",
+  "start": 0.76,
+  "end": 1.12
+ },
+ {
+  "w": "yang",
+  "start": 1.2,
+  "end": 1.28
+ },
+ {
+  "w": "memang",
+  "start": 1.4,
+  "end": 1.6
+ },
+ {
+  "w": "punya",
+  "start": 1.68,
+  "end": 1.92
+ },
+ {
+  "w": "mimpi",
+  "start": 1.96,
+  "end": 2.32
+ },
+ {
+  "w": "buka",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "w": "ratusan",
+  "start": 2.72,
+  "end": 3.2
+ },
+ {
+  "w": "cabang.",
+  "start": 3.32,
+  "end": 4.16
+ },
+ {
+  "w": "Bagus.",
+  "start": 4.32,
+  "end": 5.08
+ },
+ {
+  "w": "Silakan",
+  "start": 5.12,
+  "end": 5.52
+ },
+ {
+  "w": "dikejar.",
+  "start": 5.6,
+  "end": 6.64
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "h-pawn",
+  "start": 0.24,
+  "end": 0.8
+ },
+ {
+  "w": "recaptured,",
+  "start": 0.88,
+  "end": 1.92
+ },
+ {
+  "w": "and",
+  "start": 2.0,
+  "end": 2.08
+ },
+ {
+  "w": "the",
+  "start": 2.12,
+  "end": 2.16
+ },
+ {
+  "w": "bishop",
+  "start": 2.24,
+  "end": 2.64
+ },
+ {
+  "w": "hit",
+  "start": 2.72,
+  "end": 2.96
+ },
+ {
+  "w": "the",
+  "start": 3.0,
+  "end": 3.04
+ },
+ {
+  "w": "rook",
+  "start": 3.12,
+  "end": 3.36
+ },
+ {
+  "w": "from",
+  "start": 3.44,
+  "end": 3.6
+ },
+ {
+  "w": "g5.",
+  "start": 3.68,
+  "end": 4.96
+ }
+]

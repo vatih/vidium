@@ -1,0 +1,92 @@
+[
+ {
+  "w": "In",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "this",
+  "start": 0.28,
+  "end": 0.4
+ },
+ {
+  "w": "game,",
+  "start": 0.48,
+  "end": 1.04
+ },
+ {
+  "w": "Botvinnik",
+  "start": 1.12,
+  "end": 1.68
+ },
+ {
+  "w": "gave",
+  "start": 1.72,
+  "end": 1.92
+ },
+ {
+  "w": "away",
+  "start": 2.04,
+  "end": 2.16
+ },
+ {
+  "w": "his",
+  "start": 2.24,
+  "end": 2.32
+ },
+ {
+  "w": "bishop",
+  "start": 2.4,
+  "end": 2.8
+ },
+ {
+  "w": "on",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "w": "a3,",
+  "start": 3.04,
+  "end": 3.92
+ },
+ {
+  "w": "and",
+  "start": 4.0,
+  "end": 4.08
+ },
+ {
+  "w": "a",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "w": "single",
+  "start": 4.32,
+  "end": 4.64
+ },
+ {
+  "w": "pawn",
+  "start": 4.8,
+  "end": 5.12
+ },
+ {
+  "w": "on",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "w": "e7",
+  "start": 5.44,
+  "end": 6.08
+ },
+ {
+  "w": "decided",
+  "start": 6.16,
+  "end": 6.8
+ },
+ {
+  "w": "everything.",
+  "start": 6.88,
+  "end": 7.68
+ }
+]

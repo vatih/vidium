@@ -1,0 +1,112 @@
+[
+ {
+  "w": "In",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "this",
+  "start": 0.28,
+  "end": 0.4
+ },
+ {
+  "w": "game,",
+  "start": 0.48,
+  "end": 1.04
+ },
+ {
+  "w": "Morphy",
+  "start": 1.12,
+  "end": 1.52
+ },
+ {
+  "w": "gave",
+  "start": 1.56,
+  "end": 1.76
+ },
+ {
+  "w": "his",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "queen",
+  "start": 2.0,
+  "end": 2.24
+ },
+ {
+  "w": "away",
+  "start": 2.32,
+  "end": 2.64
+ },
+ {
+  "w": "for",
+  "start": 2.68,
+  "end": 2.72
+ },
+ {
+  "w": "a",
+  "start": 2.8,
+  "end": 2.96
+ },
+ {
+  "w": "bishop,",
+  "start": 3.2,
+  "end": 3.76
+ },
+ {
+  "w": "and",
+  "start": 3.84,
+  "end": 3.92
+ },
+ {
+  "w": "his",
+  "start": 4.04,
+  "end": 4.16
+ },
+ {
+  "w": "two",
+  "start": 4.24,
+  "end": 4.32
+ },
+ {
+  "w": "bishops",
+  "start": 4.4,
+  "end": 4.96
+ },
+ {
+  "w": "chased",
+  "start": 5.04,
+  "end": 5.36
+ },
+ {
+  "w": "the",
+  "start": 5.44,
+  "end": 5.48
+ },
+ {
+  "w": "white",
+  "start": 5.52,
+  "end": 5.76
+ },
+ {
+  "w": "king",
+  "start": 5.84,
+  "end": 6.08
+ },
+ {
+  "w": "to",
+  "start": 6.16,
+  "end": 6.24
+ },
+ {
+  "w": "its",
+  "start": 6.36,
+  "end": 6.48
+ },
+ {
+  "w": "end.",
+  "start": 6.56,
+  "end": 7.12
+ }
+]

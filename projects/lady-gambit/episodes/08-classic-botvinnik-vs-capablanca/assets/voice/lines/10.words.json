@@ -1,0 +1,172 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "knight",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "w": "went",
+  "start": 0.56,
+  "end": 0.64
+ },
+ {
+  "w": "to",
+  "start": 0.72,
+  "end": 0.88
+ },
+ {
+  "w": "g3,",
+  "start": 0.96,
+  "end": 1.88
+ },
+ {
+  "w": "eyeing",
+  "start": 1.92,
+  "end": 2.24
+ },
+ {
+  "w": "the",
+  "start": 2.32,
+  "end": 2.4
+ },
+ {
+  "w": "kingside.",
+  "start": 2.44,
+  "end": 3.6
+ },
+ {
+  "w": "Capablanca",
+  "start": 3.68,
+  "end": 4.32
+ },
+ {
+  "w": "sent",
+  "start": 4.4,
+  "end": 4.48
+ },
+ {
+  "w": "his",
+  "start": 4.56,
+  "end": 4.8
+ },
+ {
+  "w": "knight",
+  "start": 4.84,
+  "end": 5.04
+ },
+ {
+  "w": "to",
+  "start": 5.12,
+  "end": 5.28
+ },
+ {
+  "w": "a5,",
+  "start": 5.36,
+  "end": 6.32
+ },
+ {
+  "w": "heading",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "w": "for",
+  "start": 6.72,
+  "end": 6.8
+ },
+ {
+  "w": "b3",
+  "start": 6.88,
+  "end": 7.6
+ },
+ {
+  "w": "and",
+  "start": 7.68,
+  "end": 7.76
+ },
+ {
+  "w": "the",
+  "start": 7.88,
+  "end": 8.0
+ },
+ {
+  "w": "a4",
+  "start": 8.08,
+  "end": 8.48
+ },
+ {
+  "w": "pawn,",
+  "start": 8.56,
+  "end": 9.24
+ },
+ {
+  "w": "far",
+  "start": 9.28,
+  "end": 9.44
+ },
+ {
+  "w": "away",
+  "start": 9.6,
+  "end": 9.76
+ },
+ {
+  "w": "from",
+  "start": 9.84,
+  "end": 9.92
+ },
+ {
+  "w": "his",
+  "start": 10.0,
+  "end": 10.16
+ },
+ {
+  "w": "king.",
+  "start": 10.64,
+  "end": 11.2
+ },
+ {
+  "w": "Stockfish",
+  "start": 11.36,
+  "end": 11.76
+ },
+ {
+  "w": "preferred",
+  "start": 11.84,
+  "end": 12.24
+ },
+ {
+  "w": "e4",
+  "start": 12.32,
+  "end": 12.8
+ },
+ {
+  "w": "here,",
+  "start": 12.88,
+  "end": 13.467
+ },
+ {
+  "w": "and",
+  "start": 13.493,
+  "end": 13.52
+ },
+ {
+  "w": "the",
+  "start": 13.6,
+  "end": 13.64
+ },
+ {
+  "w": "advantage",
+  "start": 13.68,
+  "end": 14.24
+ },
+ {
+  "w": "grew.",
+  "start": 14.32,
+  "end": 15.2
+ }
+]

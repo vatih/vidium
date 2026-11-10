@@ -1,0 +1,132 @@
+[
+ {
+  "w": "Black",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "accepted",
+  "start": 0.32,
+  "end": 0.8
+ },
+ {
+  "w": "the",
+  "start": 0.88,
+  "end": 0.92
+ },
+ {
+  "w": "swap",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "w": "on",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "w": "b2,",
+  "start": 1.6,
+  "end": 2.48
+ },
+ {
+  "w": "and",
+  "start": 2.56,
+  "end": 2.64
+ },
+ {
+  "w": "White's",
+  "start": 2.72,
+  "end": 3.04
+ },
+ {
+  "w": "queen",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "w": "landed",
+  "start": 3.52,
+  "end": 3.92
+ },
+ {
+  "w": "on",
+  "start": 4.0,
+  "end": 4.08
+ },
+ {
+  "w": "the",
+  "start": 4.12,
+  "end": 4.16
+ },
+ {
+  "w": "long",
+  "start": 4.32,
+  "end": 4.56
+ },
+ {
+  "w": "diagonal,",
+  "start": 4.64,
+  "end": 5.52
+ },
+ {
+  "w": "aiming",
+  "start": 5.64,
+  "end": 5.84
+ },
+ {
+  "w": "at",
+  "start": 5.92,
+  "end": 6.0
+ },
+ {
+  "w": "Black's",
+  "start": 6.16,
+  "end": 6.4
+ },
+ {
+  "w": "king.",
+  "start": 6.48,
+  "end": 7.36
+ },
+ {
+  "w": "The",
+  "start": 7.44,
+  "end": 7.52
+ },
+ {
+  "w": "knight",
+  "start": 7.6,
+  "end": 7.84
+ },
+ {
+  "w": "jumped",
+  "start": 7.92,
+  "end": 8.16
+ },
+ {
+  "w": "to",
+  "start": 8.28,
+  "end": 8.4
+ },
+ {
+  "w": "e5",
+  "start": 8.52,
+  "end": 9.12
+ },
+ {
+  "w": "to",
+  "start": 9.2,
+  "end": 9.28
+ },
+ {
+  "w": "hit",
+  "start": 9.4,
+  "end": 9.52
+ },
+ {
+  "w": "f3.",
+  "start": 9.6,
+  "end": 10.64
+ }
+]

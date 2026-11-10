@@ -1,0 +1,77 @@
+[
+ {
+  "w": "London,",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "1851.",
+  "start": 0.7,
+  "end": 1.58
+ },
+ {
+  "w": "White",
+  "start": 2.3,
+  "end": 2.64
+ },
+ {
+  "w": "opened",
+  "start": 2.64,
+  "end": 3.08
+ },
+ {
+  "w": "with",
+  "start": 3.08,
+  "end": 3.28
+ },
+ {
+  "w": "the",
+  "start": 3.28,
+  "end": 3.38
+ },
+ {
+  "w": "king's",
+  "start": 3.38,
+  "end": 3.76
+ },
+ {
+  "w": "gambit,",
+  "start": 3.76,
+  "end": 4.28
+ },
+ {
+  "w": "offering",
+  "start": 4.66,
+  "end": 5.0
+ },
+ {
+  "w": "a",
+  "start": 5.0,
+  "end": 5.2
+ },
+ {
+  "w": "pawn",
+  "start": 5.2,
+  "end": 5.48
+ },
+ {
+  "w": "on",
+  "start": 5.48,
+  "end": 5.72
+ },
+ {
+  "w": "f4",
+  "start": 5.72,
+  "end": 6.34
+ },
+ {
+  "w": "right",
+  "start": 6.34,
+  "end": 6.64
+ },
+ {
+  "w": "away.",
+  "start": 6.64,
+  "end": 6.88
+ }
+]

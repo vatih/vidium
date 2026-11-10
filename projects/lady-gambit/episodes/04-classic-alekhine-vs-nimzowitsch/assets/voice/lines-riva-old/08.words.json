@@ -1,0 +1,52 @@
+[
+ {
+  "w": "Alakynes",
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "w": "Queen",
+  "start": 0.58,
+  "end": 0.78
+ },
+ {
+  "w": "recaptured,",
+  "start": 0.78,
+  "end": 1.66
+ },
+ {
+  "w": "and",
+  "start": 2.16,
+  "end": 2.34
+ },
+ {
+  "w": "Black",
+  "start": 2.34,
+  "end": 2.66
+ },
+ {
+  "w": "castled,",
+  "start": 2.66,
+  "end": 3.52
+ },
+ {
+  "w": "hoping",
+  "start": 3.92,
+  "end": 4.14
+ },
+ {
+  "w": "for",
+  "start": 4.14,
+  "end": 4.38
+ },
+ {
+  "w": "counterplay",
+  "start": 4.38,
+  "end": 4.92
+ },
+ {
+  "w": "later.",
+  "start": 4.92,
+  "end": 5.24
+ }
+]

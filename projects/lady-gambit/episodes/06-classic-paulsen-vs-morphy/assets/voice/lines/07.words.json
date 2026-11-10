@@ -1,0 +1,142 @@
+[
+ {
+  "w": "With",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "w": "that",
+  "start": 0.14,
+  "end": 0.3
+ },
+ {
+  "w": "bishop",
+  "start": 0.3,
+  "end": 0.56
+ },
+ {
+  "w": "gone",
+  "start": 0.56,
+  "end": 0.9
+ },
+ {
+  "w": "from",
+  "start": 0.9,
+  "end": 1.08
+ },
+ {
+  "w": "the",
+  "start": 1.08,
+  "end": 1.2
+ },
+ {
+  "w": "diagonal,",
+  "start": 1.2,
+  "end": 1.7
+ },
+ {
+  "w": "Morphy's",
+  "start": 2.12,
+  "end": 2.52
+ },
+ {
+  "w": "knight",
+  "start": 2.52,
+  "end": 2.72
+ },
+ {
+  "w": "took",
+  "start": 2.72,
+  "end": 2.96
+ },
+ {
+  "w": "back",
+  "start": 2.96,
+  "end": 3.18
+ },
+ {
+  "w": "the",
+  "start": 3.18,
+  "end": 3.32
+ },
+ {
+  "w": "pawn",
+  "start": 3.32,
+  "end": 3.66
+ },
+ {
+  "w": "on",
+  "start": 3.66,
+  "end": 3.9
+ },
+ {
+  "w": "e4.",
+  "start": 3.9,
+  "end": 4.42
+ },
+ {
+  "w": "After",
+  "start": 4.94,
+  "end": 5.28
+ },
+ {
+  "w": "the",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "w": "knight",
+  "start": 5.44,
+  "end": 5.6
+ },
+ {
+  "w": "trade,",
+  "start": 5.6,
+  "end": 5.94
+ },
+ {
+  "w": "his",
+  "start": 6.12,
+  "end": 6.22
+ },
+ {
+  "w": "rook",
+  "start": 6.22,
+  "end": 6.56
+ },
+ {
+  "w": "recaptured",
+  "start": 6.56,
+  "end": 7.3
+ },
+ {
+  "w": "and",
+  "start": 7.3,
+  "end": 7.48
+ },
+ {
+  "w": "stood",
+  "start": 7.48,
+  "end": 7.7
+ },
+ {
+  "w": "actively",
+  "start": 7.7,
+  "end": 8.3
+ },
+ {
+  "w": "in",
+  "start": 8.3,
+  "end": 8.58
+ },
+ {
+  "w": "the",
+  "start": 8.58,
+  "end": 8.66
+ },
+ {
+  "w": "center.",
+  "start": 8.66,
+  "end": 8.92
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Why",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "w": "resign?",
+  "start": 0.26,
+  "end": 0.6
+ },
+ {
+  "w": "Blacks",
+  "start": 1.26,
+  "end": 1.66
+ },
+ {
+  "w": "-a",
+  "start": 1.66,
+  "end": 1.74
+ },
+ {
+  "w": "-pawn",
+  "start": 1.74,
+  "end": 2.1
+ },
+ {
+  "w": "and",
+  "start": 2.1,
+  "end": 2.24
+ },
+ {
+  "w": "Deepawn",
+  "start": 2.24,
+  "end": 2.82
+ },
+ {
+  "w": "could",
+  "start": 2.82,
+  "end": 3.0
+ },
+ {
+  "w": "not",
+  "start": 3.0,
+  "end": 3.3
+ },
+ {
+  "w": "both",
+  "start": 3.3,
+  "end": 3.64
+ },
+ {
+  "w": "be",
+  "start": 3.64,
+  "end": 3.86
+ },
+ {
+  "w": "stopped.",
+  "start": 3.86,
+  "end": 4.18
+ }
+]

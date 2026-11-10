@@ -1,0 +1,132 @@
+[
+ {
+  "w": "Paulson",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "moved",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "w": "his",
+  "start": 0.64,
+  "end": 0.84
+ },
+ {
+  "w": "rook",
+  "start": 0.84,
+  "end": 1.12
+ },
+ {
+  "w": "to",
+  "start": 1.12,
+  "end": 1.34
+ },
+ {
+  "w": "D1",
+  "start": 1.34,
+  "end": 1.84
+ },
+ {
+  "w": "to",
+  "start": 1.84,
+  "end": 2.32
+ },
+ {
+  "w": "give",
+  "start": 2.32,
+  "end": 2.5
+ },
+ {
+  "w": "his",
+  "start": 2.5,
+  "end": 2.68
+ },
+ {
+  "w": "king",
+  "start": 2.68,
+  "end": 2.94
+ },
+ {
+  "w": "an",
+  "start": 2.94,
+  "end": 3.16
+ },
+ {
+  "w": "escape",
+  "start": 3.16,
+  "end": 3.48
+ },
+ {
+  "w": "square",
+  "start": 3.48,
+  "end": 3.86
+ },
+ {
+  "w": "on",
+  "start": 3.86,
+  "end": 4.08
+ },
+ {
+  "w": "F1.",
+  "start": 4.08,
+  "end": 4.64
+ },
+ {
+  "w": "That",
+  "start": 5.2,
+  "end": 5.46
+ },
+ {
+  "w": "was",
+  "start": 5.46,
+  "end": 5.6
+ },
+ {
+  "w": "the",
+  "start": 5.6,
+  "end": 5.76
+ },
+ {
+  "w": "losing",
+  "start": 5.76,
+  "end": 6.02
+ },
+ {
+  "w": "error,",
+  "start": 6.02,
+  "end": 6.4
+ },
+ {
+  "w": "because",
+  "start": 6.72,
+  "end": 7.04
+ },
+ {
+  "w": "it",
+  "start": 7.04,
+  "end": 7.2
+ },
+ {
+  "w": "allowed",
+  "start": 7.2,
+  "end": 7.42
+ },
+ {
+  "w": "a",
+  "start": 7.42,
+  "end": 7.7
+ },
+ {
+  "w": "forced",
+  "start": 7.7,
+  "end": 8.02
+ },
+ {
+  "w": "mate.",
+  "start": 8.02,
+  "end": 8.36
+ }
+]

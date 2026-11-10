@@ -1,0 +1,61 @@
+Tigran Petrosian vs Boris Spassky · English Opening: Symmetrical Variation
+ply  move       eval   engine-best (swing)      facts
+  1  1.Nf3        +0.2                          
+  2  1...Nf6      +0.2                          
+  3  2.g3         +0.2                          
+  4  2...g6       +0.2                          
+  5  3.c4         +0.2                          opens line for queen d1
+  6  3...Bg7      +0.2                          
+  7  4.Bg2        +0.1                          
+  8  4...O-O      +0.2                          castles short
+  9  5.O-O        +0.2                          castles short
+ 10  5...Nc6      +0.5                          
+ 11  6.Nc3        +0.4                          
+ 12  6...d6       +0.4                          opens line for bishop c8
+ 13  7.d4         +0.3                          opens line for bishop c1, queen d1
+ 14  7...a6       +0.4                          
+ 15  8.d5         +0.5                          hits knight c6; threat dxc6
+ 16  8...Na5      +0.4                          hits pawn c4 (loose); threat Nxc4
+ 17  9.Nd2        +0.6                          opens line for bishop g2; threat b4
+ 18  9...c5       +0.6                          opens line for queen d8
+ 19  10.Qc2       +0.6                          
+ 20  10...e5      +0.6                          
+ 21  11.b3        +0.6                          
+ 22  11...Ng4     +0.7                          opens line for queen d8
+ 23  12.e4        +0.8                          
+ 24  12...f5      +0.9                          pawn break; opens line for rook f8
+ 25  13.exf5      +1.1                          takes pawn; threat fxg6
+ 26  13...gxf5    +1.2                          takes pawn; threat e4
+ 27  14.Nd1       +0.8                          
+ 28  14...b5      +0.6                          pawn break
+ 29  15.f3        +0.3                          hits knight g4; threat fxg4
+ 30  15...e4      +0.4                          pawn break; opens line for bishop g7; threat Bd4+
+ 31  16.Bb2       +0.5                          threat fxg4
+ 32  16...exf3    +0.6                          takes pawn; hits bishop g2; threat fxg2
+ 33  17.Bxf3      +0.5                          takes pawn; threat Bxg7
+ 34  17...Bxb2    +0.5                          takes bishop; hits rook a1 (loose); threat Bd4+
+ 35  18.Qxb2      +0.5                          takes bishop; threat Bxg4
+ 36  18...Ne5     +0.5                          
+ 37  19.Be2       +0.5                          opens line for rook f1
+ 38  19...f4      +1.4  Qf6 (-0.9)              pawn break; opens line for bishop c8; threat Ra7
+ 39  20.gxf4      +0.3  Rxf4 (-1.1)             takes pawn; hits knight e5; threat fxe5
+ 40  20...Bh3     +0.4                          hits rook f1; opens line for queen d8; threat Bxf1
+ 41  21.Ne3       +0.3                          opens line for rook a1, rook f1; threat fxe5
+ 42  21...Bxf1    +1.9  Rxf4 (-1.6)             takes rook; hits bishop e2 (loose); threat Bxe2
+ 43  22.Rxf1      +1.6                          takes bishop; threat fxe5
+ 44  22...Ng6     +1.6                          threat Qe7
+ 45  23.Bg4       +1.5                          threat Be6+
+ 46  23...Nxf4    +4.3  Qf6 (-2.8)              takes pawn; threat Qe7
+ 47  24.Rxf4      +4.7                          takes knight; threat Be6+ (mate)
+ 48  24...Rxf4    +5.0                          takes rook; threat Qf6
+ 49  25.Be6+      +5.3                          check
+ 50  25...Rf7     +5.8                          threat Qg5+
+ 51  26.Ne4       +5.6                          opens line for queen b2; threat Nf5
+ 52  26...Qh4     +6.0                          hits knight e4 (loose); opens line for rook a8; threat Qxe4
+ 53  27.Nxd6      +6.2                          takes pawn; hits rook f7; threat Bxf7+
+ 54  27...Qg5+    +6.6                          check; hits knight e3 (loose)
+ 55  28.Kh1       +7.2                          threat Bxf7+ (mate)
+ 56  28...Ra7     +8.7  Rf8 (-1.6)              threat Qxe3
+ 57  29.Bxf7+     +7.0  Nef5 (-1.8)             takes rook; check
+ 58  29...Rxf7    +6.7                          takes bishop; threat Qxe3
+ 59  30.Qh8+      +6.9                          check

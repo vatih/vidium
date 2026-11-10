@@ -1,0 +1,132 @@
+[
+ {
+  "w": "Petrosian",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "captured",
+  "start": 0.8,
+  "end": 1.12
+ },
+ {
+  "w": "on",
+  "start": 1.24,
+  "end": 1.36
+ },
+ {
+  "w": "f4,",
+  "start": 1.52,
+  "end": 2.2
+ },
+ {
+  "w": "hitting",
+  "start": 2.24,
+  "end": 2.48
+ },
+ {
+  "w": "the",
+  "start": 2.56,
+  "end": 2.64
+ },
+ {
+  "w": "knight",
+  "start": 2.747,
+  "end": 2.96
+ },
+ {
+  "w": "on",
+  "start": 3.04,
+  "end": 3.2
+ },
+ {
+  "w": "e5,",
+  "start": 3.32,
+  "end": 4.24
+ },
+ {
+  "w": "though",
+  "start": 4.32,
+  "end": 4.56
+ },
+ {
+  "w": "taking",
+  "start": 4.64,
+  "end": 4.96
+ },
+ {
+  "w": "with",
+  "start": 5.0,
+  "end": 5.04
+ },
+ {
+  "w": "the",
+  "start": 5.12,
+  "end": 5.28
+ },
+ {
+  "w": "rook",
+  "start": 5.32,
+  "end": 5.6
+ },
+ {
+  "w": "was",
+  "start": 5.68,
+  "end": 5.76
+ },
+ {
+  "w": "stronger.",
+  "start": 5.84,
+  "end": 6.92
+ },
+ {
+  "w": "The",
+  "start": 6.96,
+  "end": 7.04
+ },
+ {
+  "w": "bishop",
+  "start": 7.24,
+  "end": 7.44
+ },
+ {
+  "w": "came",
+  "start": 7.56,
+  "end": 7.68
+ },
+ {
+  "w": "to",
+  "start": 7.76,
+  "end": 7.84
+ },
+ {
+  "w": "h3,",
+  "start": 8.08,
+  "end": 8.8
+ },
+ {
+  "w": "attacking",
+  "start": 8.88,
+  "end": 9.2
+ },
+ {
+  "w": "the",
+  "start": 9.28,
+  "end": 9.36
+ },
+ {
+  "w": "rook",
+  "start": 9.44,
+  "end": 9.68
+ },
+ {
+  "w": "on",
+  "start": 9.8,
+  "end": 9.92
+ },
+ {
+  "w": "f1.",
+  "start": 10.0,
+  "end": 11.04
+ }
+]

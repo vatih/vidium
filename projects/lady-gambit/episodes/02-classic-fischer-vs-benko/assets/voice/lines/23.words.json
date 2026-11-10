@@ -1,0 +1,57 @@
+[
+ {
+  "w": "one",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "w": "quiet",
+  "start": 0.26,
+  "end": 0.64
+ },
+ {
+  "w": "rook",
+  "start": 0.64,
+  "end": 0.94
+ },
+ {
+  "w": "move",
+  "start": 0.94,
+  "end": 1.24
+ },
+ {
+  "w": "decided",
+  "start": 1.24,
+  "end": 1.72
+ },
+ {
+  "w": "everything.",
+  "start": 1.72,
+  "end": 2.42
+ },
+ {
+  "w": "See",
+  "start": 3.16,
+  "end": 3.48
+ },
+ {
+  "w": "you",
+  "start": 3.48,
+  "end": 3.58
+ },
+ {
+  "w": "next",
+  "start": 3.58,
+  "end": 3.72
+ },
+ {
+  "w": "game,",
+  "start": 3.72,
+  "end": 4.06
+ },
+ {
+  "w": "darlings.",
+  "start": 4.48,
+  "end": 4.94
+ }
+]

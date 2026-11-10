@@ -1,0 +1,52 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "rook",
+  "start": 0.24,
+  "end": 0.4
+ },
+ {
+  "w": "recaptured,",
+  "start": 0.48,
+  "end": 1.493
+ },
+ {
+  "w": "and",
+  "start": 1.547,
+  "end": 1.6
+ },
+ {
+  "w": "the",
+  "start": 1.68,
+  "end": 1.76
+ },
+ {
+  "w": "knight",
+  "start": 1.8,
+  "end": 2.08
+ },
+ {
+  "w": "dropped",
+  "start": 2.16,
+  "end": 2.48
+ },
+ {
+  "w": "back",
+  "start": 2.56,
+  "end": 2.8
+ },
+ {
+  "w": "to",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "w": "g6.",
+  "start": 3.04,
+  "end": 4.32
+ }
+]

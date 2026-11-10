@@ -1,0 +1,104 @@
+<!doctype html>
+<!--
+  Scene 7 (closing): the @vatih black grid card with the photo slot, "Yang kedua lebih awet.", footer.
+  Below it the warung kopi as a small night diorama island, turning slowly, regulars still at the counter.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #s7-root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; color: #fff; font-family: "Open Sans", sans-serif; }
+      #s7-grid { position: absolute; inset: -60px; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 60px 60px; }
+      #s7-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #s7-photo { position: absolute; left: 340px; top: 210px; width: 400px; height: 400px; border-radius: 40px; overflow: hidden; background: linear-gradient(160deg, #2a2f3d, #12141b); border: 4px solid rgba(255,255,255,.15); }
+      #s7-photo img { width: 100%; height: 100%; object-fit: cover; }
+      #s7-ini { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 900 140px "Rubik"; color: rgba(255,255,255,.18); }
+      #s7-head { position: absolute; left: 0; right: 0; top: 660px; text-align: center; font: 900 96px/1.05 "Rubik"; letter-spacing: -.02em; }
+      #s7-head .acc { color: #ff7a1a; }
+      #s7-sub { position: absolute; left: 0; right: 0; top: 900px; text-align: center; font: 600 44px "Open Sans"; color: #ffc83d; }
+      #s7-foot { position: absolute; left: 0; right: 0; top: 1254px; text-align: center; text-shadow: 0 2px 10px #000; }
+      #s7-foot b { display: block; font: 700 30px/1.2 "Rubik"; }
+      #s7-foot span { display: block; font: 400 28px/1.2 "Open Sans"; opacity: .75; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-f2qe" id="s7-root" data-composition-id="s7" data-start="0" data-duration="5.38" data-width="1080" data-height="1920">
+      <div data-hf-id="hf-2p4c" id="s7-grid"></div>
+      <canvas data-hf-id="hf-vl1d" id="s7-canvas" class="clip" data-start="0" data-duration="5.38" data-track-index="1"></canvas>
+      <div data-hf-id="hf-q4w0" id="s7-photo"><div data-hf-id="hf-w3x2" id="s7-ini" aria-hidden="true">IV</div></div>
+      <div data-hf-id="hf-3zfp" id="s7-head"><span data-hf-id="hf-c7dn" class="acc">Yang kedua</span><br data-hf-id="hf-x5px" />lebih awet.</div>
+      <div data-hf-id="hf-hxjx" id="s7-sub">Semoga bermanfaat.</div>
+      <div data-hf-id="hf-f5ls" id="s7-foot"><b data-hf-id="hf-i8ph">Ibrahim Vatih</b><span data-hf-id="hf-w28n">vatih.com / @vatih</span></div>
+    </div>
+
+    <script>
+      (function () {
+        const C = { a: 0.2, b: 2.79 };
+        const duration = 5.38;
+        const clock = { t: 0 };
+        const host = (window.__s7 = { C, duration, clock, render: null });
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["s7"] = new Promise((resolve) => (host.ready = resolve));
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(clock, { t: 0 }, { t: duration, duration, ease: "none", onUpdate: () => host.render && host.render(clock.t) }, 0);
+        tl.fromTo("#s7-grid", { y: 0 }, { y: 60, duration: 6, ease: "none" }, 0);
+        tl.fromTo("#s7-photo", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power4.out" }, C.a);
+        tl.fromTo("#s7-head", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, C.a + 0.6);
+        tl.fromTo("#s7-sub", { opacity: 0 }, { opacity: 1, duration: 0.35 }, C.b);
+        tl.fromTo("#s7-foot", { opacity: 0 }, { opacity: 1, duration: 0.35 }, C.b + 0.2);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s7"] = tl;
+      })();
+    </script>
+
+    <script type="module">
+      import { THREE, createWorld, mount, clamp01, easeOut, v3 } from "./assets/js/world3d.js";
+      const host = window.__s7, C = host.C;
+      const w = await createWorld(document.getElementById("s7-canvas"), { theme: "night", city: false });
+      w.ground.visible = false;
+      w.scene.fog = null;
+
+      // The island: a cream disc with the warung, parasols, a tree, a lamp and its regulars.
+      const island = new THREE.Group();
+      island.scale.setScalar(0.62);
+      w.scene.add(island);
+      const base = new THREE.Mesh(new THREE.CylinderGeometry(1.9, 1.75, 0.3, 64), new THREE.MeshStandardMaterial({ color: "#ece0c0", roughness: 1 }));
+      base.position.y = -0.15;
+      base.receiveShadow = true;
+      island.add(base);
+      const rim = new THREE.Mesh(new THREE.CylinderGeometry(1.76, 1.6, 0.5, 64), new THREE.MeshStandardMaterial({ color: "#5a4632", roughness: 1 }));
+      rim.position.y = -0.55;
+      island.add(rim);
+      await Promise.all([
+        w.put("com/building-c", 0.55, -0.3, -Math.PI / 4, 1.1, island),
+        w.put("com/detail-parasol-a", -0.25, 0.35, 0, 1, island),
+        w.put("com/detail-parasol-b", 0.45, 0.75, 0, 1, island),
+        w.put("sub/tree-large", -1.1, -0.6, 0, 1, island),
+        w.put("road/light-square", -0.9, 0.9, Math.PI / 4, 1, island),
+        w.person(0, [[-0.45, 0.65]], -9, 1, { face: 2.4, parent: island }),
+        w.person(3, [[0.05, 0.45]], -9, 1, { endAnim: "emote-yes", face: -2.4, parent: island }),
+        w.person(6, [[0.75, 1.05]], -9, 1, { face: -2.8, parent: island }),
+        w.person(9, [[-0.75, -0.05]], -9, 1, { endAnim: "emote-yes", face: 1.8, parent: island }),
+      ]);
+      const glow = new THREE.PointLight(0xffb060, 6, 4, 1.6);
+      glow.position.set(0.1, 1.2, 0.6);
+      island.add(glow);
+
+      w.tickers.push((t) => {
+        const k = easeOut(clamp01((t - C.a) / 0.8));
+        island.position.y = -1.2 * (1 - k);
+        island.rotation.y = -0.5 + t * 0.22;
+      });
+      w.keys = [
+        { t: 0, pos: v3(0, 4.8, 10.4), look: v3(0, 2.25, 0), fov: 34 },
+        { t: 5.38, pos: v3(0, 4.5, 9.8), look: v3(0, 2.2, 0), fov: 34 },
+      ];
+      mount(host, w);
+    </script>
+  </body>
+</html>

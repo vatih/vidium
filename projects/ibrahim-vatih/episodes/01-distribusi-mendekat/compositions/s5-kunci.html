@@ -1,0 +1,113 @@
+<!doctype html>
+<!--
+  Scene 5 (3D key): the warung kopi up close. A coin tower labelled "Biaya marketing" sinks to a few coins.
+  Then one passer-by walks the sidewalk (lewat), stops to look (lihat), steps up and buys (beli); others repeat it.
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; }
+      #s5-root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #f3ead2; color: #2b2118; font-family: "Open Sans", sans-serif; }
+      #s5-canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #s5-card { position: absolute; left: 70px; top: 210px; width: 860px; padding: 30px 40px 36px; border-radius: 32px; background: #fdf9da; box-shadow: 0 14px 0 rgba(43,33,24,.12); }
+      #s5-nah { font: 700 42px "Open Sans"; color: #b84a00; }
+      #s5-head { margin-top: 6px; font: 900 84px/1 "Rubik"; letter-spacing: -.02em; }
+      #s5-loop { position: absolute; left: 70px; top: 540px; width: 860px; display: flex; align-items: center; justify-content: space-between; }
+      .s5-w { display: inline-block; padding: 18px 30px; border-radius: 20px; background: #fff; font: 800 48px "Rubik"; box-shadow: 0 10px 0 rgba(43,33,24,.12); }
+      .s5-ar { display: inline-block; font: 800 50px "Rubik"; color: #b84a00; }
+      #s5-rep { position: absolute; left: 0; right: 0; top: 690px; text-align: center; }
+      #s5-rep-i { display: inline-block; padding: 12px 36px; border-radius: 999px; background: #d4560a; color: #fff; font: 900 64px "Rubik"; box-shadow: 0 10px 0 rgba(43,33,24,.15); }
+      .s5-anchor { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+      #s5-lab { position: absolute; left: -150px; bottom: 12px; width: 300px; padding: 10px 0; border-radius: 14px; background: #2b2118; color: #fff; text-align: center; font: 700 30px "Open Sans"; }
+      #s5-minim { position: absolute; left: -100px; bottom: 12px; width: 200px; padding: 10px 0; border-radius: 14px; background: #d4560a; color: #fff; text-align: center; font: 900 40px "Rubik"; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-tie2" id="s5-root" data-composition-id="s5" data-start="0" data-duration="10.45" data-width="1080" data-height="1920">
+      <canvas data-hf-id="hf-v94f" id="s5-canvas" class="clip" data-start="0" data-duration="10.45" data-track-index="1"></canvas>
+      <div data-hf-id="hf-yd8s" id="s5-a-lab" class="s5-anchor"><div data-hf-id="hf-rygv" id="s5-lab">Biaya marketing</div></div>
+      <div data-hf-id="hf-af99" id="s5-a-min" class="s5-anchor"><div data-hf-id="hf-cubi" id="s5-minim">minim</div></div>
+      <div data-hf-id="hf-vpc8" id="s5-card">
+        <div data-hf-id="hf-58ce" id="s5-nah">Nah, kuncinya:</div>
+        <div data-hf-id="hf-8mkb" id="s5-head">Mudah dijangkau.</div>
+      </div>
+      <div data-hf-id="hf-26sw" id="s5-loop">
+        <div data-hf-id="hf-1dkt" class="s5-w">Lewat</div><div data-hf-id="hf-dtsq" class="s5-ar">→</div><div data-hf-id="hf-5rzo" class="s5-w">Lihat</div><div data-hf-id="hf-fqda" class="s5-ar">→</div><div data-hf-id="hf-oy4e" class="s5-w">Beli</div>
+      </div>
+      <div data-hf-id="hf-64qv" id="s5-rep"><span data-hf-id="hf-oabg" id="s5-rep-i">↻ Repeat.</span></div>
+    </div>
+
+    <script>
+      (function () {
+        const C = { a: 0.2, b: 1.62, minim: 6.42, c: 7.21, cEnd: 9.37, d: 9.65 };
+        const duration = 10.45;
+        const clock = { t: 0 };
+        const host = (window.__s5 = { C, duration, clock, render: null });
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["s5"] = new Promise((resolve) => (host.ready = resolve));
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(clock, { t: 0 }, { t: duration, duration, ease: "none", onUpdate: () => host.render && host.render(clock.t) }, 0);
+        tl.fromTo("#s5-card", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, C.a);
+        tl.fromTo("#s5-head", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, C.b);
+        tl.fromTo("#s5-lab", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, C.b + 0.8);
+        tl.fromTo("#s5-lab", { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, C.minim + 0.1);
+        tl.fromTo("#s5-minim", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)" }, C.minim + 0.3);
+        const words = gsap.utils.toArray(".s5-w, .s5-ar");
+        const step = (C.cEnd - C.c) / 5;
+        words.forEach((el, i) => tl.fromTo(el, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2.5)" }, C.c + i * step));
+        tl.fromTo("#s5-rep-i", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, C.d);
+        tl.fromTo(".s5-w", { y: 0 }, { y: -14, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1, stagger: 0.12, immediateRender: false }, C.d + 0.2);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s5"] = tl;
+      })();
+    </script>
+
+    <script type="module">
+      import { createWorld, coinStack, mount, clamp01, easeInOut, v3 } from "./assets/js/world3d.js";
+      const host = window.__s5, C = host.C;
+      const w = await createWorld(document.getElementById("s5-canvas"));
+      const step = (C.cEnd - C.c) / 5;
+      const FACE_SHOP = Math.PI / 2;
+
+      // The hero: walks down the sidewalk, stops in front of the warung on "Lihat", steps up on "Beli".
+      const lookAt = C.c + 2 * step, buyAt = C.c + 4 * step, speed = 0.55;
+      const stop = [0.62, 0.3], counter = [1.0, 0.15];
+      const walkIn = Math.hypot(0, 3.4 - stop[1]) / speed;
+      const stepUp = Math.hypot(counter[0] - stop[0], counter[1] - stop[1]) / speed;
+      const hero = w.person(8, [[0.62, 3.4], [stop[0], stop[1], buyAt - stepUp - (lookAt - 0.15), FACE_SHOP], counter], lookAt - 0.15 - walkIn, speed, { endAnim: "pick-up", face: FACE_SHOP });
+      // Others doing the same loop before and after, and regulars at the parasols.
+      const jobs = [hero];
+      [-5.5, 2.4, 3.9].forEach((dt, i) => jobs.push(w.person(i + 1, [[0.62, 3.4], [stop[0], stop[1] - 0.35 * (i + 1), 0.6, FACE_SHOP], [counter[0], counter[1] - 0.3 * (i + 1)]], lookAt - 0.15 - walkIn + dt, speed, { endAnim: "pick-up", face: FACE_SHOP })));
+      jobs.push(w.person(7, [[1.15, -0.2]], -9, 1, { endAnim: "emote-yes", face: -Math.PI / 2 }));
+      jobs.push(w.person(9, [[1.15, 0.75]], -9, 1, { face: -Math.PI / 2 }));
+      jobs.push(w.person(5, [[-0.7, -3], [-0.7, 4]], 0, 0.45));
+      jobs.push(w.person(10, [[-0.62, 4], [-0.62, -4]], 1.5, 0.4));
+      jobs.push(w.car("sedan", 0.22, 6, -8, 0, 10.4), w.car("taxi", -0.22, -10, 5, 0, 10.4));
+      const people = await Promise.all(jobs);
+
+      // The marketing tower: 26 coins that sink to 5 on "minim".
+      const tower = coinStack(w, 26, 0.98, 1.32);
+      w.tickers.push((t) => {
+        const k = easeInOut(clamp01((t - (C.minim - 0.4)) / 0.8));
+        const keep = Math.round(26 - 21 * k);
+        tower.forEach((m, i) => (m.visible = i < keep));
+      });
+
+      w.keys = [
+        { t: 0, pos: v3(-1.9, 4.6, 6.2), look: v3(1.1, 1.1, 0.6), fov: 40 },
+        { t: C.minim - 0.6, pos: v3(-1.6, 4.0, 5.2), look: v3(1.0, 0.9, 0.8), fov: 40 },
+        { t: C.c, pos: v3(-1.3, 3.6, 4.6), look: v3(0.9, 0.8, 0.8), fov: 40 },
+        { t: buyAt, pos: v3(-1.1, 3.2, 3.6), look: v3(0.9, 0.7, 0.4), fov: 40 },
+        { t: 10.45, pos: v3(-1.3, 3.5, 4.2), look: v3(0.9, 0.7, 0.4), fov: 40 },
+      ];
+      w.anchor("s5-a-lab", () => v3(0.98, 0.12 + tower.filter((m) => m.visible).length * 0.052, 1.32));
+      w.anchor("s5-a-min", v3(0.98, 0.45, 1.32));
+      mount(host, w);
+    </script>
+  </body>
+</html>

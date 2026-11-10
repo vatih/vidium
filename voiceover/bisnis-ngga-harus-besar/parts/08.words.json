@@ -1,0 +1,107 @@
+[
+ {
+  "w": "Jadi",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "sebelum",
+  "start": 0.48,
+  "end": 0.8
+ },
+ {
+  "w": "nanya,",
+  "start": 0.84,
+  "end": 1.6
+ },
+ {
+  "w": "gimana",
+  "start": 1.68,
+  "end": 2.0
+ },
+ {
+  "w": "caranya",
+  "start": 2.08,
+  "end": 2.48
+ },
+ {
+  "w": "biar",
+  "start": 2.52,
+  "end": 2.64
+ },
+ {
+  "w": "bisnis",
+  "start": 2.72,
+  "end": 2.96
+ },
+ {
+  "w": "saya",
+  "start": 3.0,
+  "end": 3.2
+ },
+ {
+  "w": "besar?",
+  "start": 3.36,
+  "end": 4.16
+ },
+ {
+  "w": "Mbok",
+  "start": 4.2,
+  "end": 4.32
+ },
+ {
+  "w": "ya",
+  "start": 4.4,
+  "end": 4.48
+ },
+ {
+  "w": "tanya",
+  "start": 4.56,
+  "end": 4.72
+ },
+ {
+  "w": "dulu:",
+  "start": 4.8,
+  "end": 5.733
+ },
+ {
+  "w": "sebenernya,",
+  "start": 5.787,
+  "end": 6.76
+ },
+ {
+  "w": "saya",
+  "start": 6.8,
+  "end": 6.96
+ },
+ {
+  "w": "mau",
+  "start": 7.04,
+  "end": 7.16
+ },
+ {
+  "w": "bisnis",
+  "start": 7.2,
+  "end": 7.52
+ },
+ {
+  "w": "ini",
+  "start": 7.6,
+  "end": 7.76
+ },
+ {
+  "w": "jadi",
+  "start": 7.84,
+  "end": 8.0
+ },
+ {
+  "w": "seperti",
+  "start": 8.08,
+  "end": 8.4
+ },
+ {
+  "w": "apa?",
+  "start": 8.48,
+  "end": 9.44
+ }
+]

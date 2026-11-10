@@ -1,0 +1,57 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "castled,",
+  "start": 0.4,
+  "end": 1.2
+ },
+ {
+  "w": "and",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "w": "Blackburne",
+  "start": 1.52,
+  "end": 2.0
+ },
+ {
+  "w": "claimed",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "w": "space",
+  "start": 2.4,
+  "end": 2.72
+ },
+ {
+  "w": "in",
+  "start": 2.76,
+  "end": 2.8
+ },
+ {
+  "w": "the",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "w": "middle",
+  "start": 3.04,
+  "end": 3.36
+ },
+ {
+  "w": "with",
+  "start": 3.44,
+  "end": 3.6
+ },
+ {
+  "w": "d5.",
+  "start": 3.76,
+  "end": 5.04
+ }
+]

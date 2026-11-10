@@ -1,0 +1,724 @@
+[
+ {
+  "text": "In this game, Botvinnik gave away his bishop on a3, and a single pawn on e7 decided everything.",
+  "plies": [
+   0,
+   0
+  ]
+ },
+ {
+  "text": "AVRO, 1938. White claimed the centre with d4 and c4. Capablanca chose the Nimzo-Indian, pinning the knight on c3 with his bishop from b4.",
+  "plies": [
+   1,
+   6
+  ],
+  "cues": [
+   [
+    1,
+    "d4"
+   ],
+   [
+    3,
+    "c4."
+   ],
+   [
+    5,
+    "c3"
+   ],
+   [
+    6,
+    "b4."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pinning",
+    "arrow": [
+     "b4",
+     "e1"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "White played e3 and questioned that bishop with a3. Black gave it up for the knight, and the recapture left White with doubled pawns, but also the bishop pair.",
+  "plies": [
+   7,
+   11
+  ],
+  "cues": [
+   [
+    7,
+    "e3"
+   ],
+   [
+    9,
+    "a3."
+   ],
+   [
+    10,
+    "gave"
+   ],
+   [
+    11,
+    "recapture"
+   ]
+  ]
+ },
+ {
+  "text": "Black hit the middle with c5. After the trade on d5, the light bishop settled on d3, aiming at the kingside.",
+  "plies": [
+   12,
+   15
+  ],
+  "cues": [
+   [
+    12,
+    "c5."
+   ],
+   [
+    13,
+    "trade"
+   ],
+   [
+    15,
+    "d3,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "aiming",
+    "arrow": [
+     "d3",
+     "h7"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Capablanca castled. The knight went to e2, keeping f3 free for a pawn so that e4 could follow, b6 prepared a swap of bishops, and White tucked his king away.",
+  "plies": [
+   16,
+   19
+  ],
+  "cues": [
+   [
+    16,
+    "castled."
+   ],
+   [
+    17,
+    "e2."
+   ],
+   [
+    18,
+    "b6"
+   ],
+   [
+    19,
+    "tucked"
+   ]
+  ]
+ },
+ {
+  "text": "The bishop came to a6 to trade off White's best attacking piece. Botvinnik agreed, and the knight recaptured, though it stood offside on the edge.",
+  "plies": [
+   20,
+   22
+  ],
+  "cues": [
+   [
+    20,
+    "a6"
+   ],
+   [
+    21,
+    "agreed,"
+   ],
+   [
+    22,
+    "recaptured,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "trade",
+    "arrow": [
+     "a6",
+     "d3"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The other bishop went to b2 behind the centre, the queen came to d7, a4 took control of b5, and a rook lined up on e8 against any e4 push.",
+  "plies": [
+   23,
+   26
+  ],
+  "cues": [
+   [
+    23,
+    "b2"
+   ],
+   [
+    24,
+    "d7,"
+   ],
+   [
+    25,
+    "a4"
+   ],
+   [
+    26,
+    "e8"
+   ]
+  ]
+ },
+ {
+  "text": "Queen to d3 attacked the loose knight on a6. Black answered with c4, gaining a tempo, but that pawn no longer pressed on d4, so White could now plan e4.",
+  "plies": [
+   27,
+   28
+  ],
+  "cues": [
+   [
+    27,
+    "d3"
+   ],
+   [
+    28,
+    "c4,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attacked",
+    "arrow": [
+     "d3",
+     "a6"
+    ],
+    "kind": "threat"
+   },
+   {
+    "at": "tempo,",
+    "arrow": [
+     "c4",
+     "d3"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "She stepped back to c2. The knight retreated to b8 to reroute, a rook moved to e1 to support the coming break, and the knight reappeared on c6.",
+  "plies": [
+   29,
+   32
+  ],
+  "cues": [
+   [
+    29,
+    "c2."
+   ],
+   [
+    30,
+    "b8"
+   ],
+   [
+    31,
+    "e1"
+   ],
+   [
+    32,
+    "c6."
+   ]
+  ]
+ },
+ {
+  "text": "The knight went to g3, eyeing the kingside. Capablanca sent his knight to a5, heading for b3 and the a4 pawn, far away from his king. Stockfish preferred e4 here, and the advantage grew.",
+  "plies": [
+   33,
+   34
+  ],
+  "cues": [
+   [
+    33,
+    "g3,"
+   ],
+   [
+    34,
+    "a5,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "heading",
+    "arrow": [
+     "a5",
+     "b3"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Then f3 prepared the e4 advance. The knight landed on b3, Botvinnik pushed e4, and Black's queen grabbed the a4 pawn, winning material on one wing while the centre opened.",
+  "plies": [
+   35,
+   38
+  ],
+  "cues": [
+   [
+    35,
+    "f3"
+   ],
+   [
+    36,
+    "b3,"
+   ],
+   [
+    37,
+    "pushed"
+   ],
+   [
+    38,
+    "grabbed"
+   ]
+  ]
+ },
+ {
+  "text": "The pawn reached e5 and drove the knight from f6 to d7. White's queen went to f2, preparing f4 and f5, so g6 kept a white knight out of h5.",
+  "plies": [
+   39,
+   42
+  ],
+  "cues": [
+   [
+    39,
+    "e5"
+   ],
+   [
+    40,
+    "d7."
+   ],
+   [
+    41,
+    "f2,"
+   ],
+   [
+    42,
+    "g6"
+   ]
+  ]
+ },
+ {
+  "text": "Then f4 threatened f5. Black blocked with his own pawn on f5, but White captured en passant, opening the e-file, and the knight returned to f6.",
+  "plies": [
+   43,
+   46
+  ],
+  "cues": [
+   [
+    43,
+    "f4"
+   ],
+   [
+    44,
+    "blocked"
+   ],
+   [
+    45,
+    "captured"
+   ],
+   [
+    46,
+    "returned"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "threatened",
+    "arrow": [
+     "f4",
+     "f5"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Next f5 struck at g6 to pry open the king. Capablanca traded rooks on e1, White took back, and the other rook contested the file from e8.",
+  "plies": [
+   47,
+   50
+  ],
+  "cues": [
+   [
+    47,
+    "f5"
+   ],
+   [
+    48,
+    "traded"
+   ],
+   [
+    49,
+    "took"
+   ],
+   [
+    50,
+    "e8."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "struck",
+    "arrow": [
+     "f5",
+     "g6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The rook went to e6, hitting the knight on f6. Black exchanged it, but the recapture gave White a passed pawn on e6, and the king moved to g7 to guard the knight.",
+  "plies": [
+   51,
+   54
+  ],
+  "cues": [
+   [
+    51,
+    "e6,"
+   ],
+   [
+    52,
+    "exchanged"
+   ],
+   [
+    53,
+    "recapture"
+   ],
+   [
+    54,
+    "g7"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hitting",
+    "arrow": [
+     "e6",
+     "f6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "White's queen came to f4, aiming at that knight, while Black's went to e8 to attack the pawn on e6.",
+  "plies": [
+   55,
+   56
+  ],
+  "cues": [
+   [
+    55,
+    "f4,"
+   ],
+   [
+    56,
+    "e8"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attack",
+    "arrow": [
+     "e8",
+     "e6"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Botvinnik centralised on e5, pinning the knight against the king. A check on c7 was even stronger, but the real error came next: a blockade with the queen on e7.",
+  "plies": [
+   57,
+   58
+  ],
+  "cues": [
+   [
+    57,
+    "e5,"
+   ],
+   [
+    58,
+    "e7."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pinning",
+    "arrow": [
+     "e5",
+     "g7"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Now the key move: bishop to a3, attacking the queen, the only piece holding back the pawn.",
+  "plies": [
+   59,
+   59
+  ],
+  "cues": [
+   [
+    59,
+    "a3,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "attacking",
+    "arrow": [
+     "a3",
+     "e7"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Capablanca took it, but that pulled his queen far from the defence of his king.",
+  "plies": [
+   60,
+   60
+  ],
+  "cues": [
+   [
+    60,
+    "took"
+   ]
+  ]
+ },
+ {
+  "text": "The knight sacrificed itself on h5 with check, and the g-pawn had to take, which opened the g-file for White's queen.",
+  "plies": [
+   61,
+   62
+  ],
+  "cues": [
+   [
+    61,
+    "h5"
+   ],
+   [
+    62,
+    "take,"
+   ]
+  ]
+ },
+ {
+  "text": "She checked from g5, the king stepped to f8, and she won the knight on f6 with check, so the king went back to g8.",
+  "plies": [
+   63,
+   66
+  ],
+  "cues": [
+   [
+    63,
+    "g5,"
+   ],
+   [
+    64,
+    "f8,"
+   ],
+   [
+    65,
+    "won"
+   ],
+   [
+    66,
+    "g8."
+   ]
+  ]
+ },
+ {
+  "text": "Then the e-pawn reached e7, threatening to promote, while the queen also eyed mate on f8.",
+  "plies": [
+   67,
+   67
+  ],
+  "cues": [
+   [
+    67,
+    "e7,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "promote,",
+    "key": [
+     "e8"
+    ]
+   },
+   {
+    "at": "mate",
+    "arrow": [
+     "f6",
+     "f8"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Capablanca was hoping for perpetual check. The queen checked from c1, the king walked to f2, another check came on c2, and it moved to g3.",
+  "plies": [
+   68,
+   71
+  ],
+  "cues": [
+   [
+    68,
+    "c1,"
+   ],
+   [
+    69,
+    "f2,"
+   ],
+   [
+    70,
+    "c2,"
+   ],
+   [
+    71,
+    "g3."
+   ]
+  ]
+ },
+ {
+  "text": "After a check on d3, the king headed for h4, toward Black's pawn. One more from e4, and it captured that pawn on h5.",
+  "plies": [
+   72,
+   75
+  ],
+  "cues": [
+   [
+    72,
+    "d3,"
+   ],
+   [
+    73,
+    "h4,"
+   ],
+   [
+    74,
+    "e4,"
+   ],
+   [
+    75,
+    "captured"
+   ]
+  ]
+ },
+ {
+  "text": "Her majesty tried e2, the king retreated to h4, and after e4 again, the g-pawn blocked on g4 to keep him safe.",
+  "plies": [
+   76,
+   79
+  ],
+  "cues": [
+   [
+    76,
+    "e2,"
+   ],
+   [
+    77,
+    "h4,"
+   ],
+   [
+    78,
+    "e4"
+   ],
+   [
+    79,
+    "blocked"
+   ]
+  ]
+ },
+ {
+  "text": "A last check on e1 sent the king back to h5, where nothing more was possible, so Capablanca resigned.",
+  "plies": [
+   80,
+   81
+  ],
+  "cues": [
+   [
+    80,
+    "e1"
+   ],
+   [
+    81,
+    "h5,"
+   ]
+  ]
+ },
+ {
+  "text": "Why resign? The checks had run out, and the pawn on e7 was about to become a queen.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "queen.",
+    "key": [
+     "e8"
+    ]
+   }
+  ]
+ },
+ {
+  "text": "If Black had taken that pawn with his queen, White's queen would simply take back.",
+  "plies": [
+   82,
+   83
+  ],
+  "cues": [
+   [
+    82,
+    "taken"
+   ],
+   [
+    83,
+    "back."
+   ]
+  ],
+  "whatif": "Qxe7 Qxe7"
+ },
+ {
+  "text": "White would be a full queen up, so Capablanca ended it there.",
+  "plies": [
+   0,
+   0
+  ],
+  "rewind": true
+ },
+ {
+  "text": "One bishop offered, one pawn that would not stop. See you next game, darlings.",
+  "plies": [
+   0,
+   0
+  ]
+ }
+]

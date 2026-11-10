@@ -1,0 +1,726 @@
+[
+ {
+  "text": "This is the game where Zukertort offered his queen on b4, and taking it would have lost on the spot.",
+  "plies": [
+   0,
+   0
+  ]
+ },
+ {
+  "text": "London, 1883. Zukertort began with c4, and Blackburne answered calmly with e6.",
+  "plies": [
+   1,
+   2
+  ],
+  "cues": [
+   [
+    1,
+    "c4,"
+   ],
+   [
+    2,
+    "e6."
+   ]
+  ]
+ },
+ {
+  "text": "White supported the centre with e3, and the black knight came out to f6.",
+  "plies": [
+   3,
+   4
+  ],
+  "cues": [
+   [
+    3,
+    "e3,"
+   ],
+   [
+    4,
+    "f6."
+   ]
+  ]
+ },
+ {
+  "text": "Zukertort developed to f3, while Black prepared a fianchetto with b6.",
+  "plies": [
+   5,
+   6
+  ],
+  "cues": [
+   [
+    5,
+    "f3,"
+   ],
+   [
+    6,
+    "b6."
+   ]
+  ]
+ },
+ {
+  "text": "The bishop went to e2, and its black rival settled on the long diagonal at b7.",
+  "plies": [
+   7,
+   8
+  ],
+  "cues": [
+   [
+    7,
+    "e2,"
+   ],
+   [
+    8,
+    "b7."
+   ]
+  ]
+ },
+ {
+  "text": "White castled, and Blackburne claimed space in the middle with d5.",
+  "plies": [
+   9,
+   10
+  ],
+  "cues": [
+   [
+    9,
+    "castled,"
+   ],
+   [
+    10,
+    "d5."
+   ]
+  ]
+ },
+ {
+  "text": "Then came d4, and the other black bishop took aim from d6.",
+  "plies": [
+   11,
+   12
+  ],
+  "cues": [
+   [
+    11,
+    "d4,"
+   ],
+   [
+    12,
+    "d6."
+   ]
+  ],
+  "fx": [
+   {
+    "at": "aim",
+    "arrow": [
+     "d6",
+     "h2"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Another white piece arrived on c3, and Black tucked his king away by castling too.",
+  "plies": [
+   13,
+   14
+  ],
+  "cues": [
+   [
+    13,
+    "c3,"
+   ],
+   [
+    14,
+    "castling"
+   ]
+  ]
+ },
+ {
+  "text": "Zukertort played b3, and the queen's knight stepped to d7.",
+  "plies": [
+   15,
+   16
+  ],
+  "cues": [
+   [
+    15,
+    "b3,"
+   ],
+   [
+    16,
+    "d7."
+   ]
+  ]
+ },
+ {
+  "text": "His dark-squared bishop found the long diagonal on b2, and the black queen moved up to e7.",
+  "plies": [
+   17,
+   18
+  ],
+  "cues": [
+   [
+    17,
+    "b2,"
+   ],
+   [
+    18,
+    "e7."
+   ]
+  ]
+ },
+ {
+  "text": "White's knight jumped to b5, and Black answered by planting one on e4.",
+  "plies": [
+   19,
+   20
+  ],
+  "cues": [
+   [
+    19,
+    "b5,"
+   ],
+   [
+    20,
+    "e4."
+   ]
+  ]
+ },
+ {
+  "text": "On d6 White grabbed the bishop, and Black recaptured with the c-pawn.",
+  "plies": [
+   21,
+   22
+  ],
+  "cues": [
+   [
+    21,
+    "grabbed"
+   ],
+   [
+    22,
+    "recaptured"
+   ]
+  ]
+ },
+ {
+  "text": "Zukertort challenged the outpost from d2, and Black brought a second piece to f6.",
+  "plies": [
+   23,
+   24
+  ],
+  "cues": [
+   [
+    23,
+    "d2,"
+   ],
+   [
+    24,
+    "f6."
+   ]
+  ]
+ },
+ {
+  "text": "A pawn push to f3 drove the intruder off. It swapped itself on d2, and the white queen recaptured.",
+  "plies": [
+   25,
+   27
+  ],
+  "cues": [
+   [
+    25,
+    "f3"
+   ],
+   [
+    26,
+    "swapped"
+   ],
+   [
+    27,
+    "recaptured."
+   ]
+  ]
+ },
+ {
+  "text": "Black captured on c4, and White took back immediately.",
+  "plies": [
+   28,
+   29
+  ],
+  "cues": [
+   [
+    28,
+    "captured"
+   ],
+   [
+    29,
+    "took"
+   ]
+  ]
+ },
+ {
+  "text": "Blackburne pushed d5, so the bishop returned to d3, pointing at the kingside.",
+  "plies": [
+   30,
+   31
+  ],
+  "cues": [
+   [
+    30,
+    "d5,"
+   ],
+   [
+    31,
+    "d3,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "pointing",
+    "arrow": [
+     "d3",
+     "h7"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Black put a rook on c8, and White placed his own on e1.",
+  "plies": [
+   32,
+   33
+  ],
+  "cues": [
+   [
+    32,
+    "c8,"
+   ],
+   [
+    33,
+    "e1."
+   ]
+  ]
+ },
+ {
+  "text": "Black prepared to double on the c-file, and White pushed e4 to open lines.",
+  "plies": [
+   34,
+   35
+  ],
+  "cues": [
+   [
+    34,
+    "double"
+   ],
+   [
+    35,
+    "e4"
+   ]
+  ]
+ },
+ {
+  "text": "The second rook joined on c8, and the e-pawn advanced again to e5, kicking the knight.",
+  "plies": [
+   36,
+   37
+  ],
+  "cues": [
+   [
+    36,
+    "joined"
+   ],
+   [
+    37,
+    "e5,"
+   ]
+  ]
+ },
+ {
+  "text": "It retreated to e8, and White followed up with f4.",
+  "plies": [
+   38,
+   39
+  ],
+  "cues": [
+   [
+    38,
+    "e8,"
+   ],
+   [
+    39,
+    "f4."
+   ]
+  ]
+ },
+ {
+  "text": "Black played g6 for safety, and the rook swung to e3, ready to lift across.",
+  "plies": [
+   40,
+   41
+  ],
+  "cues": [
+   [
+    40,
+    "g6"
+   ],
+   [
+    41,
+    "e3,"
+   ]
+  ]
+ },
+ {
+  "text": "Blackburne struck with f5. White took en passant, and the knight came back to f6.",
+  "plies": [
+   42,
+   44
+  ],
+  "cues": [
+   [
+    42,
+    "f5."
+   ],
+   [
+    43,
+    "passant,"
+   ],
+   [
+    44,
+    "f6."
+   ]
+  ]
+ },
+ {
+  "text": "Zukertort pushed his f-pawn anyway, and the black piece jumped to e4.",
+  "plies": [
+   45,
+   46
+  ],
+  "cues": [
+   [
+    45,
+    "f-pawn"
+   ],
+   [
+    46,
+    "e4."
+   ]
+  ]
+ },
+ {
+  "text": "White gave a bishop for it, and Black recaptured with the d-pawn.",
+  "plies": [
+   47,
+   48
+  ],
+  "cues": [
+   [
+    47,
+    "gave"
+   ],
+   [
+    48,
+    "recaptured"
+   ]
+  ]
+ },
+ {
+  "text": "White took on g6, and Black invaded on c2 with a rook, hitting the queen.",
+  "plies": [
+   49,
+   50
+  ],
+  "cues": [
+   [
+    49,
+    "g6,"
+   ],
+   [
+    50,
+    "c2"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "hitting",
+    "arrow": [
+     "c2",
+     "d2"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "The pawn captured on h7 with check, and the black king hid in the corner on h8.",
+  "plies": [
+   51,
+   52
+  ],
+  "cues": [
+   [
+    51,
+    "h7"
+   ],
+   [
+    52,
+    "h8."
+   ]
+  ]
+ },
+ {
+  "text": "Zukertort pushed d5, opening a discovered check from the bishop, and Black blocked with e5.",
+  "plies": [
+   53,
+   54
+  ],
+  "cues": [
+   [
+    53,
+    "d5,"
+   ],
+   [
+    54,
+    "e5."
+   ]
+  ]
+ },
+ {
+  "text": "Now the key move: queen to b4, offered right in front of its black counterpart.",
+  "plies": [
+   55,
+   55
+  ],
+  "cues": [
+   [
+    55,
+    "b4,"
+   ]
+  ],
+  "fx": [
+   {
+    "at": "b4,",
+    "key": [
+     "b4"
+    ]
+   },
+   {
+    "at": "front",
+    "arrow": [
+     "e7",
+     "b4"
+    ],
+    "kind": "threat"
+   }
+  ]
+ },
+ {
+  "text": "Taking it would have lost at once: bishop takes on e5 with check, and the rooks would drive the king into a mating net.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "bishop",
+    "arrow": [
+     "b2",
+     "e5"
+    ],
+    "kind": "threat"
+   },
+   {
+    "at": "rooks",
+    "arrow": [
+     "e3",
+     "h3"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Black covered e5 with a rook from c8, and White crashed into f8 with the other one, giving check.",
+  "plies": [
+   56,
+   57
+  ],
+  "cues": [
+   [
+    56,
+    "c8,"
+   ],
+   [
+    57,
+    "f8"
+   ]
+  ]
+ },
+ {
+  "text": "The king took the pawn on h7, and the queen captured on e4, checking again.",
+  "plies": [
+   58,
+   59
+  ],
+  "cues": [
+   [
+    58,
+    "h7,"
+   ],
+   [
+    59,
+    "e4,"
+   ]
+  ]
+ },
+ {
+  "text": "The king stepped to g7, and the bishop took on e5 with the next blow.",
+  "plies": [
+   60,
+   61
+  ],
+  "cues": [
+   [
+    60,
+    "g7,"
+   ],
+   [
+    61,
+    "e5"
+   ]
+  ]
+ },
+ {
+  "text": "Black's king grabbed the rook on f8, and the bishop moved to g7 with check.",
+  "plies": [
+   62,
+   63
+  ],
+  "cues": [
+   [
+    62,
+    "f8,"
+   ],
+   [
+    63,
+    "g7"
+   ]
+  ]
+ },
+ {
+  "text": "The king went back to g8, and the white queen took its black counterpart on e7. Blackburne resigned.",
+  "plies": [
+   64,
+   65
+  ],
+  "cues": [
+   [
+    64,
+    "g8,"
+   ],
+   [
+    65,
+    "e7."
+   ]
+  ]
+ },
+ {
+  "text": "Why resign? Black's king stood alone, and White's queen and rook were about to finish it.",
+  "plies": [
+   0,
+   0
+  ],
+  "fx": [
+   {
+    "at": "finish",
+    "arrow": [
+     "e7",
+     "e8"
+    ],
+    "kind": "plan"
+   }
+  ]
+ },
+ {
+  "text": "Suppose Black had played on with a rook to c3. Queen to e8 would check, the king would take the bishop, and the rook would follow on e7.",
+  "plies": [
+   66,
+   69
+  ],
+  "cues": [
+   [
+    66,
+    "c3."
+   ],
+   [
+    67,
+    "e8"
+   ],
+   [
+    68,
+    "bishop,"
+   ],
+   [
+    69,
+    "e7."
+   ]
+  ],
+  "whatif": "R5c3 Qe8+ Kxg7 Re7+"
+ },
+ {
+  "text": "The king would run to h6, a check from f8 would push it to h5, then f5 to h4, and rook to h7 would be mate.",
+  "plies": [
+   70,
+   75
+  ],
+  "cues": [
+   [
+    70,
+    "h6,"
+   ],
+   [
+    71,
+    "f8"
+   ],
+   [
+    72,
+    "h5,"
+   ],
+   [
+    73,
+    "f5"
+   ],
+   [
+    74,
+    "h4,"
+   ],
+   [
+    75,
+    "h7"
+   ]
+  ],
+  "whatif": "Kh6 Qf8+ Kh5 Qf5+ Kh4 Rh7#",
+  "fx": [
+   {
+    "at": "mate.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "text": "Back in the real game, every other defence also collapsed within a few moves, so Blackburne stopped there.",
+  "plies": [
+   0,
+   0
+  ],
+  "rewind": true
+ },
+ {
+  "text": "One queen offer that nobody could accept. See you next game, darlings.",
+  "plies": [
+   0,
+   0
+  ]
+ }
+]

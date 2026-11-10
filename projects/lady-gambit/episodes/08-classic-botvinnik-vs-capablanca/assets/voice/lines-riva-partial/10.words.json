@@ -1,0 +1,177 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "w": "knight",
+  "start": 0.14,
+  "end": 0.38
+ },
+ {
+  "w": "went",
+  "start": 0.38,
+  "end": 0.58
+ },
+ {
+  "w": "to",
+  "start": 0.58,
+  "end": 0.76
+ },
+ {
+  "w": "G3,",
+  "start": 0.76,
+  "end": 1.42
+ },
+ {
+  "w": "eyeing",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "w": "the",
+  "start": 2.08,
+  "end": 2.18
+ },
+ {
+  "w": "king's",
+  "start": 2.18,
+  "end": 2.58
+ },
+ {
+  "w": "side.",
+  "start": 2.58,
+  "end": 2.78
+ },
+ {
+  "w": "Capablanca",
+  "start": 3.46,
+  "end": 3.96
+ },
+ {
+  "w": "sent",
+  "start": 3.96,
+  "end": 4.22
+ },
+ {
+  "w": "his",
+  "start": 4.22,
+  "end": 4.4
+ },
+ {
+  "w": "knight",
+  "start": 4.4,
+  "end": 4.62
+ },
+ {
+  "w": "to",
+  "start": 4.62,
+  "end": 4.78
+ },
+ {
+  "w": "A5,",
+  "start": 4.78,
+  "end": 5.36
+ },
+ {
+  "w": "heading",
+  "start": 5.58,
+  "end": 5.78
+ },
+ {
+  "w": "for",
+  "start": 5.78,
+  "end": 5.98
+ },
+ {
+  "w": "B3",
+  "start": 5.98,
+  "end": 6.48
+ },
+ {
+  "w": "and",
+  "start": 6.48,
+  "end": 6.7
+ },
+ {
+  "w": "the",
+  "start": 6.7,
+  "end": 6.78
+ },
+ {
+  "w": "A4",
+  "start": 6.78,
+  "end": 7.18
+ },
+ {
+  "w": "pawn,",
+  "start": 7.18,
+  "end": 7.44
+ },
+ {
+  "w": "far",
+  "start": 7.8,
+  "end": 8.06
+ },
+ {
+  "w": "away",
+  "start": 8.06,
+  "end": 8.3
+ },
+ {
+  "w": "from",
+  "start": 8.3,
+  "end": 8.46
+ },
+ {
+  "w": "his",
+  "start": 8.46,
+  "end": 8.62
+ },
+ {
+  "w": "king.",
+  "start": 8.62,
+  "end": 8.86
+ },
+ {
+  "w": "Stockfish",
+  "start": 9.46,
+  "end": 9.96
+ },
+ {
+  "w": "preferred",
+  "start": 9.96,
+  "end": 10.32
+ },
+ {
+  "w": "E4",
+  "start": 10.32,
+  "end": 11.0
+ },
+ {
+  "w": "here,",
+  "start": 11.0,
+  "end": 11.3
+ },
+ {
+  "w": "and",
+  "start": 11.62,
+  "end": 11.72
+ },
+ {
+  "w": "the",
+  "start": 11.72,
+  "end": 11.82
+ },
+ {
+  "w": "advantage",
+  "start": 11.82,
+  "end": 12.2
+ },
+ {
+  "w": "grew.",
+  "start": 12.2,
+  "end": 12.58
+ }
+]

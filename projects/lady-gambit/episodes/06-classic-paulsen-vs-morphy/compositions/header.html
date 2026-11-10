@@ -1,0 +1,28 @@
+<template>
+  <style>
+    @font-face{font-family:'Bitter';font-weight:400;src:url('assets/fonts/bitter-400.woff2') format('woff2')}
+@font-face{font-family:'Bitter';font-weight:700;src:url('assets/fonts/bitter-700.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-weight:400;src:url('assets/fonts/work-sans-400.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-weight:600;src:url('assets/fonts/work-sans-600.woff2') format('woff2')}
+@font-face{font-family:'DM Mono';font-weight:500;src:url('assets/fonts/dm-mono-500.woff2') format('woff2')}
+    #root { position:absolute; inset:0; --ground:#3A2A23;--ground2:#4A372E;--frame:#5A453A;--lab:#B88A70;--light:#FEF1E7;--dark:#F3C2A4;--hl:#86C3B0;--ink:#FDF5EF;--accent:#F6B48E;--planline:#4F9C86;--threat:#E2506F;--trap:#9A7BD0 }
+    #hd-tag { position:absolute; left:0; right:0; top:354px; text-align:center; margin:0;
+      font:500 28px 'DM Mono', monospace; letter-spacing:.14em; color:var(--accent) }
+    #wi { position:absolute; left:0; right:0; top:346px; margin:0 auto; width:max-content; padding:6px 20px;
+      border-radius:999px; background:var(--trap); color:#FFFFFF; font:600 28px 'Work Sans', sans-serif;
+      letter-spacing:.08em; opacity:0 }
+    #hd-title { position:absolute; left:0; right:0; top:392px; text-align:center; margin:0;
+      font:700 68px/1.1 'Bitter', serif; color:var(--ink); letter-spacing:-.01em }
+  </style>
+  <div id="root" data-composition-id="header" data-width="1080" data-height="1920">
+    <p id="hd-tag" class="clip" data-start="0" data-duration="227.71">NEW YORK · 1857</p>
+    <h1 id="hd-title" class="clip" data-start="0" data-duration="227.71">The Bishops&#x27; Hunt</h1>
+    <p id="wi">IF WHITE PLAYED ON</p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#wi", { opacity: 0 }, 0);tl.to("#hd-tag", { opacity: 0, duration: 0.25 }, 201.417);tl.fromTo("#wi", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.35, immediateRender: false }, 201.417);tl.to("#wi", { opacity: 0, duration: 0.3 }, 211.837);tl.to("#hd-tag", { opacity: 1, duration: 0.3 }, 212.137);
+    tl.set({}, {}, 227.71);
+    window.__timelines["header"] = tl;
+  </script>
+</template>

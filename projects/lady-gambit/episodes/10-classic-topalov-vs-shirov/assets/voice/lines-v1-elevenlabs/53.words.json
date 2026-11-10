@@ -1,0 +1,62 @@
+[
+ {
+  "w": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "w": "bishop",
+  "start": 0.16,
+  "end": 0.56
+ },
+ {
+  "w": "retreated",
+  "start": 0.68,
+  "end": 1.12
+ },
+ {
+  "w": "to",
+  "start": 1.2,
+  "end": 1.36
+ },
+ {
+  "w": "e7,",
+  "start": 1.48,
+  "end": 2.4
+ },
+ {
+  "w": "the",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "w": "king",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "w": "reached",
+  "start": 2.96,
+  "end": 3.28
+ },
+ {
+  "w": "b3,",
+  "start": 3.36,
+  "end": 4.28
+ },
+ {
+  "w": "and",
+  "start": 4.32,
+  "end": 4.4
+ },
+ {
+  "w": "Topalov",
+  "start": 4.48,
+  "end": 5.04
+ },
+ {
+  "w": "resigned.",
+  "start": 5.2,
+  "end": 6.24
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "w": "Torre",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "w": "went",
+  "start": 0.36,
+  "end": 0.54
+ },
+ {
+  "w": "back",
+  "start": 0.54,
+  "end": 0.76
+ },
+ {
+  "w": "to",
+  "start": 0.76,
+  "end": 0.94
+ },
+ {
+  "w": "D7,",
+  "start": 0.94,
+  "end": 1.44
+ },
+ {
+  "w": "the",
+  "start": 1.8,
+  "end": 1.88
+ },
+ {
+  "w": "only",
+  "start": 1.88,
+  "end": 2.22
+ },
+ {
+  "w": "safe",
+  "start": 2.22,
+  "end": 2.52
+ },
+ {
+  "w": "square",
+  "start": 2.52,
+  "end": 2.82
+ },
+ {
+  "w": "on",
+  "start": 2.82,
+  "end": 3.04
+ },
+ {
+  "w": "that",
+  "start": 3.04,
+  "end": 3.22
+ },
+ {
+  "w": "diagonal",
+  "start": 3.22,
+  "end": 3.68
+ },
+ {
+  "w": "that",
+  "start": 3.68,
+  "end": 3.96
+ },
+ {
+  "w": "kept",
+  "start": 3.96,
+  "end": 4.22
+ },
+ {
+  "w": "E8",
+  "start": 4.22,
+  "end": 4.68
+ },
+ {
+  "w": "covered.",
+  "start": 4.68,
+  "end": 5.0
+ }
+]

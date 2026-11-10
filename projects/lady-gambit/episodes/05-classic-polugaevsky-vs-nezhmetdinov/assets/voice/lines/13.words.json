@@ -1,0 +1,47 @@
+[
+ {
+  "w": "White",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "castled,",
+  "start": 0.4,
+  "end": 1.2
+ },
+ {
+  "w": "and",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "w": "Black",
+  "start": 1.44,
+  "end": 1.76
+ },
+ {
+  "w": "pushed",
+  "start": 1.84,
+  "end": 2.16
+ },
+ {
+  "w": "his",
+  "start": 2.24,
+  "end": 2.32
+ },
+ {
+  "w": "f-pawn",
+  "start": 2.48,
+  "end": 3.04
+ },
+ {
+  "w": "two",
+  "start": 3.12,
+  "end": 3.28
+ },
+ {
+  "w": "squares.",
+  "start": 3.36,
+  "end": 4.08
+ }
+]

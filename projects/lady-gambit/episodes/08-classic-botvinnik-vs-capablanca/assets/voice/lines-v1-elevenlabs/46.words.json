@@ -1,0 +1,72 @@
+[
+ {
+  "w": "One",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "bishop",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "w": "offered,",
+  "start": 0.72,
+  "end": 1.52
+ },
+ {
+  "w": "one",
+  "start": 1.6,
+  "end": 1.84
+ },
+ {
+  "w": "pawn",
+  "start": 1.92,
+  "end": 2.24
+ },
+ {
+  "w": "that",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "w": "would",
+  "start": 2.6,
+  "end": 2.72
+ },
+ {
+  "w": "not",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "w": "stop.",
+  "start": 3.12,
+  "end": 4.0
+ },
+ {
+  "w": "See",
+  "start": 4.08,
+  "end": 4.16
+ },
+ {
+  "w": "you",
+  "start": 4.2,
+  "end": 4.24
+ },
+ {
+  "w": "next",
+  "start": 4.32,
+  "end": 4.56
+ },
+ {
+  "w": "game,",
+  "start": 4.72,
+  "end": 4.92
+ },
+ {
+  "w": "darlings.",
+  "start": 4.96,
+  "end": 5.84
+ }
+]

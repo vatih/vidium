@@ -1,0 +1,117 @@
+[
+ {
+  "w": "After",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "the",
+  "start": 0.24,
+  "end": 0.4
+ },
+ {
+  "w": "trades",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "w": "on",
+  "start": 0.72,
+  "end": 0.92
+ },
+ {
+  "w": "D5,",
+  "start": 0.92,
+  "end": 1.4
+ },
+ {
+  "w": "E4",
+  "start": 1.6,
+  "end": 2.02
+ },
+ {
+  "w": "chased",
+  "start": 2.02,
+  "end": 2.44
+ },
+ {
+  "w": "the",
+  "start": 2.44,
+  "end": 2.62
+ },
+ {
+  "w": "knight.",
+  "start": 2.62,
+  "end": 2.82
+ },
+ {
+  "w": "It",
+  "start": 3.38,
+  "end": 3.48
+ },
+ {
+  "w": "swapped",
+  "start": 3.48,
+  "end": 3.8
+ },
+ {
+  "w": "itself",
+  "start": 3.8,
+  "end": 4.14
+ },
+ {
+  "w": "off",
+  "start": 4.14,
+  "end": 4.54
+ },
+ {
+  "w": "on",
+  "start": 4.54,
+  "end": 4.74
+ },
+ {
+  "w": "C3",
+  "start": 4.74,
+  "end": 5.28
+ },
+ {
+  "w": "and",
+  "start": 5.28,
+  "end": 5.88
+ },
+ {
+  "w": "the",
+  "start": 5.88,
+  "end": 6.0
+ },
+ {
+  "w": "B",
+  "start": 6.0,
+  "end": 6.16
+ },
+ {
+  "w": "pawn",
+  "start": 6.16,
+  "end": 6.46
+ },
+ {
+  "w": "recaptured",
+  "start": 6.46,
+  "end": 7.42
+ },
+ {
+  "w": "toward",
+  "start": 7.42,
+  "end": 7.64
+ },
+ {
+  "w": "the",
+  "start": 7.64,
+  "end": 7.84
+ },
+ {
+  "w": "middle.",
+  "start": 7.84,
+  "end": 8.04
+ }
+]

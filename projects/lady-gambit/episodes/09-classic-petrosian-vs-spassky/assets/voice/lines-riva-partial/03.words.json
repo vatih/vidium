@@ -1,0 +1,102 @@
+[
+ {
+  "w": "Petrosian",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "w": "added",
+  "start": 0.64,
+  "end": 0.96
+ },
+ {
+  "w": "C4",
+  "start": 0.96,
+  "end": 1.56
+ },
+ {
+  "w": "to",
+  "start": 1.56,
+  "end": 1.74
+ },
+ {
+  "w": "grab",
+  "start": 1.74,
+  "end": 1.98
+ },
+ {
+  "w": "queenside",
+  "start": 1.98,
+  "end": 2.6
+ },
+ {
+  "w": "space.",
+  "start": 2.6,
+  "end": 2.96
+ },
+ {
+  "w": "The",
+  "start": 3.54,
+  "end": 3.66
+ },
+ {
+  "w": "bishop",
+  "start": 3.66,
+  "end": 3.98
+ },
+ {
+  "w": "settled",
+  "start": 3.98,
+  "end": 4.38
+ },
+ {
+  "w": "on",
+  "start": 4.38,
+  "end": 4.58
+ },
+ {
+  "w": "G7",
+  "start": 4.58,
+  "end": 5.12
+ },
+ {
+  "w": "and",
+  "start": 5.12,
+  "end": 5.34
+ },
+ {
+  "w": "G2,",
+  "start": 5.34,
+  "end": 5.82
+ },
+ {
+  "w": "and",
+  "start": 6.12,
+  "end": 6.28
+ },
+ {
+  "w": "each",
+  "start": 6.28,
+  "end": 6.62
+ },
+ {
+  "w": "king",
+  "start": 6.62,
+  "end": 6.9
+ },
+ {
+  "w": "castled",
+  "start": 6.9,
+  "end": 7.54
+ },
+ {
+  "w": "into",
+  "start": 7.54,
+  "end": 7.72
+ },
+ {
+  "w": "safety.",
+  "start": 7.72,
+  "end": 8.1
+ }
+]
