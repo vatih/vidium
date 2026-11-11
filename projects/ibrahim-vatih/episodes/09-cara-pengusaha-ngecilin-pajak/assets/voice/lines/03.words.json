@@ -1,0 +1,312 @@
+[
+ {
+  "w": "Kita",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "mulai",
+  "start": 0.36,
+  "end": 0.64
+ },
+ {
+  "w": "dari",
+  "start": 0.68,
+  "end": 0.88
+ },
+ {
+  "w": "yang",
+  "start": 0.96,
+  "end": 1.04
+ },
+ {
+  "w": "terang.",
+  "start": 1.12,
+  "end": 2.0
+ },
+ {
+  "w": "Pertama,",
+  "start": 2.08,
+  "end": 2.88
+ },
+ {
+  "w": "pajak",
+  "start": 2.92,
+  "end": 3.44
+ },
+ {
+  "w": "UMKM.",
+  "start": 3.52,
+  "end": 4.96
+ },
+ {
+  "w": "Kalo",
+  "start": 5.0,
+  "end": 5.2
+ },
+ {
+  "w": "omzet",
+  "start": 5.28,
+  "end": 5.52
+ },
+ {
+  "w": "setahun",
+  "start": 5.64,
+  "end": 6.0
+ },
+ {
+  "w": "masih",
+  "start": 6.08,
+  "end": 6.32
+ },
+ {
+  "w": "di",
+  "start": 6.4,
+  "end": 6.48
+ },
+ {
+  "w": "bawah",
+  "start": 6.52,
+  "end": 6.8
+ },
+ {
+  "w": "empat",
+  "start": 6.88,
+  "end": 7.12
+ },
+ {
+  "w": "koma",
+  "start": 7.2,
+  "end": 7.36
+ },
+ {
+  "w": "delapan",
+  "start": 7.44,
+  "end": 7.68
+ },
+ {
+  "w": "miliar,",
+  "start": 7.76,
+  "end": 8.6
+ },
+ {
+  "w": "pajaknya",
+  "start": 8.64,
+  "end": 9.28
+ },
+ {
+  "w": "cuma",
+  "start": 9.32,
+  "end": 9.52
+ },
+ {
+  "w": "setengah",
+  "start": 9.6,
+  "end": 10.0
+ },
+ {
+  "w": "persen",
+  "start": 10.16,
+  "end": 10.4
+ },
+ {
+  "w": "dari",
+  "start": 10.44,
+  "end": 10.56
+ },
+ {
+  "w": "omzet.",
+  "start": 10.64,
+  "end": 11.56
+ },
+ {
+  "w": "Dan",
+  "start": 11.6,
+  "end": 11.84
+ },
+ {
+  "w": "khusus",
+  "start": 11.92,
+  "end": 12.24
+ },
+ {
+  "w": "usaha",
+  "start": 12.4,
+  "end": 12.56
+ },
+ {
+  "w": "perorangan,",
+  "start": 12.72,
+  "end": 13.56
+ },
+ {
+  "w": "lima",
+  "start": 13.6,
+  "end": 13.8
+ },
+ {
+  "w": "ratus",
+  "start": 13.84,
+  "end": 14.08
+ },
+ {
+  "w": "juta",
+  "start": 14.24,
+  "end": 14.48
+ },
+ {
+  "w": "pertamanya",
+  "start": 14.6,
+  "end": 15.28
+ },
+ {
+  "w": "ngga",
+  "start": 15.36,
+  "end": 15.44
+ },
+ {
+  "w": "kena",
+  "start": 15.52,
+  "end": 15.84
+ },
+ {
+  "w": "pajak",
+  "start": 15.88,
+  "end": 16.24
+ },
+ {
+  "w": "sama",
+  "start": 16.28,
+  "end": 16.48
+ },
+ {
+  "w": "sekali.",
+  "start": 16.56,
+  "end": 17.4
+ },
+ {
+  "w": "Jadi",
+  "start": 17.44,
+  "end": 17.92
+ },
+ {
+  "w": "warung",
+  "start": 18.0,
+  "end": 18.32
+ },
+ {
+  "w": "yang",
+  "start": 18.4,
+  "end": 18.48
+ },
+ {
+  "w": "omzetnya",
+  "start": 18.56,
+  "end": 19.04
+ },
+ {
+  "w": "satu",
+  "start": 19.08,
+  "end": 19.28
+ },
+ {
+  "w": "miliar",
+  "start": 19.36,
+  "end": 19.68
+ },
+ {
+  "w": "setahun,",
+  "start": 19.8,
+  "end": 20.6
+ },
+ {
+  "w": "pajaknya",
+  "start": 20.64,
+  "end": 21.2
+ },
+ {
+  "w": "cuma",
+  "start": 21.24,
+  "end": 21.52
+ },
+ {
+  "w": "dua",
+  "start": 21.56,
+  "end": 21.64
+ },
+ {
+  "w": "setengah",
+  "start": 21.68,
+  "end": 21.92
+ },
+ {
+  "w": "juta.",
+  "start": 22.0,
+  "end": 22.92
+ },
+ {
+  "w": "Aturan",
+  "start": 22.96,
+  "end": 23.28
+ },
+ {
+  "w": "terbaru",
+  "start": 23.36,
+  "end": 23.68
+ },
+ {
+  "w": "tahun",
+  "start": 23.8,
+  "end": 23.92
+ },
+ {
+  "w": "ini,",
+  "start": 24.0,
+  "end": 24.64
+ },
+ {
+  "w": "fasilitas",
+  "start": 24.72,
+  "end": 25.12
+ },
+ {
+  "w": "ini",
+  "start": 25.2,
+  "end": 25.44
+ },
+ {
+  "w": "berlaku",
+  "start": 25.52,
+  "end": 25.92
+ },
+ {
+  "w": "tanpa",
+  "start": 26.0,
+  "end": 26.32
+ },
+ {
+  "w": "batas",
+  "start": 26.4,
+  "end": 26.72
+ },
+ {
+  "w": "waktu",
+  "start": 26.76,
+  "end": 27.12
+ },
+ {
+  "w": "buat",
+  "start": 27.2,
+  "end": 27.44
+ },
+ {
+  "w": "orang",
+  "start": 27.56,
+  "end": 27.68
+ },
+ {
+  "w": "pribadi.",
+  "start": 27.76,
+  "end": 28.72
+ }
+]

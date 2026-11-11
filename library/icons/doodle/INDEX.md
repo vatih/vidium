@@ -66,3 +66,20 @@ anchor, balloon-2, balloon, camera, crown, flashlight, frame, guitar, movie-clap
 
 Vector, cloudy-day, cloudy-night, night, rain-heavy, rain-light, snow, snowflake, snowman, sunny, thunderstorm, tornado, wind
 
+
+## lines (28), folder `svg/lines/`
+
+Garis doodle tulisan tangan berbasis **stroke** (bukan fill), jadi bisa dianimasikan seolah sedang digambar. Tiap shape satu `<path>` kontinu dengan `pathLength="1"`. Kecuali cross-out, underline-double, emphasis, dan burst, yang terdiri dari beberapa path. Tidak ada versi PNG.
+
+- garis bawah.. underline-1, underline-2 (bolak-balik), underline-double, underline-swoosh, underline-wavy, strike
+- lingkaran/bingkai.. circle-1, circle-2 (dua putaran), circle-round, box, bracket-corner, brace-left, brace-right
+- coretan.. cross-out, scribble-out, highlight (stabilo tebal)
+- pola.. squiggle, zigzag, loops, spiral
+- panah.. arrow-curve, arrow-straight, arrow-loop, arrow-down-curve
+- tanda.. check, star, emphasis, burst
+
+Warna.. `stroke="currentColor"` (inline SVG ikut `color` CSS; sebagai `<img>` jadi hitam, ganti atribut `stroke`). Tebal.. ubah `stroke-width`.
+
+Animasi draw-on (inline SVG).. `path { stroke-dasharray:1; stroke-dashoffset:1 }` lalu tween `stroke-dashoffset` ke 0 (GSAP: `gsap.to(path,{strokeDashoffset:0,duration:0.8})`).
+
+Generator.. `python library/tools/doodle_lines.py` (bentuk didefinisikan di sana, seed tetap).

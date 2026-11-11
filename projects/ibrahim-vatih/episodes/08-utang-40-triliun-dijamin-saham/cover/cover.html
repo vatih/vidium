@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Open Sans"; src: url("../assets/fonts/open-sans.woff2") format("woff2"); font-weight: 300 800; }
+  @font-face { font-family: "Rubik"; src: url("../assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  body { position: relative; background-color: #ede3c8;
+    background-image: linear-gradient(rgba(43,33,24,.07) 3px, transparent 3px), linear-gradient(90deg, rgba(43,33,24,.07) 3px, transparent 3px);
+    background-size: 90px 90px; font-family: "Open Sans", sans-serif; color: #2b2118; }
+  .card { position: absolute; background: #fdf9da; border: 7px solid #2b2118; border-radius: 30px; box-shadow: 14px 14px 0 rgba(43,33,24,.15); }
+  #c1 { left: 120px; top: 1060px; width: 470px; height: 280px; transform: rotate(-5deg); }
+  #c2 { left: 450px; top: 1170px; width: 470px; height: 260px; transform: rotate(4deg); }
+  .ln { position: absolute; left: 40px; height: 22px; border-radius: 11px; background: #e3d7b4; }
+  #thread { position: absolute; left: 0; top: 0; }
+  #kick { position: absolute; left: 90px; top: 330px; padding: 10px 28px; border-radius: 14px; background: #d4560a; color: #fff; font: 900 40px "Rubik"; letter-spacing: .14em; border: 5px solid #2b2118; }
+  #t1 { position: absolute; left: 84px; top: 440px; font: 900 130px/1 "Rubik"; letter-spacing: -.02em; }
+  #t2 { position: absolute; left: 76px; top: 575px; font: 900 245px/1 "Rubik"; letter-spacing: -.04em; color: #d4560a; }
+  #t3 { position: absolute; left: 84px; top: 840px; font: 900 116px/1 "Rubik"; letter-spacing: -.02em; }
+  #t3 b { color: #d93a26; }
+  #pill { position: absolute; left: 90px; top: 1515px; padding: 16px 36px 18px; border-radius: 999px; background: #ffc83d;
+    border: 7px solid #2b2118; font: 900 50px "Rubik"; transform: rotate(-2deg); white-space: nowrap; }
+  #q { position: absolute; left: 690px; top: 990px; width: 250px; height: 250px; border-radius: 50%; background: #d93a26; color: #fff;
+    font: 900 210px/250px "Rubik"; text-align: center; border: 12px solid #2b2118; transform: rotate(8deg); }
+</style></head>
+<body>
+  <svg id="thread" width="1080" height="1920"><path d="M360 1230 C 480 1150, 600 1330, 760 1290" fill="none" stroke="#d93a26" stroke-width="11" stroke-dasharray="28 20" stroke-linecap="round"/></svg>
+  <div class="card" id="c1"><div class="ln" style="top:50px;width:300px"></div><div class="ln" style="top:100px;width:380px"></div><div class="ln" style="top:150px;width:240px"></div></div>
+  <div class="card" id="c2"><div class="ln" style="top:50px;width:260px"></div><div class="ln" style="top:100px;width:360px"></div></div>
+  <div id="q">?</div>
+  <div id="kick">SELANCAR</div>
+  <div id="t1">Utang</div>
+  <div id="t2">Rp40 T</div>
+  <div id="t3">dijamin <b>saham</b></div>
+  <div id="pill">kalo macet, siapa nanggung?</div>
+</body></html>

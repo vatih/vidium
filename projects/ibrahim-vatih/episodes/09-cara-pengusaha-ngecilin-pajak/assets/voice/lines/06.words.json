@@ -1,0 +1,282 @@
+[
+ {
+  "w": "Masih",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "w": "ada",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "w": "lagi",
+  "start": 0.64,
+  "end": 0.84
+ },
+ {
+  "w": "yang",
+  "start": 0.88,
+  "end": 0.96
+ },
+ {
+  "w": "jarang",
+  "start": 1.04,
+  "end": 1.2
+ },
+ {
+  "w": "dipake.",
+  "start": 1.28,
+  "end": 2.24
+ },
+ {
+  "w": "Kalo",
+  "start": 2.32,
+  "end": 2.56
+ },
+ {
+  "w": "tahun",
+  "start": 2.68,
+  "end": 2.8
+ },
+ {
+  "w": "ini",
+  "start": 2.92,
+  "end": 3.04
+ },
+ {
+  "w": "rugi,",
+  "start": 3.08,
+  "end": 3.84
+ },
+ {
+  "w": "ruginya",
+  "start": 3.88,
+  "end": 4.4
+ },
+ {
+  "w": "bisa",
+  "start": 4.44,
+  "end": 4.64
+ },
+ {
+  "w": "dibawa",
+  "start": 4.72,
+  "end": 5.12
+ },
+ {
+  "w": "buat",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "w": "ngurangin",
+  "start": 5.44,
+  "end": 5.76
+ },
+ {
+  "w": "laba",
+  "start": 5.8,
+  "end": 6.24
+ },
+ {
+  "w": "sampai",
+  "start": 6.4,
+  "end": 6.64
+ },
+ {
+  "w": "lima",
+  "start": 6.72,
+  "end": 6.96
+ },
+ {
+  "w": "tahun",
+  "start": 7.08,
+  "end": 7.2
+ },
+ {
+  "w": "ke",
+  "start": 7.24,
+  "end": 7.28
+ },
+ {
+  "w": "depan.",
+  "start": 7.36,
+  "end": 8.2
+ },
+ {
+  "w": "Zakat",
+  "start": 8.24,
+  "end": 8.56
+ },
+ {
+  "w": "yang",
+  "start": 8.64,
+  "end": 8.72
+ },
+ {
+  "w": "dibayar",
+  "start": 8.8,
+  "end": 9.12
+ },
+ {
+  "w": "lewat",
+  "start": 9.2,
+  "end": 9.44
+ },
+ {
+  "w": "BAZNAS",
+  "start": 9.52,
+  "end": 10.08
+ },
+ {
+  "w": "atau",
+  "start": 10.16,
+  "end": 10.36
+ },
+ {
+  "w": "lembaga",
+  "start": 10.4,
+  "end": 10.8
+ },
+ {
+  "w": "zakat",
+  "start": 10.84,
+  "end": 11.12
+ },
+ {
+  "w": "resmi,",
+  "start": 11.24,
+  "end": 11.88
+ },
+ {
+  "w": "bisa",
+  "start": 11.92,
+  "end": 12.16
+ },
+ {
+  "w": "ngurangin",
+  "start": 12.24,
+  "end": 12.64
+ },
+ {
+  "w": "penghasilan",
+  "start": 12.72,
+  "end": 13.12
+ },
+ {
+  "w": "kena",
+  "start": 13.2,
+  "end": 13.36
+ },
+ {
+  "w": "pajak.",
+  "start": 13.44,
+  "end": 14.267
+ },
+ {
+  "w": "Dan",
+  "start": 14.373,
+  "end": 14.48
+ },
+ {
+  "w": "kalo",
+  "start": 14.52,
+  "end": 14.72
+ },
+ {
+  "w": "perusahaan",
+  "start": 14.76,
+  "end": 15.28
+ },
+ {
+  "w": "bikin",
+  "start": 15.32,
+  "end": 15.52
+ },
+ {
+  "w": "riset,",
+  "start": 15.6,
+  "end": 16.28
+ },
+ {
+  "w": "biayanya",
+  "start": 16.32,
+  "end": 16.88
+ },
+ {
+  "w": "bisa",
+  "start": 16.96,
+  "end": 17.12
+ },
+ {
+  "w": "dihitung",
+  "start": 17.16,
+  "end": 17.6
+ },
+ {
+  "w": "sampai",
+  "start": 17.68,
+  "end": 18.16
+ },
+ {
+  "w": "tiga",
+  "start": 18.2,
+  "end": 18.4
+ },
+ {
+  "w": "kali",
+  "start": 18.44,
+  "end": 18.64
+ },
+ {
+  "w": "lipat.",
+  "start": 18.76,
+  "end": 19.493
+ },
+ {
+  "w": "Semua",
+  "start": 19.547,
+  "end": 19.68
+ },
+ {
+  "w": "ini",
+  "start": 19.76,
+  "end": 19.92
+ },
+ {
+  "w": "legal,",
+  "start": 20.28,
+  "end": 20.667
+ },
+ {
+  "w": "karena",
+  "start": 20.693,
+  "end": 20.96
+ },
+ {
+  "w": "negara",
+  "start": 21.08,
+  "end": 21.44
+ },
+ {
+  "w": "emang",
+  "start": 21.52,
+  "end": 21.68
+ },
+ {
+  "w": "sengaja",
+  "start": 21.72,
+  "end": 22.16
+ },
+ {
+  "w": "ngasih",
+  "start": 22.2,
+  "end": 22.4
+ },
+ {
+  "w": "insentif.",
+  "start": 22.48,
+  "end": 23.6
+ }
+]

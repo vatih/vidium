@@ -1,0 +1,3622 @@
+{
+ "total": 291.64,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Empat puluh triliun rupiah. Dari bank milik negara. Ke perusahaan satu pengusaha yang dikenal dekat dengan lingkar kekuasaan. Jaminannya, saham. Kalo nanti macet, siapa yang nanggung? Yuk, kita selancar.",
+   "start": 0.15,
+   "end": 12.024,
+   "words": [
+    {
+     "w": "Empat",
+     "start": 0.15,
+     "end": 0.417
+    },
+    {
+     "w": "puluh",
+     "start": 0.55,
+     "end": 0.683
+    },
+    {
+     "w": "triliun",
+     "start": 0.817,
+     "end": 1.15
+    },
+    {
+     "w": "rupiah.",
+     "start": 1.217,
+     "end": 1.883
+    },
+    {
+     "w": "Dari",
+     "start": 2.083,
+     "end": 2.283
+    },
+    {
+     "w": "bank",
+     "start": 2.35,
+     "end": 2.483
+    },
+    {
+     "w": "milik",
+     "start": 2.55,
+     "end": 2.683
+    },
+    {
+     "w": "negara.",
+     "start": 2.75,
+     "end": 3.317
+    },
+    {
+     "w": "Ke",
+     "start": 3.483,
+     "end": 3.55
+    },
+    {
+     "w": "perusahaan",
+     "start": 3.617,
+     "end": 4.017
+    },
+    {
+     "w": "satu",
+     "start": 4.083,
+     "end": 4.35
+    },
+    {
+     "w": "pengusaha",
+     "start": 4.683,
+     "end": 5.083
+    },
+    {
+     "w": "yang",
+     "start": 5.15,
+     "end": 5.217
+    },
+    {
+     "w": "dikenal",
+     "start": 5.283,
+     "end": 5.483
+    },
+    {
+     "w": "dekat",
+     "start": 5.55,
+     "end": 5.817
+    },
+    {
+     "w": "dengan",
+     "start": 5.883,
+     "end": 6.017
+    },
+    {
+     "w": "lingkar",
+     "start": 6.083,
+     "end": 6.35
+    },
+    {
+     "w": "kekuasaan.",
+     "start": 6.417,
+     "end": 7.15
+    },
+    {
+     "w": "Jaminannya,",
+     "start": 7.35,
+     "end": 7.95
+    },
+    {
+     "w": "saham.",
+     "start": 8.217,
+     "end": 8.783
+    },
+    {
+     "w": "Kalo",
+     "start": 8.95,
+     "end": 9.083
+    },
+    {
+     "w": "nanti",
+     "start": 9.15,
+     "end": 9.35
+    },
+    {
+     "w": "macet,",
+     "start": 9.483,
+     "end": 9.95
+    },
+    {
+     "w": "siapa",
+     "start": 10.017,
+     "end": 10.217
+    },
+    {
+     "w": "yang",
+     "start": 10.283,
+     "end": 10.35
+    },
+    {
+     "w": "nanggung?",
+     "start": 10.383,
+     "end": 10.75
+    },
+    {
+     "w": "Yuk,",
+     "start": 11.083,
+     "end": 11.283
+    },
+    {
+     "w": "kita",
+     "start": 11.35,
+     "end": 11.483
+    },
+    {
+     "w": "selancar.",
+     "start": 11.55,
+     "end": 12.017
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Kita kenalan dulu. Haji Isam, nama aslinya Andi Syamsuddin Arsyad. Kerajaan bisnisnya, Jhonlin Group, dari batu bara, sawit, sampai kapal. Dia sepupu Menteri Pertanian, Andi Amran Sulaiman. Perusahaannya ikut garap proyek food estate di Merauke, sampai datangin ribuan ekskavator. Tempo menulis, kriteria pemilihan mitranya ngga jelas.",
+   "start": 12.324,
+   "end": 33.325,
+   "words": [
+    {
+     "w": "Kita",
+     "start": 12.324,
+     "end": 12.524
+    },
+    {
+     "w": "kenalan",
+     "start": 12.59,
+     "end": 12.857
+    },
+    {
+     "w": "dulu.",
+     "start": 12.89,
+     "end": 13.524
+    },
+    {
+     "w": "Haji",
+     "start": 13.557,
+     "end": 13.79
+    },
+    {
+     "w": "Isam,",
+     "start": 13.857,
+     "end": 14.457
+    },
+    {
+     "w": "nama",
+     "start": 14.524,
+     "end": 14.724
+    },
+    {
+     "w": "aslinya",
+     "start": 14.79,
+     "end": 15.39
+    },
+    {
+     "w": "Andi",
+     "start": 15.457,
+     "end": 15.724
+    },
+    {
+     "w": "Syamsuddin",
+     "start": 15.79,
+     "end": 16.19
+    },
+    {
+     "w": "Arsyad.",
+     "start": 16.257,
+     "end": 17.007
+    },
+    {
+     "w": "Kerajaan",
+     "start": 17.024,
+     "end": 17.324
+    },
+    {
+     "w": "bisnisnya,",
+     "start": 17.39,
+     "end": 18.146
+    },
+    {
+     "w": "Jhonlin",
+     "start": 18.168,
+     "end": 18.524
+    },
+    {
+     "w": "Group,",
+     "start": 18.79,
+     "end": 19.09
+    },
+    {
+     "w": "dari",
+     "start": 19.124,
+     "end": 19.257
+    },
+    {
+     "w": "batu",
+     "start": 19.324,
+     "end": 19.457
+    },
+    {
+     "w": "bara,",
+     "start": 19.524,
+     "end": 20.09
+    },
+    {
+     "w": "sawit,",
+     "start": 20.124,
+     "end": 20.624
+    },
+    {
+     "w": "sampai",
+     "start": 20.657,
+     "end": 20.99
+    },
+    {
+     "w": "kapal.",
+     "start": 21.09,
+     "end": 21.824
+    },
+    {
+     "w": "Dia",
+     "start": 21.857,
+     "end": 22.057
+    },
+    {
+     "w": "sepupu",
+     "start": 22.124,
+     "end": 22.357
+    },
+    {
+     "w": "Menteri",
+     "start": 22.39,
+     "end": 22.624
+    },
+    {
+     "w": "Pertanian,",
+     "start": 22.657,
+     "end": 23.357
+    },
+    {
+     "w": "Andi",
+     "start": 23.39,
+     "end": 23.657
+    },
+    {
+     "w": "Amran",
+     "start": 23.724,
+     "end": 23.924
+    },
+    {
+     "w": "Sulaiman.",
+     "start": 23.99,
+     "end": 24.813
+    },
+    {
+     "w": "Perusahaannya",
+     "start": 24.834,
+     "end": 25.524
+    },
+    {
+     "w": "ikut",
+     "start": 25.59,
+     "end": 25.79
+    },
+    {
+     "w": "garap",
+     "start": 25.89,
+     "end": 26.057
+    },
+    {
+     "w": "proyek",
+     "start": 26.124,
+     "end": 26.39
+    },
+    {
+     "w": "food",
+     "start": 26.457,
+     "end": 26.59
+    },
+    {
+     "w": "estate",
+     "start": 26.657,
+     "end": 26.924
+    },
+    {
+     "w": "di",
+     "start": 26.99,
+     "end": 27.057
+    },
+    {
+     "w": "Merauke,",
+     "start": 27.101,
+     "end": 27.757
+    },
+    {
+     "w": "sampai",
+     "start": 27.79,
+     "end": 28.124
+    },
+    {
+     "w": "datangin",
+     "start": 28.19,
+     "end": 28.524
+    },
+    {
+     "w": "ribuan",
+     "start": 28.59,
+     "end": 28.99
+    },
+    {
+     "w": "ekskavator.",
+     "start": 29.057,
+     "end": 30.057
+    },
+    {
+     "w": "Tempo",
+     "start": 30.124,
+     "end": 30.224
+    },
+    {
+     "w": "menulis,",
+     "start": 30.257,
+     "end": 30.946
+    },
+    {
+     "w": "kriteria",
+     "start": 30.968,
+     "end": 31.39
+    },
+    {
+     "w": "pemilihan",
+     "start": 31.424,
+     "end": 31.79
+    },
+    {
+     "w": "mitranya",
+     "start": 31.89,
+     "end": 32.39
+    },
+    {
+     "w": "ngga",
+     "start": 32.424,
+     "end": 32.524
+    },
+    {
+     "w": "jelas.",
+     "start": 32.59,
+     "end": 33.39
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Nama perusahaannya juga pernah muncul di kasus suap pejabat pajak. Tahun dua ribu dua puluh dua, KPK bilang terbukti ada suap lewat konsultan pajak Jhonlin Baratama. Konsultannya divonis. Haji Isam sendiri ngga pernah didakwa. Dan perusahaan yang sama, sekarang dapet kredit empat puluh triliun.",
+   "start": 33.625,
+   "end": 50.959,
+   "words": [
+    {
+     "w": "Nama",
+     "start": 33.625,
+     "end": 33.758
+    },
+    {
+     "w": "perusahaannya",
+     "start": 33.825,
+     "end": 34.492
+    },
+    {
+     "w": "juga",
+     "start": 34.525,
+     "end": 34.692
+    },
+    {
+     "w": "pernah",
+     "start": 34.758,
+     "end": 34.958
+    },
+    {
+     "w": "muncul",
+     "start": 35.025,
+     "end": 35.358
+    },
+    {
+     "w": "di",
+     "start": 35.425,
+     "end": 35.558
+    },
+    {
+     "w": "kasus",
+     "start": 35.658,
+     "end": 35.892
+    },
+    {
+     "w": "suap",
+     "start": 35.958,
+     "end": 36.158
+    },
+    {
+     "w": "pejabat",
+     "start": 36.225,
+     "end": 36.492
+    },
+    {
+     "w": "pajak.",
+     "start": 36.558,
+     "end": 37.358
+    },
+    {
+     "w": "Tahun",
+     "start": 37.392,
+     "end": 37.558
+    },
+    {
+     "w": "dua",
+     "start": 37.625,
+     "end": 37.692
+    },
+    {
+     "w": "ribu",
+     "start": 37.758,
+     "end": 37.858
+    },
+    {
+     "w": "dua",
+     "start": 37.892,
+     "end": 37.992
+    },
+    {
+     "w": "puluh",
+     "start": 38.025,
+     "end": 38.181
+    },
+    {
+     "w": "dua,",
+     "start": 38.225,
+     "end": 38.792
+    },
+    {
+     "w": "KPK",
+     "start": 38.825,
+     "end": 39.092
+    },
+    {
+     "w": "bilang",
+     "start": 39.158,
+     "end": 39.492
+    },
+    {
+     "w": "terbukti",
+     "start": 39.592,
+     "end": 40.025
+    },
+    {
+     "w": "ada",
+     "start": 40.092,
+     "end": 40.225
+    },
+    {
+     "w": "suap",
+     "start": 40.292,
+     "end": 40.625
+    },
+    {
+     "w": "lewat",
+     "start": 40.692,
+     "end": 40.892
+    },
+    {
+     "w": "konsultan",
+     "start": 40.925,
+     "end": 41.425
+    },
+    {
+     "w": "pajak",
+     "start": 41.458,
+     "end": 41.825
+    },
+    {
+     "w": "Jhonlin",
+     "start": 41.858,
+     "end": 42.158
+    },
+    {
+     "w": "Baratama.",
+     "start": 42.225,
+     "end": 43.114
+    },
+    {
+     "w": "Konsultannya",
+     "start": 43.136,
+     "end": 43.825
+    },
+    {
+     "w": "divonis.",
+     "start": 43.925,
+     "end": 44.725
+    },
+    {
+     "w": "Haji",
+     "start": 44.758,
+     "end": 44.892
+    },
+    {
+     "w": "Isam",
+     "start": 44.958,
+     "end": 45.158
+    },
+    {
+     "w": "sendiri",
+     "start": 45.258,
+     "end": 45.692
+    },
+    {
+     "w": "ngga",
+     "start": 45.725,
+     "end": 45.825
+    },
+    {
+     "w": "pernah",
+     "start": 45.892,
+     "end": 46.092
+    },
+    {
+     "w": "didakwa.",
+     "start": 46.158,
+     "end": 46.958
+    },
+    {
+     "w": "Dan",
+     "start": 47.092,
+     "end": 47.225
+    },
+    {
+     "w": "perusahaan",
+     "start": 47.258,
+     "end": 47.625
+    },
+    {
+     "w": "yang",
+     "start": 47.692,
+     "end": 47.758
+    },
+    {
+     "w": "sama,",
+     "start": 47.825,
+     "end": 48.469
+    },
+    {
+     "w": "sekarang",
+     "start": 48.514,
+     "end": 48.825
+    },
+    {
+     "w": "dapet",
+     "start": 48.892,
+     "end": 49.092
+    },
+    {
+     "w": "kredit",
+     "start": 49.125,
+     "end": 49.425
+    },
+    {
+     "w": "empat",
+     "start": 49.492,
+     "end": 49.825
+    },
+    {
+     "w": "puluh",
+     "start": 49.847,
+     "end": 49.958
+    },
+    {
+     "w": "triliun.",
+     "start": 50.092,
+     "end": 51.025
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Sekarang beritanya. Bank Mandiri kasih plafon empat puluh triliun ke PT Jhonlin Baratama. Yang udah cair, tujuh belas triliun. Jaminannya saham dua perusahaan Haji Isam di bursa, Jhonlin Agro Raya dan Pradiksi Gunatama, ditambah aset lain dan rekening. Kata Mandiri, nilai jaminannya seratus lima puluh persen dari utang.",
+   "start": 51.259,
+   "end": 70.995,
+   "words": [
+    {
+     "w": "Sekarang",
+     "start": 51.259,
+     "end": 51.659
+    },
+    {
+     "w": "beritanya.",
+     "start": 51.726,
+     "end": 52.659
+    },
+    {
+     "w": "Bank",
+     "start": 52.726,
+     "end": 52.792
+    },
+    {
+     "w": "Mandiri",
+     "start": 52.859,
+     "end": 53.192
+    },
+    {
+     "w": "kasih",
+     "start": 53.292,
+     "end": 53.459
+    },
+    {
+     "w": "plafon",
+     "start": 53.526,
+     "end": 53.859
+    },
+    {
+     "w": "empat",
+     "start": 53.926,
+     "end": 54.192
+    },
+    {
+     "w": "puluh",
+     "start": 54.259,
+     "end": 54.392
+    },
+    {
+     "w": "triliun",
+     "start": 54.459,
+     "end": 54.859
+    },
+    {
+     "w": "ke",
+     "start": 54.992,
+     "end": 55.059
+    },
+    {
+     "w": "PT",
+     "start": 55.192,
+     "end": 55.459
+    },
+    {
+     "w": "Jhonlin",
+     "start": 55.592,
+     "end": 55.926
+    },
+    {
+     "w": "Baratama.",
+     "start": 55.992,
+     "end": 56.859
+    },
+    {
+     "w": "Yang",
+     "start": 56.926,
+     "end": 56.992
+    },
+    {
+     "w": "udah",
+     "start": 57.059,
+     "end": 57.192
+    },
+    {
+     "w": "cair,",
+     "start": 57.292,
+     "end": 57.792
+    },
+    {
+     "w": "tujuh",
+     "start": 57.859,
+     "end": 57.97
+    },
+    {
+     "w": "belas",
+     "start": 57.992,
+     "end": 58.192
+    },
+    {
+     "w": "triliun.",
+     "start": 58.259,
+     "end": 59.192
+    },
+    {
+     "w": "Jaminannya",
+     "start": 59.226,
+     "end": 59.792
+    },
+    {
+     "w": "saham",
+     "start": 59.859,
+     "end": 60.192
+    },
+    {
+     "w": "dua",
+     "start": 60.259,
+     "end": 60.392
+    },
+    {
+     "w": "perusahaan",
+     "start": 60.459,
+     "end": 60.926
+    },
+    {
+     "w": "Haji",
+     "start": 60.992,
+     "end": 61.192
+    },
+    {
+     "w": "Isam",
+     "start": 61.259,
+     "end": 61.459
+    },
+    {
+     "w": "di",
+     "start": 61.526,
+     "end": 61.592
+    },
+    {
+     "w": "bursa,",
+     "start": 61.626,
+     "end": 62.326
+    },
+    {
+     "w": "Jhonlin",
+     "start": 62.392,
+     "end": 62.659
+    },
+    {
+     "w": "Agro",
+     "start": 62.726,
+     "end": 62.926
+    },
+    {
+     "w": "Raya",
+     "start": 62.959,
+     "end": 63.326
+    },
+    {
+     "w": "dan",
+     "start": 63.392,
+     "end": 63.592
+    },
+    {
+     "w": "Pradiksi",
+     "start": 63.659,
+     "end": 63.992
+    },
+    {
+     "w": "Gunatama,",
+     "start": 64.059,
+     "end": 64.859
+    },
+    {
+     "w": "ditambah",
+     "start": 64.959,
+     "end": 65.326
+    },
+    {
+     "w": "aset",
+     "start": 65.392,
+     "end": 65.659
+    },
+    {
+     "w": "lain",
+     "start": 65.826,
+     "end": 65.992
+    },
+    {
+     "w": "dan",
+     "start": 66.059,
+     "end": 66.126
+    },
+    {
+     "w": "rekening.",
+     "start": 66.192,
+     "end": 67.059
+    },
+    {
+     "w": "Kata",
+     "start": 67.092,
+     "end": 67.259
+    },
+    {
+     "w": "Mandiri,",
+     "start": 67.326,
+     "end": 67.926
+    },
+    {
+     "w": "nilai",
+     "start": 68.059,
+     "end": 68.192
+    },
+    {
+     "w": "jaminannya",
+     "start": 68.259,
+     "end": 68.792
+    },
+    {
+     "w": "seratus",
+     "start": 68.859,
+     "end": 69.259
+    },
+    {
+     "w": "lima",
+     "start": 69.326,
+     "end": 69.426
+    },
+    {
+     "w": "puluh",
+     "start": 69.459,
+     "end": 69.592
+    },
+    {
+     "w": "persen",
+     "start": 69.659,
+     "end": 69.926
+    },
+    {
+     "w": "dari",
+     "start": 69.992,
+     "end": 70.126
+    },
+    {
+     "w": "utang.",
+     "start": 70.226,
+     "end": 70.992
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Boleh ngga, saham jadi jaminan? Secara aturan, boleh. Ada Peraturan OJK nomor empat puluh tahun dua ribu tujuh belas. Syaratnya, saham cuma jaminan tambahan, nilainya cuma dihitung paling tinggi setengah harga pasar, dan duitnya ngga boleh buat jual beli saham. OJK bilang, ini masih sesuai aturan. Tapi boleh, belum tentu aman.",
+   "start": 71.445,
+   "end": 92.314,
+   "words": [
+    {
+     "w": "Boleh",
+     "start": 71.445,
+     "end": 71.712
+    },
+    {
+     "w": "ngga,",
+     "start": 71.778,
+     "end": 72.178
+    },
+    {
+     "w": "saham",
+     "start": 72.212,
+     "end": 72.512
+    },
+    {
+     "w": "jadi",
+     "start": 72.578,
+     "end": 72.712
+    },
+    {
+     "w": "jaminan?",
+     "start": 72.778,
+     "end": 73.712
+    },
+    {
+     "w": "Secara",
+     "start": 73.778,
+     "end": 74.045
+    },
+    {
+     "w": "aturan,",
+     "start": 74.112,
+     "end": 74.778
+    },
+    {
+     "w": "boleh.",
+     "start": 74.945,
+     "end": 75.512
+    },
+    {
+     "w": "Ada",
+     "start": 75.612,
+     "end": 75.712
+    },
+    {
+     "w": "Peraturan",
+     "start": 75.778,
+     "end": 76.178
+    },
+    {
+     "w": "OJK",
+     "start": 76.245,
+     "end": 76.778
+    },
+    {
+     "w": "nomor",
+     "start": 76.845,
+     "end": 77.045
+    },
+    {
+     "w": "empat",
+     "start": 77.112,
+     "end": 77.312
+    },
+    {
+     "w": "puluh",
+     "start": 77.378,
+     "end": 77.712
+    },
+    {
+     "w": "tahun",
+     "start": 77.845,
+     "end": 77.978
+    },
+    {
+     "w": "dua",
+     "start": 78.045,
+     "end": 78.145
+    },
+    {
+     "w": "ribu",
+     "start": 78.178,
+     "end": 78.278
+    },
+    {
+     "w": "tujuh",
+     "start": 78.312,
+     "end": 78.478
+    },
+    {
+     "w": "belas.",
+     "start": 78.512,
+     "end": 79.278
+    },
+    {
+     "w": "Syaratnya,",
+     "start": 79.312,
+     "end": 80.112
+    },
+    {
+     "w": "saham",
+     "start": 80.178,
+     "end": 80.512
+    },
+    {
+     "w": "cuma",
+     "start": 80.578,
+     "end": 80.778
+    },
+    {
+     "w": "jaminan",
+     "start": 80.912,
+     "end": 81.112
+    },
+    {
+     "w": "tambahan,",
+     "start": 81.178,
+     "end": 81.945
+    },
+    {
+     "w": "nilainya",
+     "start": 81.978,
+     "end": 82.445
+    },
+    {
+     "w": "cuma",
+     "start": 82.512,
+     "end": 82.645
+    },
+    {
+     "w": "dihitung",
+     "start": 82.712,
+     "end": 83.112
+    },
+    {
+     "w": "paling",
+     "start": 83.178,
+     "end": 83.445
+    },
+    {
+     "w": "tinggi",
+     "start": 83.545,
+     "end": 83.778
+    },
+    {
+     "w": "setengah",
+     "start": 83.878,
+     "end": 84.178
+    },
+    {
+     "w": "harga",
+     "start": 84.312,
+     "end": 84.445
+    },
+    {
+     "w": "pasar,",
+     "start": 84.545,
+     "end": 85.078
+    },
+    {
+     "w": "dan",
+     "start": 85.112,
+     "end": 85.245
+    },
+    {
+     "w": "duitnya",
+     "start": 85.378,
+     "end": 85.712
+    },
+    {
+     "w": "ngga",
+     "start": 85.745,
+     "end": 85.912
+    },
+    {
+     "w": "boleh",
+     "start": 85.978,
+     "end": 86.245
+    },
+    {
+     "w": "buat",
+     "start": 86.345,
+     "end": 86.445
+    },
+    {
+     "w": "jual",
+     "start": 86.545,
+     "end": 86.645
+    },
+    {
+     "w": "beli",
+     "start": 86.678,
+     "end": 86.778
+    },
+    {
+     "w": "saham.",
+     "start": 86.845,
+     "end": 87.678
+    },
+    {
+     "w": "OJK",
+     "start": 87.712,
+     "end": 87.978
+    },
+    {
+     "w": "bilang,",
+     "start": 88.045,
+     "end": 88.645
+    },
+    {
+     "w": "ini",
+     "start": 88.712,
+     "end": 88.778
+    },
+    {
+     "w": "masih",
+     "start": 88.878,
+     "end": 89.045
+    },
+    {
+     "w": "sesuai",
+     "start": 89.145,
+     "end": 89.378
+    },
+    {
+     "w": "aturan.",
+     "start": 89.512,
+     "end": 90.201
+    },
+    {
+     "w": "Tapi",
+     "start": 90.223,
+     "end": 90.445
+    },
+    {
+     "w": "boleh,",
+     "start": 90.745,
+     "end": 91.145
+    },
+    {
+     "w": "belum",
+     "start": 91.195,
+     "end": 91.245
+    },
+    {
+     "w": "tentu",
+     "start": 91.312,
+     "end": 91.512
+    },
+    {
+     "w": "aman.",
+     "start": 91.578,
+     "end": 92.378
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Masalah pertama, harga saham itu naik turun. Analis bilang, harga dua saham ini lagi ngga bagus, dan sahamnya kurang likuid, alias susah dijual dalam jumlah besar. Ada analis yang sampai ngingetin krisis dua ribu delapan, waktu saham-saham yang digadaikan konglomerat anjlok barengan. Gadai saham itu sebenernya biasa. Yang ngga biasa, ukurannya. Empat puluh triliun, dari satu bank BUMN, tanpa dibagi ke bank lain lewat sindikasi.",
+   "start": 92.614,
+   "end": 118.684,
+   "words": [
+    {
+     "w": "Masalah",
+     "start": 92.614,
+     "end": 92.948
+    },
+    {
+     "w": "pertama,",
+     "start": 93.048,
+     "end": 93.748
+    },
+    {
+     "w": "harga",
+     "start": 93.881,
+     "end": 94.014
+    },
+    {
+     "w": "saham",
+     "start": 94.081,
+     "end": 94.281
+    },
+    {
+     "w": "itu",
+     "start": 94.348,
+     "end": 94.614
+    },
+    {
+     "w": "naik",
+     "start": 94.681,
+     "end": 94.881
+    },
+    {
+     "w": "turun.",
+     "start": 94.948,
+     "end": 95.681
+    },
+    {
+     "w": "Analis",
+     "start": 95.748,
+     "end": 96.014
+    },
+    {
+     "w": "bilang,",
+     "start": 96.081,
+     "end": 96.681
+    },
+    {
+     "w": "harga",
+     "start": 96.848,
+     "end": 97.014
+    },
+    {
+     "w": "dua",
+     "start": 97.081,
+     "end": 97.181
+    },
+    {
+     "w": "saham",
+     "start": 97.214,
+     "end": 97.481
+    },
+    {
+     "w": "ini",
+     "start": 97.614,
+     "end": 97.748
+    },
+    {
+     "w": "lagi",
+     "start": 97.814,
+     "end": 97.981
+    },
+    {
+     "w": "ngga",
+     "start": 98.014,
+     "end": 98.148
+    },
+    {
+     "w": "bagus,",
+     "start": 98.214,
+     "end": 98.881
+    },
+    {
+     "w": "dan",
+     "start": 98.948,
+     "end": 99.081
+    },
+    {
+     "w": "sahamnya",
+     "start": 99.114,
+     "end": 99.614
+    },
+    {
+     "w": "kurang",
+     "start": 99.681,
+     "end": 99.881
+    },
+    {
+     "w": "likuid,",
+     "start": 99.948,
+     "end": 100.548
+    },
+    {
+     "w": "alias",
+     "start": 100.614,
+     "end": 101.014
+    },
+    {
+     "w": "susah",
+     "start": 101.081,
+     "end": 101.348
+    },
+    {
+     "w": "dijual",
+     "start": 101.414,
+     "end": 101.814
+    },
+    {
+     "w": "dalam",
+     "start": 101.848,
+     "end": 102.014
+    },
+    {
+     "w": "jumlah",
+     "start": 102.081,
+     "end": 102.281
+    },
+    {
+     "w": "besar.",
+     "start": 102.381,
+     "end": 103.048
+    },
+    {
+     "w": "Ada",
+     "start": 103.081,
+     "end": 103.214
+    },
+    {
+     "w": "analis",
+     "start": 103.281,
+     "end": 103.614
+    },
+    {
+     "w": "yang",
+     "start": 103.681,
+     "end": 103.748
+    },
+    {
+     "w": "sampai",
+     "start": 103.814,
+     "end": 104.014
+    },
+    {
+     "w": "ngingetin",
+     "start": 104.048,
+     "end": 104.481
+    },
+    {
+     "w": "krisis",
+     "start": 104.548,
+     "end": 104.881
+    },
+    {
+     "w": "dua",
+     "start": 104.914,
+     "end": 104.981
+    },
+    {
+     "w": "ribu",
+     "start": 105.014,
+     "end": 105.181
+    },
+    {
+     "w": "delapan,",
+     "start": 105.214,
+     "end": 105.903
+    },
+    {
+     "w": "waktu",
+     "start": 105.925,
+     "end": 106.148
+    },
+    {
+     "w": "saham-saham",
+     "start": 106.214,
+     "end": 106.681
+    },
+    {
+     "w": "yang",
+     "start": 106.748,
+     "end": 106.814
+    },
+    {
+     "w": "digadaikan",
+     "start": 106.881,
+     "end": 107.348
+    },
+    {
+     "w": "konglomerat",
+     "start": 107.381,
+     "end": 108.014
+    },
+    {
+     "w": "anjlok",
+     "start": 108.081,
+     "end": 108.414
+    },
+    {
+     "w": "barengan.",
+     "start": 108.481,
+     "end": 109.248
+    },
+    {
+     "w": "Gadai",
+     "start": 109.281,
+     "end": 109.481
+    },
+    {
+     "w": "saham",
+     "start": 109.548,
+     "end": 109.748
+    },
+    {
+     "w": "itu",
+     "start": 109.814,
+     "end": 110.081
+    },
+    {
+     "w": "sebenernya",
+     "start": 110.148,
+     "end": 110.548
+    },
+    {
+     "w": "biasa.",
+     "start": 110.748,
+     "end": 111.381
+    },
+    {
+     "w": "Yang",
+     "start": 111.414,
+     "end": 111.548
+    },
+    {
+     "w": "ngga",
+     "start": 111.581,
+     "end": 111.748
+    },
+    {
+     "w": "biasa,",
+     "start": 111.914,
+     "end": 112.448
+    },
+    {
+     "w": "ukurannya.",
+     "start": 112.481,
+     "end": 113.448
+    },
+    {
+     "w": "Empat",
+     "start": 113.481,
+     "end": 113.814
+    },
+    {
+     "w": "puluh",
+     "start": 113.881,
+     "end": 114.014
+    },
+    {
+     "w": "triliun,",
+     "start": 114.148,
+     "end": 114.903
+    },
+    {
+     "w": "dari",
+     "start": 114.925,
+     "end": 115.148
+    },
+    {
+     "w": "satu",
+     "start": 115.181,
+     "end": 115.414
+    },
+    {
+     "w": "bank",
+     "start": 115.514,
+     "end": 115.614
+    },
+    {
+     "w": "BUMN,",
+     "start": 115.648,
+     "end": 116.481
+    },
+    {
+     "w": "tanpa",
+     "start": 116.548,
+     "end": 116.681
+    },
+    {
+     "w": "dibagi",
+     "start": 116.748,
+     "end": 117.014
+    },
+    {
+     "w": "ke",
+     "start": 117.081,
+     "end": 117.148
+    },
+    {
+     "w": "bank",
+     "start": 117.214,
+     "end": 117.281
+    },
+    {
+     "w": "lain",
+     "start": 117.348,
+     "end": 117.548
+    },
+    {
+     "w": "lewat",
+     "start": 117.614,
+     "end": 117.748
+    },
+    {
+     "w": "sindikasi.",
+     "start": 117.814,
+     "end": 118.748
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Seberapa besar sih buat Mandiri? Dibanding total kredit Mandiri yang seribu enam ratus triliun, cuma dua setengah persen. Tapi dibanding modal intinya, kalo dihitung kasar, belasan persen. Aturannya, satu grup maksimal dua puluh lima persen. Jadi masih di bawah batas. Tapi ini satu grup, dengan satu jenis bisnis, batu bara.",
+   "start": 118.984,
+   "end": 138.317,
+   "words": [
+    {
+     "w": "Seberapa",
+     "start": 118.984,
+     "end": 119.317
+    },
+    {
+     "w": "besar",
+     "start": 119.384,
+     "end": 119.65
+    },
+    {
+     "w": "sih",
+     "start": 119.717,
+     "end": 119.917
+    },
+    {
+     "w": "buat",
+     "start": 120.017,
+     "end": 120.117
+    },
+    {
+     "w": "Mandiri?",
+     "start": 120.161,
+     "end": 120.984
+    },
+    {
+     "w": "Dibanding",
+     "start": 121.017,
+     "end": 121.384
+    },
+    {
+     "w": "total",
+     "start": 121.517,
+     "end": 121.65
+    },
+    {
+     "w": "kredit",
+     "start": 121.684,
+     "end": 121.917
+    },
+    {
+     "w": "Mandiri",
+     "start": 121.984,
+     "end": 122.317
+    },
+    {
+     "w": "yang",
+     "start": 122.417,
+     "end": 122.517
+    },
+    {
+     "w": "seribu",
+     "start": 122.584,
+     "end": 122.784
+    },
+    {
+     "w": "enam",
+     "start": 122.917,
+     "end": 123.017
+    },
+    {
+     "w": "ratus",
+     "start": 123.05,
+     "end": 123.25
+    },
+    {
+     "w": "triliun,",
+     "start": 123.317,
+     "end": 124.05
+    },
+    {
+     "w": "cuma",
+     "start": 124.084,
+     "end": 124.384
+    },
+    {
+     "w": "dua",
+     "start": 124.45,
+     "end": 124.65
+    },
+    {
+     "w": "setengah",
+     "start": 124.717,
+     "end": 124.917
+    },
+    {
+     "w": "persen.",
+     "start": 124.984,
+     "end": 125.784
+    },
+    {
+     "w": "Tapi",
+     "start": 125.895,
+     "end": 126.117
+    },
+    {
+     "w": "dibanding",
+     "start": 126.15,
+     "end": 126.45
+    },
+    {
+     "w": "modal",
+     "start": 126.55,
+     "end": 126.65
+    },
+    {
+     "w": "intinya,",
+     "start": 126.717,
+     "end": 127.384
+    },
+    {
+     "w": "kalo",
+     "start": 127.417,
+     "end": 127.584
+    },
+    {
+     "w": "dihitung",
+     "start": 127.606,
+     "end": 127.85
+    },
+    {
+     "w": "kasar,",
+     "start": 127.95,
+     "end": 128.384
+    },
+    {
+     "w": "belasan",
+     "start": 128.45,
+     "end": 128.717
+    },
+    {
+     "w": "persen.",
+     "start": 128.784,
+     "end": 129.584
+    },
+    {
+     "w": "Aturannya,",
+     "start": 129.65,
+     "end": 130.384
+    },
+    {
+     "w": "satu",
+     "start": 130.417,
+     "end": 130.65
+    },
+    {
+     "w": "grup",
+     "start": 130.717,
+     "end": 130.917
+    },
+    {
+     "w": "maksimal",
+     "start": 130.984,
+     "end": 131.45
+    },
+    {
+     "w": "dua",
+     "start": 131.584,
+     "end": 131.717
+    },
+    {
+     "w": "puluh",
+     "start": 131.784,
+     "end": 131.917
+    },
+    {
+     "w": "lima",
+     "start": 131.984,
+     "end": 132.084
+    },
+    {
+     "w": "persen.",
+     "start": 132.117,
+     "end": 132.784
+    },
+    {
+     "w": "Jadi",
+     "start": 132.817,
+     "end": 133.184
+    },
+    {
+     "w": "masih",
+     "start": 133.25,
+     "end": 133.517
+    },
+    {
+     "w": "di",
+     "start": 133.584,
+     "end": 133.617
+    },
+    {
+     "w": "bawah",
+     "start": 133.65,
+     "end": 133.784
+    },
+    {
+     "w": "batas.",
+     "start": 133.85,
+     "end": 134.65
+    },
+    {
+     "w": "Tapi",
+     "start": 134.784,
+     "end": 135.05
+    },
+    {
+     "w": "ini",
+     "start": 135.15,
+     "end": 135.25
+    },
+    {
+     "w": "satu",
+     "start": 135.34,
+     "end": 135.517
+    },
+    {
+     "w": "grup,",
+     "start": 135.584,
+     "end": 135.984
+    },
+    {
+     "w": "dengan",
+     "start": 136.017,
+     "end": 136.25
+    },
+    {
+     "w": "satu",
+     "start": 136.317,
+     "end": 136.584
+    },
+    {
+     "w": "jenis",
+     "start": 136.65,
+     "end": 136.85
+    },
+    {
+     "w": "bisnis,",
+     "start": 136.95,
+     "end": 137.45
+    },
+    {
+     "w": "batu",
+     "start": 137.55,
+     "end": 137.684
+    },
+    {
+     "w": "bara.",
+     "start": 137.717,
+     "end": 138.317
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Duitnya buat apa? Resminya, kata Mandiri, buat belanja modal tambang batu bara. Tapi waktunya pas banget. Dua minggu sebelum sahamnya digadai, Jhonlin Baratama sepakat beli tiga puluh persen saham Bayan Resources, raksasa batu bara, sekitar dua puluh enam triliun. Banyak analis yang ngaitin dua kejadian ini. Mandiri ngga pernah bilang begitu, dan perwakilan Haji Isam ngga mau jelasin tujuan kreditnya.",
+   "start": 138.617,
+   "end": 162.087,
+   "words": [
+    {
+     "w": "Duitnya",
+     "start": 138.617,
+     "end": 138.951
+    },
+    {
+     "w": "buat",
+     "start": 139.051,
+     "end": 139.151
+    },
+    {
+     "w": "apa?",
+     "start": 139.217,
+     "end": 140.084
+    },
+    {
+     "w": "Resminya,",
+     "start": 140.151,
+     "end": 140.851
+    },
+    {
+     "w": "kata",
+     "start": 140.884,
+     "end": 141.084
+    },
+    {
+     "w": "Mandiri,",
+     "start": 141.117,
+     "end": 141.817
+    },
+    {
+     "w": "buat",
+     "start": 141.884,
+     "end": 141.951
+    },
+    {
+     "w": "belanja",
+     "start": 142.017,
+     "end": 142.351
+    },
+    {
+     "w": "modal",
+     "start": 142.517,
+     "end": 142.684
+    },
+    {
+     "w": "tambang",
+     "start": 142.717,
+     "end": 143.017
+    },
+    {
+     "w": "batu",
+     "start": 143.084,
+     "end": 143.251
+    },
+    {
+     "w": "bara.",
+     "start": 143.284,
+     "end": 144.051
+    },
+    {
+     "w": "Tapi",
+     "start": 144.084,
+     "end": 144.484
+    },
+    {
+     "w": "waktunya",
+     "start": 144.517,
+     "end": 144.884
+    },
+    {
+     "w": "pas",
+     "start": 144.984,
+     "end": 145.084
+    },
+    {
+     "w": "banget.",
+     "start": 145.184,
+     "end": 145.851
+    },
+    {
+     "w": "Dua",
+     "start": 145.884,
+     "end": 146.017
+    },
+    {
+     "w": "minggu",
+     "start": 146.084,
+     "end": 146.351
+    },
+    {
+     "w": "sebelum",
+     "start": 146.417,
+     "end": 146.617
+    },
+    {
+     "w": "sahamnya",
+     "start": 146.684,
+     "end": 146.951
+    },
+    {
+     "w": "digadai,",
+     "start": 147.017,
+     "end": 147.784
+    },
+    {
+     "w": "Jhonlin",
+     "start": 147.817,
+     "end": 148.084
+    },
+    {
+     "w": "Baratama",
+     "start": 148.151,
+     "end": 148.617
+    },
+    {
+     "w": "sepakat",
+     "start": 148.717,
+     "end": 149.151
+    },
+    {
+     "w": "beli",
+     "start": 149.217,
+     "end": 149.417
+    },
+    {
+     "w": "tiga",
+     "start": 149.451,
+     "end": 149.617
+    },
+    {
+     "w": "puluh",
+     "start": 149.684,
+     "end": 149.817
+    },
+    {
+     "w": "persen",
+     "start": 149.917,
+     "end": 150.084
+    },
+    {
+     "w": "saham",
+     "start": 150.151,
+     "end": 150.484
+    },
+    {
+     "w": "Bayan",
+     "start": 150.551,
+     "end": 150.684
+    },
+    {
+     "w": "Resources,",
+     "start": 150.751,
+     "end": 151.517
+    },
+    {
+     "w": "raksasa",
+     "start": 151.551,
+     "end": 151.951
+    },
+    {
+     "w": "batu",
+     "start": 152.017,
+     "end": 152.151
+    },
+    {
+     "w": "bara,",
+     "start": 152.417,
+     "end": 152.717
+    },
+    {
+     "w": "sekitar",
+     "start": 152.751,
+     "end": 153.217
+    },
+    {
+     "w": "dua",
+     "start": 153.284,
+     "end": 153.417
+    },
+    {
+     "w": "puluh",
+     "start": 153.484,
+     "end": 153.617
+    },
+    {
+     "w": "enam",
+     "start": 153.684,
+     "end": 153.817
+    },
+    {
+     "w": "triliun.",
+     "start": 153.884,
+     "end": 154.851
+    },
+    {
+     "w": "Banyak",
+     "start": 154.884,
+     "end": 155.151
+    },
+    {
+     "w": "analis",
+     "start": 155.217,
+     "end": 155.484
+    },
+    {
+     "w": "yang",
+     "start": 155.551,
+     "end": 155.617
+    },
+    {
+     "w": "ngaitin",
+     "start": 155.651,
+     "end": 156.017
+    },
+    {
+     "w": "dua",
+     "start": 156.084,
+     "end": 156.184
+    },
+    {
+     "w": "kejadian",
+     "start": 156.217,
+     "end": 156.551
+    },
+    {
+     "w": "ini.",
+     "start": 156.617,
+     "end": 157.24
+    },
+    {
+     "w": "Mandiri",
+     "start": 157.262,
+     "end": 157.617
+    },
+    {
+     "w": "ngga",
+     "start": 157.651,
+     "end": 157.751
+    },
+    {
+     "w": "pernah",
+     "start": 157.817,
+     "end": 158.017
+    },
+    {
+     "w": "bilang",
+     "start": 158.051,
+     "end": 158.151
+    },
+    {
+     "w": "begitu,",
+     "start": 158.217,
+     "end": 158.851
+    },
+    {
+     "w": "dan",
+     "start": 158.884,
+     "end": 159.017
+    },
+    {
+     "w": "perwakilan",
+     "start": 159.084,
+     "end": 159.417
+    },
+    {
+     "w": "Haji",
+     "start": 159.451,
+     "end": 159.617
+    },
+    {
+     "w": "Isam",
+     "start": 159.684,
+     "end": 160.084
+    },
+    {
+     "w": "ngga",
+     "start": 160.151,
+     "end": 160.217
+    },
+    {
+     "w": "mau",
+     "start": 160.284,
+     "end": 160.484
+    },
+    {
+     "w": "jelasin",
+     "start": 160.551,
+     "end": 160.884
+    },
+    {
+     "w": "tujuan",
+     "start": 160.951,
+     "end": 161.151
+    },
+    {
+     "w": "kreditnya.",
+     "start": 161.217,
+     "end": 162.151
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Kalo dugaan itu bener, rantainya begini. Saham satu perusahaan dijaminkan, buat dapet utang dari bank negara, buat beli saham perusahaan lain. Utangnya dibayar dari batu bara. Semua bergantung ke satu hal, harga batu bara. Dan akuisisinya pun belum dapet izin dari Kementerian ESDM.",
+   "start": 162.387,
+   "end": 180.047,
+   "words": [
+    {
+     "w": "Kalo",
+     "start": 162.387,
+     "end": 162.587
+    },
+    {
+     "w": "dugaan",
+     "start": 162.62,
+     "end": 162.92
+    },
+    {
+     "w": "itu",
+     "start": 163.02,
+     "end": 163.12
+    },
+    {
+     "w": "bener,",
+     "start": 163.154,
+     "end": 163.787
+    },
+    {
+     "w": "rantainya",
+     "start": 163.887,
+     "end": 164.187
+    },
+    {
+     "w": "begini.",
+     "start": 164.32,
+     "end": 164.854
+    },
+    {
+     "w": "Saham",
+     "start": 165.12,
+     "end": 165.387
+    },
+    {
+     "w": "satu",
+     "start": 165.454,
+     "end": 165.654
+    },
+    {
+     "w": "perusahaan",
+     "start": 165.72,
+     "end": 166.254
+    },
+    {
+     "w": "dijaminkan,",
+     "start": 166.287,
+     "end": 167.254
+    },
+    {
+     "w": "buat",
+     "start": 167.354,
+     "end": 167.454
+    },
+    {
+     "w": "dapet",
+     "start": 167.52,
+     "end": 167.72
+    },
+    {
+     "w": "utang",
+     "start": 167.787,
+     "end": 168.12
+    },
+    {
+     "w": "dari",
+     "start": 168.187,
+     "end": 168.32
+    },
+    {
+     "w": "bank",
+     "start": 168.387,
+     "end": 168.52
+    },
+    {
+     "w": "negara,",
+     "start": 168.587,
+     "end": 169.254
+    },
+    {
+     "w": "buat",
+     "start": 169.354,
+     "end": 169.454
+    },
+    {
+     "w": "beli",
+     "start": 169.52,
+     "end": 169.654
+    },
+    {
+     "w": "saham",
+     "start": 169.72,
+     "end": 169.987
+    },
+    {
+     "w": "perusahaan",
+     "start": 170.054,
+     "end": 170.454
+    },
+    {
+     "w": "lain.",
+     "start": 170.52,
+     "end": 170.854
+    },
+    {
+     "w": "Utangnya",
+     "start": 171.32,
+     "end": 171.787
+    },
+    {
+     "w": "dibayar",
+     "start": 171.92,
+     "end": 172.32
+    },
+    {
+     "w": "dari",
+     "start": 172.387,
+     "end": 172.52
+    },
+    {
+     "w": "batu",
+     "start": 172.587,
+     "end": 172.72
+    },
+    {
+     "w": "bara.",
+     "start": 172.787,
+     "end": 173.12
+    },
+    {
+     "w": "Semua",
+     "start": 173.587,
+     "end": 173.92
+    },
+    {
+     "w": "bergantung",
+     "start": 173.987,
+     "end": 174.454
+    },
+    {
+     "w": "ke",
+     "start": 174.52,
+     "end": 174.587
+    },
+    {
+     "w": "satu",
+     "start": 174.654,
+     "end": 174.854
+    },
+    {
+     "w": "hal,",
+     "start": 174.92,
+     "end": 175.52
+    },
+    {
+     "w": "harga",
+     "start": 175.72,
+     "end": 175.92
+    },
+    {
+     "w": "batu",
+     "start": 175.987,
+     "end": 176.154
+    },
+    {
+     "w": "bara.",
+     "start": 176.187,
+     "end": 176.52
+    },
+    {
+     "w": "Dan",
+     "start": 176.92,
+     "end": 177.054
+    },
+    {
+     "w": "akuisisinya",
+     "start": 177.12,
+     "end": 177.654
+    },
+    {
+     "w": "pun",
+     "start": 177.72,
+     "end": 177.854
+    },
+    {
+     "w": "belum",
+     "start": 178.054,
+     "end": 178.187
+    },
+    {
+     "w": "dapet",
+     "start": 178.254,
+     "end": 178.454
+    },
+    {
+     "w": "izin",
+     "start": 178.52,
+     "end": 178.787
+    },
+    {
+     "w": "dari",
+     "start": 178.82,
+     "end": 178.92
+    },
+    {
+     "w": "Kementerian",
+     "start": 178.987,
+     "end": 179.32
+    },
+    {
+     "w": "ESDM.",
+     "start": 179.387,
+     "end": 180.054
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Terus, kalo macet? Urutannya, bank ngajak restrukturisasi dulu. Kalo tetep macet, saham jaminannya dijual. Tapi di sini jebakannya. Jual saham sebanyak itu, yang susah dijual, harganya pasti jatuh. Makin banyak dijual, makin murah, makin ngga nutup utangnya. Makanya, eksekusi gadai saham di Indonesia jarang banget kejadian. Yang ada, bank malah bisa nyangkut pegang saham yang ngga laku.",
+   "start": 180.497,
+   "end": 204.101,
+   "words": [
+    {
+     "w": "Terus,",
+     "start": 180.497,
+     "end": 181.097
+    },
+    {
+     "w": "kalo",
+     "start": 181.131,
+     "end": 181.297
+    },
+    {
+     "w": "macet?",
+     "start": 181.431,
+     "end": 182.097
+    },
+    {
+     "w": "Urutannya,",
+     "start": 182.164,
+     "end": 182.964
+    },
+    {
+     "w": "bank",
+     "start": 183.031,
+     "end": 183.164
+    },
+    {
+     "w": "ngajak",
+     "start": 183.197,
+     "end": 183.497
+    },
+    {
+     "w": "restrukturisasi",
+     "start": 183.564,
+     "end": 184.231
+    },
+    {
+     "w": "dulu.",
+     "start": 184.264,
+     "end": 184.986
+    },
+    {
+     "w": "Kalo",
+     "start": 185.008,
+     "end": 185.164
+    },
+    {
+     "w": "tetep",
+     "start": 185.231,
+     "end": 185.364
+    },
+    {
+     "w": "macet,",
+     "start": 185.497,
+     "end": 185.997
+    },
+    {
+     "w": "saham",
+     "start": 186.031,
+     "end": 186.297
+    },
+    {
+     "w": "jaminannya",
+     "start": 186.431,
+     "end": 186.897
+    },
+    {
+     "w": "dijual.",
+     "start": 186.964,
+     "end": 187.786
+    },
+    {
+     "w": "Tapi",
+     "start": 187.808,
+     "end": 188.231
+    },
+    {
+     "w": "di",
+     "start": 188.297,
+     "end": 188.364
+    },
+    {
+     "w": "sini",
+     "start": 188.397,
+     "end": 188.564
+    },
+    {
+     "w": "jebakannya.",
+     "start": 188.631,
+     "end": 189.597
+    },
+    {
+     "w": "Jual",
+     "start": 189.631,
+     "end": 189.831
+    },
+    {
+     "w": "saham",
+     "start": 189.864,
+     "end": 190.031
+    },
+    {
+     "w": "sebanyak",
+     "start": 190.097,
+     "end": 190.431
+    },
+    {
+     "w": "itu,",
+     "start": 190.497,
+     "end": 191.075
+    },
+    {
+     "w": "yang",
+     "start": 191.12,
+     "end": 191.164
+    },
+    {
+     "w": "susah",
+     "start": 191.231,
+     "end": 191.431
+    },
+    {
+     "w": "dijual,",
+     "start": 191.497,
+     "end": 192.12
+    },
+    {
+     "w": "harganya",
+     "start": 192.141,
+     "end": 192.564
+    },
+    {
+     "w": "pasti",
+     "start": 192.631,
+     "end": 192.897
+    },
+    {
+     "w": "jatuh.",
+     "start": 192.964,
+     "end": 193.653
+    },
+    {
+     "w": "Makin",
+     "start": 193.675,
+     "end": 193.897
+    },
+    {
+     "w": "banyak",
+     "start": 193.931,
+     "end": 194.164
+    },
+    {
+     "w": "dijual,",
+     "start": 194.231,
+     "end": 194.786
+    },
+    {
+     "w": "makin",
+     "start": 194.808,
+     "end": 195.031
+    },
+    {
+     "w": "murah,",
+     "start": 195.131,
+     "end": 195.586
+    },
+    {
+     "w": "makin",
+     "start": 195.608,
+     "end": 195.831
+    },
+    {
+     "w": "ngga",
+     "start": 195.864,
+     "end": 195.964
+    },
+    {
+     "w": "nutup",
+     "start": 196.031,
+     "end": 196.297
+    },
+    {
+     "w": "utangnya.",
+     "start": 196.364,
+     "end": 197.131
+    },
+    {
+     "w": "Makanya,",
+     "start": 197.164,
+     "end": 197.864
+    },
+    {
+     "w": "eksekusi",
+     "start": 197.897,
+     "end": 198.297
+    },
+    {
+     "w": "gadai",
+     "start": 198.364,
+     "end": 198.564
+    },
+    {
+     "w": "saham",
+     "start": 198.631,
+     "end": 198.831
+    },
+    {
+     "w": "di",
+     "start": 198.864,
+     "end": 198.897
+    },
+    {
+     "w": "Indonesia",
+     "start": 198.964,
+     "end": 199.564
+    },
+    {
+     "w": "jarang",
+     "start": 199.697,
+     "end": 199.897
+    },
+    {
+     "w": "banget",
+     "start": 199.964,
+     "end": 200.097
+    },
+    {
+     "w": "kejadian.",
+     "start": 200.164,
+     "end": 200.931
+    },
+    {
+     "w": "Yang",
+     "start": 200.964,
+     "end": 201.031
+    },
+    {
+     "w": "ada,",
+     "start": 201.097,
+     "end": 201.597
+    },
+    {
+     "w": "bank",
+     "start": 201.631,
+     "end": 201.764
+    },
+    {
+     "w": "malah",
+     "start": 201.831,
+     "end": 201.964
+    },
+    {
+     "w": "bisa",
+     "start": 202.031,
+     "end": 202.164
+    },
+    {
+     "w": "nyangkut",
+     "start": 202.197,
+     "end": 202.564
+    },
+    {
+     "w": "pegang",
+     "start": 202.631,
+     "end": 202.831
+    },
+    {
+     "w": "saham",
+     "start": 202.864,
+     "end": 203.031
+    },
+    {
+     "w": "yang",
+     "start": 203.097,
+     "end": 203.164
+    },
+    {
+     "w": "ngga",
+     "start": 203.208,
+     "end": 203.297
+    },
+    {
+     "w": "laku.",
+     "start": 203.331,
+     "end": 204.164
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Harta pribadi Haji Isam ikut ditagih? Belum tentu. Yang minjem itu PT, dan PT punya tanggung jawab terbatas. Harta pribadi baru bisa dikejar kalo dia kasih jaminan pribadi. Ada atau ngga, publik ngga tahu. Isi perjanjiannya tertutup, termasuk sengketanya diselesaikan di mana. Yang pasti, kalo sampai pailit, perkaranya tetap bisa dibawa ke Pengadilan Niaga.",
+   "start": 204.401,
+   "end": 225.867,
+   "words": [
+    {
+     "w": "Harta",
+     "start": 204.401,
+     "end": 204.667
+    },
+    {
+     "w": "pribadi",
+     "start": 204.701,
+     "end": 205.001
+    },
+    {
+     "w": "Haji",
+     "start": 205.034,
+     "end": 205.201
+    },
+    {
+     "w": "Isam",
+     "start": 205.267,
+     "end": 205.467
+    },
+    {
+     "w": "ikut",
+     "start": 205.534,
+     "end": 205.667
+    },
+    {
+     "w": "ditagih?",
+     "start": 205.734,
+     "end": 206.601
+    },
+    {
+     "w": "Belum",
+     "start": 206.667,
+     "end": 206.801
+    },
+    {
+     "w": "tentu.",
+     "start": 206.867,
+     "end": 207.701
+    },
+    {
+     "w": "Yang",
+     "start": 207.734,
+     "end": 207.801
+    },
+    {
+     "w": "minjem",
+     "start": 207.867,
+     "end": 208.067
+    },
+    {
+     "w": "itu",
+     "start": 208.134,
+     "end": 208.401
+    },
+    {
+     "w": "PT,",
+     "start": 208.501,
+     "end": 209.201
+    },
+    {
+     "w": "dan",
+     "start": 209.267,
+     "end": 209.334
+    },
+    {
+     "w": "PT",
+     "start": 209.434,
+     "end": 209.801
+    },
+    {
+     "w": "punya",
+     "start": 209.867,
+     "end": 210.067
+    },
+    {
+     "w": "tanggung",
+     "start": 210.111,
+     "end": 210.334
+    },
+    {
+     "w": "jawab",
+     "start": 210.434,
+     "end": 210.601
+    },
+    {
+     "w": "terbatas.",
+     "start": 210.701,
+     "end": 211.69
+    },
+    {
+     "w": "Harta",
+     "start": 211.711,
+     "end": 211.934
+    },
+    {
+     "w": "pribadi",
+     "start": 211.967,
+     "end": 212.401
+    },
+    {
+     "w": "baru",
+     "start": 212.501,
+     "end": 212.601
+    },
+    {
+     "w": "bisa",
+     "start": 212.667,
+     "end": 212.801
+    },
+    {
+     "w": "dikejar",
+     "start": 212.89,
+     "end": 213.334
+    },
+    {
+     "w": "kalo",
+     "start": 213.367,
+     "end": 213.534
+    },
+    {
+     "w": "dia",
+     "start": 213.601,
+     "end": 213.801
+    },
+    {
+     "w": "kasih",
+     "start": 213.867,
+     "end": 214.001
+    },
+    {
+     "w": "jaminan",
+     "start": 214.067,
+     "end": 214.334
+    },
+    {
+     "w": "pribadi.",
+     "start": 214.401,
+     "end": 215.367
+    },
+    {
+     "w": "Ada",
+     "start": 215.401,
+     "end": 215.601
+    },
+    {
+     "w": "atau",
+     "start": 215.667,
+     "end": 215.801
+    },
+    {
+     "w": "ngga,",
+     "start": 215.867,
+     "end": 216.378
+    },
+    {
+     "w": "publik",
+     "start": 216.423,
+     "end": 216.601
+    },
+    {
+     "w": "ngga",
+     "start": 216.634,
+     "end": 216.734
+    },
+    {
+     "w": "tahu.",
+     "start": 216.801,
+     "end": 217.511
+    },
+    {
+     "w": "Isi",
+     "start": 217.556,
+     "end": 217.667
+    },
+    {
+     "w": "perjanjiannya",
+     "start": 217.734,
+     "end": 218.201
+    },
+    {
+     "w": "tertutup,",
+     "start": 218.267,
+     "end": 219.001
+    },
+    {
+     "w": "termasuk",
+     "start": 219.067,
+     "end": 219.334
+    },
+    {
+     "w": "sengketanya",
+     "start": 219.401,
+     "end": 219.934
+    },
+    {
+     "w": "diselesaikan",
+     "start": 220.001,
+     "end": 220.467
+    },
+    {
+     "w": "di",
+     "start": 220.501,
+     "end": 220.534
+    },
+    {
+     "w": "mana.",
+     "start": 220.601,
+     "end": 221.378
+    },
+    {
+     "w": "Yang",
+     "start": 221.423,
+     "end": 221.467
+    },
+    {
+     "w": "pasti,",
+     "start": 221.601,
+     "end": 222.09
+    },
+    {
+     "w": "kalo",
+     "start": 222.111,
+     "end": 222.267
+    },
+    {
+     "w": "sampai",
+     "start": 222.334,
+     "end": 222.667
+    },
+    {
+     "w": "pailit,",
+     "start": 222.734,
+     "end": 223.245
+    },
+    {
+     "w": "perkaranya",
+     "start": 223.29,
+     "end": 223.667
+    },
+    {
+     "w": "tetap",
+     "start": 223.734,
+     "end": 223.934
+    },
+    {
+     "w": "bisa",
+     "start": 224.001,
+     "end": 224.201
+    },
+    {
+     "w": "dibawa",
+     "start": 224.267,
+     "end": 224.534
+    },
+    {
+     "w": "ke",
+     "start": 224.601,
+     "end": 224.667
+    },
+    {
+     "w": "Pengadilan",
+     "start": 224.711,
+     "end": 225.001
+    },
+    {
+     "w": "Niaga.",
+     "start": 225.067,
+     "end": 225.934
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Nah, pertanyaan utamanya. Kalo macet, siapa yang nanggung? Undang-Undang BUMN yang baru bilang, kerugian BUMN bukan kerugian negara. Direksinya juga dilindungi, selama keputusannya dianggap beritikad baik. Tapi coba ikutin duitnya. Mandiri itu lebih dari separuhnya milik negara. Tahun lalu, dua puluhan triliun dividennya masuk ke Danantara. Kalo kredit jumbo macet, laba turun, setoran ke negara ikut turun. Dan yang dipinjemin itu duit nasabah. Di atas kertas, bukan kerugian negara. Di dunia nyata, yang kena tetep kita.",
+   "start": 226.367,
+   "end": 259.435,
+   "words": [
+    {
+     "w": "Nah,",
+     "start": 226.367,
+     "end": 226.834
+    },
+    {
+     "w": "pertanyaan",
+     "start": 226.934,
+     "end": 227.234
+    },
+    {
+     "w": "utamanya.",
+     "start": 227.301,
+     "end": 228.234
+    },
+    {
+     "w": "Kalo",
+     "start": 228.267,
+     "end": 228.434
+    },
+    {
+     "w": "macet,",
+     "start": 228.501,
+     "end": 229.067
+    },
+    {
+     "w": "siapa",
+     "start": 229.101,
+     "end": 229.367
+    },
+    {
+     "w": "yang",
+     "start": 229.434,
+     "end": 229.501
+    },
+    {
+     "w": "nanggung?",
+     "start": 229.534,
+     "end": 230.401
+    },
+    {
+     "w": "Undang-Undang",
+     "start": 230.434,
+     "end": 230.901
+    },
+    {
+     "w": "BUMN",
+     "start": 230.967,
+     "end": 231.434
+    },
+    {
+     "w": "yang",
+     "start": 231.501,
+     "end": 231.567
+    },
+    {
+     "w": "baru",
+     "start": 231.634,
+     "end": 231.834
+    },
+    {
+     "w": "bilang,",
+     "start": 231.901,
+     "end": 232.545
+    },
+    {
+     "w": "kerugian",
+     "start": 232.59,
+     "end": 232.967
+    },
+    {
+     "w": "BUMN",
+     "start": 233.001,
+     "end": 233.701
+    },
+    {
+     "w": "bukan",
+     "start": 233.767,
+     "end": 234.101
+    },
+    {
+     "w": "kerugian",
+     "start": 234.167,
+     "end": 234.434
+    },
+    {
+     "w": "negara.",
+     "start": 234.534,
+     "end": 235.334
+    },
+    {
+     "w": "Direksinya",
+     "start": 235.367,
+     "end": 235.834
+    },
+    {
+     "w": "juga",
+     "start": 235.901,
+     "end": 236.034
+    },
+    {
+     "w": "dilindungi,",
+     "start": 236.067,
+     "end": 236.901
+    },
+    {
+     "w": "selama",
+     "start": 236.967,
+     "end": 237.234
+    },
+    {
+     "w": "keputusannya",
+     "start": 237.301,
+     "end": 237.834
+    },
+    {
+     "w": "dianggap",
+     "start": 237.934,
+     "end": 238.301
+    },
+    {
+     "w": "beritikad",
+     "start": 238.367,
+     "end": 238.701
+    },
+    {
+     "w": "baik.",
+     "start": 238.767,
+     "end": 239.457
+    },
+    {
+     "w": "Tapi",
+     "start": 239.478,
+     "end": 239.834
+    },
+    {
+     "w": "coba",
+     "start": 239.901,
+     "end": 240.101
+    },
+    {
+     "w": "ikutin",
+     "start": 240.167,
+     "end": 240.367
+    },
+    {
+     "w": "duitnya.",
+     "start": 240.434,
+     "end": 241.267
+    },
+    {
+     "w": "Mandiri",
+     "start": 241.301,
+     "end": 241.634
+    },
+    {
+     "w": "itu",
+     "start": 241.701,
+     "end": 242.034
+    },
+    {
+     "w": "lebih",
+     "start": 242.134,
+     "end": 242.367
+    },
+    {
+     "w": "dari",
+     "start": 242.434,
+     "end": 242.567
+    },
+    {
+     "w": "separuhnya",
+     "start": 242.634,
+     "end": 243.034
+    },
+    {
+     "w": "milik",
+     "start": 243.101,
+     "end": 243.234
+    },
+    {
+     "w": "negara.",
+     "start": 243.334,
+     "end": 244.134
+    },
+    {
+     "w": "Tahun",
+     "start": 244.167,
+     "end": 244.301
+    },
+    {
+     "w": "lalu,",
+     "start": 244.367,
+     "end": 244.945
+    },
+    {
+     "w": "dua",
+     "start": 244.99,
+     "end": 245.101
+    },
+    {
+     "w": "puluhan",
+     "start": 245.167,
+     "end": 245.434
+    },
+    {
+     "w": "triliun",
+     "start": 245.501,
+     "end": 245.767
+    },
+    {
+     "w": "dividennya",
+     "start": 245.834,
+     "end": 246.501
+    },
+    {
+     "w": "masuk",
+     "start": 246.634,
+     "end": 246.834
+    },
+    {
+     "w": "ke",
+     "start": 246.867,
+     "end": 246.901
+    },
+    {
+     "w": "Danantara.",
+     "start": 246.967,
+     "end": 247.99
+    },
+    {
+     "w": "Kalo",
+     "start": 248.012,
+     "end": 248.167
+    },
+    {
+     "w": "kredit",
+     "start": 248.201,
+     "end": 248.434
+    },
+    {
+     "w": "jumbo",
+     "start": 248.501,
+     "end": 248.701
+    },
+    {
+     "w": "macet,",
+     "start": 248.767,
+     "end": 249.334
+    },
+    {
+     "w": "laba",
+     "start": 249.367,
+     "end": 249.567
+    },
+    {
+     "w": "turun,",
+     "start": 249.634,
+     "end": 250.201
+    },
+    {
+     "w": "setoran",
+     "start": 250.234,
+     "end": 250.634
+    },
+    {
+     "w": "ke",
+     "start": 250.667,
+     "end": 250.701
+    },
+    {
+     "w": "negara",
+     "start": 250.801,
+     "end": 251.234
+    },
+    {
+     "w": "ikut",
+     "start": 251.367,
+     "end": 251.501
+    },
+    {
+     "w": "turun.",
+     "start": 251.601,
+     "end": 252.267
+    },
+    {
+     "w": "Dan",
+     "start": 252.301,
+     "end": 252.434
+    },
+    {
+     "w": "yang",
+     "start": 252.467,
+     "end": 252.501
+    },
+    {
+     "w": "dipinjemin",
+     "start": 252.567,
+     "end": 252.967
+    },
+    {
+     "w": "itu",
+     "start": 253.034,
+     "end": 253.367
+    },
+    {
+     "w": "duit",
+     "start": 253.467,
+     "end": 253.567
+    },
+    {
+     "w": "nasabah.",
+     "start": 253.667,
+     "end": 254.534
+    },
+    {
+     "w": "Di",
+     "start": 254.567,
+     "end": 254.601
+    },
+    {
+     "w": "atas",
+     "start": 254.634,
+     "end": 254.834
+    },
+    {
+     "w": "kertas,",
+     "start": 255.012,
+     "end": 255.39
+    },
+    {
+     "w": "bukan",
+     "start": 255.412,
+     "end": 255.701
+    },
+    {
+     "w": "kerugian",
+     "start": 255.767,
+     "end": 256.034
+    },
+    {
+     "w": "negara.",
+     "start": 256.134,
+     "end": 256.801
+    },
+    {
+     "w": "Di",
+     "start": 256.834,
+     "end": 256.901
+    },
+    {
+     "w": "dunia",
+     "start": 256.934,
+     "end": 257.167
+    },
+    {
+     "w": "nyata,",
+     "start": 257.234,
+     "end": 257.867
+    },
+    {
+     "w": "yang",
+     "start": 257.901,
+     "end": 258.034
+    },
+    {
+     "w": "kena",
+     "start": 258.134,
+     "end": 258.434
+    },
+    {
+     "w": "tetep",
+     "start": 258.501,
+     "end": 258.701
+    },
+    {
+     "w": "kita.",
+     "start": 258.734,
+     "end": 259.501
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Jadi, masih banyak yang belum kejawab. Kenapa satu bank negara nanggung sendirian, tanpa sindikasi? Duitnya beneran buat tambang, atau buat beli Bayan? Ada jaminan pribadi atau ngga? Dan kalo yang minjem bukan orang yang dekat dengan kekuasaan, apa prosesnya bakal semulus ini?",
+   "start": 259.935,
+   "end": 275.805,
+   "words": [
+    {
+     "w": "Jadi,",
+     "start": 259.935,
+     "end": 260.602
+    },
+    {
+     "w": "masih",
+     "start": 260.702,
+     "end": 260.869
+    },
+    {
+     "w": "banyak",
+     "start": 260.935,
+     "end": 261.269
+    },
+    {
+     "w": "yang",
+     "start": 261.302,
+     "end": 261.335
+    },
+    {
+     "w": "belum",
+     "start": 261.435,
+     "end": 261.535
+    },
+    {
+     "w": "kejawab.",
+     "start": 261.602,
+     "end": 262.402
+    },
+    {
+     "w": "Kenapa",
+     "start": 262.469,
+     "end": 262.802
+    },
+    {
+     "w": "satu",
+     "start": 262.869,
+     "end": 263.002
+    },
+    {
+     "w": "bank",
+     "start": 263.069,
+     "end": 263.135
+    },
+    {
+     "w": "negara",
+     "start": 263.235,
+     "end": 263.535
+    },
+    {
+     "w": "nanggung",
+     "start": 263.569,
+     "end": 263.869
+    },
+    {
+     "w": "sendirian,",
+     "start": 263.969,
+     "end": 264.669
+    },
+    {
+     "w": "tanpa",
+     "start": 264.735,
+     "end": 264.869
+    },
+    {
+     "w": "sindikasi?",
+     "start": 264.902,
+     "end": 265.869
+    },
+    {
+     "w": "Duitnya",
+     "start": 265.902,
+     "end": 266.202
+    },
+    {
+     "w": "beneran",
+     "start": 266.269,
+     "end": 266.535
+    },
+    {
+     "w": "buat",
+     "start": 266.635,
+     "end": 266.735
+    },
+    {
+     "w": "tambang,",
+     "start": 266.769,
+     "end": 267.435
+    },
+    {
+     "w": "atau",
+     "start": 267.469,
+     "end": 267.669
+    },
+    {
+     "w": "buat",
+     "start": 267.735,
+     "end": 267.802
+    },
+    {
+     "w": "beli",
+     "start": 267.869,
+     "end": 268.002
+    },
+    {
+     "w": "Bayan?",
+     "start": 268.102,
+     "end": 268.769
+    },
+    {
+     "w": "Ada",
+     "start": 268.802,
+     "end": 268.935
+    },
+    {
+     "w": "jaminan",
+     "start": 269.002,
+     "end": 269.269
+    },
+    {
+     "w": "pribadi",
+     "start": 269.335,
+     "end": 269.869
+    },
+    {
+     "w": "atau",
+     "start": 269.935,
+     "end": 270.102
+    },
+    {
+     "w": "ngga?",
+     "start": 270.135,
+     "end": 270.769
+    },
+    {
+     "w": "Dan",
+     "start": 270.802,
+     "end": 271.135
+    },
+    {
+     "w": "kalo",
+     "start": 271.169,
+     "end": 271.335
+    },
+    {
+     "w": "yang",
+     "start": 271.402,
+     "end": 271.469
+    },
+    {
+     "w": "minjem",
+     "start": 271.569,
+     "end": 271.802
+    },
+    {
+     "w": "bukan",
+     "start": 271.835,
+     "end": 272.069
+    },
+    {
+     "w": "orang",
+     "start": 272.135,
+     "end": 272.269
+    },
+    {
+     "w": "yang",
+     "start": 272.335,
+     "end": 272.402
+    },
+    {
+     "w": "dekat",
+     "start": 272.469,
+     "end": 272.735
+    },
+    {
+     "w": "dengan",
+     "start": 272.769,
+     "end": 272.935
+    },
+    {
+     "w": "kekuasaan,",
+     "start": 273.002,
+     "end": 273.902
+    },
+    {
+     "w": "apa",
+     "start": 273.935,
+     "end": 274.069
+    },
+    {
+     "w": "prosesnya",
+     "start": 274.135,
+     "end": 274.535
+    },
+    {
+     "w": "bakal",
+     "start": 274.602,
+     "end": 274.735
+    },
+    {
+     "w": "semulus",
+     "start": 274.802,
+     "end": 275.135
+    },
+    {
+     "w": "ini?",
+     "start": 275.469,
+     "end": 275.869
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Menurut saya, kredit sebesar ini dari bank milik negara harus dibuka seterang-terangnya. Bukan karena pasti ada yang salah, tapi karena kalo macet, yang nanggung ujung-ujungnya publik. Kamu punya pertanyaan lain? Tulis di komentar ya. Semoga bermanfaat.",
+   "start": 276.305,
+   "end": 290.239,
+   "words": [
+    {
+     "w": "Menurut",
+     "start": 276.305,
+     "end": 276.572
+    },
+    {
+     "w": "saya,",
+     "start": 276.638,
+     "end": 277.238
+    },
+    {
+     "w": "kredit",
+     "start": 277.305,
+     "end": 277.572
+    },
+    {
+     "w": "sebesar",
+     "start": 277.638,
+     "end": 277.905
+    },
+    {
+     "w": "ini",
+     "start": 277.972,
+     "end": 278.172
+    },
+    {
+     "w": "dari",
+     "start": 278.238,
+     "end": 278.438
+    },
+    {
+     "w": "bank",
+     "start": 278.505,
+     "end": 278.572
+    },
+    {
+     "w": "milik",
+     "start": 278.638,
+     "end": 278.772
+    },
+    {
+     "w": "negara",
+     "start": 278.838,
+     "end": 279.438
+    },
+    {
+     "w": "harus",
+     "start": 279.505,
+     "end": 279.838
+    },
+    {
+     "w": "dibuka",
+     "start": 279.872,
+     "end": 280.305
+    },
+    {
+     "w": "seterang-terangnya.",
+     "start": 280.405,
+     "end": 281.528
+    },
+    {
+     "w": "Bukan",
+     "start": 281.549,
+     "end": 281.772
+    },
+    {
+     "w": "karena",
+     "start": 281.805,
+     "end": 282.038
+    },
+    {
+     "w": "pasti",
+     "start": 282.138,
+     "end": 282.272
+    },
+    {
+     "w": "ada",
+     "start": 282.305,
+     "end": 282.372
+    },
+    {
+     "w": "yang",
+     "start": 282.438,
+     "end": 282.572
+    },
+    {
+     "w": "salah,",
+     "start": 282.705,
+     "end": 283.261
+    },
+    {
+     "w": "tapi",
+     "start": 283.283,
+     "end": 283.772
+    },
+    {
+     "w": "karena",
+     "start": 283.838,
+     "end": 284.038
+    },
+    {
+     "w": "kalo",
+     "start": 284.072,
+     "end": 284.238
+    },
+    {
+     "w": "macet,",
+     "start": 284.372,
+     "end": 284.905
+    },
+    {
+     "w": "yang",
+     "start": 284.972,
+     "end": 285.038
+    },
+    {
+     "w": "nanggung",
+     "start": 285.072,
+     "end": 285.438
+    },
+    {
+     "w": "ujung-ujungnya",
+     "start": 285.505,
+     "end": 286.038
+    },
+    {
+     "w": "publik.",
+     "start": 286.105,
+     "end": 286.805
+    },
+    {
+     "w": "Kamu",
+     "start": 286.838,
+     "end": 286.972
+    },
+    {
+     "w": "punya",
+     "start": 287.038,
+     "end": 287.172
+    },
+    {
+     "w": "pertanyaan",
+     "start": 287.238,
+     "end": 287.505
+    },
+    {
+     "w": "lain?",
+     "start": 287.572,
+     "end": 288.155
+    },
+    {
+     "w": "Tulis",
+     "start": 288.205,
+     "end": 288.305
+    },
+    {
+     "w": "di",
+     "start": 288.338,
+     "end": 288.372
+    },
+    {
+     "w": "komentar",
+     "start": 288.405,
+     "end": 288.705
+    },
+    {
+     "w": "ya.",
+     "start": 288.772,
+     "end": 289.238
+    },
+    {
+     "w": "Semoga",
+     "start": 289.305,
+     "end": 289.505
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 289.638,
+     "end": 290.305
+    }
+   ]
+  }
+ ]
+}

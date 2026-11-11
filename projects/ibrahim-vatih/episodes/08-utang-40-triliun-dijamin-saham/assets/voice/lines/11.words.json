@@ -1,0 +1,272 @@
+[
+ {
+  "w": "Harta",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "pribadi",
+  "start": 0.36,
+  "end": 0.72
+ },
+ {
+  "w": "Haji",
+  "start": 0.76,
+  "end": 0.96
+ },
+ {
+  "w": "Isam",
+  "start": 1.04,
+  "end": 1.28
+ },
+ {
+  "w": "ikut",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "w": "ditagih?",
+  "start": 1.6,
+  "end": 2.64
+ },
+ {
+  "w": "Belum",
+  "start": 2.72,
+  "end": 2.88
+ },
+ {
+  "w": "tentu.",
+  "start": 2.96,
+  "end": 3.96
+ },
+ {
+  "w": "Yang",
+  "start": 4.0,
+  "end": 4.08
+ },
+ {
+  "w": "minjem",
+  "start": 4.16,
+  "end": 4.4
+ },
+ {
+  "w": "itu",
+  "start": 4.48,
+  "end": 4.8
+ },
+ {
+  "w": "PT,",
+  "start": 4.92,
+  "end": 5.76
+ },
+ {
+  "w": "dan",
+  "start": 5.84,
+  "end": 5.92
+ },
+ {
+  "w": "PT",
+  "start": 6.04,
+  "end": 6.48
+ },
+ {
+  "w": "punya",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "w": "tanggung",
+  "start": 6.853,
+  "end": 7.12
+ },
+ {
+  "w": "jawab",
+  "start": 7.24,
+  "end": 7.44
+ },
+ {
+  "w": "terbatas.",
+  "start": 7.56,
+  "end": 8.747
+ },
+ {
+  "w": "Harta",
+  "start": 8.773,
+  "end": 9.04
+ },
+ {
+  "w": "pribadi",
+  "start": 9.08,
+  "end": 9.6
+ },
+ {
+  "w": "baru",
+  "start": 9.72,
+  "end": 9.84
+ },
+ {
+  "w": "bisa",
+  "start": 9.92,
+  "end": 10.08
+ },
+ {
+  "w": "dikejar",
+  "start": 10.187,
+  "end": 10.72
+ },
+ {
+  "w": "kalo",
+  "start": 10.76,
+  "end": 10.96
+ },
+ {
+  "w": "dia",
+  "start": 11.04,
+  "end": 11.28
+ },
+ {
+  "w": "kasih",
+  "start": 11.36,
+  "end": 11.52
+ },
+ {
+  "w": "jaminan",
+  "start": 11.6,
+  "end": 11.92
+ },
+ {
+  "w": "pribadi.",
+  "start": 12.0,
+  "end": 13.16
+ },
+ {
+  "w": "Ada",
+  "start": 13.2,
+  "end": 13.44
+ },
+ {
+  "w": "atau",
+  "start": 13.52,
+  "end": 13.68
+ },
+ {
+  "w": "ngga,",
+  "start": 13.76,
+  "end": 14.373
+ },
+ {
+  "w": "publik",
+  "start": 14.427,
+  "end": 14.64
+ },
+ {
+  "w": "ngga",
+  "start": 14.68,
+  "end": 14.8
+ },
+ {
+  "w": "tahu.",
+  "start": 14.88,
+  "end": 15.733
+ },
+ {
+  "w": "Isi",
+  "start": 15.787,
+  "end": 15.92
+ },
+ {
+  "w": "perjanjiannya",
+  "start": 16.0,
+  "end": 16.56
+ },
+ {
+  "w": "tertutup,",
+  "start": 16.64,
+  "end": 17.52
+ },
+ {
+  "w": "termasuk",
+  "start": 17.6,
+  "end": 17.92
+ },
+ {
+  "w": "sengketanya",
+  "start": 18.0,
+  "end": 18.64
+ },
+ {
+  "w": "diselesaikan",
+  "start": 18.72,
+  "end": 19.28
+ },
+ {
+  "w": "di",
+  "start": 19.32,
+  "end": 19.36
+ },
+ {
+  "w": "mana.",
+  "start": 19.44,
+  "end": 20.373
+ },
+ {
+  "w": "Yang",
+  "start": 20.427,
+  "end": 20.48
+ },
+ {
+  "w": "pasti,",
+  "start": 20.64,
+  "end": 21.227
+ },
+ {
+  "w": "kalo",
+  "start": 21.253,
+  "end": 21.44
+ },
+ {
+  "w": "sampai",
+  "start": 21.52,
+  "end": 21.92
+ },
+ {
+  "w": "pailit,",
+  "start": 22.0,
+  "end": 22.613
+ },
+ {
+  "w": "perkaranya",
+  "start": 22.667,
+  "end": 23.12
+ },
+ {
+  "w": "tetap",
+  "start": 23.2,
+  "end": 23.44
+ },
+ {
+  "w": "bisa",
+  "start": 23.52,
+  "end": 23.76
+ },
+ {
+  "w": "dibawa",
+  "start": 23.84,
+  "end": 24.16
+ },
+ {
+  "w": "ke",
+  "start": 24.24,
+  "end": 24.32
+ },
+ {
+  "w": "Pengadilan",
+  "start": 24.373,
+  "end": 24.72
+ },
+ {
+  "w": "Niaga.",
+  "start": 24.8,
+  "end": 25.84
+ }
+]

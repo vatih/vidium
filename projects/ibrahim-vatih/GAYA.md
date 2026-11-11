@@ -26,7 +26,7 @@ Ilustrasi 3D satu kota bersama (Kenney CC0, `library/3d/kenney/`): orang, mobil,
 
 **Margin:** semua kotak teks (label, chip judul, tag) harus berada di dalam margin samping 90 px. Jangan sampai menempel ke tepi kanan. Judul yang panjang dibiarkan turun baris di dalam kotak (`max-width`), bukan melebar (temuan episode 04).
 
-**Tanpa titik dua (:) di teks layar:** judul, label, dan tag tidak memakai ":". Kalimat yang menggantung pakai dua titik "..", misalnya "Yang berhak cuma satu.." (bukan "cuma satu:"). Label daftar ditulis tanpa ":", misalnya "Offset dua sisi sekaligus" (bukan "Offset: dua sisi sekaligus"). Permintaan pengguna, episode 06.
+**Tanpa titik dua (:) di teks layar:** judul, label, dan tag tidak memakai ":". Kalimat yang menggantung pakai dua titik "..", misalnya "Yang berhak cuma satu.." (bukan "cuma satu:"). Label daftar ditulis tanpa ":", misalnya "Offset dua sisi sekaligus" (bukan "Offset: dua sisi sekaligus"). Permintaan pengguna, episode 06. **Pengecualian:** label sumber ditulis "**Sumber:** nama media", dengan kata "Sumber:" dicetak tebal (permintaan pengguna, episode 08).
 
 **Tumpukan label:** tiga label atau lebih yang muncul berurutan disusun vertikal (atas ke bawah, di tengah), bukan berjajar horizontal yang bisa bertabrakan (temuan episode 06).
 
@@ -52,6 +52,27 @@ Daftar rubrik, wilayah, nada, dan polanya ada di PROJECT.md → Rubrik. Di sini 
 ## Gerak & transisi
 
 Kamera bergerak pelan di antara titik-titik kota; pin dan label HTML menempel di objek 3D.
+
+### Detail animasi (berlaku sejak episode 08, permintaan pengguna)
+
+Animasinya harus detail, jadi tidak ada elemen yang muncul utuh sekaligus kalau elemen itu bisa "dibangun" di depan penonton.
+
+- **Panah tergambar bertahap.** Kalau ada beberapa panah, panahnya muncul satu per satu. Tiap panah putus-putus tumbuh dash demi dash sampai mata panahnya, lalu kartu yang ditunjuk baru muncul. Caranya pakai `clip-path` dengan `steps(n)`, satu langkah per dash. Jangan pakai `scaleX`.
+- **Grafik garis ditelusuri.** Garis naik-turun tergambar titik demi titik dari kiri ke kanan mengikuti setiap belokan (`stroke-dashoffset`). Jangan sekadar melebar atau slide ke kanan. Kalau ada dua garis, mulainya selisih sedikit. Garis anjlok boleh dipercepat di bagian menukik (`power1.in`).
+- **Efek ketik per huruf.** Teks dipecah per karakter (`<span class="ch">`) lalu dimunculkan bergiliran. Durasinya maksimal ±1 detik per teks, supaya tidak tertinggal dari VO, dan disertai `typing-cut.mp3`.
+  - **Yang diketik:** judul kartu, judul halaman/berita, judul penutup, dan label atau tag pendek.
+  - **Label berkotak:** kotaknya muncul dulu (fade cepat), baru teksnya terketik.
+  - **Kartu fakta dan chip:** tetap pakai pop, supaya gerakannya bervariasi dan tidak semuanya mengetik.
+- **Ruang dibuat teranimasi.** Kalau elemen baru butuh tempat, elemen lama digeser atau dikecilkan dengan gerakan mulus tepat sebelum elemen baru muncul, dan panahnya ikut bergeser. Contohnya episode 08: tiga kartu naik dan mengecil sebelum stempel Tempo.
+- **Kamera diam total saat menahan di kartu.** Tidak ada push-in atau zoom pelan saat kamera berhenti. Gerakan sub-piksel membuat teks dan garis terlihat bergetar (temuan episode 08).
+- **Stempel atau vonis tidak boleh ambigu terhadap VO.** Pasang tepat di kata yang dimaksud, dan jangan di kata yang sama yang muncul di kalimat lain (misalnya "boleh" di "ngga boleh"). Kalau kesimpulannya bersyarat, tampilkan sebagai satu stempel dua tahap, misalnya "Boleh," lalu "belum tentu aman".
+
+### Latar & pemisah
+
+- **Grafik tanpa kotak putih.** Grafik garis, grafik "anjlok", dan teks pendampingnya diletakkan langsung di atas latar kartu, tanpa kotak putih atau bingkai. Kotak hanya untuk label, chip, dan kartu fakta yang memang perlu dipisahkan.
+- **Baris keterangan berikon** (misalnya ikon bank dan teks) cukup ikon dan teks saja, tanpa kotak, kalau sudah ada label berkotak di atasnya. Beri jarak yang jelas supaya keduanya tidak menempel.
+- **Pemisah dua bagian dalam satu kartu** memakai garis putus-putus bergaya tulisan tangan: sedikit berkelok, tinta gelap 55%, tebal 6 px, dash `28 20`. Garisnya tergambar dari atas ke bawah sebelum bagian keduanya muncul.
+- **Label sumber** ditulis "**Sumber:** Kompas, Kontan" (kata "Sumber:" tebal). Labelnya di pojok kartu dan tidak boleh tertutup elemen apa pun. Beri jarak dari stempel atau label di dekatnya, dan beri latar krem tipis sebagai pengaman.
 
 ## Musik & SFX
 

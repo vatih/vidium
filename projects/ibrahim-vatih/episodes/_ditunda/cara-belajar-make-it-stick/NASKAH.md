@@ -2,7 +2,7 @@
 
 - **Seri:** Ibrahim Vatih
 - **Dibuat:** 2026-11-10
-- **Status:** draf naskah, menunggu ACC
+- **Status:** ditunda (2026-11-10), naskah draf belum di-ACC. Nomor episode diberikan lagi saat dilanjutkan.
 - **Sumber ide:** buku *Make It Stick: The Science of Successful Learning* (Brown, Roediger, McDaniel, 2014). Referensi awal dari video Layar Kertas, transkrip di `sumber/transkrip-youtube.txt`. Naskah ditulis ulang, bukan menyalin video.
 
 ## Alur (centang tiap langkah)

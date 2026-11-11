@@ -1,0 +1,327 @@
+[
+ {
+  "w": "Masalah",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "pertama,",
+  "start": 0.52,
+  "end": 1.36
+ },
+ {
+  "w": "harga",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "w": "saham",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "w": "itu",
+  "start": 2.08,
+  "end": 2.4
+ },
+ {
+  "w": "naik",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "w": "turun.",
+  "start": 2.8,
+  "end": 3.68
+ },
+ {
+  "w": "Analis",
+  "start": 3.76,
+  "end": 4.08
+ },
+ {
+  "w": "bilang,",
+  "start": 4.16,
+  "end": 4.88
+ },
+ {
+  "w": "harga",
+  "start": 5.08,
+  "end": 5.28
+ },
+ {
+  "w": "dua",
+  "start": 5.36,
+  "end": 5.48
+ },
+ {
+  "w": "saham",
+  "start": 5.52,
+  "end": 5.84
+ },
+ {
+  "w": "ini",
+  "start": 6.0,
+  "end": 6.16
+ },
+ {
+  "w": "lagi",
+  "start": 6.24,
+  "end": 6.44
+ },
+ {
+  "w": "ngga",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "w": "bagus,",
+  "start": 6.72,
+  "end": 7.52
+ },
+ {
+  "w": "dan",
+  "start": 7.6,
+  "end": 7.76
+ },
+ {
+  "w": "sahamnya",
+  "start": 7.8,
+  "end": 8.4
+ },
+ {
+  "w": "kurang",
+  "start": 8.48,
+  "end": 8.72
+ },
+ {
+  "w": "likuid,",
+  "start": 8.8,
+  "end": 9.52
+ },
+ {
+  "w": "alias",
+  "start": 9.6,
+  "end": 10.08
+ },
+ {
+  "w": "susah",
+  "start": 10.16,
+  "end": 10.48
+ },
+ {
+  "w": "dijual",
+  "start": 10.56,
+  "end": 11.04
+ },
+ {
+  "w": "dalam",
+  "start": 11.08,
+  "end": 11.28
+ },
+ {
+  "w": "jumlah",
+  "start": 11.36,
+  "end": 11.6
+ },
+ {
+  "w": "besar.",
+  "start": 11.72,
+  "end": 12.52
+ },
+ {
+  "w": "Ada",
+  "start": 12.56,
+  "end": 12.72
+ },
+ {
+  "w": "analis",
+  "start": 12.8,
+  "end": 13.2
+ },
+ {
+  "w": "yang",
+  "start": 13.28,
+  "end": 13.36
+ },
+ {
+  "w": "sampai",
+  "start": 13.44,
+  "end": 13.68
+ },
+ {
+  "w": "ngingetin",
+  "start": 13.72,
+  "end": 14.24
+ },
+ {
+  "w": "krisis",
+  "start": 14.32,
+  "end": 14.72
+ },
+ {
+  "w": "dua",
+  "start": 14.76,
+  "end": 14.84
+ },
+ {
+  "w": "ribu",
+  "start": 14.88,
+  "end": 15.08
+ },
+ {
+  "w": "delapan,",
+  "start": 15.12,
+  "end": 15.947
+ },
+ {
+  "w": "waktu",
+  "start": 15.973,
+  "end": 16.24
+ },
+ {
+  "w": "saham-saham",
+  "start": 16.32,
+  "end": 16.88
+ },
+ {
+  "w": "yang",
+  "start": 16.96,
+  "end": 17.04
+ },
+ {
+  "w": "digadaikan",
+  "start": 17.12,
+  "end": 17.68
+ },
+ {
+  "w": "konglomerat",
+  "start": 17.72,
+  "end": 18.48
+ },
+ {
+  "w": "anjlok",
+  "start": 18.56,
+  "end": 18.96
+ },
+ {
+  "w": "barengan.",
+  "start": 19.04,
+  "end": 19.96
+ },
+ {
+  "w": "Gadai",
+  "start": 20.0,
+  "end": 20.24
+ },
+ {
+  "w": "saham",
+  "start": 20.32,
+  "end": 20.56
+ },
+ {
+  "w": "itu",
+  "start": 20.64,
+  "end": 20.96
+ },
+ {
+  "w": "sebenernya",
+  "start": 21.04,
+  "end": 21.52
+ },
+ {
+  "w": "biasa.",
+  "start": 21.76,
+  "end": 22.52
+ },
+ {
+  "w": "Yang",
+  "start": 22.56,
+  "end": 22.72
+ },
+ {
+  "w": "ngga",
+  "start": 22.76,
+  "end": 22.96
+ },
+ {
+  "w": "biasa,",
+  "start": 23.16,
+  "end": 23.8
+ },
+ {
+  "w": "ukurannya.",
+  "start": 23.84,
+  "end": 25.0
+ },
+ {
+  "w": "Empat",
+  "start": 25.04,
+  "end": 25.44
+ },
+ {
+  "w": "puluh",
+  "start": 25.52,
+  "end": 25.68
+ },
+ {
+  "w": "triliun,",
+  "start": 25.84,
+  "end": 26.747
+ },
+ {
+  "w": "dari",
+  "start": 26.773,
+  "end": 27.04
+ },
+ {
+  "w": "satu",
+  "start": 27.08,
+  "end": 27.36
+ },
+ {
+  "w": "bank",
+  "start": 27.48,
+  "end": 27.6
+ },
+ {
+  "w": "BUMN,",
+  "start": 27.64,
+  "end": 28.64
+ },
+ {
+  "w": "tanpa",
+  "start": 28.72,
+  "end": 28.88
+ },
+ {
+  "w": "dibagi",
+  "start": 28.96,
+  "end": 29.28
+ },
+ {
+  "w": "ke",
+  "start": 29.36,
+  "end": 29.44
+ },
+ {
+  "w": "bank",
+  "start": 29.52,
+  "end": 29.6
+ },
+ {
+  "w": "lain",
+  "start": 29.68,
+  "end": 29.92
+ },
+ {
+  "w": "lewat",
+  "start": 30.0,
+  "end": 30.16
+ },
+ {
+  "w": "sindikasi.",
+  "start": 30.24,
+  "end": 31.36
+ }
+]

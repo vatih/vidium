@@ -2,7 +2,7 @@
 
 - **Dibuat:** 2026-11-04
 - **Platform:** Instagram @vatih
-- **Format:** Reels 9:16 (1080×1920), ±60–80 detik per episode, VO 1,2x, tanpa subtitle
+- **Format:** Reels 9:16 (1080×1920), ±60–80 detik per episode (Selancar bebas), VO 1,2x, tanpa subtitle
 - **Cover:** wajib di setiap episode (`cover.png`, lihat GAYA.md → Cover)
 
 ## Konsep seri
@@ -22,9 +22,9 @@ Setiap episode masuk ke satu rubrik. Tiap rubrik punya wilayah, nada, dan pola s
 | **Bedah Strategi** | Mesin bisnis: model bisnis, distribusi, operasional, keunggulan | 01, 03, 05 |
 | **Markethink** | Cara berpikir marketing, yaitu kenapa orang membeli: positioning, psikologi pembeli, branding, pesan | 04 |
 | **Nekonomi** | Aneka ragam dunia ekonomi sehari-hari: uang, harga, inflasi, rantai nilai | 06 |
-| **Buku Seru** | Satu buku diulas detail, tapi tetap mudah dipahami | 07 |
-| **Growth Mindset** | Cara berpikir dalam entrepreneurship, supaya penonton bisa unlock mindset-nya | 02 |
-| **Selancar** | Membedah hal seru dan menarik yang ada di internet | – |
+| **Buku Seru** | Satu buku diulas detail, tapi tetap mudah dipahami | – (Make It Stick ditunda) |
+| **Growth Mindset** | Cara berpikir dalam entrepreneurship, supaya penonton bisa unlock mindset-nya | 02, 07 |
+| **Selancar** | Membedah hal seru dan menarik yang ada di internet | 08, 09 |
 
 ### Bedah Strategi
 - **Nada:** analitis, satu konsep dibongkar sampai kelihatan mesinnya.
@@ -54,6 +54,8 @@ Setiap episode masuk ke satu rubrik. Tiap rubrik punya wilayah, nada, dan pola s
 - **Nada:** penasaran dan menjelajah, seperti mengajak penonton ikut googling.
 - **Pola:** pertanyaan/temuan yang menarik → pencarian di internet → cuplikan halaman yang dibedah → kesimpulan dan pelajarannya → penutup.
 - **Sumber:** setiap cuplikan web atau URL yang ditampilkan disebut sumbernya di layar. Teks dari halaman orang lain tidak dikutip panjang.
+- **Durasi:** bebas, tidak ikut patokan ±60–80 detik. Yang penting semua informasi termuat dan tetap enak ditonton (disepakati 2026-11-11).
+- **Gaya visual:** infinite canvas dengan satu gerakan kamera tanpa potongan, dikombinasi zoom-through untuk masuk ke lapisan berikutnya. Di akhir kamera mundur dan seluruh jejak penjelajahan terlihat sebagai satu peta.
 
 ## Pola episode
 
@@ -78,4 +80,7 @@ Setiap langkah yang bertanda **ACC** harus disetujui pengguna dulu sebelum lanju
 | 04 | Strategi Nomor Dua Wings | Markethink | v1 (2D, 1,2x, 2:09) sudah dirender | [cover.png](episodes/04-strategi-nomor-dua-wings/cover.png) |
 | 05 | Model Bisnis Sewa | Bedah Strategi | v1 (2D, 1,2x, 2:40) sudah dirender | [cover.png](episodes/05-model-bisnis-sewa/cover.png) |
 | 06 | Perjalanan Uang Rp100.000 | Nekonomi | v1 (2D, 1,2x, 2:50) sudah dirender | [cover.png](episodes/06-perjalanan-uang-100-ribu/cover.png) |
-| 07 | Cara Belajar yang Bikin Ilmu Nempel | Buku Seru | draf naskah, menunggu ACC | belum |
+| 07 | Laku Belum Tentu Untung | Growth Mindset | draf naskah, menunggu ACC | belum |
+| 08 | Utang Rp40 Triliun Dijamin Saham, Emang Boleh? | Selancar | v1 (2D, 16:9 YouTube, 1,2x, 4:52) sudah dirender | [cover.png](episodes/08-utang-40-triliun-dijamin-saham/cover.png) |
+| 09 | Cara Pengusaha Ngecilin Pajak | Selancar | draf naskah, menunggu ACC | belum |
+| – | Cara Belajar yang Bikin Ilmu Nempel (`episodes/_ditunda/`) | Buku Seru | ditunda, draf naskah | belum |
