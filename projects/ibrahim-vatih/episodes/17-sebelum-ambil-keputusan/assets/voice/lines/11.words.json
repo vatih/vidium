@@ -1,0 +1,272 @@
+[
+ {
+  "w": "Menurut",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "saya,",
+  "start": 0.4,
+  "end": 1.12
+ },
+ {
+  "w": "hidup",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "w": "itu",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "w": "bukan",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "w": "soal",
+  "start": 2.08,
+  "end": 2.4
+ },
+ {
+  "w": "selalu",
+  "start": 2.52,
+  "end": 2.8
+ },
+ {
+  "w": "ngambil",
+  "start": 2.88,
+  "end": 3.2
+ },
+ {
+  "w": "keputusan",
+  "start": 3.28,
+  "end": 3.84
+ },
+ {
+  "w": "yang",
+  "start": 3.96,
+  "end": 4.08
+ },
+ {
+  "w": "paling",
+  "start": 4.12,
+  "end": 4.4
+ },
+ {
+  "w": "untung.",
+  "start": 4.48,
+  "end": 5.4
+ },
+ {
+  "w": "Kadang",
+  "start": 5.44,
+  "end": 6.0
+ },
+ {
+  "w": "kita",
+  "start": 6.08,
+  "end": 6.32
+ },
+ {
+  "w": "milih",
+  "start": 6.4,
+  "end": 6.56
+ },
+ {
+  "w": "penghasilan",
+  "start": 6.64,
+  "end": 7.12
+ },
+ {
+  "w": "yang",
+  "start": 7.16,
+  "end": 7.2
+ },
+ {
+  "w": "lebih",
+  "start": 7.24,
+  "end": 7.44
+ },
+ {
+  "w": "kecil,",
+  "start": 7.56,
+  "end": 8.2
+ },
+ {
+  "w": "supaya",
+  "start": 8.24,
+  "end": 8.64
+ },
+ {
+  "w": "punya",
+  "start": 8.72,
+  "end": 8.88
+ },
+ {
+  "w": "waktu",
+  "start": 8.96,
+  "end": 9.28
+ },
+ {
+  "w": "buat",
+  "start": 9.4,
+  "end": 9.52
+ },
+ {
+  "w": "keluarga.",
+  "start": 9.56,
+  "end": 10.587
+ },
+ {
+  "w": "Kadang",
+  "start": 10.613,
+  "end": 11.2
+ },
+ {
+  "w": "kita",
+  "start": 11.24,
+  "end": 11.44
+ },
+ {
+  "w": "nolak",
+  "start": 11.52,
+  "end": 11.84
+ },
+ {
+  "w": "peluang",
+  "start": 11.92,
+  "end": 12.16
+ },
+ {
+  "w": "besar,",
+  "start": 12.32,
+  "end": 12.907
+ },
+ {
+  "w": "karena",
+  "start": 12.933,
+  "end": 13.2
+ },
+ {
+  "w": "ngga",
+  "start": 13.24,
+  "end": 13.36
+ },
+ {
+  "w": "sesuai",
+  "start": 13.44,
+  "end": 13.76
+ },
+ {
+  "w": "prinsip.",
+  "start": 13.8,
+  "end": 14.68
+ },
+ {
+  "w": "Keputusan",
+  "start": 14.72,
+  "end": 15.2
+ },
+ {
+  "w": "yang",
+  "start": 15.28,
+  "end": 15.36
+ },
+ {
+  "w": "baik",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "w": "itu",
+  "start": 15.68,
+  "end": 16.16
+ },
+ {
+  "w": "bukan",
+  "start": 16.2,
+  "end": 16.56
+ },
+ {
+  "w": "yang",
+  "start": 16.64,
+  "end": 16.72
+ },
+ {
+  "w": "untungnya",
+  "start": 16.8,
+  "end": 17.2
+ },
+ {
+  "w": "paling",
+  "start": 17.24,
+  "end": 17.52
+ },
+ {
+  "w": "besar.",
+  "start": 17.64,
+  "end": 18.347
+ },
+ {
+  "w": "Tapi",
+  "start": 18.373,
+  "end": 18.88
+ },
+ {
+  "w": "yang",
+  "start": 18.96,
+  "end": 19.12
+ },
+ {
+  "w": "akibatnya",
+  "start": 19.2,
+  "end": 19.76
+ },
+ {
+  "w": "udah",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "w": "kita",
+  "start": 20.12,
+  "end": 20.32
+ },
+ {
+  "w": "pahami,",
+  "start": 20.36,
+  "end": 21.2
+ },
+ {
+  "w": "dan",
+  "start": 21.28,
+  "end": 21.36
+ },
+ {
+  "w": "siap",
+  "start": 21.44,
+  "end": 21.68
+ },
+ {
+  "w": "kita",
+  "start": 21.76,
+  "end": 21.92
+ },
+ {
+  "w": "tanggung.",
+  "start": 22.0,
+  "end": 22.84
+ },
+ {
+  "w": "Terima",
+  "start": 22.88,
+  "end": 23.12
+ },
+ {
+  "w": "kasih.",
+  "start": 23.24,
+  "end": 23.84
+ }
+]

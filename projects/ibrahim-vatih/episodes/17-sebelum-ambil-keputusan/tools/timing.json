@@ -1,0 +1,2738 @@
+{
+ "total": 225.28,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Banyak keputusan buruk itu bukan karena kita kurang informasi. Informasinya ada. Yang kurang, pertanyaannya. Kita buru-buru bilang ya, buru-buru mulai, atau buru-buru ninggalin sesuatu, tanpa nanya hal yang paling penting. Jadi sebelum ambil keputusan apa pun, soal bisnis, karier, keluarga, atau uang, coba tanya ini dulu.",
+   "start": 0.15,
+   "end": 20.094,
+   "words": [
+    {
+     "w": "Banyak",
+     "start": 0.15,
+     "end": 0.417
+    },
+    {
+     "w": "keputusan",
+     "start": 0.483,
+     "end": 0.883
+    },
+    {
+     "w": "buruk",
+     "start": 0.95,
+     "end": 1.083
+    },
+    {
+     "w": "itu",
+     "start": 1.15,
+     "end": 1.483
+    },
+    {
+     "w": "bukan",
+     "start": 1.617,
+     "end": 1.883
+    },
+    {
+     "w": "karena",
+     "start": 1.917,
+     "end": 2.083
+    },
+    {
+     "w": "kita",
+     "start": 2.15,
+     "end": 2.283
+    },
+    {
+     "w": "kurang",
+     "start": 2.35,
+     "end": 2.55
+    },
+    {
+     "w": "informasi.",
+     "start": 2.717,
+     "end": 3.383
+    },
+    {
+     "w": "Informasinya",
+     "start": 3.617,
+     "end": 4.217
+    },
+    {
+     "w": "ada.",
+     "start": 4.417,
+     "end": 4.85
+    },
+    {
+     "w": "Yang",
+     "start": 5.083,
+     "end": 5.217
+    },
+    {
+     "w": "kurang,",
+     "start": 5.283,
+     "end": 5.817
+    },
+    {
+     "w": "pertanyaannya.",
+     "start": 5.95,
+     "end": 7.05
+    },
+    {
+     "w": "Kita",
+     "start": 7.283,
+     "end": 7.417
+    },
+    {
+     "w": "buru-buru",
+     "start": 7.483,
+     "end": 7.817
+    },
+    {
+     "w": "bilang",
+     "start": 7.917,
+     "end": 8.217
+    },
+    {
+     "w": "ya,",
+     "start": 8.417,
+     "end": 8.817
+    },
+    {
+     "w": "buru-buru",
+     "start": 8.95,
+     "end": 9.283
+    },
+    {
+     "w": "mulai,",
+     "start": 9.383,
+     "end": 9.817
+    },
+    {
+     "w": "atau",
+     "start": 9.95,
+     "end": 10.217
+    },
+    {
+     "w": "buru-buru",
+     "start": 10.283,
+     "end": 10.617
+    },
+    {
+     "w": "ninggalin",
+     "start": 10.683,
+     "end": 10.95
+    },
+    {
+     "w": "sesuatu,",
+     "start": 11.017,
+     "end": 11.717
+    },
+    {
+     "w": "tanpa",
+     "start": 11.75,
+     "end": 12.083
+    },
+    {
+     "w": "nanya",
+     "start": 12.117,
+     "end": 12.35
+    },
+    {
+     "w": "hal",
+     "start": 12.417,
+     "end": 12.617
+    },
+    {
+     "w": "yang",
+     "start": 12.717,
+     "end": 12.817
+    },
+    {
+     "w": "paling",
+     "start": 12.85,
+     "end": 13.083
+    },
+    {
+     "w": "penting.",
+     "start": 13.15,
+     "end": 13.75
+    },
+    {
+     "w": "Jadi",
+     "start": 14.017,
+     "end": 14.283
+    },
+    {
+     "w": "sebelum",
+     "start": 14.417,
+     "end": 14.683
+    },
+    {
+     "w": "ambil",
+     "start": 14.783,
+     "end": 14.883
+    },
+    {
+     "w": "keputusan",
+     "start": 14.95,
+     "end": 15.283
+    },
+    {
+     "w": "apa",
+     "start": 15.383,
+     "end": 15.483
+    },
+    {
+     "w": "pun,",
+     "start": 15.55,
+     "end": 15.917
+    },
+    {
+     "w": "soal",
+     "start": 16.083,
+     "end": 16.283
+    },
+    {
+     "w": "bisnis,",
+     "start": 16.35,
+     "end": 16.95
+    },
+    {
+     "w": "karier,",
+     "start": 17.017,
+     "end": 17.594
+    },
+    {
+     "w": "keluarga,",
+     "start": 17.639,
+     "end": 18.183
+    },
+    {
+     "w": "atau",
+     "start": 18.217,
+     "end": 18.383
+    },
+    {
+     "w": "uang,",
+     "start": 18.417,
+     "end": 18.75
+    },
+    {
+     "w": "coba",
+     "start": 19.15,
+     "end": 19.35
+    },
+    {
+     "w": "tanya",
+     "start": 19.417,
+     "end": 19.55
+    },
+    {
+     "w": "ini",
+     "start": 19.617,
+     "end": 19.75
+    },
+    {
+     "w": "dulu.",
+     "start": 19.783,
+     "end": 20.083
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Pertama, sebenarnya kita lagi ngejar apa? Banyak keputusan diambil karena lihat orang lain ngelakuinnya. Bikin bisnis, karena memang pengen bangun perusahaan, atau karena lihat teman sukses jadi pengusaha? Coba jujur. Ini kebutuhan, keinginan, atau cuma gengsi? Kita lagi ngejar tujuan, atau cuma takut ketinggalan?",
+   "start": 20.594,
+   "end": 40.396,
+   "words": [
+    {
+     "w": "Pertama,",
+     "start": 20.594,
+     "end": 21.394
+    },
+    {
+     "w": "sebenarnya",
+     "start": 21.46,
+     "end": 22.06
+    },
+    {
+     "w": "kita",
+     "start": 22.26,
+     "end": 22.46
+    },
+    {
+     "w": "lagi",
+     "start": 22.527,
+     "end": 22.66
+    },
+    {
+     "w": "ngejar",
+     "start": 22.727,
+     "end": 22.927
+    },
+    {
+     "w": "apa?",
+     "start": 22.994,
+     "end": 23.727
+    },
+    {
+     "w": "Banyak",
+     "start": 24.127,
+     "end": 24.394
+    },
+    {
+     "w": "keputusan",
+     "start": 24.46,
+     "end": 24.86
+    },
+    {
+     "w": "diambil",
+     "start": 24.927,
+     "end": 25.46
+    },
+    {
+     "w": "karena",
+     "start": 25.527,
+     "end": 25.727
+    },
+    {
+     "w": "lihat",
+     "start": 25.794,
+     "end": 25.994
+    },
+    {
+     "w": "orang",
+     "start": 26.06,
+     "end": 26.194
+    },
+    {
+     "w": "lain",
+     "start": 26.26,
+     "end": 26.46
+    },
+    {
+     "w": "ngelakuinnya.",
+     "start": 26.494,
+     "end": 27.594
+    },
+    {
+     "w": "Bikin",
+     "start": 27.627,
+     "end": 27.86
+    },
+    {
+     "w": "bisnis,",
+     "start": 27.96,
+     "end": 28.549
+    },
+    {
+     "w": "karena",
+     "start": 28.571,
+     "end": 28.727
+    },
+    {
+     "w": "memang",
+     "start": 28.794,
+     "end": 28.994
+    },
+    {
+     "w": "pengen",
+     "start": 29.06,
+     "end": 29.26
+    },
+    {
+     "w": "bangun",
+     "start": 29.327,
+     "end": 29.46
+    },
+    {
+     "w": "perusahaan,",
+     "start": 29.527,
+     "end": 30.427
+    },
+    {
+     "w": "atau",
+     "start": 30.46,
+     "end": 30.794
+    },
+    {
+     "w": "karena",
+     "start": 30.86,
+     "end": 31.06
+    },
+    {
+     "w": "lihat",
+     "start": 31.127,
+     "end": 31.26
+    },
+    {
+     "w": "teman",
+     "start": 31.327,
+     "end": 31.527
+    },
+    {
+     "w": "sukses",
+     "start": 31.594,
+     "end": 31.86
+    },
+    {
+     "w": "jadi",
+     "start": 31.927,
+     "end": 32.06
+    },
+    {
+     "w": "pengusaha?",
+     "start": 32.127,
+     "end": 32.96
+    },
+    {
+     "w": "Coba",
+     "start": 32.994,
+     "end": 33.194
+    },
+    {
+     "w": "jujur.",
+     "start": 33.26,
+     "end": 34.027
+    },
+    {
+     "w": "Ini",
+     "start": 34.06,
+     "end": 34.194
+    },
+    {
+     "w": "kebutuhan,",
+     "start": 34.26,
+     "end": 35.171
+    },
+    {
+     "w": "keinginan,",
+     "start": 35.216,
+     "end": 35.96
+    },
+    {
+     "w": "atau",
+     "start": 35.994,
+     "end": 36.16
+    },
+    {
+     "w": "cuma",
+     "start": 36.194,
+     "end": 36.327
+    },
+    {
+     "w": "gengsi?",
+     "start": 36.394,
+     "end": 37.294
+    },
+    {
+     "w": "Kita",
+     "start": 37.327,
+     "end": 37.527
+    },
+    {
+     "w": "lagi",
+     "start": 37.594,
+     "end": 37.694
+    },
+    {
+     "w": "ngejar",
+     "start": 37.727,
+     "end": 37.994
+    },
+    {
+     "w": "tujuan,",
+     "start": 38.06,
+     "end": 38.76
+    },
+    {
+     "w": "atau",
+     "start": 38.794,
+     "end": 38.96
+    },
+    {
+     "w": "cuma",
+     "start": 38.994,
+     "end": 39.127
+    },
+    {
+     "w": "takut",
+     "start": 39.194,
+     "end": 39.327
+    },
+    {
+     "w": "ketinggalan?",
+     "start": 39.394,
+     "end": 40.46
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Kedua, apa yang musti dikorbankan? Tiap keputusan ada harganya, bahkan yang kelihatan menguntungkan. Waktu, tenaga, uang, dan hal-hal yang ngga bisa lagi kita lakuin. Ambil proyek besar, uangnya memang lebih banyak. Tapi kalo yang dibayar waktu sama keluarga, sepadan ngga? Jangan cuma mikir apa yang bakal didapat. Pikirin juga apa yang harus dibayar.",
+   "start": 40.896,
+   "end": 62.763,
+   "words": [
+    {
+     "w": "Kedua,",
+     "start": 40.896,
+     "end": 41.696
+    },
+    {
+     "w": "apa",
+     "start": 41.763,
+     "end": 41.963
+    },
+    {
+     "w": "yang",
+     "start": 42.029,
+     "end": 42.096
+    },
+    {
+     "w": "musti",
+     "start": 42.196,
+     "end": 42.319
+    },
+    {
+     "w": "dikorbankan?",
+     "start": 42.34,
+     "end": 43.496
+    },
+    {
+     "w": "Tiap",
+     "start": 43.529,
+     "end": 43.696
+    },
+    {
+     "w": "keputusan",
+     "start": 43.763,
+     "end": 44.363
+    },
+    {
+     "w": "ada",
+     "start": 44.429,
+     "end": 44.563
+    },
+    {
+     "w": "harganya,",
+     "start": 44.596,
+     "end": 45.519
+    },
+    {
+     "w": "bahkan",
+     "start": 45.607,
+     "end": 45.829
+    },
+    {
+     "w": "yang",
+     "start": 45.896,
+     "end": 45.963
+    },
+    {
+     "w": "kelihatan",
+     "start": 46.029,
+     "end": 46.296
+    },
+    {
+     "w": "menguntungkan.",
+     "start": 46.329,
+     "end": 47.396
+    },
+    {
+     "w": "Waktu,",
+     "start": 47.429,
+     "end": 48.129
+    },
+    {
+     "w": "tenaga,",
+     "start": 48.163,
+     "end": 48.963
+    },
+    {
+     "w": "uang,",
+     "start": 49.029,
+     "end": 49.529
+    },
+    {
+     "w": "dan",
+     "start": 49.563,
+     "end": 49.696
+    },
+    {
+     "w": "hal-hal",
+     "start": 49.796,
+     "end": 50.029
+    },
+    {
+     "w": "yang",
+     "start": 50.096,
+     "end": 50.163
+    },
+    {
+     "w": "ngga",
+     "start": 50.196,
+     "end": 50.296
+    },
+    {
+     "w": "bisa",
+     "start": 50.363,
+     "end": 50.563
+    },
+    {
+     "w": "lagi",
+     "start": 50.663,
+     "end": 50.829
+    },
+    {
+     "w": "kita",
+     "start": 50.863,
+     "end": 50.963
+    },
+    {
+     "w": "lakuin.",
+     "start": 51.029,
+     "end": 51.929
+    },
+    {
+     "w": "Ambil",
+     "start": 51.963,
+     "end": 52.163
+    },
+    {
+     "w": "proyek",
+     "start": 52.229,
+     "end": 52.363
+    },
+    {
+     "w": "besar,",
+     "start": 52.429,
+     "end": 53.063
+    },
+    {
+     "w": "uangnya",
+     "start": 53.096,
+     "end": 53.363
+    },
+    {
+     "w": "memang",
+     "start": 53.429,
+     "end": 53.629
+    },
+    {
+     "w": "lebih",
+     "start": 53.663,
+     "end": 53.829
+    },
+    {
+     "w": "banyak.",
+     "start": 53.863,
+     "end": 54.596
+    },
+    {
+     "w": "Tapi",
+     "start": 54.629,
+     "end": 55.029
+    },
+    {
+     "w": "kalo",
+     "start": 55.096,
+     "end": 55.229
+    },
+    {
+     "w": "yang",
+     "start": 55.296,
+     "end": 55.363
+    },
+    {
+     "w": "dibayar",
+     "start": 55.429,
+     "end": 55.763
+    },
+    {
+     "w": "waktu",
+     "start": 55.796,
+     "end": 56.029
+    },
+    {
+     "w": "sama",
+     "start": 56.096,
+     "end": 56.229
+    },
+    {
+     "w": "keluarga,",
+     "start": 56.296,
+     "end": 57.063
+    },
+    {
+     "w": "sepadan",
+     "start": 57.096,
+     "end": 57.429
+    },
+    {
+     "w": "ngga?",
+     "start": 57.463,
+     "end": 58.129
+    },
+    {
+     "w": "Jangan",
+     "start": 58.163,
+     "end": 58.363
+    },
+    {
+     "w": "cuma",
+     "start": 58.429,
+     "end": 58.563
+    },
+    {
+     "w": "mikir",
+     "start": 58.629,
+     "end": 58.896
+    },
+    {
+     "w": "apa",
+     "start": 58.963,
+     "end": 59.096
+    },
+    {
+     "w": "yang",
+     "start": 59.163,
+     "end": 59.229
+    },
+    {
+     "w": "bakal",
+     "start": 59.296,
+     "end": 59.463
+    },
+    {
+     "w": "didapat.",
+     "start": 59.496,
+     "end": 60.329
+    },
+    {
+     "w": "Pikirin",
+     "start": 60.363,
+     "end": 60.629
+    },
+    {
+     "w": "juga",
+     "start": 60.663,
+     "end": 61.096
+    },
+    {
+     "w": "apa",
+     "start": 61.163,
+     "end": 61.363
+    },
+    {
+     "w": "yang",
+     "start": 61.429,
+     "end": 61.563
+    },
+    {
+     "w": "harus",
+     "start": 61.629,
+     "end": 61.763
+    },
+    {
+     "w": "dibayar.",
+     "start": 61.829,
+     "end": 62.829
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Ketiga, apa akibat terburuknya? Kita sering cuma ngitung untungnya. Padahal risikonya juga musti dihitung. Kalo gagal, kita masih bisa bertahan ngga? Kerusakannya bisa diperbaiki, atau ngga? Dan kita siap nanggung akibatnya? Karena ngga semua risiko sama beratnya. Rugi sebulan, beda sama rumah yang disita.",
+   "start": 63.263,
+   "end": 82.865,
+   "words": [
+    {
+     "w": "Ketiga,",
+     "start": 63.263,
+     "end": 64.13
+    },
+    {
+     "w": "apa",
+     "start": 64.196,
+     "end": 64.463
+    },
+    {
+     "w": "akibat",
+     "start": 64.53,
+     "end": 64.796
+    },
+    {
+     "w": "terburuknya?",
+     "start": 64.863,
+     "end": 66.063
+    },
+    {
+     "w": "Kita",
+     "start": 66.096,
+     "end": 66.263
+    },
+    {
+     "w": "sering",
+     "start": 66.33,
+     "end": 66.596
+    },
+    {
+     "w": "cuma",
+     "start": 66.63,
+     "end": 66.796
+    },
+    {
+     "w": "ngitung",
+     "start": 66.863,
+     "end": 67.13
+    },
+    {
+     "w": "untungnya.",
+     "start": 67.23,
+     "end": 68.096
+    },
+    {
+     "w": "Padahal",
+     "start": 68.13,
+     "end": 68.73
+    },
+    {
+     "w": "risikonya",
+     "start": 68.796,
+     "end": 69.263
+    },
+    {
+     "w": "juga",
+     "start": 69.296,
+     "end": 69.463
+    },
+    {
+     "w": "musti",
+     "start": 69.53,
+     "end": 69.663
+    },
+    {
+     "w": "dihitung.",
+     "start": 69.696,
+     "end": 70.63
+    },
+    {
+     "w": "Kalo",
+     "start": 70.663,
+     "end": 70.863
+    },
+    {
+     "w": "gagal,",
+     "start": 70.896,
+     "end": 71.513
+    },
+    {
+     "w": "kita",
+     "start": 71.563,
+     "end": 71.663
+    },
+    {
+     "w": "masih",
+     "start": 71.73,
+     "end": 71.83
+    },
+    {
+     "w": "bisa",
+     "start": 71.863,
+     "end": 71.996
+    },
+    {
+     "w": "bertahan",
+     "start": 72.096,
+     "end": 72.33
+    },
+    {
+     "w": "ngga?",
+     "start": 72.396,
+     "end": 73.085
+    },
+    {
+     "w": "Kerusakannya",
+     "start": 73.107,
+     "end": 73.663
+    },
+    {
+     "w": "bisa",
+     "start": 73.707,
+     "end": 73.796
+    },
+    {
+     "w": "diperbaiki,",
+     "start": 73.885,
+     "end": 74.696
+    },
+    {
+     "w": "atau",
+     "start": 74.73,
+     "end": 74.907
+    },
+    {
+     "w": "ngga?",
+     "start": 74.952,
+     "end": 75.63
+    },
+    {
+     "w": "Dan",
+     "start": 75.663,
+     "end": 75.996
+    },
+    {
+     "w": "kita",
+     "start": 76.063,
+     "end": 76.263
+    },
+    {
+     "w": "siap",
+     "start": 76.33,
+     "end": 76.53
+    },
+    {
+     "w": "nanggung",
+     "start": 76.596,
+     "end": 76.796
+    },
+    {
+     "w": "akibatnya?",
+     "start": 76.863,
+     "end": 77.763
+    },
+    {
+     "w": "Karena",
+     "start": 77.796,
+     "end": 78.196
+    },
+    {
+     "w": "ngga",
+     "start": 78.263,
+     "end": 78.396
+    },
+    {
+     "w": "semua",
+     "start": 78.463,
+     "end": 78.663
+    },
+    {
+     "w": "risiko",
+     "start": 78.763,
+     "end": 79.063
+    },
+    {
+     "w": "sama",
+     "start": 79.096,
+     "end": 79.263
+    },
+    {
+     "w": "beratnya.",
+     "start": 79.33,
+     "end": 80.13
+    },
+    {
+     "w": "Rugi",
+     "start": 80.196,
+     "end": 80.33
+    },
+    {
+     "w": "sebulan,",
+     "start": 80.396,
+     "end": 81.152
+    },
+    {
+     "w": "beda",
+     "start": 81.24,
+     "end": 81.396
+    },
+    {
+     "w": "sama",
+     "start": 81.43,
+     "end": 81.596
+    },
+    {
+     "w": "rumah",
+     "start": 81.663,
+     "end": 81.796
+    },
+    {
+     "w": "yang",
+     "start": 81.863,
+     "end": 81.93
+    },
+    {
+     "w": "disita.",
+     "start": 81.996,
+     "end": 82.93
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Keempat, gimana dampaknya jangka panjang? Banyak keputusan enak hari ini, tapi nyusahin di belakang. Cicilan buat gaya hidup, misalnya. Enak sebulan, beratnya bertahun-tahun. Coba bayangin setahun lagi. Lalu lima tahun lagi. Keputusan ini ngedeketin kita ke hidup yang pengen kita bangun, atau cuma nuker masa depan sama kenyamanan sesaat?",
+   "start": 83.365,
+   "end": 103.168,
+   "words": [
+    {
+     "w": "Keempat,",
+     "start": 83.365,
+     "end": 84.232
+    },
+    {
+     "w": "gimana",
+     "start": 84.298,
+     "end": 84.632
+    },
+    {
+     "w": "dampaknya",
+     "start": 84.665,
+     "end": 85.032
+    },
+    {
+     "w": "jangka",
+     "start": 85.098,
+     "end": 85.298
+    },
+    {
+     "w": "panjang?",
+     "start": 85.398,
+     "end": 86.298
+    },
+    {
+     "w": "Banyak",
+     "start": 86.332,
+     "end": 86.565
+    },
+    {
+     "w": "keputusan",
+     "start": 86.598,
+     "end": 87.032
+    },
+    {
+     "w": "enak",
+     "start": 87.098,
+     "end": 87.232
+    },
+    {
+     "w": "hari",
+     "start": 87.298,
+     "end": 87.432
+    },
+    {
+     "w": "ini,",
+     "start": 87.498,
+     "end": 88.098
+    },
+    {
+     "w": "tapi",
+     "start": 88.132,
+     "end": 88.365
+    },
+    {
+     "w": "nyusahin",
+     "start": 88.398,
+     "end": 88.765
+    },
+    {
+     "w": "di",
+     "start": 88.832,
+     "end": 88.865
+    },
+    {
+     "w": "belakang.",
+     "start": 88.898,
+     "end": 89.787
+    },
+    {
+     "w": "Cicilan",
+     "start": 89.809,
+     "end": 90.165
+    },
+    {
+     "w": "buat",
+     "start": 90.232,
+     "end": 90.298
+    },
+    {
+     "w": "gaya",
+     "start": 90.365,
+     "end": 90.498
+    },
+    {
+     "w": "hidup,",
+     "start": 90.565,
+     "end": 90.798
+    },
+    {
+     "w": "misalnya.",
+     "start": 90.832,
+     "end": 91.665
+    },
+    {
+     "w": "Enak",
+     "start": 91.698,
+     "end": 91.898
+    },
+    {
+     "w": "sebulan,",
+     "start": 91.965,
+     "end": 92.676
+    },
+    {
+     "w": "beratnya",
+     "start": 92.721,
+     "end": 92.965
+    },
+    {
+     "w": "bertahun-tahun.",
+     "start": 93.032,
+     "end": 94.187
+    },
+    {
+     "w": "Coba",
+     "start": 94.209,
+     "end": 94.432
+    },
+    {
+     "w": "bayangin",
+     "start": 94.498,
+     "end": 94.765
+    },
+    {
+     "w": "setahun",
+     "start": 94.832,
+     "end": 95.032
+    },
+    {
+     "w": "lagi.",
+     "start": 95.132,
+     "end": 95.765
+    },
+    {
+     "w": "Lalu",
+     "start": 95.798,
+     "end": 96.165
+    },
+    {
+     "w": "lima",
+     "start": 96.232,
+     "end": 96.398
+    },
+    {
+     "w": "tahun",
+     "start": 96.432,
+     "end": 96.632
+    },
+    {
+     "w": "lagi.",
+     "start": 96.765,
+     "end": 97.332
+    },
+    {
+     "w": "Keputusan",
+     "start": 97.365,
+     "end": 97.765
+    },
+    {
+     "w": "ini",
+     "start": 97.832,
+     "end": 97.965
+    },
+    {
+     "w": "ngedeketin",
+     "start": 97.998,
+     "end": 98.432
+    },
+    {
+     "w": "kita",
+     "start": 98.465,
+     "end": 98.698
+    },
+    {
+     "w": "ke",
+     "start": 98.765,
+     "end": 98.832
+    },
+    {
+     "w": "hidup",
+     "start": 98.898,
+     "end": 99.098
+    },
+    {
+     "w": "yang",
+     "start": 99.165,
+     "end": 99.232
+    },
+    {
+     "w": "pengen",
+     "start": 99.298,
+     "end": 99.498
+    },
+    {
+     "w": "kita",
+     "start": 99.565,
+     "end": 99.698
+    },
+    {
+     "w": "bangun,",
+     "start": 99.832,
+     "end": 100.398
+    },
+    {
+     "w": "atau",
+     "start": 100.432,
+     "end": 100.665
+    },
+    {
+     "w": "cuma",
+     "start": 100.698,
+     "end": 100.898
+    },
+    {
+     "w": "nuker",
+     "start": 100.932,
+     "end": 101.165
+    },
+    {
+     "w": "masa",
+     "start": 101.232,
+     "end": 101.332
+    },
+    {
+     "w": "depan",
+     "start": 101.365,
+     "end": 101.698
+    },
+    {
+     "w": "sama",
+     "start": 101.765,
+     "end": 101.898
+    },
+    {
+     "w": "kenyamanan",
+     "start": 101.965,
+     "end": 102.298
+    },
+    {
+     "w": "sesaat?",
+     "start": 102.365,
+     "end": 103.232
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Sebelum pertanyaan terakhir, ada tiga hal yang sering bikin kita meleset. Yang pertama, emosi. Emosi itu jago nyamar jadi logika. Resign karena lagi kesel sama atasan. Belanja karena lagi stres. Mutusin hubungan karena satu kali bertengkar. Coba tanya, keputusan ini masih masuk akal ngga kalo dipikirin besok? Kita lagi memutuskan, atau cuma bereaksi?",
+   "start": 103.768,
+   "end": 125.969,
+   "words": [
+    {
+     "w": "Sebelum",
+     "start": 103.768,
+     "end": 104.101
+    },
+    {
+     "w": "pertanyaan",
+     "start": 104.201,
+     "end": 104.501
+    },
+    {
+     "w": "terakhir,",
+     "start": 104.568,
+     "end": 105.301
+    },
+    {
+     "w": "ada",
+     "start": 105.368,
+     "end": 105.501
+    },
+    {
+     "w": "tiga",
+     "start": 105.568,
+     "end": 105.835
+    },
+    {
+     "w": "hal",
+     "start": 105.901,
+     "end": 106.101
+    },
+    {
+     "w": "yang",
+     "start": 106.168,
+     "end": 106.301
+    },
+    {
+     "w": "sering",
+     "start": 106.368,
+     "end": 106.635
+    },
+    {
+     "w": "bikin",
+     "start": 106.668,
+     "end": 106.835
+    },
+    {
+     "w": "kita",
+     "start": 106.901,
+     "end": 107.035
+    },
+    {
+     "w": "meleset.",
+     "start": 107.068,
+     "end": 107.901
+    },
+    {
+     "w": "Yang",
+     "start": 107.968,
+     "end": 108.035
+    },
+    {
+     "w": "pertama,",
+     "start": 108.101,
+     "end": 108.835
+    },
+    {
+     "w": "emosi.",
+     "start": 109.001,
+     "end": 109.835
+    },
+    {
+     "w": "Emosi",
+     "start": 109.901,
+     "end": 110.168
+    },
+    {
+     "w": "itu",
+     "start": 110.335,
+     "end": 110.501
+    },
+    {
+     "w": "jago",
+     "start": 110.635,
+     "end": 110.968
+    },
+    {
+     "w": "nyamar",
+     "start": 111.035,
+     "end": 111.235
+    },
+    {
+     "w": "jadi",
+     "start": 111.301,
+     "end": 111.435
+    },
+    {
+     "w": "logika.",
+     "start": 111.535,
+     "end": 112.368
+    },
+    {
+     "w": "Resign",
+     "start": 112.435,
+     "end": 112.835
+    },
+    {
+     "w": "karena",
+     "start": 112.901,
+     "end": 113.101
+    },
+    {
+     "w": "lagi",
+     "start": 113.168,
+     "end": 113.301
+    },
+    {
+     "w": "kesel",
+     "start": 113.368,
+     "end": 113.635
+    },
+    {
+     "w": "sama",
+     "start": 113.701,
+     "end": 113.835
+    },
+    {
+     "w": "atasan.",
+     "start": 113.901,
+     "end": 114.701
+    },
+    {
+     "w": "Belanja",
+     "start": 114.768,
+     "end": 115.235
+    },
+    {
+     "w": "karena",
+     "start": 115.301,
+     "end": 115.501
+    },
+    {
+     "w": "lagi",
+     "start": 115.568,
+     "end": 115.701
+    },
+    {
+     "w": "stres.",
+     "start": 115.768,
+     "end": 116.501
+    },
+    {
+     "w": "Mutusin",
+     "start": 116.568,
+     "end": 116.835
+    },
+    {
+     "w": "hubungan",
+     "start": 116.935,
+     "end": 117.368
+    },
+    {
+     "w": "karena",
+     "start": 117.435,
+     "end": 117.635
+    },
+    {
+     "w": "satu",
+     "start": 117.768,
+     "end": 118.035
+    },
+    {
+     "w": "kali",
+     "start": 118.101,
+     "end": 118.235
+    },
+    {
+     "w": "bertengkar.",
+     "start": 118.335,
+     "end": 119.168
+    },
+    {
+     "w": "Coba",
+     "start": 119.201,
+     "end": 119.368
+    },
+    {
+     "w": "tanya,",
+     "start": 119.435,
+     "end": 120.035
+    },
+    {
+     "w": "keputusan",
+     "start": 120.101,
+     "end": 120.501
+    },
+    {
+     "w": "ini",
+     "start": 120.568,
+     "end": 120.901
+    },
+    {
+     "w": "masih",
+     "start": 120.968,
+     "end": 121.168
+    },
+    {
+     "w": "masuk",
+     "start": 121.235,
+     "end": 121.435
+    },
+    {
+     "w": "akal",
+     "start": 121.535,
+     "end": 121.768
+    },
+    {
+     "w": "ngga",
+     "start": 121.801,
+     "end": 121.968
+    },
+    {
+     "w": "kalo",
+     "start": 122.035,
+     "end": 122.168
+    },
+    {
+     "w": "dipikirin",
+     "start": 122.201,
+     "end": 122.568
+    },
+    {
+     "w": "besok?",
+     "start": 122.668,
+     "end": 123.235
+    },
+    {
+     "w": "Kita",
+     "start": 123.268,
+     "end": 123.435
+    },
+    {
+     "w": "lagi",
+     "start": 123.501,
+     "end": 123.635
+    },
+    {
+     "w": "memutuskan,",
+     "start": 123.701,
+     "end": 124.501
+    },
+    {
+     "w": "atau",
+     "start": 124.568,
+     "end": 124.835
+    },
+    {
+     "w": "cuma",
+     "start": 124.901,
+     "end": 125.035
+    },
+    {
+     "w": "bereaksi?",
+     "start": 125.101,
+     "end": 125.968
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Yang kedua, keputusan ini bisa dibatalin ngga? Ngga semua keputusan musti diperlakukan sama. Yang gampang diubah, ambil cepat. Yang permanen, pelan-pelan. Dan seringnya, bisa dicoba kecil dulu. Sebelum buka cabang restoran, coba pop-up store. Sebelum rekrut sepuluh orang, coba satu atau dua dulu.",
+   "start": 126.469,
+   "end": 144.537,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 126.469,
+     "end": 126.602
+    },
+    {
+     "w": "kedua,",
+     "start": 126.702,
+     "end": 127.335
+    },
+    {
+     "w": "keputusan",
+     "start": 127.402,
+     "end": 127.802
+    },
+    {
+     "w": "ini",
+     "start": 127.869,
+     "end": 128.202
+    },
+    {
+     "w": "bisa",
+     "start": 128.402,
+     "end": 128.602
+    },
+    {
+     "w": "dibatalin",
+     "start": 128.646,
+     "end": 129.069
+    },
+    {
+     "w": "ngga?",
+     "start": 129.102,
+     "end": 129.735
+    },
+    {
+     "w": "Ngga",
+     "start": 129.769,
+     "end": 129.869
+    },
+    {
+     "w": "semua",
+     "start": 129.935,
+     "end": 130.135
+    },
+    {
+     "w": "keputusan",
+     "start": 130.202,
+     "end": 130.869
+    },
+    {
+     "w": "musti",
+     "start": 130.935,
+     "end": 131.202
+    },
+    {
+     "w": "diperlakukan",
+     "start": 131.235,
+     "end": 131.735
+    },
+    {
+     "w": "sama.",
+     "start": 131.802,
+     "end": 132.535
+    },
+    {
+     "w": "Yang",
+     "start": 132.635,
+     "end": 132.735
+    },
+    {
+     "w": "gampang",
+     "start": 132.769,
+     "end": 133.002
+    },
+    {
+     "w": "diubah,",
+     "start": 133.069,
+     "end": 133.769
+    },
+    {
+     "w": "ambil",
+     "start": 133.802,
+     "end": 134.002
+    },
+    {
+     "w": "cepat.",
+     "start": 134.069,
+     "end": 134.635
+    },
+    {
+     "w": "Yang",
+     "start": 134.669,
+     "end": 134.802
+    },
+    {
+     "w": "permanen,",
+     "start": 134.869,
+     "end": 135.558
+    },
+    {
+     "w": "pelan-pelan.",
+     "start": 135.58,
+     "end": 136.402
+    },
+    {
+     "w": "Dan",
+     "start": 136.469,
+     "end": 136.535
+    },
+    {
+     "w": "seringnya,",
+     "start": 136.602,
+     "end": 137.302
+    },
+    {
+     "w": "bisa",
+     "start": 137.335,
+     "end": 137.469
+    },
+    {
+     "w": "dicoba",
+     "start": 137.535,
+     "end": 137.802
+    },
+    {
+     "w": "kecil",
+     "start": 137.869,
+     "end": 138.069
+    },
+    {
+     "w": "dulu.",
+     "start": 138.102,
+     "end": 138.702
+    },
+    {
+     "w": "Sebelum",
+     "start": 138.735,
+     "end": 139.002
+    },
+    {
+     "w": "buka",
+     "start": 139.035,
+     "end": 139.202
+    },
+    {
+     "w": "cabang",
+     "start": 139.269,
+     "end": 139.469
+    },
+    {
+     "w": "restoran,",
+     "start": 139.569,
+     "end": 140.235
+    },
+    {
+     "w": "coba",
+     "start": 140.269,
+     "end": 140.469
+    },
+    {
+     "w": "pop-up",
+     "start": 140.535,
+     "end": 140.735
+    },
+    {
+     "w": "store.",
+     "start": 141.035,
+     "end": 141.369
+    },
+    {
+     "w": "Sebelum",
+     "start": 141.402,
+     "end": 141.669
+    },
+    {
+     "w": "rekrut",
+     "start": 141.735,
+     "end": 142.002
+    },
+    {
+     "w": "sepuluh",
+     "start": 142.069,
+     "end": 142.269
+    },
+    {
+     "w": "orang,",
+     "start": 142.335,
+     "end": 142.902
+    },
+    {
+     "w": "coba",
+     "start": 142.935,
+     "end": 143.135
+    },
+    {
+     "w": "satu",
+     "start": 143.169,
+     "end": 143.402
+    },
+    {
+     "w": "atau",
+     "start": 143.469,
+     "end": 143.635
+    },
+    {
+     "w": "dua",
+     "start": 143.669,
+     "end": 143.802
+    },
+    {
+     "w": "dulu.",
+     "start": 143.869,
+     "end": 144.602
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Yang ketiga, apa yang terjadi kalo kita ngga memutuskan apa-apa? Kita sering ngira diam itu aman. Padahal diam juga ada akibatnya. Peluang yang terus ditunda bisa kehilangan momentum. Masalah keluarga yang ngga dibicarain bisa makin besar. Kita lagi nunggu waktu yang tepat, atau sebenarnya cuma takut?",
+   "start": 145.037,
+   "end": 163.227,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 145.037,
+     "end": 145.17
+    },
+    {
+     "w": "ketiga,",
+     "start": 145.237,
+     "end": 145.97
+    },
+    {
+     "w": "apa",
+     "start": 146.037,
+     "end": 146.17
+    },
+    {
+     "w": "yang",
+     "start": 146.237,
+     "end": 146.304
+    },
+    {
+     "w": "terjadi",
+     "start": 146.404,
+     "end": 146.77
+    },
+    {
+     "w": "kalo",
+     "start": 146.837,
+     "end": 147.037
+    },
+    {
+     "w": "kita",
+     "start": 147.07,
+     "end": 147.304
+    },
+    {
+     "w": "ngga",
+     "start": 147.337,
+     "end": 147.437
+    },
+    {
+     "w": "memutuskan",
+     "start": 147.537,
+     "end": 147.97
+    },
+    {
+     "w": "apa-apa?",
+     "start": 148.07,
+     "end": 149.104
+    },
+    {
+     "w": "Kita",
+     "start": 149.137,
+     "end": 149.304
+    },
+    {
+     "w": "sering",
+     "start": 149.37,
+     "end": 149.57
+    },
+    {
+     "w": "ngira",
+     "start": 149.604,
+     "end": 149.97
+    },
+    {
+     "w": "diam",
+     "start": 150.037,
+     "end": 150.237
+    },
+    {
+     "w": "itu",
+     "start": 150.304,
+     "end": 150.504
+    },
+    {
+     "w": "aman.",
+     "start": 150.57,
+     "end": 151.415
+    },
+    {
+     "w": "Padahal",
+     "start": 151.46,
+     "end": 152.104
+    },
+    {
+     "w": "diam",
+     "start": 152.137,
+     "end": 152.37
+    },
+    {
+     "w": "juga",
+     "start": 152.404,
+     "end": 152.57
+    },
+    {
+     "w": "ada",
+     "start": 152.637,
+     "end": 152.704
+    },
+    {
+     "w": "akibatnya.",
+     "start": 152.77,
+     "end": 153.748
+    },
+    {
+     "w": "Peluang",
+     "start": 153.793,
+     "end": 154.037
+    },
+    {
+     "w": "yang",
+     "start": 154.104,
+     "end": 154.17
+    },
+    {
+     "w": "terus",
+     "start": 154.237,
+     "end": 154.37
+    },
+    {
+     "w": "ditunda",
+     "start": 154.437,
+     "end": 155.037
+    },
+    {
+     "w": "bisa",
+     "start": 155.07,
+     "end": 155.304
+    },
+    {
+     "w": "kehilangan",
+     "start": 155.37,
+     "end": 155.704
+    },
+    {
+     "w": "momentum.",
+     "start": 155.87,
+     "end": 156.604
+    },
+    {
+     "w": "Masalah",
+     "start": 156.637,
+     "end": 156.904
+    },
+    {
+     "w": "keluarga",
+     "start": 156.97,
+     "end": 157.37
+    },
+    {
+     "w": "yang",
+     "start": 157.437,
+     "end": 157.504
+    },
+    {
+     "w": "ngga",
+     "start": 157.537,
+     "end": 157.637
+    },
+    {
+     "w": "dibicarain",
+     "start": 157.67,
+     "end": 158.437
+    },
+    {
+     "w": "bisa",
+     "start": 158.504,
+     "end": 158.637
+    },
+    {
+     "w": "makin",
+     "start": 158.704,
+     "end": 158.904
+    },
+    {
+     "w": "besar.",
+     "start": 159.004,
+     "end": 159.66
+    },
+    {
+     "w": "Kita",
+     "start": 159.681,
+     "end": 159.837
+    },
+    {
+     "w": "lagi",
+     "start": 159.904,
+     "end": 160.037
+    },
+    {
+     "w": "nunggu",
+     "start": 160.104,
+     "end": 160.237
+    },
+    {
+     "w": "waktu",
+     "start": 160.304,
+     "end": 160.504
+    },
+    {
+     "w": "yang",
+     "start": 160.57,
+     "end": 160.637
+    },
+    {
+     "w": "tepat,",
+     "start": 160.704,
+     "end": 161.404
+    },
+    {
+     "w": "atau",
+     "start": 161.437,
+     "end": 161.804
+    },
+    {
+     "w": "sebenarnya",
+     "start": 161.837,
+     "end": 162.237
+    },
+    {
+     "w": "cuma",
+     "start": 162.27,
+     "end": 162.437
+    },
+    {
+     "w": "takut?",
+     "start": 162.504,
+     "end": 163.237
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Nah, pertanyaan kelima, yang paling penting. Keputusan ini sesuai ngga sama prinsip hidup kita? Setelah ngelakuinnya, kita masih bisa ngehormatin diri sendiri ngga? Kalo keluarga tahu alasannya, kita rela ngga? Kita bangga ngga sama cara dapetin hasilnya? Karena ngga semua yang menguntungkan, layak dilakuin.",
+   "start": 163.877,
+   "end": 182.479,
+   "words": [
+    {
+     "w": "Nah,",
+     "start": 163.877,
+     "end": 164.343
+    },
+    {
+     "w": "pertanyaan",
+     "start": 164.443,
+     "end": 164.81
+    },
+    {
+     "w": "kelima,",
+     "start": 164.91,
+     "end": 165.477
+    },
+    {
+     "w": "yang",
+     "start": 165.61,
+     "end": 165.743
+    },
+    {
+     "w": "paling",
+     "start": 165.81,
+     "end": 166.077
+    },
+    {
+     "w": "penting.",
+     "start": 166.177,
+     "end": 166.943
+    },
+    {
+     "w": "Keputusan",
+     "start": 167.01,
+     "end": 167.41
+    },
+    {
+     "w": "ini",
+     "start": 167.477,
+     "end": 167.81
+    },
+    {
+     "w": "sesuai",
+     "start": 167.877,
+     "end": 168.21
+    },
+    {
+     "w": "ngga",
+     "start": 168.243,
+     "end": 168.41
+    },
+    {
+     "w": "sama",
+     "start": 168.477,
+     "end": 168.677
+    },
+    {
+     "w": "prinsip",
+     "start": 168.71,
+     "end": 168.943
+    },
+    {
+     "w": "hidup",
+     "start": 169.01,
+     "end": 169.143
+    },
+    {
+     "w": "kita?",
+     "start": 169.21,
+     "end": 170.121
+    },
+    {
+     "w": "Setelah",
+     "start": 170.166,
+     "end": 170.343
+    },
+    {
+     "w": "ngelakuinnya,",
+     "start": 170.41,
+     "end": 171.366
+    },
+    {
+     "w": "kita",
+     "start": 171.388,
+     "end": 171.543
+    },
+    {
+     "w": "masih",
+     "start": 171.61,
+     "end": 171.743
+    },
+    {
+     "w": "bisa",
+     "start": 171.81,
+     "end": 172.01
+    },
+    {
+     "w": "ngehormatin",
+     "start": 172.043,
+     "end": 172.477
+    },
+    {
+     "w": "diri",
+     "start": 172.543,
+     "end": 172.643
+    },
+    {
+     "w": "sendiri",
+     "start": 172.677,
+     "end": 172.943
+    },
+    {
+     "w": "ngga?",
+     "start": 173.01,
+     "end": 173.777
+    },
+    {
+     "w": "Kalo",
+     "start": 173.81,
+     "end": 174.01
+    },
+    {
+     "w": "keluarga",
+     "start": 174.043,
+     "end": 174.41
+    },
+    {
+     "w": "tahu",
+     "start": 174.443,
+     "end": 174.61
+    },
+    {
+     "w": "alasannya,",
+     "start": 174.643,
+     "end": 175.443
+    },
+    {
+     "w": "kita",
+     "start": 175.477,
+     "end": 175.677
+    },
+    {
+     "w": "rela",
+     "start": 175.777,
+     "end": 175.91
+    },
+    {
+     "w": "ngga?",
+     "start": 175.943,
+     "end": 176.643
+    },
+    {
+     "w": "Kita",
+     "start": 176.677,
+     "end": 176.877
+    },
+    {
+     "w": "bangga",
+     "start": 176.977,
+     "end": 177.21
+    },
+    {
+     "w": "ngga",
+     "start": 177.243,
+     "end": 177.477
+    },
+    {
+     "w": "sama",
+     "start": 177.51,
+     "end": 177.677
+    },
+    {
+     "w": "cara",
+     "start": 177.743,
+     "end": 177.877
+    },
+    {
+     "w": "dapetin",
+     "start": 177.943,
+     "end": 178.21
+    },
+    {
+     "w": "hasilnya?",
+     "start": 178.377,
+     "end": 179.177
+    },
+    {
+     "w": "Karena",
+     "start": 179.21,
+     "end": 179.61
+    },
+    {
+     "w": "ngga",
+     "start": 179.677,
+     "end": 179.81
+    },
+    {
+     "w": "semua",
+     "start": 179.877,
+     "end": 180.21
+    },
+    {
+     "w": "yang",
+     "start": 180.277,
+     "end": 180.343
+    },
+    {
+     "w": "menguntungkan,",
+     "start": 180.388,
+     "end": 181.177
+    },
+    {
+     "w": "layak",
+     "start": 181.21,
+     "end": 181.477
+    },
+    {
+     "w": "dilakuin.",
+     "start": 181.543,
+     "end": 182.543
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Jadi kalo dirangkum, ada lima pertanyaan. Kenapa kita mau ngelakuin ini? Apa yang harus dikorbankan? Apa akibat terburuknya? Gimana dampaknya jangka panjang? Dan, sesuai ngga sama prinsip hidup kita? Lima pertanyaan ini bisa dipakai buat apa aja. Mau ambil proyek, mau pindah kerja, mau minjem uang, sampai mau bilang ya ke ajakan teman.",
+   "start": 183.079,
+   "end": 203.481,
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 183.079,
+     "end": 183.346
+    },
+    {
+     "w": "kalo",
+     "start": 183.379,
+     "end": 183.546
+    },
+    {
+     "w": "dirangkum,",
+     "start": 183.646,
+     "end": 184.346
+    },
+    {
+     "w": "ada",
+     "start": 184.413,
+     "end": 184.546
+    },
+    {
+     "w": "lima",
+     "start": 184.613,
+     "end": 184.813
+    },
+    {
+     "w": "pertanyaan.",
+     "start": 184.879,
+     "end": 185.813
+    },
+    {
+     "w": "Kenapa",
+     "start": 185.879,
+     "end": 186.146
+    },
+    {
+     "w": "kita",
+     "start": 186.213,
+     "end": 186.413
+    },
+    {
+     "w": "mau",
+     "start": 186.513,
+     "end": 186.646
+    },
+    {
+     "w": "ngelakuin",
+     "start": 186.679,
+     "end": 187.013
+    },
+    {
+     "w": "ini?",
+     "start": 187.079,
+     "end": 187.846
+    },
+    {
+     "w": "Apa",
+     "start": 187.879,
+     "end": 188.079
+    },
+    {
+     "w": "yang",
+     "start": 188.146,
+     "end": 188.213
+    },
+    {
+     "w": "harus",
+     "start": 188.279,
+     "end": 188.413
+    },
+    {
+     "w": "dikorbankan?",
+     "start": 188.479,
+     "end": 189.613
+    },
+    {
+     "w": "Apa",
+     "start": 189.679,
+     "end": 189.946
+    },
+    {
+     "w": "akibat",
+     "start": 190.013,
+     "end": 190.279
+    },
+    {
+     "w": "terburuknya?",
+     "start": 190.346,
+     "end": 191.313
+    },
+    {
+     "w": "Gimana",
+     "start": 191.346,
+     "end": 191.679
+    },
+    {
+     "w": "dampaknya",
+     "start": 191.713,
+     "end": 192.079
+    },
+    {
+     "w": "jangka",
+     "start": 192.146,
+     "end": 192.346
+    },
+    {
+     "w": "panjang?",
+     "start": 192.446,
+     "end": 193.113
+    },
+    {
+     "w": "Dan,",
+     "start": 193.146,
+     "end": 193.746
+    },
+    {
+     "w": "sesuai",
+     "start": 193.813,
+     "end": 194.013
+    },
+    {
+     "w": "ngga",
+     "start": 194.046,
+     "end": 194.213
+    },
+    {
+     "w": "sama",
+     "start": 194.279,
+     "end": 194.413
+    },
+    {
+     "w": "prinsip",
+     "start": 194.479,
+     "end": 194.746
+    },
+    {
+     "w": "hidup",
+     "start": 194.779,
+     "end": 194.946
+    },
+    {
+     "w": "kita?",
+     "start": 195.169,
+     "end": 195.679
+    },
+    {
+     "w": "Lima",
+     "start": 195.713,
+     "end": 195.879
+    },
+    {
+     "w": "pertanyaan",
+     "start": 195.979,
+     "end": 196.279
+    },
+    {
+     "w": "ini",
+     "start": 196.346,
+     "end": 196.546
+    },
+    {
+     "w": "bisa",
+     "start": 196.579,
+     "end": 196.746
+    },
+    {
+     "w": "dipakai",
+     "start": 196.813,
+     "end": 197.146
+    },
+    {
+     "w": "buat",
+     "start": 197.213,
+     "end": 197.346
+    },
+    {
+     "w": "apa",
+     "start": 197.413,
+     "end": 197.546
+    },
+    {
+     "w": "aja.",
+     "start": 197.613,
+     "end": 198.246
+    },
+    {
+     "w": "Mau",
+     "start": 198.279,
+     "end": 198.346
+    },
+    {
+     "w": "ambil",
+     "start": 198.413,
+     "end": 198.613
+    },
+    {
+     "w": "proyek,",
+     "start": 198.746,
+     "end": 199.302
+    },
+    {
+     "w": "mau",
+     "start": 199.324,
+     "end": 199.413
+    },
+    {
+     "w": "pindah",
+     "start": 199.446,
+     "end": 199.679
+    },
+    {
+     "w": "kerja,",
+     "start": 200.013,
+     "end": 200.369
+    },
+    {
+     "w": "mau",
+     "start": 200.39,
+     "end": 200.479
+    },
+    {
+     "w": "minjem",
+     "start": 200.546,
+     "end": 200.746
+    },
+    {
+     "w": "uang,",
+     "start": 200.813,
+     "end": 201.313
+    },
+    {
+     "w": "sampai",
+     "start": 201.346,
+     "end": 201.746
+    },
+    {
+     "w": "mau",
+     "start": 201.779,
+     "end": 201.879
+    },
+    {
+     "w": "bilang",
+     "start": 201.979,
+     "end": 202.213
+    },
+    {
+     "w": "ya",
+     "start": 202.279,
+     "end": 202.479
+    },
+    {
+     "w": "ke",
+     "start": 202.513,
+     "end": 202.546
+    },
+    {
+     "w": "ajakan",
+     "start": 202.613,
+     "end": 202.879
+    },
+    {
+     "w": "teman.",
+     "start": 202.946,
+     "end": 203.546
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Menurut saya, hidup itu bukan soal selalu ngambil keputusan yang paling untung. Kadang kita milih penghasilan yang lebih kecil, supaya punya waktu buat keluarga. Kadang kita nolak peluang besar, karena ngga sesuai prinsip. Keputusan yang baik itu bukan yang untungnya paling besar. Tapi yang akibatnya udah kita pahami, dan siap kita tanggung. Terima kasih.",
+   "start": 204.081,
+   "end": 223.881,
+   "words": [
+    {
+     "w": "Menurut",
+     "start": 204.081,
+     "end": 204.348
+    },
+    {
+     "w": "saya,",
+     "start": 204.415,
+     "end": 205.015
+    },
+    {
+     "w": "hidup",
+     "start": 205.081,
+     "end": 205.281
+    },
+    {
+     "w": "itu",
+     "start": 205.348,
+     "end": 205.481
+    },
+    {
+     "w": "bukan",
+     "start": 205.548,
+     "end": 205.748
+    },
+    {
+     "w": "soal",
+     "start": 205.815,
+     "end": 206.081
+    },
+    {
+     "w": "selalu",
+     "start": 206.181,
+     "end": 206.415
+    },
+    {
+     "w": "ngambil",
+     "start": 206.481,
+     "end": 206.748
+    },
+    {
+     "w": "keputusan",
+     "start": 206.815,
+     "end": 207.281
+    },
+    {
+     "w": "yang",
+     "start": 207.381,
+     "end": 207.481
+    },
+    {
+     "w": "paling",
+     "start": 207.515,
+     "end": 207.748
+    },
+    {
+     "w": "untung.",
+     "start": 207.815,
+     "end": 208.581
+    },
+    {
+     "w": "Kadang",
+     "start": 208.615,
+     "end": 209.081
+    },
+    {
+     "w": "kita",
+     "start": 209.148,
+     "end": 209.348
+    },
+    {
+     "w": "milih",
+     "start": 209.415,
+     "end": 209.548
+    },
+    {
+     "w": "penghasilan",
+     "start": 209.615,
+     "end": 210.015
+    },
+    {
+     "w": "yang",
+     "start": 210.048,
+     "end": 210.081
+    },
+    {
+     "w": "lebih",
+     "start": 210.115,
+     "end": 210.281
+    },
+    {
+     "w": "kecil,",
+     "start": 210.381,
+     "end": 210.915
+    },
+    {
+     "w": "supaya",
+     "start": 210.948,
+     "end": 211.281
+    },
+    {
+     "w": "punya",
+     "start": 211.348,
+     "end": 211.481
+    },
+    {
+     "w": "waktu",
+     "start": 211.548,
+     "end": 211.815
+    },
+    {
+     "w": "buat",
+     "start": 211.915,
+     "end": 212.015
+    },
+    {
+     "w": "keluarga.",
+     "start": 212.048,
+     "end": 212.904
+    },
+    {
+     "w": "Kadang",
+     "start": 212.925,
+     "end": 213.415
+    },
+    {
+     "w": "kita",
+     "start": 213.448,
+     "end": 213.615
+    },
+    {
+     "w": "nolak",
+     "start": 213.681,
+     "end": 213.948
+    },
+    {
+     "w": "peluang",
+     "start": 214.015,
+     "end": 214.215
+    },
+    {
+     "w": "besar,",
+     "start": 214.348,
+     "end": 214.837
+    },
+    {
+     "w": "karena",
+     "start": 214.859,
+     "end": 215.081
+    },
+    {
+     "w": "ngga",
+     "start": 215.115,
+     "end": 215.215
+    },
+    {
+     "w": "sesuai",
+     "start": 215.281,
+     "end": 215.548
+    },
+    {
+     "w": "prinsip.",
+     "start": 215.581,
+     "end": 216.315
+    },
+    {
+     "w": "Keputusan",
+     "start": 216.348,
+     "end": 216.748
+    },
+    {
+     "w": "yang",
+     "start": 216.815,
+     "end": 216.881
+    },
+    {
+     "w": "baik",
+     "start": 216.948,
+     "end": 217.081
+    },
+    {
+     "w": "itu",
+     "start": 217.148,
+     "end": 217.548
+    },
+    {
+     "w": "bukan",
+     "start": 217.581,
+     "end": 217.881
+    },
+    {
+     "w": "yang",
+     "start": 217.948,
+     "end": 218.015
+    },
+    {
+     "w": "untungnya",
+     "start": 218.081,
+     "end": 218.415
+    },
+    {
+     "w": "paling",
+     "start": 218.448,
+     "end": 218.681
+    },
+    {
+     "w": "besar.",
+     "start": 218.781,
+     "end": 219.37
+    },
+    {
+     "w": "Tapi",
+     "start": 219.392,
+     "end": 219.815
+    },
+    {
+     "w": "yang",
+     "start": 219.881,
+     "end": 220.015
+    },
+    {
+     "w": "akibatnya",
+     "start": 220.081,
+     "end": 220.548
+    },
+    {
+     "w": "udah",
+     "start": 220.615,
+     "end": 220.815
+    },
+    {
+     "w": "kita",
+     "start": 220.848,
+     "end": 221.015
+    },
+    {
+     "w": "pahami,",
+     "start": 221.048,
+     "end": 221.748
+    },
+    {
+     "w": "dan",
+     "start": 221.815,
+     "end": 221.881
+    },
+    {
+     "w": "siap",
+     "start": 221.948,
+     "end": 222.148
+    },
+    {
+     "w": "kita",
+     "start": 222.215,
+     "end": 222.348
+    },
+    {
+     "w": "tanggung.",
+     "start": 222.415,
+     "end": 223.115
+    },
+    {
+     "w": "Terima",
+     "start": 223.148,
+     "end": 223.348
+    },
+    {
+     "w": "kasih.",
+     "start": 223.448,
+     "end": 223.948
+    }
+   ]
+  }
+ ]
+}

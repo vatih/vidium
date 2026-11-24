@@ -1,0 +1,267 @@
+[
+ {
+  "w": "Sebelum",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "w": "pertanyaan",
+  "start": 0.52,
+  "end": 0.88
+ },
+ {
+  "w": "terakhir,",
+  "start": 0.96,
+  "end": 1.84
+ },
+ {
+  "w": "ada",
+  "start": 1.92,
+  "end": 2.08
+ },
+ {
+  "w": "tiga",
+  "start": 2.16,
+  "end": 2.48
+ },
+ {
+  "w": "hal",
+  "start": 2.56,
+  "end": 2.8
+ },
+ {
+  "w": "yang",
+  "start": 2.88,
+  "end": 3.04
+ },
+ {
+  "w": "sering",
+  "start": 3.12,
+  "end": 3.44
+ },
+ {
+  "w": "bikin",
+  "start": 3.48,
+  "end": 3.68
+ },
+ {
+  "w": "kita",
+  "start": 3.76,
+  "end": 3.92
+ },
+ {
+  "w": "meleset.",
+  "start": 3.96,
+  "end": 4.96
+ },
+ {
+  "w": "Yang",
+  "start": 5.04,
+  "end": 5.12
+ },
+ {
+  "w": "pertama,",
+  "start": 5.2,
+  "end": 6.08
+ },
+ {
+  "w": "emosi.",
+  "start": 6.28,
+  "end": 7.28
+ },
+ {
+  "w": "Emosi",
+  "start": 7.36,
+  "end": 7.68
+ },
+ {
+  "w": "itu",
+  "start": 7.88,
+  "end": 8.08
+ },
+ {
+  "w": "jago",
+  "start": 8.24,
+  "end": 8.64
+ },
+ {
+  "w": "nyamar",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "w": "jadi",
+  "start": 9.04,
+  "end": 9.2
+ },
+ {
+  "w": "logika.",
+  "start": 9.32,
+  "end": 10.32
+ },
+ {
+  "w": "Resign",
+  "start": 10.4,
+  "end": 10.88
+ },
+ {
+  "w": "karena",
+  "start": 10.96,
+  "end": 11.2
+ },
+ {
+  "w": "lagi",
+  "start": 11.28,
+  "end": 11.44
+ },
+ {
+  "w": "kesel",
+  "start": 11.52,
+  "end": 11.84
+ },
+ {
+  "w": "sama",
+  "start": 11.92,
+  "end": 12.08
+ },
+ {
+  "w": "atasan.",
+  "start": 12.16,
+  "end": 13.12
+ },
+ {
+  "w": "Belanja",
+  "start": 13.2,
+  "end": 13.76
+ },
+ {
+  "w": "karena",
+  "start": 13.84,
+  "end": 14.08
+ },
+ {
+  "w": "lagi",
+  "start": 14.16,
+  "end": 14.32
+ },
+ {
+  "w": "stres.",
+  "start": 14.4,
+  "end": 15.28
+ },
+ {
+  "w": "Mutusin",
+  "start": 15.36,
+  "end": 15.68
+ },
+ {
+  "w": "hubungan",
+  "start": 15.8,
+  "end": 16.32
+ },
+ {
+  "w": "karena",
+  "start": 16.4,
+  "end": 16.64
+ },
+ {
+  "w": "satu",
+  "start": 16.8,
+  "end": 17.12
+ },
+ {
+  "w": "kali",
+  "start": 17.2,
+  "end": 17.36
+ },
+ {
+  "w": "bertengkar.",
+  "start": 17.48,
+  "end": 18.48
+ },
+ {
+  "w": "Coba",
+  "start": 18.52,
+  "end": 18.72
+ },
+ {
+  "w": "tanya,",
+  "start": 18.8,
+  "end": 19.52
+ },
+ {
+  "w": "keputusan",
+  "start": 19.6,
+  "end": 20.08
+ },
+ {
+  "w": "ini",
+  "start": 20.16,
+  "end": 20.56
+ },
+ {
+  "w": "masih",
+  "start": 20.64,
+  "end": 20.88
+ },
+ {
+  "w": "masuk",
+  "start": 20.96,
+  "end": 21.2
+ },
+ {
+  "w": "akal",
+  "start": 21.32,
+  "end": 21.6
+ },
+ {
+  "w": "ngga",
+  "start": 21.64,
+  "end": 21.84
+ },
+ {
+  "w": "kalo",
+  "start": 21.92,
+  "end": 22.08
+ },
+ {
+  "w": "dipikirin",
+  "start": 22.12,
+  "end": 22.56
+ },
+ {
+  "w": "besok?",
+  "start": 22.68,
+  "end": 23.36
+ },
+ {
+  "w": "Kita",
+  "start": 23.4,
+  "end": 23.6
+ },
+ {
+  "w": "lagi",
+  "start": 23.68,
+  "end": 23.84
+ },
+ {
+  "w": "memutuskan,",
+  "start": 23.92,
+  "end": 24.88
+ },
+ {
+  "w": "atau",
+  "start": 24.96,
+  "end": 25.28
+ },
+ {
+  "w": "cuma",
+  "start": 25.36,
+  "end": 25.52
+ },
+ {
+  "w": "bereaksi?",
+  "start": 25.6,
+  "end": 26.64
+ }
+]

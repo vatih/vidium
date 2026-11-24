@@ -1,0 +1,232 @@
+[
+ {
+  "w": "Banyak",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "keputusan",
+  "start": 0.4,
+  "end": 0.88
+ },
+ {
+  "w": "buruk",
+  "start": 0.96,
+  "end": 1.12
+ },
+ {
+  "w": "itu",
+  "start": 1.2,
+  "end": 1.6
+ },
+ {
+  "w": "bukan",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "w": "karena",
+  "start": 2.12,
+  "end": 2.32
+ },
+ {
+  "w": "kita",
+  "start": 2.4,
+  "end": 2.56
+ },
+ {
+  "w": "kurang",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "w": "informasi.",
+  "start": 3.08,
+  "end": 3.88
+ },
+ {
+  "w": "Informasinya",
+  "start": 4.16,
+  "end": 4.88
+ },
+ {
+  "w": "ada.",
+  "start": 5.12,
+  "end": 5.64
+ },
+ {
+  "w": "Yang",
+  "start": 5.92,
+  "end": 6.08
+ },
+ {
+  "w": "kurang,",
+  "start": 6.16,
+  "end": 6.8
+ },
+ {
+  "w": "pertanyaannya.",
+  "start": 6.96,
+  "end": 8.28
+ },
+ {
+  "w": "Kita",
+  "start": 8.56,
+  "end": 8.72
+ },
+ {
+  "w": "buru-buru",
+  "start": 8.8,
+  "end": 9.2
+ },
+ {
+  "w": "bilang",
+  "start": 9.32,
+  "end": 9.68
+ },
+ {
+  "w": "ya,",
+  "start": 9.92,
+  "end": 10.4
+ },
+ {
+  "w": "buru-buru",
+  "start": 10.56,
+  "end": 10.96
+ },
+ {
+  "w": "mulai,",
+  "start": 11.08,
+  "end": 11.6
+ },
+ {
+  "w": "atau",
+  "start": 11.76,
+  "end": 12.08
+ },
+ {
+  "w": "buru-buru",
+  "start": 12.16,
+  "end": 12.56
+ },
+ {
+  "w": "ninggalin",
+  "start": 12.64,
+  "end": 12.96
+ },
+ {
+  "w": "sesuatu,",
+  "start": 13.04,
+  "end": 13.88
+ },
+ {
+  "w": "tanpa",
+  "start": 13.92,
+  "end": 14.32
+ },
+ {
+  "w": "nanya",
+  "start": 14.36,
+  "end": 14.64
+ },
+ {
+  "w": "hal",
+  "start": 14.72,
+  "end": 14.96
+ },
+ {
+  "w": "yang",
+  "start": 15.08,
+  "end": 15.2
+ },
+ {
+  "w": "paling",
+  "start": 15.24,
+  "end": 15.52
+ },
+ {
+  "w": "penting.",
+  "start": 15.6,
+  "end": 16.32
+ },
+ {
+  "w": "Jadi",
+  "start": 16.64,
+  "end": 16.96
+ },
+ {
+  "w": "sebelum",
+  "start": 17.12,
+  "end": 17.44
+ },
+ {
+  "w": "ambil",
+  "start": 17.56,
+  "end": 17.68
+ },
+ {
+  "w": "keputusan",
+  "start": 17.76,
+  "end": 18.16
+ },
+ {
+  "w": "apa",
+  "start": 18.28,
+  "end": 18.4
+ },
+ {
+  "w": "pun,",
+  "start": 18.48,
+  "end": 18.92
+ },
+ {
+  "w": "soal",
+  "start": 19.12,
+  "end": 19.36
+ },
+ {
+  "w": "bisnis,",
+  "start": 19.44,
+  "end": 20.16
+ },
+ {
+  "w": "karier,",
+  "start": 20.24,
+  "end": 20.933
+ },
+ {
+  "w": "keluarga,",
+  "start": 20.987,
+  "end": 21.64
+ },
+ {
+  "w": "atau",
+  "start": 21.68,
+  "end": 21.88
+ },
+ {
+  "w": "uang,",
+  "start": 21.92,
+  "end": 22.32
+ },
+ {
+  "w": "coba",
+  "start": 22.8,
+  "end": 23.04
+ },
+ {
+  "w": "tanya",
+  "start": 23.12,
+  "end": 23.28
+ },
+ {
+  "w": "ini",
+  "start": 23.36,
+  "end": 23.52
+ },
+ {
+  "w": "dulu.",
+  "start": 23.56,
+  "end": 23.92
+ }
+]
