@@ -1,0 +1,357 @@
+[
+ {
+  "w": "Pertama,",
+  "start": 0.0,
+  "end": 0.8
+ },
+ {
+  "w": "nilainya",
+  "start": 0.88,
+  "end": 1.28
+ },
+ {
+  "w": "berubah",
+  "start": 1.36,
+  "end": 1.76
+ },
+ {
+  "w": "di",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "w": "dalam",
+  "start": 2.0,
+  "end": 2.16
+ },
+ {
+  "w": "satu",
+  "start": 2.24,
+  "end": 2.48
+ },
+ {
+  "w": "pembeli.",
+  "start": 2.56,
+  "end": 3.52
+ },
+ {
+  "w": "Bayangin",
+  "start": 3.6,
+  "end": 4.0
+ },
+ {
+  "w": "habis",
+  "start": 4.24,
+  "end": 4.48
+ },
+ {
+  "w": "lari",
+  "start": 4.52,
+  "end": 4.72
+ },
+ {
+  "w": "pagi,",
+  "start": 4.8,
+  "end": 5.44
+ },
+ {
+  "w": "haus",
+  "start": 5.68,
+  "end": 5.92
+ },
+ {
+  "w": "banget.",
+  "start": 6.0,
+  "end": 6.72
+ },
+ {
+  "w": "Gelas",
+  "start": 6.76,
+  "end": 7.04
+ },
+ {
+  "w": "es",
+  "start": 7.12,
+  "end": 7.2
+ },
+ {
+  "w": "teh",
+  "start": 7.24,
+  "end": 7.36
+ },
+ {
+  "w": "pertama,",
+  "start": 7.48,
+  "end": 8.16
+ },
+ {
+  "w": "mahal",
+  "start": 8.24,
+  "end": 8.56
+ },
+ {
+  "w": "pun",
+  "start": 8.64,
+  "end": 8.72
+ },
+ {
+  "w": "rela.",
+  "start": 8.88,
+  "end": 9.68
+ },
+ {
+  "w": "Gelas",
+  "start": 9.76,
+  "end": 10.0
+ },
+ {
+  "w": "kedua,",
+  "start": 10.12,
+  "end": 10.8
+ },
+ {
+  "w": "masih",
+  "start": 10.92,
+  "end": 11.12
+ },
+ {
+  "w": "mau,",
+  "start": 11.24,
+  "end": 11.76
+ },
+ {
+  "w": "tapi",
+  "start": 11.8,
+  "end": 12.16
+ },
+ {
+  "w": "ngga",
+  "start": 12.24,
+  "end": 12.4
+ },
+ {
+  "w": "serela",
+  "start": 12.48,
+  "end": 12.8
+ },
+ {
+  "w": "tadi,",
+  "start": 13.013,
+  "end": 13.467
+ },
+ {
+  "w": "karena",
+  "start": 13.493,
+  "end": 13.76
+ },
+ {
+  "w": "hausnya",
+  "start": 13.92,
+  "end": 14.16
+ },
+ {
+  "w": "udah",
+  "start": 14.2,
+  "end": 14.32
+ },
+ {
+  "w": "berkurang.",
+  "start": 14.4,
+  "end": 15.4
+ },
+ {
+  "w": "Gelas",
+  "start": 15.44,
+  "end": 15.68
+ },
+ {
+  "w": "ketiga,",
+  "start": 15.8,
+  "end": 16.693
+ },
+ {
+  "w": "hausnya",
+  "start": 16.827,
+  "end": 17.12
+ },
+ {
+  "w": "hampir",
+  "start": 17.2,
+  "end": 17.6
+ },
+ {
+  "w": "hilang.",
+  "start": 17.72,
+  "end": 18.427
+ },
+ {
+  "w": "Gelas",
+  "start": 18.453,
+  "end": 18.72
+ },
+ {
+  "w": "keempat,",
+  "start": 18.76,
+  "end": 19.58
+ },
+ {
+  "w": "dibayar",
+  "start": 19.64,
+  "end": 20.0
+ },
+ {
+  "w": "pun",
+  "start": 20.08,
+  "end": 20.16
+ },
+ {
+  "w": "ngga",
+  "start": 20.2,
+  "end": 20.32
+ },
+ {
+  "w": "mau,",
+  "start": 20.4,
+  "end": 20.987
+ },
+ {
+  "w": "karena",
+  "start": 21.013,
+  "end": 21.2
+ },
+ {
+  "w": "kebutuhannya",
+  "start": 21.28,
+  "end": 21.92
+ },
+ {
+  "w": "udah",
+  "start": 22.0,
+  "end": 22.16
+ },
+ {
+  "w": "terpenuhi",
+  "start": 22.24,
+  "end": 22.72
+ },
+ {
+  "w": "di",
+  "start": 22.8,
+  "end": 22.84
+ },
+ {
+  "w": "gelas-gelas",
+  "start": 22.88,
+  "end": 23.36
+ },
+ {
+  "w": "awal.",
+  "start": 23.44,
+  "end": 24.28
+ },
+ {
+  "w": "Jadi",
+  "start": 24.32,
+  "end": 24.88
+ },
+ {
+  "w": "yang",
+  "start": 25.0,
+  "end": 25.12
+ },
+ {
+  "w": "berubah",
+  "start": 25.2,
+  "end": 25.6
+ },
+ {
+  "w": "bukan",
+  "start": 25.68,
+  "end": 25.84
+ },
+ {
+  "w": "es",
+  "start": 25.92,
+  "end": 26.0
+ },
+ {
+  "w": "tehnya,",
+  "start": 26.08,
+  "end": 26.827
+ },
+ {
+  "w": "tapi",
+  "start": 26.853,
+  "end": 27.28
+ },
+ {
+  "w": "kebutuhan",
+  "start": 27.36,
+  "end": 27.84
+ },
+ {
+  "w": "kita.",
+  "start": 27.88,
+  "end": 28.68
+ },
+ {
+  "w": "Makanya",
+  "start": 28.72,
+  "end": 29.36
+ },
+ {
+  "w": "pembeli",
+  "start": 29.4,
+  "end": 29.84
+ },
+ {
+  "w": "paling",
+  "start": 29.88,
+  "end": 30.08
+ },
+ {
+  "w": "rela",
+  "start": 30.16,
+  "end": 30.48
+ },
+ {
+  "w": "bayar",
+  "start": 30.56,
+  "end": 30.8
+ },
+ {
+  "w": "di",
+  "start": 30.88,
+  "end": 30.96
+ },
+ {
+  "w": "awal,",
+  "start": 31.04,
+  "end": 31.72
+ },
+ {
+  "w": "waktu",
+  "start": 31.76,
+  "end": 32.0
+ },
+ {
+  "w": "rasa",
+  "start": 32.08,
+  "end": 32.32
+ },
+ {
+  "w": "butuhnya",
+  "start": 32.44,
+  "end": 32.88
+ },
+ {
+  "w": "paling",
+  "start": 32.92,
+  "end": 33.2
+ },
+ {
+  "w": "besar.",
+  "start": 33.32,
+  "end": 34.08
+ }
+]

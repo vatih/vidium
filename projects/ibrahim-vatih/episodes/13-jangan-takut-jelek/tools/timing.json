@@ -1,0 +1,2182 @@
+{
+ "total": 166.13,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Banyak yang ngga jadi mulai, bukan karena ngga bisa. Tapi karena takut hasilnya jelek. Yang udah pernah berhasil pun sama. Takut karya berikutnya ngga sebagus yang kemarin. Akhirnya ditunda, dipoles terus, nunggu sempurna. Padahal, orang yang karyanya udah dikenal banyak orang punya prinsip yang kebalikannya. Jangan takut jelek.",
+   "start": 0.15,
+   "end": 19.424,
+   "words": [
+    {
+     "w": "Banyak",
+     "start": 0.15,
+     "end": 0.483
+    },
+    {
+     "w": "yang",
+     "start": 0.55,
+     "end": 0.617
+    },
+    {
+     "w": "ngga",
+     "start": 0.65,
+     "end": 0.717
+    },
+    {
+     "w": "jadi",
+     "start": 0.75,
+     "end": 0.95
+    },
+    {
+     "w": "mulai,",
+     "start": 1.05,
+     "end": 1.683
+    },
+    {
+     "w": "bukan",
+     "start": 1.75,
+     "end": 1.95
+    },
+    {
+     "w": "karena",
+     "start": 2.017,
+     "end": 2.15
+    },
+    {
+     "w": "ngga",
+     "start": 2.217,
+     "end": 2.283
+    },
+    {
+     "w": "bisa.",
+     "start": 2.35,
+     "end": 2.95
+    },
+    {
+     "w": "Tapi",
+     "start": 3.15,
+     "end": 3.55
+    },
+    {
+     "w": "karena",
+     "start": 3.617,
+     "end": 3.817
+    },
+    {
+     "w": "takut",
+     "start": 3.883,
+     "end": 4.15
+    },
+    {
+     "w": "hasilnya",
+     "start": 4.217,
+     "end": 4.483
+    },
+    {
+     "w": "jelek.",
+     "start": 4.55,
+     "end": 5.15
+    },
+    {
+     "w": "Yang",
+     "start": 5.35,
+     "end": 5.483
+    },
+    {
+     "w": "udah",
+     "start": 5.55,
+     "end": 5.683
+    },
+    {
+     "w": "pernah",
+     "start": 5.75,
+     "end": 5.883
+    },
+    {
+     "w": "berhasil",
+     "start": 5.95,
+     "end": 6.283
+    },
+    {
+     "w": "pun",
+     "start": 6.35,
+     "end": 6.483
+    },
+    {
+     "w": "sama.",
+     "start": 6.517,
+     "end": 7.083
+    },
+    {
+     "w": "Takut",
+     "start": 7.283,
+     "end": 7.617
+    },
+    {
+     "w": "karya",
+     "start": 7.683,
+     "end": 7.883
+    },
+    {
+     "w": "berikutnya",
+     "start": 7.95,
+     "end": 8.35
+    },
+    {
+     "w": "ngga",
+     "start": 8.417,
+     "end": 8.517
+    },
+    {
+     "w": "sebagus",
+     "start": 8.55,
+     "end": 8.883
+    },
+    {
+     "w": "yang",
+     "start": 8.95,
+     "end": 9.017
+    },
+    {
+     "w": "kemarin.",
+     "start": 9.061,
+     "end": 9.683
+    },
+    {
+     "w": "Akhirnya",
+     "start": 9.883,
+     "end": 10.417
+    },
+    {
+     "w": "ditunda,",
+     "start": 10.55,
+     "end": 11.35
+    },
+    {
+     "w": "dipoles",
+     "start": 11.383,
+     "end": 11.75
+    },
+    {
+     "w": "terus,",
+     "start": 11.817,
+     "end": 12.35
+    },
+    {
+     "w": "nunggu",
+     "start": 12.483,
+     "end": 12.75
+    },
+    {
+     "w": "sempurna.",
+     "start": 12.817,
+     "end": 13.283
+    },
+    {
+     "w": "Padahal,",
+     "start": 13.683,
+     "end": 14.383
+    },
+    {
+     "w": "orang",
+     "start": 14.55,
+     "end": 14.75
+    },
+    {
+     "w": "yang",
+     "start": 14.817,
+     "end": 14.883
+    },
+    {
+     "w": "karyanya",
+     "start": 14.95,
+     "end": 15.283
+    },
+    {
+     "w": "udah",
+     "start": 15.35,
+     "end": 15.483
+    },
+    {
+     "w": "dikenal",
+     "start": 15.55,
+     "end": 15.75
+    },
+    {
+     "w": "banyak",
+     "start": 15.817,
+     "end": 16.017
+    },
+    {
+     "w": "orang",
+     "start": 16.083,
+     "end": 16.35
+    },
+    {
+     "w": "punya",
+     "start": 16.483,
+     "end": 16.683
+    },
+    {
+     "w": "prinsip",
+     "start": 16.75,
+     "end": 17.083
+    },
+    {
+     "w": "yang",
+     "start": 17.117,
+     "end": 17.15
+    },
+    {
+     "w": "kebalikannya.",
+     "start": 17.217,
+     "end": 17.983
+    },
+    {
+     "w": "Jangan",
+     "start": 18.217,
+     "end": 18.55
+    },
+    {
+     "w": "takut",
+     "start": 18.617,
+     "end": 18.817
+    },
+    {
+     "w": "jelek.",
+     "start": 18.883,
+     "end": 19.417
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Raditya Dika pernah cerita di sebuah obrolan podcast. Tiap bikin materi stand-up baru, dia udah tahu latihan pertamanya pasti jelek. Jadi dia ngga panik. Dia malah nikmatin, sambil nyari jeleknya di mana. Guru nulisnya dulu juga selalu bilang, hasil pertama pasti biasa aja, nanti kita perbaiki di putaran kedua.",
+   "start": 19.874,
+   "end": 38.01,
+   "words": [
+    {
+     "w": "Raditya",
+     "start": 19.874,
+     "end": 20.207
+    },
+    {
+     "w": "Dika",
+     "start": 20.274,
+     "end": 20.541
+    },
+    {
+     "w": "pernah",
+     "start": 20.607,
+     "end": 20.807
+    },
+    {
+     "w": "cerita",
+     "start": 20.874,
+     "end": 21.207
+    },
+    {
+     "w": "di",
+     "start": 21.241,
+     "end": 21.274
+    },
+    {
+     "w": "sebuah",
+     "start": 21.341,
+     "end": 21.607
+    },
+    {
+     "w": "obrolan",
+     "start": 21.674,
+     "end": 22.007
+    },
+    {
+     "w": "podcast.",
+     "start": 22.107,
+     "end": 22.907
+    },
+    {
+     "w": "Tiap",
+     "start": 22.941,
+     "end": 23.141
+    },
+    {
+     "w": "bikin",
+     "start": 23.174,
+     "end": 23.341
+    },
+    {
+     "w": "materi",
+     "start": 23.407,
+     "end": 23.674
+    },
+    {
+     "w": "stand-up",
+     "start": 23.741,
+     "end": 24.007
+    },
+    {
+     "w": "baru,",
+     "start": 24.074,
+     "end": 24.707
+    },
+    {
+     "w": "dia",
+     "start": 24.741,
+     "end": 24.874
+    },
+    {
+     "w": "udah",
+     "start": 24.941,
+     "end": 25.141
+    },
+    {
+     "w": "tahu",
+     "start": 25.174,
+     "end": 25.341
+    },
+    {
+     "w": "latihan",
+     "start": 25.407,
+     "end": 25.674
+    },
+    {
+     "w": "pertamanya",
+     "start": 25.741,
+     "end": 26.274
+    },
+    {
+     "w": "pasti",
+     "start": 26.407,
+     "end": 26.607
+    },
+    {
+     "w": "jelek.",
+     "start": 26.674,
+     "end": 27.307
+    },
+    {
+     "w": "Jadi",
+     "start": 27.341,
+     "end": 27.741
+    },
+    {
+     "w": "dia",
+     "start": 27.807,
+     "end": 27.874
+    },
+    {
+     "w": "ngga",
+     "start": 27.941,
+     "end": 28.074
+    },
+    {
+     "w": "panik.",
+     "start": 28.174,
+     "end": 28.774
+    },
+    {
+     "w": "Dia",
+     "start": 28.807,
+     "end": 28.941
+    },
+    {
+     "w": "malah",
+     "start": 29.007,
+     "end": 29.141
+    },
+    {
+     "w": "nikmatin,",
+     "start": 29.207,
+     "end": 29.907
+    },
+    {
+     "w": "sambil",
+     "start": 29.941,
+     "end": 30.207
+    },
+    {
+     "w": "nyari",
+     "start": 30.274,
+     "end": 30.474
+    },
+    {
+     "w": "jeleknya",
+     "start": 30.541,
+     "end": 30.807
+    },
+    {
+     "w": "di",
+     "start": 30.874,
+     "end": 30.941
+    },
+    {
+     "w": "mana.",
+     "start": 31.341,
+     "end": 31.774
+    },
+    {
+     "w": "Guru",
+     "start": 31.807,
+     "end": 31.941
+    },
+    {
+     "w": "nulisnya",
+     "start": 32.007,
+     "end": 32.341
+    },
+    {
+     "w": "dulu",
+     "start": 32.374,
+     "end": 32.541
+    },
+    {
+     "w": "juga",
+     "start": 32.607,
+     "end": 32.741
+    },
+    {
+     "w": "selalu",
+     "start": 32.807,
+     "end": 33.007
+    },
+    {
+     "w": "bilang,",
+     "start": 33.074,
+     "end": 33.707
+    },
+    {
+     "w": "hasil",
+     "start": 33.741,
+     "end": 34.007
+    },
+    {
+     "w": "pertama",
+     "start": 34.107,
+     "end": 34.607
+    },
+    {
+     "w": "pasti",
+     "start": 34.674,
+     "end": 35.007
+    },
+    {
+     "w": "biasa",
+     "start": 35.107,
+     "end": 35.274
+    },
+    {
+     "w": "aja,",
+     "start": 35.341,
+     "end": 35.907
+    },
+    {
+     "w": "nanti",
+     "start": 35.941,
+     "end": 36.274
+    },
+    {
+     "w": "kita",
+     "start": 36.307,
+     "end": 36.474
+    },
+    {
+     "w": "perbaiki",
+     "start": 36.541,
+     "end": 36.874
+    },
+    {
+     "w": "di",
+     "start": 36.907,
+     "end": 36.941
+    },
+    {
+     "w": "putaran",
+     "start": 37.007,
+     "end": 37.274
+    },
+    {
+     "w": "kedua.",
+     "start": 37.341,
+     "end": 38.074
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Masalahnya, skill itu kayak menjahit. Makin sering dilakuin, makin terampil. Ngga ada orang yang jago jahit dari tusukan pertama. Kalo kita nunggu bagus dulu baru mulai, kita ngga pernah dapet jam terbangnya. Cara jadi komika itu ya naik panggung. Cara bikin produk bagus ya bikin produk jelek dulu.",
+   "start": 38.41,
+   "end": 55.413,
+   "words": [
+    {
+     "w": "Masalahnya,",
+     "start": 38.41,
+     "end": 39.344
+    },
+    {
+     "w": "skill",
+     "start": 39.477,
+     "end": 39.61
+    },
+    {
+     "w": "itu",
+     "start": 39.677,
+     "end": 39.877
+    },
+    {
+     "w": "kayak",
+     "start": 39.921,
+     "end": 40.077
+    },
+    {
+     "w": "menjahit.",
+     "start": 40.177,
+     "end": 41.01
+    },
+    {
+     "w": "Makin",
+     "start": 41.044,
+     "end": 41.277
+    },
+    {
+     "w": "sering",
+     "start": 41.344,
+     "end": 41.477
+    },
+    {
+     "w": "dilakuin,",
+     "start": 41.521,
+     "end": 42.21
+    },
+    {
+     "w": "makin",
+     "start": 42.244,
+     "end": 42.41
+    },
+    {
+     "w": "terampil.",
+     "start": 42.477,
+     "end": 43.41
+    },
+    {
+     "w": "Ngga",
+     "start": 43.444,
+     "end": 43.544
+    },
+    {
+     "w": "ada",
+     "start": 43.61,
+     "end": 43.81
+    },
+    {
+     "w": "orang",
+     "start": 43.877,
+     "end": 44.01
+    },
+    {
+     "w": "yang",
+     "start": 44.077,
+     "end": 44.21
+    },
+    {
+     "w": "jago",
+     "start": 44.244,
+     "end": 44.477
+    },
+    {
+     "w": "jahit",
+     "start": 44.577,
+     "end": 44.744
+    },
+    {
+     "w": "dari",
+     "start": 44.81,
+     "end": 44.944
+    },
+    {
+     "w": "tusukan",
+     "start": 44.988,
+     "end": 45.277
+    },
+    {
+     "w": "pertama.",
+     "start": 45.377,
+     "end": 46.21
+    },
+    {
+     "w": "Kalo",
+     "start": 46.277,
+     "end": 46.41
+    },
+    {
+     "w": "kita",
+     "start": 46.477,
+     "end": 46.677
+    },
+    {
+     "w": "nunggu",
+     "start": 46.744,
+     "end": 46.944
+    },
+    {
+     "w": "bagus",
+     "start": 47.01,
+     "end": 47.21
+    },
+    {
+     "w": "dulu",
+     "start": 47.277,
+     "end": 47.477
+    },
+    {
+     "w": "baru",
+     "start": 47.577,
+     "end": 47.677
+    },
+    {
+     "w": "mulai,",
+     "start": 47.777,
+     "end": 48.377
+    },
+    {
+     "w": "kita",
+     "start": 48.41,
+     "end": 48.477
+    },
+    {
+     "w": "ngga",
+     "start": 48.544,
+     "end": 48.677
+    },
+    {
+     "w": "pernah",
+     "start": 48.777,
+     "end": 49.01
+    },
+    {
+     "w": "dapet",
+     "start": 49.077,
+     "end": 49.21
+    },
+    {
+     "w": "jam",
+     "start": 49.277,
+     "end": 49.344
+    },
+    {
+     "w": "terbangnya.",
+     "start": 49.444,
+     "end": 50.31
+    },
+    {
+     "w": "Cara",
+     "start": 50.344,
+     "end": 50.544
+    },
+    {
+     "w": "jadi",
+     "start": 50.644,
+     "end": 50.744
+    },
+    {
+     "w": "komika",
+     "start": 50.81,
+     "end": 51.077
+    },
+    {
+     "w": "itu",
+     "start": 51.21,
+     "end": 51.344
+    },
+    {
+     "w": "ya",
+     "start": 51.377,
+     "end": 51.41
+    },
+    {
+     "w": "naik",
+     "start": 51.477,
+     "end": 51.677
+    },
+    {
+     "w": "panggung.",
+     "start": 51.71,
+     "end": 52.51
+    },
+    {
+     "w": "Cara",
+     "start": 52.544,
+     "end": 52.677
+    },
+    {
+     "w": "bikin",
+     "start": 52.744,
+     "end": 52.944
+    },
+    {
+     "w": "produk",
+     "start": 53.077,
+     "end": 53.21
+    },
+    {
+     "w": "bagus",
+     "start": 53.344,
+     "end": 53.81
+    },
+    {
+     "w": "ya",
+     "start": 53.844,
+     "end": 53.877
+    },
+    {
+     "w": "bikin",
+     "start": 53.944,
+     "end": 54.144
+    },
+    {
+     "w": "produk",
+     "start": 54.244,
+     "end": 54.344
+    },
+    {
+     "w": "jelek",
+     "start": 54.41,
+     "end": 54.61
+    },
+    {
+     "w": "dulu.",
+     "start": 54.644,
+     "end": 55.477
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Terus gimana sama rasa takutnya? Rasa takut itu justru tanda kita lagi ada di wilayah baru. Kalo semuanya udah gampang, artinya ngga ada yang lagi kita pelajari. Jadi takut itu bukan sinyal buat berhenti. Itu energi, karena ada tantangan yang lagi kita hadapi.",
+   "start": 55.913,
+   "end": 71.782,
+   "words": [
+    {
+     "w": "Terus",
+     "start": 55.913,
+     "end": 56.18
+    },
+    {
+     "w": "gimana",
+     "start": 56.38,
+     "end": 56.713
+    },
+    {
+     "w": "sama",
+     "start": 56.746,
+     "end": 56.913
+    },
+    {
+     "w": "rasa",
+     "start": 56.98,
+     "end": 57.113
+    },
+    {
+     "w": "takutnya?",
+     "start": 57.18,
+     "end": 58.113
+    },
+    {
+     "w": "Rasa",
+     "start": 58.146,
+     "end": 58.313
+    },
+    {
+     "w": "takut",
+     "start": 58.38,
+     "end": 58.58
+    },
+    {
+     "w": "itu",
+     "start": 58.646,
+     "end": 59.046
+    },
+    {
+     "w": "justru",
+     "start": 59.113,
+     "end": 59.446
+    },
+    {
+     "w": "tanda",
+     "start": 59.513,
+     "end": 59.713
+    },
+    {
+     "w": "kita",
+     "start": 59.78,
+     "end": 60.046
+    },
+    {
+     "w": "lagi",
+     "start": 60.146,
+     "end": 60.313
+    },
+    {
+     "w": "ada",
+     "start": 60.38,
+     "end": 60.58
+    },
+    {
+     "w": "di",
+     "start": 60.613,
+     "end": 60.646
+    },
+    {
+     "w": "wilayah",
+     "start": 60.713,
+     "end": 61.046
+    },
+    {
+     "w": "baru.",
+     "start": 61.446,
+     "end": 61.869
+    },
+    {
+     "w": "Kalo",
+     "start": 61.89,
+     "end": 62.046
+    },
+    {
+     "w": "semuanya",
+     "start": 62.113,
+     "end": 62.446
+    },
+    {
+     "w": "udah",
+     "start": 62.513,
+     "end": 62.646
+    },
+    {
+     "w": "gampang,",
+     "start": 62.713,
+     "end": 63.413
+    },
+    {
+     "w": "artinya",
+     "start": 63.446,
+     "end": 63.98
+    },
+    {
+     "w": "ngga",
+     "start": 64.046,
+     "end": 64.18
+    },
+    {
+     "w": "ada",
+     "start": 64.246,
+     "end": 64.38
+    },
+    {
+     "w": "yang",
+     "start": 64.446,
+     "end": 64.513
+    },
+    {
+     "w": "lagi",
+     "start": 64.58,
+     "end": 64.746
+    },
+    {
+     "w": "kita",
+     "start": 64.78,
+     "end": 64.913
+    },
+    {
+     "w": "pelajari.",
+     "start": 64.98,
+     "end": 65.935
+    },
+    {
+     "w": "Jadi",
+     "start": 65.957,
+     "end": 66.38
+    },
+    {
+     "w": "takut",
+     "start": 66.424,
+     "end": 66.646
+    },
+    {
+     "w": "itu",
+     "start": 66.746,
+     "end": 66.846
+    },
+    {
+     "w": "bukan",
+     "start": 66.88,
+     "end": 67.113
+    },
+    {
+     "w": "sinyal",
+     "start": 67.18,
+     "end": 67.446
+    },
+    {
+     "w": "buat",
+     "start": 67.513,
+     "end": 67.646
+    },
+    {
+     "w": "berhenti.",
+     "start": 67.713,
+     "end": 68.557
+    },
+    {
+     "w": "Itu",
+     "start": 68.602,
+     "end": 68.713
+    },
+    {
+     "w": "energi,",
+     "start": 68.846,
+     "end": 69.469
+    },
+    {
+     "w": "karena",
+     "start": 69.49,
+     "end": 69.646
+    },
+    {
+     "w": "ada",
+     "start": 69.713,
+     "end": 69.846
+    },
+    {
+     "w": "tantangan",
+     "start": 69.98,
+     "end": 70.313
+    },
+    {
+     "w": "yang",
+     "start": 70.38,
+     "end": 70.446
+    },
+    {
+     "w": "lagi",
+     "start": 70.513,
+     "end": 70.669
+    },
+    {
+     "w": "kita",
+     "start": 70.69,
+     "end": 70.846
+    },
+    {
+     "w": "hadapi.",
+     "start": 70.913,
+     "end": 71.846
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Ada satu pertanyaan yang bikin takut itu jadi kecil. Apa hal terburuk kalo ini gagal? Waktu pertama bikin serial Malam Minggu Miko, Radit belum pernah nyutradarain apa pun. Di hari pertama syuting, ditanya mau ambil master shot dulu atau ngga, dia pamit ke WC buat googling istilahnya. Hal terburuknya? Paling ngga dapet kerjaan lagi. Ternyata ngga semenakutkan itu.",
+   "start": 72.182,
+   "end": 94.181,
+   "words": [
+    {
+     "w": "Ada",
+     "start": 72.182,
+     "end": 72.382
+    },
+    {
+     "w": "satu",
+     "start": 72.415,
+     "end": 72.582
+    },
+    {
+     "w": "pertanyaan",
+     "start": 72.682,
+     "end": 73.182
+    },
+    {
+     "w": "yang",
+     "start": 73.249,
+     "end": 73.315
+    },
+    {
+     "w": "bikin",
+     "start": 73.349,
+     "end": 73.582
+    },
+    {
+     "w": "takut",
+     "start": 73.649,
+     "end": 73.849
+    },
+    {
+     "w": "itu",
+     "start": 73.915,
+     "end": 74.115
+    },
+    {
+     "w": "jadi",
+     "start": 74.215,
+     "end": 74.315
+    },
+    {
+     "w": "kecil.",
+     "start": 74.382,
+     "end": 75.082
+    },
+    {
+     "w": "Apa",
+     "start": 75.449,
+     "end": 75.649
+    },
+    {
+     "w": "hal",
+     "start": 75.715,
+     "end": 75.849
+    },
+    {
+     "w": "terburuk",
+     "start": 75.949,
+     "end": 76.315
+    },
+    {
+     "w": "kalo",
+     "start": 76.449,
+     "end": 76.582
+    },
+    {
+     "w": "ini",
+     "start": 76.649,
+     "end": 76.782
+    },
+    {
+     "w": "gagal?",
+     "start": 76.849,
+     "end": 77.249
+    },
+    {
+     "w": "Waktu",
+     "start": 78.049,
+     "end": 78.315
+    },
+    {
+     "w": "pertama",
+     "start": 78.415,
+     "end": 78.649
+    },
+    {
+     "w": "bikin",
+     "start": 78.682,
+     "end": 78.915
+    },
+    {
+     "w": "serial",
+     "start": 78.982,
+     "end": 79.249
+    },
+    {
+     "w": "Malam",
+     "start": 79.315,
+     "end": 79.449
+    },
+    {
+     "w": "Minggu",
+     "start": 79.515,
+     "end": 79.715
+    },
+    {
+     "w": "Miko,",
+     "start": 79.749,
+     "end": 80.449
+    },
+    {
+     "w": "Radit",
+     "start": 80.549,
+     "end": 80.782
+    },
+    {
+     "w": "belum",
+     "start": 80.882,
+     "end": 80.982
+    },
+    {
+     "w": "pernah",
+     "start": 81.082,
+     "end": 81.315
+    },
+    {
+     "w": "nyutradarain",
+     "start": 81.349,
+     "end": 81.915
+    },
+    {
+     "w": "apa",
+     "start": 82.049,
+     "end": 82.182
+    },
+    {
+     "w": "pun.",
+     "start": 82.315,
+     "end": 82.715
+    },
+    {
+     "w": "Di",
+     "start": 82.982,
+     "end": 83.049
+    },
+    {
+     "w": "hari",
+     "start": 83.149,
+     "end": 83.249
+    },
+    {
+     "w": "pertama",
+     "start": 83.315,
+     "end": 83.515
+    },
+    {
+     "w": "syuting,",
+     "start": 83.582,
+     "end": 84.182
+    },
+    {
+     "w": "ditanya",
+     "start": 84.282,
+     "end": 84.649
+    },
+    {
+     "w": "mau",
+     "start": 84.715,
+     "end": 84.849
+    },
+    {
+     "w": "ambil",
+     "start": 84.982,
+     "end": 85.115
+    },
+    {
+     "w": "master",
+     "start": 85.249,
+     "end": 85.382
+    },
+    {
+     "w": "shot",
+     "start": 85.449,
+     "end": 85.582
+    },
+    {
+     "w": "dulu",
+     "start": 85.649,
+     "end": 85.849
+    },
+    {
+     "w": "atau",
+     "start": 85.915,
+     "end": 86.082
+    },
+    {
+     "w": "ngga,",
+     "start": 86.115,
+     "end": 86.715
+    },
+    {
+     "w": "dia",
+     "start": 86.782,
+     "end": 86.915
+    },
+    {
+     "w": "pamit",
+     "start": 86.982,
+     "end": 87.182
+    },
+    {
+     "w": "ke",
+     "start": 87.249,
+     "end": 87.315
+    },
+    {
+     "w": "WC",
+     "start": 87.415,
+     "end": 87.715
+    },
+    {
+     "w": "buat",
+     "start": 87.782,
+     "end": 87.982
+    },
+    {
+     "w": "googling",
+     "start": 88.049,
+     "end": 88.315
+    },
+    {
+     "w": "istilahnya.",
+     "start": 88.415,
+     "end": 88.915
+    },
+    {
+     "w": "Hal",
+     "start": 89.382,
+     "end": 89.515
+    },
+    {
+     "w": "terburuknya?",
+     "start": 89.582,
+     "end": 90.115
+    },
+    {
+     "w": "Paling",
+     "start": 90.515,
+     "end": 90.715
+    },
+    {
+     "w": "ngga",
+     "start": 90.782,
+     "end": 90.915
+    },
+    {
+     "w": "dapet",
+     "start": 91.049,
+     "end": 91.249
+    },
+    {
+     "w": "kerjaan",
+     "start": 91.349,
+     "end": 91.582
+    },
+    {
+     "w": "lagi.",
+     "start": 91.682,
+     "end": 92.149
+    },
+    {
+     "w": "Ternyata",
+     "start": 92.382,
+     "end": 92.849
+    },
+    {
+     "w": "ngga",
+     "start": 93.049,
+     "end": 93.182
+    },
+    {
+     "w": "semenakutkan",
+     "start": 93.249,
+     "end": 93.715
+    },
+    {
+     "w": "itu.",
+     "start": 93.782,
+     "end": 94.182
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Terus kalo karyanya udah keluar dan dibilang jelek? Omongan orang ngga bisa kita atur. Tapi responnya, kita yang nentuin. Bisa sedih dan mikir kita emang ngga bakat. Atau bisa seneng, karena ada yang ngasih tahu, dan kita masih punya kesempatan bikin yang lebih bagus.",
+   "start": 94.681,
+   "end": 110.551,
+   "words": [
+    {
+     "w": "Terus",
+     "start": 94.681,
+     "end": 95.081
+    },
+    {
+     "w": "kalo",
+     "start": 95.214,
+     "end": 95.414
+    },
+    {
+     "w": "karyanya",
+     "start": 95.447,
+     "end": 95.814
+    },
+    {
+     "w": "udah",
+     "start": 95.881,
+     "end": 96.014
+    },
+    {
+     "w": "keluar",
+     "start": 96.114,
+     "end": 96.414
+    },
+    {
+     "w": "dan",
+     "start": 96.481,
+     "end": 96.547
+    },
+    {
+     "w": "dibilang",
+     "start": 96.581,
+     "end": 96.881
+    },
+    {
+     "w": "jelek?",
+     "start": 96.947,
+     "end": 97.881
+    },
+    {
+     "w": "Omongan",
+     "start": 97.947,
+     "end": 98.214
+    },
+    {
+     "w": "orang",
+     "start": 98.281,
+     "end": 98.614
+    },
+    {
+     "w": "ngga",
+     "start": 98.681,
+     "end": 98.814
+    },
+    {
+     "w": "bisa",
+     "start": 98.881,
+     "end": 99.081
+    },
+    {
+     "w": "kita",
+     "start": 99.147,
+     "end": 99.281
+    },
+    {
+     "w": "atur.",
+     "start": 99.347,
+     "end": 100.081
+    },
+    {
+     "w": "Tapi",
+     "start": 100.147,
+     "end": 100.281
+    },
+    {
+     "w": "responnya,",
+     "start": 100.381,
+     "end": 101.114
+    },
+    {
+     "w": "kita",
+     "start": 101.147,
+     "end": 101.347
+    },
+    {
+     "w": "yang",
+     "start": 101.414,
+     "end": 101.481
+    },
+    {
+     "w": "nentuin.",
+     "start": 101.514,
+     "end": 102.436
+    },
+    {
+     "w": "Bisa",
+     "start": 102.458,
+     "end": 102.614
+    },
+    {
+     "w": "sedih",
+     "start": 102.681,
+     "end": 103.147
+    },
+    {
+     "w": "dan",
+     "start": 103.214,
+     "end": 103.281
+    },
+    {
+     "w": "mikir",
+     "start": 103.314,
+     "end": 103.614
+    },
+    {
+     "w": "kita",
+     "start": 103.681,
+     "end": 103.814
+    },
+    {
+     "w": "emang",
+     "start": 103.881,
+     "end": 104.014
+    },
+    {
+     "w": "ngga",
+     "start": 104.047,
+     "end": 104.147
+    },
+    {
+     "w": "bakat.",
+     "start": 104.214,
+     "end": 104.981
+    },
+    {
+     "w": "Atau",
+     "start": 105.014,
+     "end": 105.414
+    },
+    {
+     "w": "bisa",
+     "start": 105.481,
+     "end": 105.614
+    },
+    {
+     "w": "seneng,",
+     "start": 105.714,
+     "end": 106.214
+    },
+    {
+     "w": "karena",
+     "start": 106.281,
+     "end": 106.414
+    },
+    {
+     "w": "ada",
+     "start": 106.481,
+     "end": 106.547
+    },
+    {
+     "w": "yang",
+     "start": 106.581,
+     "end": 106.614
+    },
+    {
+     "w": "ngasih",
+     "start": 106.681,
+     "end": 106.881
+    },
+    {
+     "w": "tahu,",
+     "start": 106.947,
+     "end": 107.514
+    },
+    {
+     "w": "dan",
+     "start": 107.547,
+     "end": 107.681
+    },
+    {
+     "w": "kita",
+     "start": 107.714,
+     "end": 107.881
+    },
+    {
+     "w": "masih",
+     "start": 107.947,
+     "end": 108.147
+    },
+    {
+     "w": "punya",
+     "start": 108.214,
+     "end": 108.347
+    },
+    {
+     "w": "kesempatan",
+     "start": 108.414,
+     "end": 109.014
+    },
+    {
+     "w": "bikin",
+     "start": 109.047,
+     "end": 109.281
+    },
+    {
+     "w": "yang",
+     "start": 109.347,
+     "end": 109.414
+    },
+    {
+     "w": "lebih",
+     "start": 109.447,
+     "end": 109.614
+    },
+    {
+     "w": "bagus.",
+     "start": 109.714,
+     "end": 110.547
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Bahkan, kritik bisa dicari. Radit pernah nyuruh karyawan barunya baca materi stand-up dia, tugasnya cuma satu. Tandain bagian yang ngga lucu. Karyawannya sungkan. Dia bilang, justru itu alasan lo ada di sini. Kalo kita cuma ngumpulin pujian, kita bakal di situ-situ aja.",
+   "start": 110.951,
+   "end": 127.093,
+   "words": [
+    {
+     "w": "Bahkan,",
+     "start": 110.951,
+     "end": 111.551
+    },
+    {
+     "w": "kritik",
+     "start": 111.685,
+     "end": 111.885
+    },
+    {
+     "w": "bisa",
+     "start": 111.951,
+     "end": 112.085
+    },
+    {
+     "w": "dicari.",
+     "start": 112.185,
+     "end": 112.785
+    },
+    {
+     "w": "Radit",
+     "start": 113.018,
+     "end": 113.285
+    },
+    {
+     "w": "pernah",
+     "start": 113.351,
+     "end": 113.551
+    },
+    {
+     "w": "nyuruh",
+     "start": 113.585,
+     "end": 113.818
+    },
+    {
+     "w": "karyawan",
+     "start": 113.929,
+     "end": 114.151
+    },
+    {
+     "w": "barunya",
+     "start": 114.251,
+     "end": 114.618
+    },
+    {
+     "w": "baca",
+     "start": 114.751,
+     "end": 115.018
+    },
+    {
+     "w": "materi",
+     "start": 115.085,
+     "end": 115.351
+    },
+    {
+     "w": "stand-up",
+     "start": 115.451,
+     "end": 115.685
+    },
+    {
+     "w": "dia,",
+     "start": 115.818,
+     "end": 116.285
+    },
+    {
+     "w": "tugasnya",
+     "start": 116.318,
+     "end": 116.751
+    },
+    {
+     "w": "cuma",
+     "start": 116.818,
+     "end": 116.951
+    },
+    {
+     "w": "satu.",
+     "start": 117.018,
+     "end": 117.351
+    },
+    {
+     "w": "Tandain",
+     "start": 117.751,
+     "end": 118.218
+    },
+    {
+     "w": "bagian",
+     "start": 118.318,
+     "end": 118.551
+    },
+    {
+     "w": "yang",
+     "start": 118.618,
+     "end": 118.685
+    },
+    {
+     "w": "ngga",
+     "start": 118.718,
+     "end": 118.818
+    },
+    {
+     "w": "lucu.",
+     "start": 118.885,
+     "end": 119.285
+    },
+    {
+     "w": "Karyawannya",
+     "start": 119.751,
+     "end": 120.218
+    },
+    {
+     "w": "sungkan.",
+     "start": 120.251,
+     "end": 120.951
+    },
+    {
+     "w": "Dia",
+     "start": 121.151,
+     "end": 121.285
+    },
+    {
+     "w": "bilang,",
+     "start": 121.385,
+     "end": 121.685
+    },
+    {
+     "w": "justru",
+     "start": 122.018,
+     "end": 122.351
+    },
+    {
+     "w": "itu",
+     "start": 122.418,
+     "end": 122.685
+    },
+    {
+     "w": "alasan",
+     "start": 122.751,
+     "end": 123.018
+    },
+    {
+     "w": "lo",
+     "start": 123.051,
+     "end": 123.085
+    },
+    {
+     "w": "ada",
+     "start": 123.151,
+     "end": 123.218
+    },
+    {
+     "w": "di",
+     "start": 123.251,
+     "end": 123.285
+    },
+    {
+     "w": "sini.",
+     "start": 123.351,
+     "end": 123.885
+    },
+    {
+     "w": "Kalo",
+     "start": 124.085,
+     "end": 124.285
+    },
+    {
+     "w": "kita",
+     "start": 124.318,
+     "end": 124.485
+    },
+    {
+     "w": "cuma",
+     "start": 124.518,
+     "end": 124.685
+    },
+    {
+     "w": "ngumpulin",
+     "start": 124.718,
+     "end": 125.018
+    },
+    {
+     "w": "pujian,",
+     "start": 125.085,
+     "end": 125.751
+    },
+    {
+     "w": "kita",
+     "start": 125.785,
+     "end": 125.951
+    },
+    {
+     "w": "bakal",
+     "start": 126.018,
+     "end": 126.151
+    },
+    {
+     "w": "di",
+     "start": 126.218,
+     "end": 126.251
+    },
+    {
+     "w": "situ-situ",
+     "start": 126.285,
+     "end": 126.618
+    },
+    {
+     "w": "aja.",
+     "start": 126.685,
+     "end": 127.085
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Buat pelaku usaha, praktiknya bisa dimulai dari empat hal. Satu, rilis versi satu. Menu baru, konten, atau produk, keluarin dulu dalam bentuk kecil. Dua, sebelum mulai, tanya hal terburuknya apa. Tiga, cari satu orang yang berani bilang jelek, terus dengerin. Empat, nabung ide tiap hari. Radit bisa nulis cepat karena tiap hari nulis, jadi tabungan idenya udah numpuk waktu dibutuhin.",
+   "start": 127.593,
+   "end": 152.663,
+   "words": [
+    {
+     "w": "Buat",
+     "start": 127.593,
+     "end": 127.793
+    },
+    {
+     "w": "pelaku",
+     "start": 127.86,
+     "end": 128.06
+    },
+    {
+     "w": "usaha,",
+     "start": 128.127,
+     "end": 128.793
+    },
+    {
+     "w": "praktiknya",
+     "start": 128.827,
+     "end": 129.26
+    },
+    {
+     "w": "bisa",
+     "start": 129.327,
+     "end": 129.46
+    },
+    {
+     "w": "dimulai",
+     "start": 129.527,
+     "end": 129.86
+    },
+    {
+     "w": "dari",
+     "start": 129.927,
+     "end": 130.06
+    },
+    {
+     "w": "empat",
+     "start": 130.127,
+     "end": 130.327
+    },
+    {
+     "w": "hal.",
+     "start": 130.393,
+     "end": 131.26
+    },
+    {
+     "w": "Satu,",
+     "start": 131.36,
+     "end": 131.993
+    },
+    {
+     "w": "rilis",
+     "start": 132.06,
+     "end": 132.393
+    },
+    {
+     "w": "versi",
+     "start": 132.46,
+     "end": 132.693
+    },
+    {
+     "w": "satu.",
+     "start": 132.727,
+     "end": 133.527
+    },
+    {
+     "w": "Menu",
+     "start": 133.627,
+     "end": 133.727
+    },
+    {
+     "w": "baru,",
+     "start": 133.793,
+     "end": 134.393
+    },
+    {
+     "w": "konten,",
+     "start": 134.527,
+     "end": 134.993
+    },
+    {
+     "w": "atau",
+     "start": 135.06,
+     "end": 135.193
+    },
+    {
+     "w": "produk,",
+     "start": 135.26,
+     "end": 135.86
+    },
+    {
+     "w": "keluarin",
+     "start": 135.927,
+     "end": 136.193
+    },
+    {
+     "w": "dulu",
+     "start": 136.26,
+     "end": 136.46
+    },
+    {
+     "w": "dalam",
+     "start": 136.527,
+     "end": 136.66
+    },
+    {
+     "w": "bentuk",
+     "start": 136.727,
+     "end": 136.893
+    },
+    {
+     "w": "kecil.",
+     "start": 136.927,
+     "end": 137.793
+    },
+    {
+     "w": "Dua,",
+     "start": 137.827,
+     "end": 138.46
+    },
+    {
+     "w": "sebelum",
+     "start": 138.527,
+     "end": 138.793
+    },
+    {
+     "w": "mulai,",
+     "start": 138.893,
+     "end": 139.393
+    },
+    {
+     "w": "tanya",
+     "start": 139.46,
+     "end": 139.727
+    },
+    {
+     "w": "hal",
+     "start": 139.793,
+     "end": 139.927
+    },
+    {
+     "w": "terburuknya",
+     "start": 139.993,
+     "end": 140.527
+    },
+    {
+     "w": "apa.",
+     "start": 140.593,
+     "end": 141.327
+    },
+    {
+     "w": "Tiga,",
+     "start": 141.36,
+     "end": 141.993
+    },
+    {
+     "w": "cari",
+     "start": 142.06,
+     "end": 142.26
+    },
+    {
+     "w": "satu",
+     "start": 142.327,
+     "end": 142.527
+    },
+    {
+     "w": "orang",
+     "start": 142.66,
+     "end": 142.793
+    },
+    {
+     "w": "yang",
+     "start": 142.86,
+     "end": 142.927
+    },
+    {
+     "w": "berani",
+     "start": 142.993,
+     "end": 143.327
+    },
+    {
+     "w": "bilang",
+     "start": 143.393,
+     "end": 143.527
+    },
+    {
+     "w": "jelek,",
+     "start": 143.593,
+     "end": 144.06
+    },
+    {
+     "w": "terus",
+     "start": 144.127,
+     "end": 144.327
+    },
+    {
+     "w": "dengerin.",
+     "start": 144.36,
+     "end": 145.193
+    },
+    {
+     "w": "Empat,",
+     "start": 145.26,
+     "end": 145.793
+    },
+    {
+     "w": "nabung",
+     "start": 145.827,
+     "end": 146.193
+    },
+    {
+     "w": "ide",
+     "start": 146.327,
+     "end": 146.46
+    },
+    {
+     "w": "tiap",
+     "start": 146.527,
+     "end": 146.727
+    },
+    {
+     "w": "hari.",
+     "start": 147.093,
+     "end": 147.527
+    },
+    {
+     "w": "Radit",
+     "start": 147.593,
+     "end": 147.727
+    },
+    {
+     "w": "bisa",
+     "start": 147.793,
+     "end": 147.927
+    },
+    {
+     "w": "nulis",
+     "start": 147.96,
+     "end": 148.193
+    },
+    {
+     "w": "cepat",
+     "start": 148.26,
+     "end": 148.66
+    },
+    {
+     "w": "karena",
+     "start": 148.727,
+     "end": 148.86
+    },
+    {
+     "w": "tiap",
+     "start": 148.927,
+     "end": 149.127
+    },
+    {
+     "w": "hari",
+     "start": 149.193,
+     "end": 149.26
+    },
+    {
+     "w": "nulis,",
+     "start": 149.327,
+     "end": 149.96
+    },
+    {
+     "w": "jadi",
+     "start": 149.993,
+     "end": 150.193
+    },
+    {
+     "w": "tabungan",
+     "start": 150.26,
+     "end": 150.593
+    },
+    {
+     "w": "idenya",
+     "start": 150.727,
+     "end": 150.993
+    },
+    {
+     "w": "udah",
+     "start": 151.06,
+     "end": 151.193
+    },
+    {
+     "w": "numpuk",
+     "start": 151.26,
+     "end": 151.593
+    },
+    {
+     "w": "waktu",
+     "start": 151.66,
+     "end": 151.793
+    },
+    {
+     "w": "dibutuhin.",
+     "start": 151.837,
+     "end": 152.727
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Menurut saya, karya yang bagus itu bukan yang langsung jadi. Tapi yang berani jelek duluan, terus diperbaiki berkali-kali. Jadi, versi satu apa yang udah lama kamu tunda? Semoga bermanfaat.",
+   "start": 153.263,
+   "end": 164.732,
+   "words": [
+    {
+     "w": "Menurut",
+     "start": 153.263,
+     "end": 153.53
+    },
+    {
+     "w": "saya,",
+     "start": 153.596,
+     "end": 154.196
+    },
+    {
+     "w": "karya",
+     "start": 154.263,
+     "end": 154.53
+    },
+    {
+     "w": "yang",
+     "start": 154.596,
+     "end": 154.663
+    },
+    {
+     "w": "bagus",
+     "start": 154.73,
+     "end": 154.93
+    },
+    {
+     "w": "itu",
+     "start": 154.996,
+     "end": 155.263
+    },
+    {
+     "w": "bukan",
+     "start": 155.296,
+     "end": 155.53
+    },
+    {
+     "w": "yang",
+     "start": 155.596,
+     "end": 155.663
+    },
+    {
+     "w": "langsung",
+     "start": 155.73,
+     "end": 155.93
+    },
+    {
+     "w": "jadi.",
+     "start": 156.13,
+     "end": 156.73
+    },
+    {
+     "w": "Tapi",
+     "start": 156.863,
+     "end": 157.13
+    },
+    {
+     "w": "yang",
+     "start": 157.33,
+     "end": 157.463
+    },
+    {
+     "w": "berani",
+     "start": 157.563,
+     "end": 157.863
+    },
+    {
+     "w": "jelek",
+     "start": 157.93,
+     "end": 158.13
+    },
+    {
+     "w": "duluan,",
+     "start": 158.174,
+     "end": 158.73
+    },
+    {
+     "w": "terus",
+     "start": 158.83,
+     "end": 159.063
+    },
+    {
+     "w": "diperbaiki",
+     "start": 159.13,
+     "end": 159.73
+    },
+    {
+     "w": "berkali-kali.",
+     "start": 159.796,
+     "end": 160.73
+    },
+    {
+     "w": "Jadi,",
+     "start": 160.763,
+     "end": 161.33
+    },
+    {
+     "w": "versi",
+     "start": 161.43,
+     "end": 161.596
+    },
+    {
+     "w": "satu",
+     "start": 161.663,
+     "end": 161.863
+    },
+    {
+     "w": "apa",
+     "start": 161.93,
+     "end": 162.196
+    },
+    {
+     "w": "yang",
+     "start": 162.263,
+     "end": 162.33
+    },
+    {
+     "w": "udah",
+     "start": 162.396,
+     "end": 162.496
+    },
+    {
+     "w": "lama",
+     "start": 162.53,
+     "end": 162.73
+    },
+    {
+     "w": "kamu",
+     "start": 162.796,
+     "end": 162.93
+    },
+    {
+     "w": "tunda?",
+     "start": 162.963,
+     "end": 163.663
+    },
+    {
+     "w": "Semoga",
+     "start": 163.763,
+     "end": 163.996
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 164.13,
+     "end": 164.796
+    }
+   ]
+  }
+ ]
+}

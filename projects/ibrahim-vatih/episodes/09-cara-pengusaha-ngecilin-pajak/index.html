@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #e9dfc3; }
+      #root { position: relative; width: 100%; height: 100%; background: #e9dfc3; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-7hka" id="root" data-composition-id="main" data-start="0" data-duration="290.5" data-width="1080" data-height="1920">
+      <div data-hf-id="hf-c9g1" id="board" class="clip" data-composition-id="board" data-composition-src="compositions/board.html" data-start="0" data-duration="290.5" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <audio data-hf-id="hf-0tu8" id="vo" data-start="0" data-duration="290.5" data-track-index="10" data-volume="1" src="assets/voice/vo.wav"></audio>
+      <audio data-hf-id="hf-tt0y" id="sfx-1" data-start="0.25" data-duration="1.0" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-7pkc" id="sfx-2" data-start="1.02" data-duration="0.4" data-track-index="13" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-c54v" id="sfx-3" data-start="2.82" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-ailu" id="sfx-4" data-start="5.22" data-duration="1.0" data-track-index="12" data-volume="0.3" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-s9b5" id="sfx-5" data-start="8.75" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-499n" id="sfx-6" data-start="10.68" data-duration="1.62" data-track-index="12" data-volume="0.16" src="assets/sfx/error.mp3"></audio>
+      <audio data-hf-id="hf-l8zj" id="sfx-7" data-start="11.62" data-duration="0.72" data-track-index="13" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-nh0r" id="sfx-8" data-start="13.31" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-aroo" id="sfx-9" data-start="13.86" data-duration="0.9" data-track-index="13" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-j2fw" id="sfx-10" data-start="16.66" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-4qu7" id="sfx-11" data-start="18.86" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-lcsz" id="sfx-12" data-start="20.62" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-j8jk" id="sfx-13" data-start="25.72" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-vpnz" id="sfx-14" data-start="28.19" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-sf76" id="sfx-15" data-start="31.99" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-mgnd" id="sfx-16" data-start="33.51" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh.mp3"></audio>
+      <audio data-hf-id="hf-r3xr" id="sfx-17" data-start="36.04" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-zwiw" id="sfx-18" data-start="38.71" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-1env" id="sfx-19" data-start="42.31" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-lude" id="sfx-20" data-start="44.24" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-wi1i" id="sfx-21" data-start="45.64" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-yjfx" id="sfx-22" data-start="49.31" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-heyv" id="sfx-23" data-start="50.21" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-ypnk" id="sfx-24" data-start="50.81" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-l0ib" id="sfx-25" data-start="51.51" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-j7xb" id="sfx-26" data-start="52.27" data-duration="1.8" data-track-index="12" data-volume="0.3" src="assets/sfx/cha-ching-cut.mp3"></audio>
+      <audio data-hf-id="hf-thbi" id="sfx-27" data-start="55.97" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-ycqq" id="sfx-28" data-start="57.98" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-ekz9" id="sfx-29" data-start="58.53" data-duration="0.9" data-track-index="13" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-h3nt" id="sfx-30" data-start="60.2" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-yo38" id="sfx-31" data-start="65.13" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-iz0j" id="sfx-32" data-start="66.73" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-bhnp" id="sfx-33" data-start="69.66" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-sbzd" id="sfx-34" data-start="73.59" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-794b" id="sfx-35" data-start="75.73" data-duration="1.8" data-track-index="12" data-volume="0.3" src="assets/sfx/cha-ching-cut.mp3"></audio>
+      <audio data-hf-id="hf-gf6d" id="sfx-36" data-start="77.83" data-duration="1.0" data-track-index="12" data-volume="0.3" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-ofye" id="sfx-37" data-start="80.61" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-mc64" id="sfx-38" data-start="81.16" data-duration="0.9" data-track-index="13" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-36py" id="sfx-39" data-start="85.03" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-to1s" id="sfx-40" data-start="90.76" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-5dcq" id="sfx-41" data-start="92.13" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-t6fz" id="sfx-42" data-start="93.3" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-yach" id="sfx-43" data-start="94.03" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-f4kt" id="sfx-44" data-start="94.8" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-kjei" id="sfx-45" data-start="95.96" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-m0an" id="sfx-46" data-start="97.5" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-kcyc" id="sfx-47" data-start="100.2" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-t67h" id="sfx-48" data-start="102.59" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-f450" id="sfx-49" data-start="103.43" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-djbp" id="sfx-50" data-start="105.4" data-duration="1.62" data-track-index="12" data-volume="0.18" src="assets/sfx/error.mp3"></audio>
+      <audio data-hf-id="hf-sl1r" id="sfx-51" data-start="105.92" data-duration="0.57" data-track-index="13" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-1w05" id="sfx-52" data-start="106.47" data-duration="0.9" data-track-index="14" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-zdg5" id="sfx-53" data-start="109.03" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-jz5j" id="sfx-54" data-start="113.47" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-jodb" id="sfx-55" data-start="119.73" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-ffoz" id="sfx-56" data-start="124.0" data-duration="1.5" data-track-index="12" data-volume="0.3" src="assets/sfx/chime.mp3"></audio>
+      <audio data-hf-id="hf-xho7" id="sfx-57" data-start="126.46" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh.mp3"></audio>
+      <audio data-hf-id="hf-w7pq" id="sfx-58" data-start="130.16" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-l3a7" id="sfx-59" data-start="131.53" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-pmt8" id="sfx-60" data-start="132.6" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-8nla" id="sfx-61" data-start="134.4" data-duration="0.6" data-track-index="12" data-volume="0.2" src="assets/sfx/glitch-1.mp3"></audio>
+      <audio data-hf-id="hf-2w9p" id="sfx-62" data-start="137.0" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-ygqc" id="sfx-63" data-start="137.66" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-kdqh" id="sfx-64" data-start="138.23" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-venu" id="sfx-65" data-start="139.2" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-z85b" id="sfx-66" data-start="144.26" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-btad" id="sfx-67" data-start="147.03" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-2gmd" id="sfx-68" data-start="150.17" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-79kv" id="sfx-69" data-start="151.12" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-xpag" id="sfx-70" data-start="153.77" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-8kda" id="sfx-71" data-start="154.84" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-cope" id="sfx-72" data-start="159.25" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-lbkv" id="sfx-73" data-start="160.0" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-89t7" id="sfx-74" data-start="163.77" data-duration="1.62" data-track-index="12" data-volume="0.18" src="assets/sfx/error.mp3"></audio>
+      <audio data-hf-id="hf-h4y5" id="sfx-75" data-start="164.87" data-duration="0.4" data-track-index="13" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-tebi" id="sfx-76" data-start="167.34" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-gkuh" id="sfx-77" data-start="168.87" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-nn56" id="sfx-78" data-start="169.7" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-4vg7" id="sfx-79" data-start="173.37" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-u7gt" id="sfx-80" data-start="174.87" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-q7nv" id="sfx-81" data-start="178.2" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-8mph" id="sfx-82" data-start="179.94" data-duration="1.8" data-track-index="12" data-volume="0.25" src="assets/sfx/cha-ching-cut.mp3"></audio>
+      <audio data-hf-id="hf-1qst" id="sfx-83" data-start="180.6" data-duration="0.4" data-track-index="13" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-7qlj" id="sfx-84" data-start="184.24" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-5mze" id="sfx-85" data-start="189.7" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-lqqw" id="sfx-86" data-start="192.41" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-daa2" id="sfx-87" data-start="192.86" data-duration="0.57" data-track-index="13" data-volume="0.26" src="assets/sfx/whoosh.mp3"></audio>
+      <audio data-hf-id="hf-v4lo" id="sfx-88" data-start="196.53" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-yw4c" id="sfx-89" data-start="198.18" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-hwq9" id="sfx-90" data-start="200.13" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-vz46" id="sfx-91" data-start="202.33" data-duration="1.62" data-track-index="12" data-volume="0.18" src="assets/sfx/error.mp3"></audio>
+      <audio data-hf-id="hf-ki4f" id="sfx-92" data-start="203.53" data-duration="0.4" data-track-index="13" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-2k27" id="sfx-93" data-start="207.75" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-beg7" id="sfx-94" data-start="208.76" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-pnuk" id="sfx-95" data-start="211.26" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-l1vh" id="sfx-96" data-start="212.3" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-0qh1" id="sfx-97" data-start="214.29" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-qf4h" id="sfx-98" data-start="214.84" data-duration="0.9" data-track-index="13" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-hadt" id="sfx-99" data-start="216.97" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-zghk" id="sfx-100" data-start="219.3" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-zgtd" id="sfx-101" data-start="222.7" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-hqna" id="sfx-102" data-start="224.7" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-rbrv" id="sfx-103" data-start="227.14" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-xhpy" id="sfx-104" data-start="229.4" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-bgxt" id="sfx-105" data-start="231.7" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-h17b" id="sfx-106" data-start="233.04" data-duration="1.62" data-track-index="12" data-volume="0.16" src="assets/sfx/error.mp3"></audio>
+      <audio data-hf-id="hf-fw8k" id="sfx-107" data-start="234.57" data-duration="0.57" data-track-index="13" data-volume="0.26" src="assets/sfx/whoosh.mp3"></audio>
+      <audio data-hf-id="hf-6h10" id="sfx-108" data-start="237.3" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-f1mr" id="sfx-109" data-start="243.2" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-olaa" id="sfx-110" data-start="244.0" data-duration="1.0" data-track-index="12" data-volume="0.28" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-54o4" id="sfx-111" data-start="245.6" data-duration="1.0" data-track-index="12" data-volume="0.28" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-6jot" id="sfx-112" data-start="247.2" data-duration="1.0" data-track-index="12" data-volume="0.28" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-e2r1" id="sfx-113" data-start="249.27" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-qgvj" id="sfx-114" data-start="253.87" data-duration="1.62" data-track-index="12" data-volume="0.16" src="assets/sfx/error.mp3"></audio>
+      <audio data-hf-id="hf-u904" id="sfx-115" data-start="254.36" data-duration="0.57" data-track-index="13" data-volume="0.26" src="assets/sfx/whoosh.mp3"></audio>
+      <audio data-hf-id="hf-0ih3" id="sfx-116" data-start="255.06" data-duration="0.9" data-track-index="13" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-3w02" id="sfx-117" data-start="259.16" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-i3ik" id="sfx-118" data-start="259.86" data-duration="1.0" data-track-index="12" data-volume="0.28" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-d0q0" id="sfx-119" data-start="261.99" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-pu9y" id="sfx-120" data-start="262.69" data-duration="1.0" data-track-index="12" data-volume="0.28" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-oayq" id="sfx-121" data-start="264.19" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-cark" id="sfx-122" data-start="264.89" data-duration="1.0" data-track-index="12" data-volume="0.28" src="assets/sfx/ui-action-complete.mp3"></audio>
+      <audio data-hf-id="hf-rmwj" id="sfx-123" data-start="267.19" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-czxr" id="sfx-124" data-start="269.12" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-ukn4" id="sfx-125" data-start="271.69" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio data-hf-id="hf-iyn0" id="sfx-126" data-start="271.99" data-duration="1.0" data-track-index="13" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-a00e" id="sfx-127" data-start="273.96" data-duration="0.72" data-track-index="12" data-volume="0.3" src="assets/sfx/pop.mp3"></audio>
+      <audio data-hf-id="hf-o4t0" id="sfx-128" data-start="275.49" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-g2qy" id="sfx-129" data-start="276.56" data-duration="0.4" data-track-index="12" data-volume="0.38" src="assets/sfx/key-press.mp3"></audio>
+      <audio data-hf-id="hf-aday" id="sfx-130" data-start="279.19" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-6pzl" id="sfx-131" data-start="281.29" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+      <audio data-hf-id="hf-6frc" id="sfx-132" data-start="284.76" data-duration="1.0" data-track-index="12" data-volume="0.3" src="assets/sfx/notification.mp3"></audio>
+      <audio data-hf-id="hf-zet2" id="sfx-133" data-start="286.69" data-duration="0.57" data-track-index="12" data-volume="0.26" src="assets/sfx/whoosh.mp3"></audio>
+      <audio data-hf-id="hf-ibo5" id="sfx-134" data-start="287.99" data-duration="0.9" data-track-index="12" data-volume="0.3" src="assets/sfx/typing-cut.mp3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Open Sans"; src: url("../assets/fonts/open-sans.woff2") format("woff2"); font-weight: 300 800; }
+  @font-face { font-family: "Rubik"; src: url("../assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  body { position: relative; background-color: #ede3c8;
+    background-image: linear-gradient(rgba(43,33,24,.07) 3px, transparent 3px), linear-gradient(90deg, rgba(43,33,24,.07) 3px, transparent 3px);
+    background-size: 90px 90px; font-family: "Open Sans", sans-serif; color: #2b2118; }
+  #roads { position: absolute; left: 0; top: 0; }
+  #kick { position: absolute; left: 90px; top: 330px; padding: 10px 28px; border-radius: 14px; background: #d4560a; color: #fff; font: 900 40px "Rubik"; letter-spacing: .14em; border: 5px solid #2b2118; }
+  #t1 { position: absolute; left: 84px; top: 440px; font: 900 112px/1 "Rubik"; letter-spacing: -.02em; }
+  #t2 { position: absolute; left: 84px; top: 560px; font: 900 112px/1 "Rubik"; letter-spacing: -.02em; }
+  #t3 { position: absolute; left: 70px; top: 690px; font: 900 250px/1 "Rubik"; letter-spacing: -.04em; color: #d4560a; }
+  .sign { position: absolute; padding: 12px 26px; border-radius: 18px; border: 6px solid #2b2118; font: 900 44px "Rubik"; color: #fff; white-space: nowrap; }
+  #search { position: absolute; left: 290px; top: 1000px; width: 500px; height: 96px; border: 7px solid #2b2118; border-radius: 60px; background: #fff;
+    box-shadow: 10px 10px 0 rgba(43,33,24,.14); display: flex; align-items: center; padding: 0 30px; gap: 20px; font: 700 38px "Open Sans"; }
+  #search i { width: 34px; height: 34px; border: 7px solid #2b2118; border-radius: 50%; display: inline-block; }
+</style></head>
+<body>
+  <svg id="roads" width="1080" height="1920">
+    <path d="M540 1100 L540 1200 L180 1560" fill="none" stroke="#3fa66b" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M540 1200 L540 1580" fill="none" stroke="#9a9083" stroke-width="70" stroke-linecap="round"/>
+    <path d="M540 1200 L900 1560" fill="none" stroke="#4a3434" stroke-width="70" stroke-linecap="round"/>
+    <path d="M540 1100 L540 1200" fill="none" stroke="#d3c497" stroke-width="70" stroke-linecap="round"/>
+  </svg>
+  <div id="search"><i></i>ngecilin pajak?</div>
+  <div class="sign" style="left:90px;top:1400px;background:#3fa66b;transform:rotate(-4deg)">terang</div>
+  <div class="sign" style="left:400px;top:1480px;background:#9a9083">abu-abu</div>
+  <div class="sign" style="left:790px;top:1400px;background:#4a3434;transform:rotate(4deg)">gelap</div>
+  <div id="kick">SELANCAR</div>
+  <div id="t1">Cara pengusaha</div>
+  <div id="t2">ngecilin</div>
+  <div id="t3">PAJAK</div>
+</body></html>

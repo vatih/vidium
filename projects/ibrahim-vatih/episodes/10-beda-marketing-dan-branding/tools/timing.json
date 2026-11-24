@@ -1,0 +1,2193 @@
+{
+ "total": 178.62,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Udah keluar duit buat iklan, tapi orang tetep ngga inget nama usahamu? Bisa jadi, yang dikerjain baru iklan, belum branding. Iklan, promosi, publisitas, PR, jualan, branding. Sering dianggap sama, padahal beda-beda. Biar gampang, kita pake satu cerita.",
+   "start": 0.15,
+   "end": 16.953,
+   "words": [
+    {
+     "w": "Udah",
+     "start": 0.15,
+     "end": 0.35
+    },
+    {
+     "w": "keluar",
+     "start": 0.417,
+     "end": 0.617
+    },
+    {
+     "w": "duit",
+     "start": 0.717,
+     "end": 0.817
+    },
+    {
+     "w": "buat",
+     "start": 0.917,
+     "end": 1.017
+    },
+    {
+     "w": "iklan,",
+     "start": 1.083,
+     "end": 1.75
+    },
+    {
+     "w": "tapi",
+     "start": 1.817,
+     "end": 2.017
+    },
+    {
+     "w": "orang",
+     "start": 2.117,
+     "end": 2.217
+    },
+    {
+     "w": "tetep",
+     "start": 2.283,
+     "end": 2.417
+    },
+    {
+     "w": "ngga",
+     "start": 2.45,
+     "end": 2.55
+    },
+    {
+     "w": "inget",
+     "start": 2.617,
+     "end": 2.817
+    },
+    {
+     "w": "nama",
+     "start": 2.883,
+     "end": 3.017
+    },
+    {
+     "w": "usahamu?",
+     "start": 3.083,
+     "end": 3.55
+    },
+    {
+     "w": "Bisa",
+     "start": 3.95,
+     "end": 4.15
+    },
+    {
+     "w": "jadi,",
+     "start": 4.383,
+     "end": 4.75
+    },
+    {
+     "w": "yang",
+     "start": 4.883,
+     "end": 4.95
+    },
+    {
+     "w": "dikerjain",
+     "start": 4.983,
+     "end": 5.483
+    },
+    {
+     "w": "baru",
+     "start": 5.55,
+     "end": 5.683
+    },
+    {
+     "w": "iklan,",
+     "start": 5.75,
+     "end": 6.35
+    },
+    {
+     "w": "belum",
+     "start": 6.417,
+     "end": 6.683
+    },
+    {
+     "w": "branding.",
+     "start": 6.75,
+     "end": 7.283
+    },
+    {
+     "w": "Iklan,",
+     "start": 7.75,
+     "end": 8.317
+    },
+    {
+     "w": "promosi,",
+     "start": 8.417,
+     "end": 9.15
+    },
+    {
+     "w": "publisitas,",
+     "start": 9.217,
+     "end": 10.083
+    },
+    {
+     "w": "pi-ar,",
+     "start": 10.183,
+     "end": 10.817
+    },
+    {
+     "w": "jualan,",
+     "start": 11.05,
+     "end": 11.55
+    },
+    {
+     "w": "branding.",
+     "start": 11.683,
+     "end": 12.217
+    },
+    {
+     "w": "Sering",
+     "start": 12.417,
+     "end": 12.55
+    },
+    {
+     "w": "dianggap",
+     "start": 12.617,
+     "end": 12.883
+    },
+    {
+     "w": "sama,",
+     "start": 12.95,
+     "end": 13.55
+    },
+    {
+     "w": "padahal",
+     "start": 13.65,
+     "end": 14.083
+    },
+    {
+     "w": "beda-beda.",
+     "start": 14.15,
+     "end": 14.683
+    },
+    {
+     "w": "Biar",
+     "start": 15.083,
+     "end": 15.217
+    },
+    {
+     "w": "gampang,",
+     "start": 15.25,
+     "end": 15.817
+    },
+    {
+     "w": "kita",
+     "start": 15.85,
+     "end": 16.017
+    },
+    {
+     "w": "pake",
+     "start": 16.05,
+     "end": 16.217
+    },
+    {
+     "w": "satu",
+     "start": 16.283,
+     "end": 16.417
+    },
+    {
+     "w": "cerita.",
+     "start": 16.483,
+     "end": 16.95
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Bayangin ada kedai kopi baru, mau buka tanggal satu bulan depan. Pemiliknya bikin poster. Nama kedai, tanggal buka, menu, harga, promo minggu pertama. Poster ini namanya iklan. Bentuknya bisa macem-macem, poster, video, banner digital. Tapi intinya, iklan itu barangnya.",
+   "start": 17.403,
+   "end": 35.878,
+   "words": [
+    {
+     "w": "Bayangin",
+     "start": 17.403,
+     "end": 17.937
+    },
+    {
+     "w": "ada",
+     "start": 18.003,
+     "end": 18.07
+    },
+    {
+     "w": "kedai",
+     "start": 18.137,
+     "end": 18.337
+    },
+    {
+     "w": "kopi",
+     "start": 18.403,
+     "end": 18.603
+    },
+    {
+     "w": "baru,",
+     "start": 18.77,
+     "end": 19.27
+    },
+    {
+     "w": "mau",
+     "start": 19.337,
+     "end": 19.47
+    },
+    {
+     "w": "buka",
+     "start": 19.503,
+     "end": 19.803
+    },
+    {
+     "w": "tanggal",
+     "start": 19.87,
+     "end": 20.137
+    },
+    {
+     "w": "satu",
+     "start": 20.203,
+     "end": 20.403
+    },
+    {
+     "w": "bulan",
+     "start": 20.47,
+     "end": 20.67
+    },
+    {
+     "w": "depan.",
+     "start": 20.737,
+     "end": 21.403
+    },
+    {
+     "w": "Pemiliknya",
+     "start": 21.447,
+     "end": 21.87
+    },
+    {
+     "w": "bikin",
+     "start": 21.903,
+     "end": 22.07
+    },
+    {
+     "w": "poster.",
+     "start": 22.137,
+     "end": 22.87
+    },
+    {
+     "w": "Nama",
+     "start": 22.97,
+     "end": 23.07
+    },
+    {
+     "w": "kedai,",
+     "start": 23.137,
+     "end": 23.737
+    },
+    {
+     "w": "tanggal",
+     "start": 23.87,
+     "end": 24.003
+    },
+    {
+     "w": "buka,",
+     "start": 24.07,
+     "end": 24.67
+    },
+    {
+     "w": "menu,",
+     "start": 24.87,
+     "end": 25.27
+    },
+    {
+     "w": "harga,",
+     "start": 25.47,
+     "end": 25.937
+    },
+    {
+     "w": "promo",
+     "start": 26.07,
+     "end": 26.203
+    },
+    {
+     "w": "minggu",
+     "start": 26.27,
+     "end": 26.403
+    },
+    {
+     "w": "pertama.",
+     "start": 26.47,
+     "end": 27.203
+    },
+    {
+     "w": "Poster",
+     "start": 27.337,
+     "end": 27.47
+    },
+    {
+     "w": "ini",
+     "start": 27.537,
+     "end": 27.87
+    },
+    {
+     "w": "namanya",
+     "start": 27.937,
+     "end": 28.537
+    },
+    {
+     "w": "iklan.",
+     "start": 28.637,
+     "end": 29.337
+    },
+    {
+     "w": "Bentuknya",
+     "start": 29.37,
+     "end": 29.737
+    },
+    {
+     "w": "bisa",
+     "start": 29.77,
+     "end": 29.937
+    },
+    {
+     "w": "macem-macem,",
+     "start": 30.003,
+     "end": 30.737
+    },
+    {
+     "w": "poster,",
+     "start": 30.803,
+     "end": 31.537
+    },
+    {
+     "w": "video,",
+     "start": 31.837,
+     "end": 32.203
+    },
+    {
+     "w": "banner",
+     "start": 32.303,
+     "end": 32.403
+    },
+    {
+     "w": "digital.",
+     "start": 32.47,
+     "end": 33.32
+    },
+    {
+     "w": "Tapi",
+     "start": 33.37,
+     "end": 33.47
+    },
+    {
+     "w": "intinya,",
+     "start": 33.57,
+     "end": 34.237
+    },
+    {
+     "w": "iklan",
+     "start": 34.27,
+     "end": 34.603
+    },
+    {
+     "w": "itu",
+     "start": 34.803,
+     "end": 35.003
+    },
+    {
+     "w": "barangnya.",
+     "start": 35.17,
+     "end": 35.937
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Tapi poster yang disimpen di laci, ngga ada yang liat. Jadi posternya dipasang di gerbang kompleks, dititip ke warung sebelah, dan di-boost di Instagram. Kegiatan nyebarin iklan ini, namanya promosi. Iklan itu barangnya, promosi itu kegiatan nyebarinnya.",
+   "start": 36.178,
+   "end": 51.583,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 36.178,
+     "end": 36.378
+    },
+    {
+     "w": "poster",
+     "start": 36.445,
+     "end": 36.778
+    },
+    {
+     "w": "yang",
+     "start": 36.845,
+     "end": 36.911
+    },
+    {
+     "w": "disimpen",
+     "start": 36.978,
+     "end": 37.245
+    },
+    {
+     "w": "di",
+     "start": 37.278,
+     "end": 37.311
+    },
+    {
+     "w": "laci,",
+     "start": 37.378,
+     "end": 37.978
+    },
+    {
+     "w": "ngga",
+     "start": 38.011,
+     "end": 38.078
+    },
+    {
+     "w": "ada",
+     "start": 38.111,
+     "end": 38.245
+    },
+    {
+     "w": "yang",
+     "start": 38.311,
+     "end": 38.378
+    },
+    {
+     "w": "liat.",
+     "start": 38.478,
+     "end": 39.178
+    },
+    {
+     "w": "Jadi",
+     "start": 39.211,
+     "end": 39.511
+    },
+    {
+     "w": "posternya",
+     "start": 39.578,
+     "end": 40.045
+    },
+    {
+     "w": "dipasang",
+     "start": 40.089,
+     "end": 40.445
+    },
+    {
+     "w": "di",
+     "start": 40.478,
+     "end": 40.511
+    },
+    {
+     "w": "gerbang",
+     "start": 40.578,
+     "end": 40.778
+    },
+    {
+     "w": "kompleks,",
+     "start": 40.845,
+     "end": 41.578
+    },
+    {
+     "w": "dititip",
+     "start": 41.645,
+     "end": 41.978
+    },
+    {
+     "w": "ke",
+     "start": 42.045,
+     "end": 42.111
+    },
+    {
+     "w": "warung",
+     "start": 42.178,
+     "end": 42.311
+    },
+    {
+     "w": "sebelah,",
+     "start": 42.378,
+     "end": 42.978
+    },
+    {
+     "w": "dan",
+     "start": 43.078,
+     "end": 43.178
+    },
+    {
+     "w": "di-boost",
+     "start": 43.245,
+     "end": 43.711
+    },
+    {
+     "w": "di",
+     "start": 43.778,
+     "end": 43.845
+    },
+    {
+     "w": "Instagram.",
+     "start": 44.078,
+     "end": 44.378
+    },
+    {
+     "w": "Kegiatan",
+     "start": 44.845,
+     "end": 45.245
+    },
+    {
+     "w": "nyebarin",
+     "start": 45.311,
+     "end": 45.578
+    },
+    {
+     "w": "iklan",
+     "start": 45.645,
+     "end": 45.911
+    },
+    {
+     "w": "ini,",
+     "start": 46.078,
+     "end": 46.445
+    },
+    {
+     "w": "namanya",
+     "start": 46.545,
+     "end": 46.911
+    },
+    {
+     "w": "promosi.",
+     "start": 47.111,
+     "end": 47.711
+    },
+    {
+     "w": "Iklan",
+     "start": 48.178,
+     "end": 48.445
+    },
+    {
+     "w": "itu",
+     "start": 48.511,
+     "end": 48.711
+    },
+    {
+     "w": "barangnya,",
+     "start": 48.878,
+     "end": 49.578
+    },
+    {
+     "w": "promosi",
+     "start": 49.678,
+     "end": 49.978
+    },
+    {
+     "w": "itu",
+     "start": 50.145,
+     "end": 50.311
+    },
+    {
+     "w": "kegiatan",
+     "start": 50.378,
+     "end": 50.911
+    },
+    {
+     "w": "nyebarinnya.",
+     "start": 50.945,
+     "end": 51.578
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Di hari pembukaan, baristanya bikin latte art wajah pelanggan, gratis. Orang pada foto, posting di story, akun kuliner ikut bahas. Itu namanya publisitas. Orang lain yang cerita tentang kita, dengan sukarela, tanpa dibayar.",
+   "start": 51.883,
+   "end": 66.151,
+   "words": [
+    {
+     "w": "Di",
+     "start": 51.883,
+     "end": 51.949
+    },
+    {
+     "w": "hari",
+     "start": 52.016,
+     "end": 52.149
+    },
+    {
+     "w": "pembukaan,",
+     "start": 52.216,
+     "end": 53.016
+    },
+    {
+     "w": "baristanya",
+     "start": 53.083,
+     "end": 53.549
+    },
+    {
+     "w": "bikin",
+     "start": 53.616,
+     "end": 53.816
+    },
+    {
+     "w": "latte",
+     "start": 53.916,
+     "end": 54.083
+    },
+    {
+     "w": "art",
+     "start": 54.149,
+     "end": 54.283
+    },
+    {
+     "w": "wajah",
+     "start": 54.349,
+     "end": 54.549
+    },
+    {
+     "w": "pelanggan,",
+     "start": 54.616,
+     "end": 55.349
+    },
+    {
+     "w": "gratis.",
+     "start": 55.616,
+     "end": 56.349
+    },
+    {
+     "w": "Orang",
+     "start": 56.416,
+     "end": 56.549
+    },
+    {
+     "w": "pada",
+     "start": 56.616,
+     "end": 56.816
+    },
+    {
+     "w": "foto,",
+     "start": 57.183,
+     "end": 57.639
+    },
+    {
+     "w": "posting",
+     "start": 57.727,
+     "end": 57.816
+    },
+    {
+     "w": "di",
+     "start": 57.883,
+     "end": 57.949
+    },
+    {
+     "w": "story,",
+     "start": 58.016,
+     "end": 58.649
+    },
+    {
+     "w": "akun",
+     "start": 58.683,
+     "end": 58.883
+    },
+    {
+     "w": "kuliner",
+     "start": 58.949,
+     "end": 59.216
+    },
+    {
+     "w": "ikut",
+     "start": 59.283,
+     "end": 59.483
+    },
+    {
+     "w": "bahas.",
+     "start": 59.583,
+     "end": 60.316
+    },
+    {
+     "w": "Itu",
+     "start": 60.349,
+     "end": 60.749
+    },
+    {
+     "w": "namanya",
+     "start": 60.849,
+     "end": 61.283
+    },
+    {
+     "w": "publisitas.",
+     "start": 61.383,
+     "end": 62.383
+    },
+    {
+     "w": "Orang",
+     "start": 62.416,
+     "end": 62.616
+    },
+    {
+     "w": "lain",
+     "start": 62.749,
+     "end": 62.883
+    },
+    {
+     "w": "yang",
+     "start": 62.949,
+     "end": 63.016
+    },
+    {
+     "w": "cerita",
+     "start": 63.083,
+     "end": 63.283
+    },
+    {
+     "w": "tentang",
+     "start": 63.383,
+     "end": 63.549
+    },
+    {
+     "w": "kita,",
+     "start": 63.583,
+     "end": 64.199
+    },
+    {
+     "w": "dengan",
+     "start": 64.249,
+     "end": 64.349
+    },
+    {
+     "w": "sukarela,",
+     "start": 64.383,
+     "end": 65.149
+    },
+    {
+     "w": "tanpa",
+     "start": 65.216,
+     "end": 65.349
+    },
+    {
+     "w": "dibayar.",
+     "start": 65.383,
+     "end": 66.216
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Karena rame, muncul pertanyaan. \"Ini pake gula asli ngga sih?\" \"Katanya antrinya sampai sejam?\" Pemiliknya lalu jelasin lewat akun resmi, dateng ke podcast lokal, ngobrol sama media. Kegiatan menjelaskan ke publik atas nama usaha, itu namanya public relations, atau PR.",
+   "start": 66.451,
+   "end": 83.263,
+   "words": [
+    {
+     "w": "Karena",
+     "start": 66.451,
+     "end": 66.717
+    },
+    {
+     "w": "rame,",
+     "start": 66.784,
+     "end": 67.384
+    },
+    {
+     "w": "muncul",
+     "start": 67.417,
+     "end": 67.651
+    },
+    {
+     "w": "pertanyaan.",
+     "start": 67.751,
+     "end": 68.484
+    },
+    {
+     "w": "\"Ini",
+     "start": 68.717,
+     "end": 68.917
+    },
+    {
+     "w": "pake",
+     "start": 68.951,
+     "end": 69.117
+    },
+    {
+     "w": "gula",
+     "start": 69.184,
+     "end": 69.317
+    },
+    {
+     "w": "asli",
+     "start": 69.384,
+     "end": 69.651
+    },
+    {
+     "w": "ngga",
+     "start": 69.684,
+     "end": 69.784
+    },
+    {
+     "w": "sih?\"",
+     "start": 69.851,
+     "end": 69.984
+    },
+    {
+     "w": "\"Katanya",
+     "start": 70.451,
+     "end": 70.917
+    },
+    {
+     "w": "antrinya",
+     "start": 71.051,
+     "end": 71.384
+    },
+    {
+     "w": "sampai",
+     "start": 71.451,
+     "end": 71.584
+    },
+    {
+     "w": "sejam?\"",
+     "start": 71.684,
+     "end": 72.251
+    },
+    {
+     "w": "Pemiliknya",
+     "start": 72.451,
+     "end": 72.917
+    },
+    {
+     "w": "lalu",
+     "start": 72.984,
+     "end": 73.117
+    },
+    {
+     "w": "jelasin",
+     "start": 73.184,
+     "end": 73.584
+    },
+    {
+     "w": "lewat",
+     "start": 73.617,
+     "end": 73.784
+    },
+    {
+     "w": "akun",
+     "start": 73.851,
+     "end": 73.984
+    },
+    {
+     "w": "resmi,",
+     "start": 74.051,
+     "end": 74.651
+    },
+    {
+     "w": "dateng",
+     "start": 74.717,
+     "end": 74.984
+    },
+    {
+     "w": "ke",
+     "start": 75.051,
+     "end": 75.117
+    },
+    {
+     "w": "podcast",
+     "start": 75.217,
+     "end": 75.451
+    },
+    {
+     "w": "lokal,",
+     "start": 75.517,
+     "end": 76.051
+    },
+    {
+     "w": "ngobrol",
+     "start": 76.117,
+     "end": 76.451
+    },
+    {
+     "w": "sama",
+     "start": 76.484,
+     "end": 76.651
+    },
+    {
+     "w": "media.",
+     "start": 76.851,
+     "end": 77.284
+    },
+    {
+     "w": "Kegiatan",
+     "start": 77.517,
+     "end": 77.917
+    },
+    {
+     "w": "menjelaskan",
+     "start": 77.984,
+     "end": 78.451
+    },
+    {
+     "w": "ke",
+     "start": 78.517,
+     "end": 78.584
+    },
+    {
+     "w": "publik",
+     "start": 78.684,
+     "end": 78.917
+    },
+    {
+     "w": "atas",
+     "start": 78.984,
+     "end": 79.184
+    },
+    {
+     "w": "nama",
+     "start": 79.284,
+     "end": 79.384
+    },
+    {
+     "w": "usaha,",
+     "start": 79.617,
+     "end": 80.117
+    },
+    {
+     "w": "itu",
+     "start": 80.251,
+     "end": 80.384
+    },
+    {
+     "w": "namanya",
+     "start": 80.451,
+     "end": 80.851
+    },
+    {
+     "w": "public",
+     "start": 81.051,
+     "end": 81.384
+    },
+    {
+     "w": "relations,",
+     "start": 81.451,
+     "end": 82.117
+    },
+    {
+     "w": "atau",
+     "start": 82.251,
+     "end": 82.517
+    },
+    {
+     "w": "pi-ar.",
+     "start": 82.717,
+     "end": 83.251
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Orang dateng, antri di kasir. \"Kopi susunya dua puluh ribu, Kak. Tapi kalo ambil dua, cuma tiga puluh lima ribu. Tambah lima ribu lagi, dapet roti bakar.\" Bujukan di titik bayar kayak gini, namanya selling. Jualan.",
+   "start": 83.563,
+   "end": 96.899,
+   "words": [
+    {
+     "w": "Orang",
+     "start": 83.563,
+     "end": 83.83
+    },
+    {
+     "w": "dateng,",
+     "start": 83.963,
+     "end": 84.563
+    },
+    {
+     "w": "antri",
+     "start": 84.663,
+     "end": 84.896
+    },
+    {
+     "w": "di",
+     "start": 84.93,
+     "end": 84.963
+    },
+    {
+     "w": "kasir.",
+     "start": 85.03,
+     "end": 85.83
+    },
+    {
+     "w": "\"Kopi",
+     "start": 85.852,
+     "end": 86.03
+    },
+    {
+     "w": "susunya",
+     "start": 86.13,
+     "end": 86.43
+    },
+    {
+     "w": "dua",
+     "start": 86.463,
+     "end": 86.53
+    },
+    {
+     "w": "puluh",
+     "start": 86.563,
+     "end": 86.696
+    },
+    {
+     "w": "ribu,",
+     "start": 86.763,
+     "end": 87.03
+    },
+    {
+     "w": "Kak.",
+     "start": 87.063,
+     "end": 87.63
+    },
+    {
+     "w": "Tapi",
+     "start": 87.663,
+     "end": 87.963
+    },
+    {
+     "w": "kalo",
+     "start": 88.03,
+     "end": 88.163
+    },
+    {
+     "w": "ambil",
+     "start": 88.23,
+     "end": 88.43
+    },
+    {
+     "w": "dua,",
+     "start": 88.496,
+     "end": 88.896
+    },
+    {
+     "w": "cuma",
+     "start": 88.93,
+     "end": 89.096
+    },
+    {
+     "w": "tiga",
+     "start": 89.163,
+     "end": 89.296
+    },
+    {
+     "w": "puluh",
+     "start": 89.33,
+     "end": 89.463
+    },
+    {
+     "w": "lima",
+     "start": 89.496,
+     "end": 89.63
+    },
+    {
+     "w": "ribu.",
+     "start": 89.696,
+     "end": 90.363
+    },
+    {
+     "w": "Tambah",
+     "start": 90.463,
+     "end": 90.563
+    },
+    {
+     "w": "lima",
+     "start": 90.63,
+     "end": 90.73
+    },
+    {
+     "w": "ribu",
+     "start": 90.763,
+     "end": 90.93
+    },
+    {
+     "w": "lagi,",
+     "start": 90.963,
+     "end": 91.496
+    },
+    {
+     "w": "dapet",
+     "start": 91.563,
+     "end": 91.696
+    },
+    {
+     "w": "roti",
+     "start": 91.763,
+     "end": 91.896
+    },
+    {
+     "w": "bakar.\"",
+     "start": 92.03,
+     "end": 92.763
+    },
+    {
+     "w": "Bujukan",
+     "start": 92.807,
+     "end": 93.096
+    },
+    {
+     "w": "di",
+     "start": 93.163,
+     "end": 93.23
+    },
+    {
+     "w": "titik",
+     "start": 93.296,
+     "end": 93.43
+    },
+    {
+     "w": "bayar",
+     "start": 93.496,
+     "end": 93.696
+    },
+    {
+     "w": "kayak",
+     "start": 93.763,
+     "end": 93.963
+    },
+    {
+     "w": "gini,",
+     "start": 93.996,
+     "end": 94.563
+    },
+    {
+     "w": "namanya",
+     "start": 94.663,
+     "end": 95.163
+    },
+    {
+     "w": "selling.",
+     "start": 95.23,
+     "end": 95.963
+    },
+    {
+     "w": "Jualan.",
+     "start": 96.03,
+     "end": 96.896
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Nah, semua rangkaian ini. Dari bikin produk, iklan, promosi, publisitas, PR, sampai jualan di kasir. Kalo direncanain dari awal sampai akhir, itu namanya marketing. Jadi marketing itu bukan satu kegiatan. Tapi seluruh perjalanan, biar produk kita sampai ke tangan pembeli.",
+   "start": 97.399,
+   "end": 115.806,
+   "words": [
+    {
+     "w": "Nah,",
+     "start": 97.399,
+     "end": 97.866
+    },
+    {
+     "w": "semua",
+     "start": 97.933,
+     "end": 98.199
+    },
+    {
+     "w": "rangkaian",
+     "start": 98.266,
+     "end": 98.599
+    },
+    {
+     "w": "ini.",
+     "start": 98.666,
+     "end": 99.333
+    },
+    {
+     "w": "Dari",
+     "start": 99.399,
+     "end": 99.533
+    },
+    {
+     "w": "bikin",
+     "start": 99.599,
+     "end": 99.799
+    },
+    {
+     "w": "produk,",
+     "start": 99.866,
+     "end": 100.533
+    },
+    {
+     "w": "iklan,",
+     "start": 100.599,
+     "end": 101.266
+    },
+    {
+     "w": "promosi,",
+     "start": 101.366,
+     "end": 102.066
+    },
+    {
+     "w": "publisitas,",
+     "start": 102.133,
+     "end": 102.999
+    },
+    {
+     "w": "pi-ar,",
+     "start": 103.099,
+     "end": 103.766
+    },
+    {
+     "w": "sampai",
+     "start": 103.799,
+     "end": 104.133
+    },
+    {
+     "w": "jualan",
+     "start": 104.199,
+     "end": 104.399
+    },
+    {
+     "w": "di",
+     "start": 104.466,
+     "end": 104.533
+    },
+    {
+     "w": "kasir.",
+     "start": 104.633,
+     "end": 105.383
+    },
+    {
+     "w": "Kalo",
+     "start": 105.433,
+     "end": 105.533
+    },
+    {
+     "w": "direncanain",
+     "start": 105.633,
+     "end": 106.066
+    },
+    {
+     "w": "dari",
+     "start": 106.099,
+     "end": 106.266
+    },
+    {
+     "w": "awal",
+     "start": 106.333,
+     "end": 106.599
+    },
+    {
+     "w": "sampai",
+     "start": 106.666,
+     "end": 106.799
+    },
+    {
+     "w": "akhir,",
+     "start": 106.933,
+     "end": 107.499
+    },
+    {
+     "w": "itu",
+     "start": 107.533,
+     "end": 107.733
+    },
+    {
+     "w": "namanya",
+     "start": 107.799,
+     "end": 108.333
+    },
+    {
+     "w": "marketing.",
+     "start": 108.399,
+     "end": 109.366
+    },
+    {
+     "w": "Jadi",
+     "start": 109.399,
+     "end": 109.799
+    },
+    {
+     "w": "marketing",
+     "start": 109.866,
+     "end": 110.199
+    },
+    {
+     "w": "itu",
+     "start": 110.266,
+     "end": 110.466
+    },
+    {
+     "w": "bukan",
+     "start": 110.555,
+     "end": 110.733
+    },
+    {
+     "w": "satu",
+     "start": 110.766,
+     "end": 110.933
+    },
+    {
+     "w": "kegiatan.",
+     "start": 110.999,
+     "end": 111.822
+    },
+    {
+     "w": "Tapi",
+     "start": 111.843,
+     "end": 112.199
+    },
+    {
+     "w": "seluruh",
+     "start": 112.299,
+     "end": 112.599
+    },
+    {
+     "w": "perjalanan,",
+     "start": 112.666,
+     "end": 113.443
+    },
+    {
+     "w": "biar",
+     "start": 113.488,
+     "end": 113.599
+    },
+    {
+     "w": "produk",
+     "start": 113.666,
+     "end": 113.866
+    },
+    {
+     "w": "kita",
+     "start": 113.933,
+     "end": 114.199
+    },
+    {
+     "w": "sampai",
+     "start": 114.333,
+     "end": 114.533
+    },
+    {
+     "w": "ke",
+     "start": 114.599,
+     "end": 114.666
+    },
+    {
+     "w": "tangan",
+     "start": 114.699,
+     "end": 114.866
+    },
+    {
+     "w": "pembeli.",
+     "start": 114.899,
+     "end": 115.866
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Terus branding apa? Bayangin di jalan yang sama ada tiga kedai kopi. Kopinya mirip, harganya mirip. Kenapa orang milih yang satu? Karena tiap kedai nempel di kepala orang dengan kesan beda. Yang satu dikenal cepet dan rapi. Yang satu enak buat nongkrong sampai malem. Yang satu paling murah. Kesan yang nempel itu, itu brand.",
+   "start": 116.306,
+   "end": 136.436,
+   "words": [
+    {
+     "w": "Terus",
+     "start": 116.306,
+     "end": 116.572
+    },
+    {
+     "w": "branding",
+     "start": 116.772,
+     "end": 117.039
+    },
+    {
+     "w": "apa?",
+     "start": 117.106,
+     "end": 117.739
+    },
+    {
+     "w": "Bayangin",
+     "start": 118.039,
+     "end": 118.639
+    },
+    {
+     "w": "di",
+     "start": 118.706,
+     "end": 118.772
+    },
+    {
+     "w": "jalan",
+     "start": 118.839,
+     "end": 119.039
+    },
+    {
+     "w": "yang",
+     "start": 119.106,
+     "end": 119.239
+    },
+    {
+     "w": "sama",
+     "start": 119.272,
+     "end": 119.639
+    },
+    {
+     "w": "ada",
+     "start": 119.706,
+     "end": 119.906
+    },
+    {
+     "w": "tiga",
+     "start": 119.972,
+     "end": 120.172
+    },
+    {
+     "w": "kedai",
+     "start": 120.239,
+     "end": 120.439
+    },
+    {
+     "w": "kopi.",
+     "start": 120.472,
+     "end": 121.106
+    },
+    {
+     "w": "Kopinya",
+     "start": 121.172,
+     "end": 121.506
+    },
+    {
+     "w": "mirip,",
+     "start": 121.606,
+     "end": 122.128
+    },
+    {
+     "w": "harganya",
+     "start": 122.15,
+     "end": 122.506
+    },
+    {
+     "w": "mirip.",
+     "start": 122.572,
+     "end": 123.217
+    },
+    {
+     "w": "Kenapa",
+     "start": 123.262,
+     "end": 123.439
+    },
+    {
+     "w": "orang",
+     "start": 123.506,
+     "end": 123.639
+    },
+    {
+     "w": "milih",
+     "start": 123.672,
+     "end": 123.772
+    },
+    {
+     "w": "yang",
+     "start": 123.839,
+     "end": 123.906
+    },
+    {
+     "w": "satu?",
+     "start": 123.972,
+     "end": 124.739
+    },
+    {
+     "w": "Karena",
+     "start": 124.772,
+     "end": 125.172
+    },
+    {
+     "w": "tiap",
+     "start": 125.239,
+     "end": 125.372
+    },
+    {
+     "w": "kedai",
+     "start": 125.439,
+     "end": 125.772
+    },
+    {
+     "w": "nempel",
+     "start": 125.839,
+     "end": 126.172
+    },
+    {
+     "w": "di",
+     "start": 126.239,
+     "end": 126.306
+    },
+    {
+     "w": "kepala",
+     "start": 126.372,
+     "end": 126.639
+    },
+    {
+     "w": "orang",
+     "start": 126.706,
+     "end": 126.972
+    },
+    {
+     "w": "dengan",
+     "start": 127.039,
+     "end": 127.172
+    },
+    {
+     "w": "kesan",
+     "start": 127.272,
+     "end": 127.506
+    },
+    {
+     "w": "beda.",
+     "start": 127.639,
+     "end": 128.272
+    },
+    {
+     "w": "Yang",
+     "start": 128.306,
+     "end": 128.439
+    },
+    {
+     "w": "satu",
+     "start": 128.472,
+     "end": 128.772
+    },
+    {
+     "w": "dikenal",
+     "start": 128.839,
+     "end": 129.172
+    },
+    {
+     "w": "cepet",
+     "start": 129.272,
+     "end": 129.506
+    },
+    {
+     "w": "dan",
+     "start": 129.572,
+     "end": 129.639
+    },
+    {
+     "w": "rapi.",
+     "start": 129.706,
+     "end": 130.339
+    },
+    {
+     "w": "Yang",
+     "start": 130.372,
+     "end": 130.506
+    },
+    {
+     "w": "satu",
+     "start": 130.539,
+     "end": 130.906
+    },
+    {
+     "w": "enak",
+     "start": 130.972,
+     "end": 131.239
+    },
+    {
+     "w": "buat",
+     "start": 131.306,
+     "end": 131.372
+    },
+    {
+     "w": "nongkrong",
+     "start": 131.439,
+     "end": 131.706
+    },
+    {
+     "w": "sampai",
+     "start": 131.772,
+     "end": 131.972
+    },
+    {
+     "w": "malem.",
+     "start": 132.006,
+     "end": 132.617
+    },
+    {
+     "w": "Yang",
+     "start": 132.662,
+     "end": 132.706
+    },
+    {
+     "w": "satu",
+     "start": 132.772,
+     "end": 133.172
+    },
+    {
+     "w": "paling",
+     "start": 133.206,
+     "end": 133.439
+    },
+    {
+     "w": "murah.",
+     "start": 133.539,
+     "end": 134.172
+    },
+    {
+     "w": "Kesan",
+     "start": 134.239,
+     "end": 134.372
+    },
+    {
+     "w": "yang",
+     "start": 134.439,
+     "end": 134.506
+    },
+    {
+     "w": "nempel",
+     "start": 134.539,
+     "end": 134.772
+    },
+    {
+     "w": "itu,",
+     "start": 134.839,
+     "end": 135.406
+    },
+    {
+     "w": "itu",
+     "start": 135.439,
+     "end": 135.706
+    },
+    {
+     "w": "brand.",
+     "start": 136.072,
+     "end": 136.506
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Dan ini yang paling penting. Brand itu ngga tinggal di logo. Ngga di poster, ngga di caption. Brand tinggal di kepala pembeli. Kedainya boleh bilang \"pelayanan cepat\". Tapi kalo tiap dateng nunggunya setengah jam, yang nempel ya \"kedai yang lama\". Yang diinget orang itu bukan yang kita omongin, tapi yang mereka alamin.",
+   "start": 136.736,
+   "end": 154.806,
+   "words": [
+    {
+     "w": "Dan",
+     "start": 136.736,
+     "end": 136.936
+    },
+    {
+     "w": "ini",
+     "start": 137.003,
+     "end": 137.203
+    },
+    {
+     "w": "yang",
+     "start": 137.269,
+     "end": 137.336
+    },
+    {
+     "w": "paling",
+     "start": 137.369,
+     "end": 137.536
+    },
+    {
+     "w": "penting.",
+     "start": 137.636,
+     "end": 138.336
+    },
+    {
+     "w": "Brand",
+     "start": 138.436,
+     "end": 138.536
+    },
+    {
+     "w": "itu",
+     "start": 138.603,
+     "end": 138.869
+    },
+    {
+     "w": "ngga",
+     "start": 138.903,
+     "end": 139.003
+    },
+    {
+     "w": "tinggal",
+     "start": 139.069,
+     "end": 139.269
+    },
+    {
+     "w": "di",
+     "start": 139.336,
+     "end": 139.403
+    },
+    {
+     "w": "logo.",
+     "start": 139.603,
+     "end": 140.136
+    },
+    {
+     "w": "Ngga",
+     "start": 140.203,
+     "end": 140.269
+    },
+    {
+     "w": "di",
+     "start": 140.336,
+     "end": 140.469
+    },
+    {
+     "w": "poster,",
+     "start": 140.736,
+     "end": 141.203
+    },
+    {
+     "w": "ngga",
+     "start": 141.236,
+     "end": 141.336
+    },
+    {
+     "w": "di",
+     "start": 141.403,
+     "end": 141.469
+    },
+    {
+     "w": "caption.",
+     "start": 141.903,
+     "end": 142.492
+    },
+    {
+     "w": "Brand",
+     "start": 142.647,
+     "end": 142.803
+    },
+    {
+     "w": "tinggal",
+     "start": 142.903,
+     "end": 143.203
+    },
+    {
+     "w": "di",
+     "start": 143.236,
+     "end": 143.269
+    },
+    {
+     "w": "kepala",
+     "start": 143.336,
+     "end": 143.603
+    },
+    {
+     "w": "pembeli.",
+     "start": 143.636,
+     "end": 144.492
+    },
+    {
+     "w": "Kedainya",
+     "start": 144.513,
+     "end": 144.869
+    },
+    {
+     "w": "boleh",
+     "start": 144.936,
+     "end": 145.069
+    },
+    {
+     "w": "bilang",
+     "start": 145.169,
+     "end": 145.536
+    },
+    {
+     "w": "\"pelayanan",
+     "start": 145.586,
+     "end": 145.936
+    },
+    {
+     "w": "cepat\".",
+     "start": 146.003,
+     "end": 146.603
+    },
+    {
+     "w": "Tapi",
+     "start": 146.636,
+     "end": 147.003
+    },
+    {
+     "w": "kalo",
+     "start": 147.069,
+     "end": 147.269
+    },
+    {
+     "w": "tiap",
+     "start": 147.303,
+     "end": 147.469
+    },
+    {
+     "w": "dateng",
+     "start": 147.569,
+     "end": 147.736
+    },
+    {
+     "w": "nunggunya",
+     "start": 147.803,
+     "end": 148.069
+    },
+    {
+     "w": "setengah",
+     "start": 148.136,
+     "end": 148.403
+    },
+    {
+     "w": "jam,",
+     "start": 148.469,
+     "end": 148.936
+    },
+    {
+     "w": "yang",
+     "start": 149.003,
+     "end": 149.136
+    },
+    {
+     "w": "nempel",
+     "start": 149.169,
+     "end": 149.536
+    },
+    {
+     "w": "ya",
+     "start": 149.603,
+     "end": 149.936
+    },
+    {
+     "w": "\"kedai",
+     "start": 150.003,
+     "end": 150.203
+    },
+    {
+     "w": "yang",
+     "start": 150.269,
+     "end": 150.336
+    },
+    {
+     "w": "lama\".",
+     "start": 150.403,
+     "end": 151.136
+    },
+    {
+     "w": "Yang",
+     "start": 151.203,
+     "end": 151.269
+    },
+    {
+     "w": "diinget",
+     "start": 151.336,
+     "end": 151.603
+    },
+    {
+     "w": "orang",
+     "start": 151.703,
+     "end": 151.803
+    },
+    {
+     "w": "itu",
+     "start": 151.969,
+     "end": 152.136
+    },
+    {
+     "w": "bukan",
+     "start": 152.203,
+     "end": 152.336
+    },
+    {
+     "w": "yang",
+     "start": 152.403,
+     "end": 152.469
+    },
+    {
+     "w": "kita",
+     "start": 152.513,
+     "end": 152.603
+    },
+    {
+     "w": "omongin,",
+     "start": 152.669,
+     "end": 153.358
+    },
+    {
+     "w": "tapi",
+     "start": 153.38,
+     "end": 153.603
+    },
+    {
+     "w": "yang",
+     "start": 153.669,
+     "end": 153.736
+    },
+    {
+     "w": "mereka",
+     "start": 153.836,
+     "end": 154.003
+    },
+    {
+     "w": "alamin.",
+     "start": 154.069,
+     "end": 154.869
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Coba cek bisnismu. Kalo pembelimu ditanya, satu kata tentang usahamu, jawabannya apa? Dan kata itu, udah sama belum, sama yang pengin kamu tanam?",
+   "start": 155.306,
+   "end": 164.375,
+   "words": [
+    {
+     "w": "Coba",
+     "start": 155.306,
+     "end": 155.573
+    },
+    {
+     "w": "cek",
+     "start": 155.64,
+     "end": 155.706
+    },
+    {
+     "w": "bisnismu.",
+     "start": 155.773,
+     "end": 156.573
+    },
+    {
+     "w": "Kalo",
+     "start": 156.606,
+     "end": 156.773
+    },
+    {
+     "w": "pembelimu",
+     "start": 156.806,
+     "end": 157.173
+    },
+    {
+     "w": "ditanya,",
+     "start": 157.273,
+     "end": 157.973
+    },
+    {
+     "w": "satu",
+     "start": 158.04,
+     "end": 158.306
+    },
+    {
+     "w": "kata",
+     "start": 158.373,
+     "end": 158.64
+    },
+    {
+     "w": "tentang",
+     "start": 158.74,
+     "end": 158.873
+    },
+    {
+     "w": "usahamu,",
+     "start": 158.906,
+     "end": 159.706
+    },
+    {
+     "w": "jawabannya",
+     "start": 159.773,
+     "end": 160.106
+    },
+    {
+     "w": "apa?",
+     "start": 160.173,
+     "end": 160.84
+    },
+    {
+     "w": "Dan",
+     "start": 160.906,
+     "end": 160.973
+    },
+    {
+     "w": "kata",
+     "start": 161.04,
+     "end": 161.24
+    },
+    {
+     "w": "itu,",
+     "start": 161.54,
+     "end": 161.873
+    },
+    {
+     "w": "udah",
+     "start": 161.906,
+     "end": 162.106
+    },
+    {
+     "w": "sama",
+     "start": 162.14,
+     "end": 162.373
+    },
+    {
+     "w": "belum,",
+     "start": 162.606,
+     "end": 162.873
+    },
+    {
+     "w": "sama",
+     "start": 162.906,
+     "end": 163.04
+    },
+    {
+     "w": "yang",
+     "start": 163.106,
+     "end": 163.173
+    },
+    {
+     "w": "pengin",
+     "start": 163.24,
+     "end": 163.373
+    },
+    {
+     "w": "kamu",
+     "start": 163.44,
+     "end": 163.573
+    },
+    {
+     "w": "tanam?",
+     "start": 163.64,
+     "end": 164.373
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Menurut saya, iklan bisa dibeli, promosi bisa dikejar. Tapi brand cuma bisa dibangun, dari pengalaman yang konsisten. Kamu pengin usahamu diinget sebagai apa? Tulis di komentar ya. Semoga bermanfaat.",
+   "start": 164.875,
+   "end": 177.218,
+   "words": [
+    {
+     "w": "Menurut",
+     "start": 164.875,
+     "end": 165.142
+    },
+    {
+     "w": "saya,",
+     "start": 165.208,
+     "end": 165.808
+    },
+    {
+     "w": "iklan",
+     "start": 165.875,
+     "end": 166.208
+    },
+    {
+     "w": "bisa",
+     "start": 166.275,
+     "end": 166.408
+    },
+    {
+     "w": "dibeli,",
+     "start": 166.453,
+     "end": 167.142
+    },
+    {
+     "w": "promosi",
+     "start": 167.242,
+     "end": 167.742
+    },
+    {
+     "w": "bisa",
+     "start": 167.786,
+     "end": 167.875
+    },
+    {
+     "w": "dikejar.",
+     "start": 167.942,
+     "end": 168.742
+    },
+    {
+     "w": "Tapi",
+     "start": 168.853,
+     "end": 169.075
+    },
+    {
+     "w": "brand",
+     "start": 169.342,
+     "end": 169.608
+    },
+    {
+     "w": "cuma",
+     "start": 169.675,
+     "end": 169.808
+    },
+    {
+     "w": "bisa",
+     "start": 169.875,
+     "end": 170.008
+    },
+    {
+     "w": "dibangun,",
+     "start": 170.075,
+     "end": 170.842
+    },
+    {
+     "w": "dari",
+     "start": 170.875,
+     "end": 171.075
+    },
+    {
+     "w": "pengalaman",
+     "start": 171.142,
+     "end": 171.608
+    },
+    {
+     "w": "yang",
+     "start": 171.675,
+     "end": 171.742
+    },
+    {
+     "w": "konsisten.",
+     "start": 171.775,
+     "end": 172.764
+    },
+    {
+     "w": "Kamu",
+     "start": 172.786,
+     "end": 172.942
+    },
+    {
+     "w": "pengin",
+     "start": 173.008,
+     "end": 173.142
+    },
+    {
+     "w": "usahamu",
+     "start": 173.208,
+     "end": 173.608
+    },
+    {
+     "w": "diinget",
+     "start": 173.675,
+     "end": 173.875
+    },
+    {
+     "w": "sebagai",
+     "start": 173.942,
+     "end": 174.208
+    },
+    {
+     "w": "apa?",
+     "start": 174.542,
+     "end": 174.925
+    },
+    {
+     "w": "Tulis",
+     "start": 174.975,
+     "end": 175.075
+    },
+    {
+     "w": "di",
+     "start": 175.108,
+     "end": 175.142
+    },
+    {
+     "w": "komentar",
+     "start": 175.175,
+     "end": 175.542
+    },
+    {
+     "w": "ya.",
+     "start": 175.808,
+     "end": 176.108
+    },
+    {
+     "w": "Semoga",
+     "start": 176.142,
+     "end": 176.408
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 176.542,
+     "end": 177.275
+    }
+   ]
+  }
+ ]
+}

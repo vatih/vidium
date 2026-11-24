@@ -1,0 +1,317 @@
+[
+ {
+  "w": "Karena",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "harga",
+  "start": 0.48,
+  "end": 0.64
+ },
+ {
+  "w": "yang",
+  "start": 0.72,
+  "end": 0.8
+ },
+ {
+  "w": "sempurna",
+  "start": 0.88,
+  "end": 1.36
+ },
+ {
+  "w": "ngga",
+  "start": 1.4,
+  "end": 1.52
+ },
+ {
+  "w": "bakal",
+  "start": 1.6,
+  "end": 1.8
+ },
+ {
+  "w": "ketemu,",
+  "start": 1.84,
+  "end": 2.8
+ },
+ {
+  "w": "solusinya",
+  "start": 2.88,
+  "end": 3.6
+ },
+ {
+  "w": "bikin",
+  "start": 3.76,
+  "end": 4.08
+ },
+ {
+  "w": "beberapa",
+  "start": 4.16,
+  "end": 4.56
+ },
+ {
+  "w": "tingkatan",
+  "start": 4.64,
+  "end": 5.04
+ },
+ {
+  "w": "paket,",
+  "start": 5.12,
+  "end": 5.84
+ },
+ {
+  "w": "supaya",
+  "start": 5.96,
+  "end": 6.4
+ },
+ {
+  "w": "tiap",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "w": "jenis",
+  "start": 6.88,
+  "end": 7.04
+ },
+ {
+  "w": "pembeli",
+  "start": 7.12,
+  "end": 7.52
+ },
+ {
+  "w": "punya",
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "w": "pilihan.",
+  "start": 8.0,
+  "end": 8.8
+ },
+ {
+  "w": "Kesalahan",
+  "start": 9.12,
+  "end": 9.6
+ },
+ {
+  "w": "yang",
+  "start": 9.68,
+  "end": 9.84
+ },
+ {
+  "w": "paling",
+  "start": 9.92,
+  "end": 10.24
+ },
+ {
+  "w": "sering,",
+  "start": 10.32,
+  "end": 10.96
+ },
+ {
+  "w": "jarak",
+  "start": 11.08,
+  "end": 11.36
+ },
+ {
+  "w": "harga",
+  "start": 11.56,
+  "end": 11.76
+ },
+ {
+  "w": "antar",
+  "start": 11.84,
+  "end": 12.08
+ },
+ {
+  "w": "paketnya",
+  "start": 12.12,
+  "end": 12.64
+ },
+ {
+  "w": "terlalu",
+  "start": 12.8,
+  "end": 13.28
+ },
+ {
+  "w": "dekat.",
+  "start": 13.36,
+  "end": 13.76
+ },
+ {
+  "w": "Misalnya",
+  "start": 14.16,
+  "end": 14.72
+ },
+ {
+  "w": "paket",
+  "start": 14.88,
+  "end": 15.2
+ },
+ {
+  "w": "gym",
+  "start": 15.28,
+  "end": 15.52
+ },
+ {
+  "w": "seratus",
+  "start": 15.6,
+  "end": 15.92
+ },
+ {
+  "w": "dua",
+  "start": 16.08,
+  "end": 16.2
+ },
+ {
+  "w": "puluh",
+  "start": 16.24,
+  "end": 16.36
+ },
+ {
+  "w": "sembilan",
+  "start": 16.4,
+  "end": 16.64
+ },
+ {
+  "w": "ribu",
+  "start": 16.8,
+  "end": 17.12
+ },
+ {
+  "w": "dan",
+  "start": 17.44,
+  "end": 17.68
+ },
+ {
+  "w": "seratus",
+  "start": 17.76,
+  "end": 18.16
+ },
+ {
+  "w": "empat",
+  "start": 18.32,
+  "end": 18.56
+ },
+ {
+  "w": "puluh",
+  "start": 18.64,
+  "end": 18.76
+ },
+ {
+  "w": "sembilan",
+  "start": 18.8,
+  "end": 19.04
+ },
+ {
+  "w": "ribu.",
+  "start": 19.2,
+  "end": 20.0
+ },
+ {
+  "w": "Bedanya",
+  "start": 20.08,
+  "end": 20.48
+ },
+ {
+  "w": "cuma",
+  "start": 20.52,
+  "end": 20.72
+ },
+ {
+  "w": "dua",
+  "start": 20.76,
+  "end": 20.88
+ },
+ {
+  "w": "puluh",
+  "start": 20.92,
+  "end": 21.08
+ },
+ {
+  "w": "ribu,",
+  "start": 21.12,
+  "end": 21.92
+ },
+ {
+  "w": "jadi",
+  "start": 22.08,
+  "end": 22.24
+ },
+ {
+  "w": "yang",
+  "start": 22.28,
+  "end": 22.32
+ },
+ {
+  "w": "tertarik",
+  "start": 22.4,
+  "end": 22.96
+ },
+ {
+  "w": "ya",
+  "start": 23.04,
+  "end": 23.12
+ },
+ {
+  "w": "orang",
+  "start": 23.2,
+  "end": 23.36
+ },
+ {
+  "w": "yang",
+  "start": 23.44,
+  "end": 23.52
+ },
+ {
+  "w": "sama.",
+  "start": 23.6,
+  "end": 24.28
+ },
+ {
+  "w": "Paket",
+  "start": 24.56,
+  "end": 24.8
+ },
+ {
+  "w": "kedua",
+  "start": 24.92,
+  "end": 25.2
+ },
+ {
+  "w": "cuma",
+  "start": 25.28,
+  "end": 25.44
+ },
+ {
+  "w": "bikin",
+  "start": 25.52,
+  "end": 25.76
+ },
+ {
+  "w": "bingung,",
+  "start": 25.84,
+  "end": 26.56
+ },
+ {
+  "w": "bukan",
+  "start": 26.6,
+  "end": 26.88
+ },
+ {
+  "w": "menjangkau",
+  "start": 26.96,
+  "end": 27.52
+ },
+ {
+  "w": "pembeli",
+  "start": 27.56,
+  "end": 27.84
+ },
+ {
+  "w": "baru.",
+  "start": 27.92,
+  "end": 28.4
+ }
+]

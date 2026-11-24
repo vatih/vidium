@@ -1,0 +1,302 @@
+[
+ {
+  "w": "Buat",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "pelaku",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "w": "usaha,",
+  "start": 0.64,
+  "end": 1.44
+ },
+ {
+  "w": "praktiknya",
+  "start": 1.48,
+  "end": 2.0
+ },
+ {
+  "w": "bisa",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "w": "dimulai",
+  "start": 2.32,
+  "end": 2.72
+ },
+ {
+  "w": "dari",
+  "start": 2.8,
+  "end": 2.96
+ },
+ {
+  "w": "empat",
+  "start": 3.04,
+  "end": 3.28
+ },
+ {
+  "w": "hal.",
+  "start": 3.36,
+  "end": 4.4
+ },
+ {
+  "w": "Satu,",
+  "start": 4.52,
+  "end": 5.28
+ },
+ {
+  "w": "rilis",
+  "start": 5.36,
+  "end": 5.76
+ },
+ {
+  "w": "versi",
+  "start": 5.84,
+  "end": 6.12
+ },
+ {
+  "w": "satu.",
+  "start": 6.16,
+  "end": 7.12
+ },
+ {
+  "w": "Menu",
+  "start": 7.24,
+  "end": 7.36
+ },
+ {
+  "w": "baru,",
+  "start": 7.44,
+  "end": 8.16
+ },
+ {
+  "w": "konten,",
+  "start": 8.32,
+  "end": 8.88
+ },
+ {
+  "w": "atau",
+  "start": 8.96,
+  "end": 9.12
+ },
+ {
+  "w": "produk,",
+  "start": 9.2,
+  "end": 9.92
+ },
+ {
+  "w": "keluarin",
+  "start": 10.0,
+  "end": 10.32
+ },
+ {
+  "w": "dulu",
+  "start": 10.4,
+  "end": 10.64
+ },
+ {
+  "w": "dalam",
+  "start": 10.72,
+  "end": 10.88
+ },
+ {
+  "w": "bentuk",
+  "start": 10.96,
+  "end": 11.16
+ },
+ {
+  "w": "kecil.",
+  "start": 11.2,
+  "end": 12.24
+ },
+ {
+  "w": "Dua,",
+  "start": 12.28,
+  "end": 13.04
+ },
+ {
+  "w": "sebelum",
+  "start": 13.12,
+  "end": 13.44
+ },
+ {
+  "w": "mulai,",
+  "start": 13.56,
+  "end": 14.16
+ },
+ {
+  "w": "tanya",
+  "start": 14.24,
+  "end": 14.56
+ },
+ {
+  "w": "hal",
+  "start": 14.64,
+  "end": 14.8
+ },
+ {
+  "w": "terburuknya",
+  "start": 14.88,
+  "end": 15.52
+ },
+ {
+  "w": "apa.",
+  "start": 15.6,
+  "end": 16.48
+ },
+ {
+  "w": "Tiga,",
+  "start": 16.52,
+  "end": 17.28
+ },
+ {
+  "w": "cari",
+  "start": 17.36,
+  "end": 17.6
+ },
+ {
+  "w": "satu",
+  "start": 17.68,
+  "end": 17.92
+ },
+ {
+  "w": "orang",
+  "start": 18.08,
+  "end": 18.24
+ },
+ {
+  "w": "yang",
+  "start": 18.32,
+  "end": 18.4
+ },
+ {
+  "w": "berani",
+  "start": 18.48,
+  "end": 18.88
+ },
+ {
+  "w": "bilang",
+  "start": 18.96,
+  "end": 19.12
+ },
+ {
+  "w": "jelek,",
+  "start": 19.2,
+  "end": 19.76
+ },
+ {
+  "w": "terus",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "w": "dengerin.",
+  "start": 20.12,
+  "end": 21.12
+ },
+ {
+  "w": "Empat,",
+  "start": 21.2,
+  "end": 21.84
+ },
+ {
+  "w": "nabung",
+  "start": 21.88,
+  "end": 22.32
+ },
+ {
+  "w": "ide",
+  "start": 22.48,
+  "end": 22.64
+ },
+ {
+  "w": "tiap",
+  "start": 22.72,
+  "end": 22.96
+ },
+ {
+  "w": "hari.",
+  "start": 23.4,
+  "end": 23.92
+ },
+ {
+  "w": "Radit",
+  "start": 24.0,
+  "end": 24.16
+ },
+ {
+  "w": "bisa",
+  "start": 24.24,
+  "end": 24.4
+ },
+ {
+  "w": "nulis",
+  "start": 24.44,
+  "end": 24.72
+ },
+ {
+  "w": "cepat",
+  "start": 24.8,
+  "end": 25.28
+ },
+ {
+  "w": "karena",
+  "start": 25.36,
+  "end": 25.52
+ },
+ {
+  "w": "tiap",
+  "start": 25.6,
+  "end": 25.84
+ },
+ {
+  "w": "hari",
+  "start": 25.92,
+  "end": 26.0
+ },
+ {
+  "w": "nulis,",
+  "start": 26.08,
+  "end": 26.84
+ },
+ {
+  "w": "jadi",
+  "start": 26.88,
+  "end": 27.12
+ },
+ {
+  "w": "tabungan",
+  "start": 27.2,
+  "end": 27.6
+ },
+ {
+  "w": "idenya",
+  "start": 27.76,
+  "end": 28.08
+ },
+ {
+  "w": "udah",
+  "start": 28.16,
+  "end": 28.32
+ },
+ {
+  "w": "numpuk",
+  "start": 28.4,
+  "end": 28.8
+ },
+ {
+  "w": "waktu",
+  "start": 28.88,
+  "end": 29.04
+ },
+ {
+  "w": "dibutuhin.",
+  "start": 29.093,
+  "end": 30.16
+ }
+]

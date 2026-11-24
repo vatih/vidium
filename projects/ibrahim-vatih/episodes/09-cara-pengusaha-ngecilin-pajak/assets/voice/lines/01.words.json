@@ -12,11 +12,11 @@
  {
   "w": "yang",
   "start": 0.8,
-  "end": 0.94
+  "end": 1.0
  },
  {
   "w": "omzetnya",
-  "start": 0.96,
+  "start": 1.04,
   "end": 1.52
  },
  {
@@ -36,27 +36,27 @@
  },
  {
   "w": "cuma",
-  "start": 3.68,
+  "start": 3.64,
   "end": 3.84
  },
  {
   "w": "jutaan",
-  "start": 3.92,
+  "start": 3.88,
   "end": 4.32
  },
  {
   "w": "setahun.",
   "start": 4.4,
-  "end": 4.96
+  "end": 5.12
  },
  {
   "w": "Dan",
-  "start": 5.44,
-  "end": 5.6
+  "start": 5.36,
+  "end": 5.52
  },
  {
   "w": "dia",
-  "start": 5.72,
+  "start": 5.6,
   "end": 5.84
  },
  {
@@ -66,7 +66,7 @@
  },
  {
   "w": "ngelanggar",
-  "start": 6.04,
+  "start": 6.08,
   "end": 6.4
  },
  {
@@ -91,27 +91,27 @@
  },
  {
   "w": "sisi",
-  "start": 8.08,
-  "end": 8.32
+  "start": 8.04,
+  "end": 8.24
  },
  {
   "w": "lain,",
-  "start": 8.52,
-  "end": 9.04
+  "start": 8.32,
+  "end": 8.96
  },
  {
   "w": "ada",
-  "start": 9.12,
+  "start": 9.08,
   "end": 9.2
  },
  {
   "w": "juga",
-  "start": 9.28,
-  "end": 9.52
+  "start": 9.24,
+  "end": 9.44
  },
  {
   "w": "pengusaha",
-  "start": 9.6,
+  "start": 9.52,
   "end": 10.08
  },
  {
@@ -127,56 +127,56 @@
  {
   "w": "pajaknya,",
   "start": 10.72,
-  "end": 11.68
+  "end": 11.6
  },
  {
   "w": "terus",
-  "start": 11.76,
-  "end": 12.0
+  "start": 11.68,
+  "end": 11.92
  },
  {
   "w": "berakhir",
-  "start": 12.08,
+  "start": 12.0,
+  "end": 12.48
+ },
+ {
+  "w": "di",
+  "start": 12.52,
   "end": 12.56
  },
  {
-  "w": "di",
-  "start": 12.6,
-  "end": 12.64
- },
- {
   "w": "kejaksaan.",
-  "start": 12.72,
-  "end": 13.36
+  "start": 12.64,
+  "end": 13.28
  },
  {
   "w": "Bedanya",
-  "start": 13.92,
-  "end": 14.24
+  "start": 13.76,
+  "end": 14.08
  },
  {
   "w": "di",
-  "start": 14.28,
-  "end": 14.32
+  "start": 14.12,
+  "end": 14.16
  },
  {
   "w": "mana?",
-  "start": 14.4,
-  "end": 14.72
+  "start": 14.24,
+  "end": 14.76
  },
  {
   "w": "Yuk,",
-  "start": 15.2,
-  "end": 15.52
+  "start": 14.96,
+  "end": 15.24
  },
  {
   "w": "kita",
-  "start": 15.56,
-  "end": 15.68
+  "start": 15.28,
+  "end": 15.44
  },
  {
   "w": "selancar.",
-  "start": 15.76,
-  "end": 16.32
+  "start": 15.52,
+  "end": 16.08
  }
 ]

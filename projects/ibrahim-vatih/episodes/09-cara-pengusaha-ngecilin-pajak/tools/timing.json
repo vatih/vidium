@@ -1,0 +1,3657 @@
+{
+ "total": 290.5,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Ada pengusaha yang omzetnya miliaran, tapi pajaknya cuma jutaan setahun. Dan dia ngga ngelanggar aturan apa pun. Di sisi lain, ada juga pengusaha yang ngecilin pajaknya, terus berakhir di kejaksaan. Bedanya di mana? Yuk, kita selancar.",
+   "start": 0.15,
+   "end": 13.556,
+   "words": [
+    {
+     "w": "Ada",
+     "start": 0.15,
+     "end": 0.317
+    },
+    {
+     "w": "pengusaha",
+     "start": 0.35,
+     "end": 0.75
+    },
+    {
+     "w": "yang",
+     "start": 0.817,
+     "end": 0.983
+    },
+    {
+     "w": "omzetnya",
+     "start": 1.017,
+     "end": 1.417
+    },
+    {
+     "w": "miliaran,",
+     "start": 1.45,
+     "end": 2.35
+    },
+    {
+     "w": "tapi",
+     "start": 2.461,
+     "end": 2.683
+    },
+    {
+     "w": "pajaknya",
+     "start": 2.817,
+     "end": 3.15
+    },
+    {
+     "w": "cuma",
+     "start": 3.183,
+     "end": 3.35
+    },
+    {
+     "w": "jutaan",
+     "start": 3.383,
+     "end": 3.75
+    },
+    {
+     "w": "setahun.",
+     "start": 3.817,
+     "end": 4.417
+    },
+    {
+     "w": "Dan",
+     "start": 4.617,
+     "end": 4.75
+    },
+    {
+     "w": "dia",
+     "start": 4.817,
+     "end": 5.017
+    },
+    {
+     "w": "ngga",
+     "start": 5.05,
+     "end": 5.15
+    },
+    {
+     "w": "ngelanggar",
+     "start": 5.217,
+     "end": 5.483
+    },
+    {
+     "w": "aturan",
+     "start": 5.583,
+     "end": 5.75
+    },
+    {
+     "w": "apa",
+     "start": 5.817,
+     "end": 6.017
+    },
+    {
+     "w": "pun.",
+     "start": 6.083,
+     "end": 6.517
+    },
+    {
+     "w": "Di",
+     "start": 6.75,
+     "end": 6.817
+    },
+    {
+     "w": "sisi",
+     "start": 6.85,
+     "end": 7.017
+    },
+    {
+     "w": "lain,",
+     "start": 7.083,
+     "end": 7.617
+    },
+    {
+     "w": "ada",
+     "start": 7.717,
+     "end": 7.817
+    },
+    {
+     "w": "juga",
+     "start": 7.85,
+     "end": 8.017
+    },
+    {
+     "w": "pengusaha",
+     "start": 8.083,
+     "end": 8.55
+    },
+    {
+     "w": "yang",
+     "start": 8.617,
+     "end": 8.683
+    },
+    {
+     "w": "ngecilin",
+     "start": 8.75,
+     "end": 9.017
+    },
+    {
+     "w": "pajaknya,",
+     "start": 9.083,
+     "end": 9.817
+    },
+    {
+     "w": "terus",
+     "start": 9.883,
+     "end": 10.083
+    },
+    {
+     "w": "berakhir",
+     "start": 10.15,
+     "end": 10.55
+    },
+    {
+     "w": "di",
+     "start": 10.583,
+     "end": 10.617
+    },
+    {
+     "w": "kejaksaan.",
+     "start": 10.683,
+     "end": 11.217
+    },
+    {
+     "w": "Bedanya",
+     "start": 11.617,
+     "end": 11.883
+    },
+    {
+     "w": "di",
+     "start": 11.917,
+     "end": 11.95
+    },
+    {
+     "w": "mana?",
+     "start": 12.017,
+     "end": 12.45
+    },
+    {
+     "w": "Yuk,",
+     "start": 12.617,
+     "end": 12.85
+    },
+    {
+     "w": "kita",
+     "start": 12.883,
+     "end": 13.017
+    },
+    {
+     "w": "selancar.",
+     "start": 13.083,
+     "end": 13.55
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Begitu digoogling, hasilnya campur aduk. Ada artikel resmi dari Ditjen Pajak, ada tips dari konsultan, ada juga berita orang yang ditangkep. Kalo dipetain, semua cara itu masuk ke tiga jalur. Jalur terang, yang emang dikasih negara. Jalur abu-abu, sah di atas kertas tapi lagi diincer. Dan jalur gelap, alias pidana.",
+   "start": 13.856,
+   "end": 33.856,
+   "words": [
+    {
+     "w": "Begitu",
+     "start": 13.856,
+     "end": 14.122
+    },
+    {
+     "w": "digoogling,",
+     "start": 14.189,
+     "end": 14.922
+    },
+    {
+     "w": "hasilnya",
+     "start": 14.989,
+     "end": 15.389
+    },
+    {
+     "w": "campur",
+     "start": 15.489,
+     "end": 15.656
+    },
+    {
+     "w": "aduk.",
+     "start": 15.722,
+     "end": 16.422
+    },
+    {
+     "w": "Ada",
+     "start": 16.456,
+     "end": 16.589
+    },
+    {
+     "w": "artikel",
+     "start": 16.656,
+     "end": 16.922
+    },
+    {
+     "w": "resmi",
+     "start": 16.989,
+     "end": 17.256
+    },
+    {
+     "w": "dari",
+     "start": 17.322,
+     "end": 17.456
+    },
+    {
+     "w": "Ditjen",
+     "start": 17.522,
+     "end": 17.789
+    },
+    {
+     "w": "Pajak,",
+     "start": 17.822,
+     "end": 18.556
+    },
+    {
+     "w": "ada",
+     "start": 18.589,
+     "end": 18.789
+    },
+    {
+     "w": "tips",
+     "start": 18.856,
+     "end": 19.056
+    },
+    {
+     "w": "dari",
+     "start": 19.089,
+     "end": 19.189
+    },
+    {
+     "w": "konsultan,",
+     "start": 19.256,
+     "end": 20.156
+    },
+    {
+     "w": "ada",
+     "start": 20.189,
+     "end": 20.322
+    },
+    {
+     "w": "juga",
+     "start": 20.389,
+     "end": 20.589
+    },
+    {
+     "w": "berita",
+     "start": 20.622,
+     "end": 20.856
+    },
+    {
+     "w": "orang",
+     "start": 20.922,
+     "end": 21.056
+    },
+    {
+     "w": "yang",
+     "start": 21.122,
+     "end": 21.189
+    },
+    {
+     "w": "ditangkep.",
+     "start": 21.289,
+     "end": 22.156
+    },
+    {
+     "w": "Kalo",
+     "start": 22.189,
+     "end": 22.322
+    },
+    {
+     "w": "dipetain,",
+     "start": 22.356,
+     "end": 23.256
+    },
+    {
+     "w": "semua",
+     "start": 23.322,
+     "end": 23.522
+    },
+    {
+     "w": "cara",
+     "start": 23.556,
+     "end": 23.722
+    },
+    {
+     "w": "itu",
+     "start": 23.856,
+     "end": 23.989
+    },
+    {
+     "w": "masuk",
+     "start": 24.089,
+     "end": 24.256
+    },
+    {
+     "w": "ke",
+     "start": 24.322,
+     "end": 24.389
+    },
+    {
+     "w": "tiga",
+     "start": 24.422,
+     "end": 24.656
+    },
+    {
+     "w": "jalur.",
+     "start": 24.756,
+     "end": 25.422
+    },
+    {
+     "w": "Jalur",
+     "start": 25.456,
+     "end": 25.656
+    },
+    {
+     "w": "terang,",
+     "start": 25.722,
+     "end": 26.322
+    },
+    {
+     "w": "yang",
+     "start": 26.389,
+     "end": 26.456
+    },
+    {
+     "w": "emang",
+     "start": 26.522,
+     "end": 26.722
+    },
+    {
+     "w": "dikasih",
+     "start": 26.766,
+     "end": 26.989
+    },
+    {
+     "w": "negara.",
+     "start": 27.089,
+     "end": 27.822
+    },
+    {
+     "w": "Jalur",
+     "start": 27.856,
+     "end": 28.122
+    },
+    {
+     "w": "abu-abu,",
+     "start": 28.189,
+     "end": 28.956
+    },
+    {
+     "w": "sah",
+     "start": 28.989,
+     "end": 29.189
+    },
+    {
+     "w": "di",
+     "start": 29.222,
+     "end": 29.256
+    },
+    {
+     "w": "atas",
+     "start": 29.356,
+     "end": 29.456
+    },
+    {
+     "w": "kertas",
+     "start": 29.522,
+     "end": 29.989
+    },
+    {
+     "w": "tapi",
+     "start": 30.022,
+     "end": 30.256
+    },
+    {
+     "w": "lagi",
+     "start": 30.322,
+     "end": 30.456
+    },
+    {
+     "w": "diincer.",
+     "start": 30.522,
+     "end": 31.322
+    },
+    {
+     "w": "Dan",
+     "start": 31.489,
+     "end": 31.656
+    },
+    {
+     "w": "jalur",
+     "start": 31.756,
+     "end": 31.922
+    },
+    {
+     "w": "gelap,",
+     "start": 31.989,
+     "end": 32.489
+    },
+    {
+     "w": "alias",
+     "start": 32.522,
+     "end": 32.989
+    },
+    {
+     "w": "pidana.",
+     "start": 33.089,
+     "end": 33.922
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Kita mulai dari yang terang. Pertama, pajak UMKM. Kalo omzet setahun masih di bawah empat koma delapan miliar, pajaknya cuma setengah persen dari omzet. Dan khusus usaha perorangan, lima ratus juta pertamanya ngga kena pajak sama sekali. Jadi warung yang omzetnya satu miliar setahun, pajaknya cuma dua setengah juta. Aturan terbaru tahun ini, fasilitas ini berlaku tanpa batas waktu buat orang pribadi.",
+   "start": 34.306,
+   "end": 58.228,
+   "words": [
+    {
+     "w": "Kita",
+     "start": 34.306,
+     "end": 34.506
+    },
+    {
+     "w": "mulai",
+     "start": 34.606,
+     "end": 34.84
+    },
+    {
+     "w": "dari",
+     "start": 34.873,
+     "end": 35.04
+    },
+    {
+     "w": "yang",
+     "start": 35.106,
+     "end": 35.173
+    },
+    {
+     "w": "terang.",
+     "start": 35.24,
+     "end": 35.973
+    },
+    {
+     "w": "Pertama,",
+     "start": 36.04,
+     "end": 36.706
+    },
+    {
+     "w": "pajak",
+     "start": 36.74,
+     "end": 37.173
+    },
+    {
+     "w": "UMKM.",
+     "start": 37.24,
+     "end": 38.44
+    },
+    {
+     "w": "Kalo",
+     "start": 38.473,
+     "end": 38.64
+    },
+    {
+     "w": "omzet",
+     "start": 38.706,
+     "end": 38.906
+    },
+    {
+     "w": "setahun",
+     "start": 39.006,
+     "end": 39.306
+    },
+    {
+     "w": "masih",
+     "start": 39.373,
+     "end": 39.573
+    },
+    {
+     "w": "di",
+     "start": 39.64,
+     "end": 39.706
+    },
+    {
+     "w": "bawah",
+     "start": 39.74,
+     "end": 39.973
+    },
+    {
+     "w": "empat",
+     "start": 40.04,
+     "end": 40.24
+    },
+    {
+     "w": "koma",
+     "start": 40.306,
+     "end": 40.44
+    },
+    {
+     "w": "delapan",
+     "start": 40.506,
+     "end": 40.706
+    },
+    {
+     "w": "miliar,",
+     "start": 40.773,
+     "end": 41.473
+    },
+    {
+     "w": "pajaknya",
+     "start": 41.506,
+     "end": 42.04
+    },
+    {
+     "w": "cuma",
+     "start": 42.073,
+     "end": 42.24
+    },
+    {
+     "w": "setengah",
+     "start": 42.306,
+     "end": 42.64
+    },
+    {
+     "w": "persen",
+     "start": 42.773,
+     "end": 42.973
+    },
+    {
+     "w": "dari",
+     "start": 43.006,
+     "end": 43.106
+    },
+    {
+     "w": "omzet.",
+     "start": 43.173,
+     "end": 43.94
+    },
+    {
+     "w": "Dan",
+     "start": 43.973,
+     "end": 44.173
+    },
+    {
+     "w": "khusus",
+     "start": 44.24,
+     "end": 44.506
+    },
+    {
+     "w": "usaha",
+     "start": 44.64,
+     "end": 44.773
+    },
+    {
+     "w": "perorangan,",
+     "start": 44.906,
+     "end": 45.606
+    },
+    {
+     "w": "lima",
+     "start": 45.64,
+     "end": 45.806
+    },
+    {
+     "w": "ratus",
+     "start": 45.84,
+     "end": 46.04
+    },
+    {
+     "w": "juta",
+     "start": 46.173,
+     "end": 46.373
+    },
+    {
+     "w": "pertamanya",
+     "start": 46.473,
+     "end": 47.04
+    },
+    {
+     "w": "ngga",
+     "start": 47.106,
+     "end": 47.173
+    },
+    {
+     "w": "kena",
+     "start": 47.24,
+     "end": 47.506
+    },
+    {
+     "w": "pajak",
+     "start": 47.54,
+     "end": 47.84
+    },
+    {
+     "w": "sama",
+     "start": 47.873,
+     "end": 48.04
+    },
+    {
+     "w": "sekali.",
+     "start": 48.106,
+     "end": 48.806
+    },
+    {
+     "w": "Jadi",
+     "start": 48.84,
+     "end": 49.24
+    },
+    {
+     "w": "warung",
+     "start": 49.306,
+     "end": 49.573
+    },
+    {
+     "w": "yang",
+     "start": 49.64,
+     "end": 49.706
+    },
+    {
+     "w": "omzetnya",
+     "start": 49.773,
+     "end": 50.173
+    },
+    {
+     "w": "satu",
+     "start": 50.206,
+     "end": 50.373
+    },
+    {
+     "w": "miliar",
+     "start": 50.44,
+     "end": 50.706
+    },
+    {
+     "w": "setahun,",
+     "start": 50.806,
+     "end": 51.473
+    },
+    {
+     "w": "pajaknya",
+     "start": 51.506,
+     "end": 51.973
+    },
+    {
+     "w": "cuma",
+     "start": 52.006,
+     "end": 52.24
+    },
+    {
+     "w": "dua",
+     "start": 52.273,
+     "end": 52.34
+    },
+    {
+     "w": "setengah",
+     "start": 52.373,
+     "end": 52.573
+    },
+    {
+     "w": "juta.",
+     "start": 52.64,
+     "end": 53.406
+    },
+    {
+     "w": "Aturan",
+     "start": 53.44,
+     "end": 53.706
+    },
+    {
+     "w": "terbaru",
+     "start": 53.773,
+     "end": 54.04
+    },
+    {
+     "w": "tahun",
+     "start": 54.14,
+     "end": 54.24
+    },
+    {
+     "w": "ini,",
+     "start": 54.306,
+     "end": 54.84
+    },
+    {
+     "w": "fasilitas",
+     "start": 54.906,
+     "end": 55.24
+    },
+    {
+     "w": "ini",
+     "start": 55.306,
+     "end": 55.506
+    },
+    {
+     "w": "berlaku",
+     "start": 55.573,
+     "end": 55.906
+    },
+    {
+     "w": "tanpa",
+     "start": 55.973,
+     "end": 56.24
+    },
+    {
+     "w": "batas",
+     "start": 56.306,
+     "end": 56.573
+    },
+    {
+     "w": "waktu",
+     "start": 56.606,
+     "end": 56.906
+    },
+    {
+     "w": "buat",
+     "start": 56.973,
+     "end": 57.173
+    },
+    {
+     "w": "orang",
+     "start": 57.273,
+     "end": 57.373
+    },
+    {
+     "w": "pribadi.",
+     "start": 57.44,
+     "end": 58.24
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Kalo usahanya udah PT, tarif normalnya dua puluh dua persen dari laba. Tapi ada diskon setengahnya, namanya Pasal tiga satu E. Syaratnya, omzet di bawah lima puluh miliar. Misal omzetnya empat miliar, labanya empat ratus juta. Pajaknya yang harusnya delapan puluh delapan juta, jadi empat puluh empat juta. Dan ini ngga perlu ngajuin apa-apa, tinggal dipake waktu lapor SPT.",
+   "start": 58.528,
+   "end": 80.864,
+   "words": [
+    {
+     "w": "Kalo",
+     "start": 58.528,
+     "end": 58.728
+    },
+    {
+     "w": "usahanya",
+     "start": 58.795,
+     "end": 59.128
+    },
+    {
+     "w": "udah",
+     "start": 59.195,
+     "end": 59.395
+    },
+    {
+     "w": "PT,",
+     "start": 59.495,
+     "end": 60.128
+    },
+    {
+     "w": "tarif",
+     "start": 60.195,
+     "end": 60.328
+    },
+    {
+     "w": "normalnya",
+     "start": 60.395,
+     "end": 60.928
+    },
+    {
+     "w": "dua",
+     "start": 60.995,
+     "end": 61.128
+    },
+    {
+     "w": "puluh",
+     "start": 61.195,
+     "end": 61.328
+    },
+    {
+     "w": "dua",
+     "start": 61.395,
+     "end": 61.495
+    },
+    {
+     "w": "persen",
+     "start": 61.528,
+     "end": 61.861
+    },
+    {
+     "w": "dari",
+     "start": 61.928,
+     "end": 62.061
+    },
+    {
+     "w": "laba.",
+     "start": 62.095,
+     "end": 62.861
+    },
+    {
+     "w": "Tapi",
+     "start": 62.895,
+     "end": 63.261
+    },
+    {
+     "w": "ada",
+     "start": 63.328,
+     "end": 63.461
+    },
+    {
+     "w": "diskon",
+     "start": 63.561,
+     "end": 63.728
+    },
+    {
+     "w": "setengahnya,",
+     "start": 63.795,
+     "end": 64.561
+    },
+    {
+     "w": "namanya",
+     "start": 64.595,
+     "end": 65.061
+    },
+    {
+     "w": "Pasal",
+     "start": 65.128,
+     "end": 65.461
+    },
+    {
+     "w": "tiga",
+     "start": 65.495,
+     "end": 65.661
+    },
+    {
+     "w": "satu",
+     "start": 65.728,
+     "end": 65.995
+    },
+    {
+     "w": "E.",
+     "start": 66.061,
+     "end": 66.695
+    },
+    {
+     "w": "Syaratnya,",
+     "start": 66.728,
+     "end": 67.428
+    },
+    {
+     "w": "omzet",
+     "start": 67.461,
+     "end": 67.795
+    },
+    {
+     "w": "di",
+     "start": 67.861,
+     "end": 67.928
+    },
+    {
+     "w": "bawah",
+     "start": 67.961,
+     "end": 68.261
+    },
+    {
+     "w": "lima",
+     "start": 68.328,
+     "end": 68.528
+    },
+    {
+     "w": "puluh",
+     "start": 68.595,
+     "end": 68.728
+    },
+    {
+     "w": "miliar.",
+     "start": 68.795,
+     "end": 69.628
+    },
+    {
+     "w": "Misal",
+     "start": 69.661,
+     "end": 69.928
+    },
+    {
+     "w": "omzetnya",
+     "start": 69.995,
+     "end": 70.395
+    },
+    {
+     "w": "empat",
+     "start": 70.461,
+     "end": 70.595
+    },
+    {
+     "w": "miliar,",
+     "start": 70.661,
+     "end": 71.295
+    },
+    {
+     "w": "labanya",
+     "start": 71.328,
+     "end": 71.728
+    },
+    {
+     "w": "empat",
+     "start": 71.795,
+     "end": 71.928
+    },
+    {
+     "w": "ratus",
+     "start": 71.961,
+     "end": 72.128
+    },
+    {
+     "w": "juta.",
+     "start": 72.195,
+     "end": 72.961
+    },
+    {
+     "w": "Pajaknya",
+     "start": 72.995,
+     "end": 73.395
+    },
+    {
+     "w": "yang",
+     "start": 73.461,
+     "end": 73.528
+    },
+    {
+     "w": "harusnya",
+     "start": 73.595,
+     "end": 73.861
+    },
+    {
+     "w": "delapan",
+     "start": 73.928,
+     "end": 74.195
+    },
+    {
+     "w": "puluh",
+     "start": 74.261,
+     "end": 74.361
+    },
+    {
+     "w": "delapan",
+     "start": 74.395,
+     "end": 74.595
+    },
+    {
+     "w": "juta,",
+     "start": 74.728,
+     "end": 75.295
+    },
+    {
+     "w": "jadi",
+     "start": 75.328,
+     "end": 75.661
+    },
+    {
+     "w": "empat",
+     "start": 75.728,
+     "end": 75.995
+    },
+    {
+     "w": "puluh",
+     "start": 76.061,
+     "end": 76.128
+    },
+    {
+     "w": "empat",
+     "start": 76.195,
+     "end": 76.328
+    },
+    {
+     "w": "juta.",
+     "start": 76.395,
+     "end": 77.161
+    },
+    {
+     "w": "Dan",
+     "start": 77.195,
+     "end": 77.328
+    },
+    {
+     "w": "ini",
+     "start": 77.395,
+     "end": 77.461
+    },
+    {
+     "w": "ngga",
+     "start": 77.495,
+     "end": 77.595
+    },
+    {
+     "w": "perlu",
+     "start": 77.661,
+     "end": 77.795
+    },
+    {
+     "w": "ngajuin",
+     "start": 77.828,
+     "end": 78.061
+    },
+    {
+     "w": "apa-apa,",
+     "start": 78.128,
+     "end": 78.839
+    },
+    {
+     "w": "tinggal",
+     "start": 78.884,
+     "end": 78.995
+    },
+    {
+     "w": "dipake",
+     "start": 79.061,
+     "end": 79.461
+    },
+    {
+     "w": "waktu",
+     "start": 79.495,
+     "end": 79.728
+    },
+    {
+     "w": "lapor",
+     "start": 79.795,
+     "end": 79.928
+    },
+    {
+     "w": "SPT.",
+     "start": 80.061,
+     "end": 80.928
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Ketiga, dan ini yang paling sering kelewat, biaya. Pajak PT dihitung dari laba, bukan omzet. Jadi semua biaya yang beneran buat nyari duit, boleh ngurangin laba. Gaji karyawan, sewa, iklan, makan siang tim. Jamu klien juga boleh, asal dicatat lengkap, siapa dan buat apa. Yang ngga boleh, biaya pribadi pemilik. Liburan keluarga yang dicatat jadi biaya kantor, itu bakal dicoret.",
+   "start": 81.164,
+   "end": 106.167,
+   "words": [
+    {
+     "w": "Ketiga,",
+     "start": 81.164,
+     "end": 81.897
+    },
+    {
+     "w": "dan",
+     "start": 81.964,
+     "end": 82.164
+    },
+    {
+     "w": "ini",
+     "start": 82.231,
+     "end": 82.431
+    },
+    {
+     "w": "yang",
+     "start": 82.531,
+     "end": 82.631
+    },
+    {
+     "w": "paling",
+     "start": 82.697,
+     "end": 82.964
+    },
+    {
+     "w": "sering",
+     "start": 83.031,
+     "end": 83.164
+    },
+    {
+     "w": "kelewat,",
+     "start": 83.197,
+     "end": 83.897
+    },
+    {
+     "w": "biaya.",
+     "start": 83.964,
+     "end": 84.964
+    },
+    {
+     "w": "Pajak",
+     "start": 85.031,
+     "end": 85.297
+    },
+    {
+     "w": "PT",
+     "start": 85.397,
+     "end": 85.697
+    },
+    {
+     "w": "dihitung",
+     "start": 85.764,
+     "end": 86.097
+    },
+    {
+     "w": "dari",
+     "start": 86.164,
+     "end": 86.297
+    },
+    {
+     "w": "laba,",
+     "start": 86.364,
+     "end": 86.897
+    },
+    {
+     "w": "bukan",
+     "start": 86.964,
+     "end": 87.231
+    },
+    {
+     "w": "omzet.",
+     "start": 87.297,
+     "end": 88.097
+    },
+    {
+     "w": "Jadi",
+     "start": 88.164,
+     "end": 88.564
+    },
+    {
+     "w": "semua",
+     "start": 88.631,
+     "end": 88.897
+    },
+    {
+     "w": "biaya",
+     "start": 88.964,
+     "end": 89.231
+    },
+    {
+     "w": "yang",
+     "start": 89.331,
+     "end": 89.431
+    },
+    {
+     "w": "beneran",
+     "start": 89.52,
+     "end": 89.831
+    },
+    {
+     "w": "buat",
+     "start": 89.897,
+     "end": 89.964
+    },
+    {
+     "w": "nyari",
+     "start": 89.997,
+     "end": 90.164
+    },
+    {
+     "w": "duit,",
+     "start": 90.231,
+     "end": 90.697
+    },
+    {
+     "w": "boleh",
+     "start": 90.764,
+     "end": 90.997
+    },
+    {
+     "w": "ngurangin",
+     "start": 91.031,
+     "end": 91.297
+    },
+    {
+     "w": "laba.",
+     "start": 91.331,
+     "end": 92.097
+    },
+    {
+     "w": "Gaji",
+     "start": 92.131,
+     "end": 92.297
+    },
+    {
+     "w": "karyawan,",
+     "start": 92.364,
+     "end": 93.264
+    },
+    {
+     "w": "sewa,",
+     "start": 93.297,
+     "end": 93.997
+    },
+    {
+     "w": "iklan,",
+     "start": 94.031,
+     "end": 94.747
+    },
+    {
+     "w": "makan",
+     "start": 94.797,
+     "end": 94.897
+    },
+    {
+     "w": "siang",
+     "start": 94.964,
+     "end": 95.164
+    },
+    {
+     "w": "tim.",
+     "start": 95.231,
+     "end": 95.931
+    },
+    {
+     "w": "Jamu",
+     "start": 95.964,
+     "end": 96.164
+    },
+    {
+     "w": "klien",
+     "start": 96.253,
+     "end": 96.431
+    },
+    {
+     "w": "juga",
+     "start": 96.475,
+     "end": 96.564
+    },
+    {
+     "w": "boleh,",
+     "start": 96.631,
+     "end": 97.131
+    },
+    {
+     "w": "asal",
+     "start": 97.164,
+     "end": 97.431
+    },
+    {
+     "w": "dicatat",
+     "start": 97.497,
+     "end": 97.764
+    },
+    {
+     "w": "lengkap,",
+     "start": 97.941,
+     "end": 98.341
+    },
+    {
+     "w": "siapa",
+     "start": 98.386,
+     "end": 98.831
+    },
+    {
+     "w": "dan",
+     "start": 98.897,
+     "end": 99.031
+    },
+    {
+     "w": "buat",
+     "start": 99.131,
+     "end": 99.231
+    },
+    {
+     "w": "apa.",
+     "start": 99.597,
+     "end": 100.031
+    },
+    {
+     "w": "Yang",
+     "start": 100.097,
+     "end": 100.164
+    },
+    {
+     "w": "ngga",
+     "start": 100.197,
+     "end": 100.364
+    },
+    {
+     "w": "boleh,",
+     "start": 100.531,
+     "end": 101.008
+    },
+    {
+     "w": "biaya",
+     "start": 101.053,
+     "end": 101.297
+    },
+    {
+     "w": "pribadi",
+     "start": 101.364,
+     "end": 101.697
+    },
+    {
+     "w": "pemilik.",
+     "start": 101.741,
+     "end": 102.541
+    },
+    {
+     "w": "Liburan",
+     "start": 102.586,
+     "end": 102.831
+    },
+    {
+     "w": "keluarga",
+     "start": 102.897,
+     "end": 103.231
+    },
+    {
+     "w": "yang",
+     "start": 103.297,
+     "end": 103.364
+    },
+    {
+     "w": "dicatat",
+     "start": 103.431,
+     "end": 103.764
+    },
+    {
+     "w": "jadi",
+     "start": 103.864,
+     "end": 103.964
+    },
+    {
+     "w": "biaya",
+     "start": 103.997,
+     "end": 104.231
+    },
+    {
+     "w": "kantor,",
+     "start": 104.264,
+     "end": 104.864
+    },
+    {
+     "w": "itu",
+     "start": 104.897,
+     "end": 105.097
+    },
+    {
+     "w": "bakal",
+     "start": 105.164,
+     "end": 105.297
+    },
+    {
+     "w": "dicoret.",
+     "start": 105.397,
+     "end": 106.231
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Masih ada lagi yang jarang dipake. Kalo tahun ini rugi, ruginya bisa dibawa buat ngurangin laba sampai lima tahun ke depan. Zakat yang dibayar lewat BAZNAS atau lembaga zakat resmi, bisa ngurangin penghasilan kena pajak. Dan kalo perusahaan bikin penelitian, biayanya bisa dihitung sampai tiga kali lipat. Semua ini legal, karena negara emang sengaja ngasih insentif.",
+   "start": 106.467,
+   "end": 126.865,
+   "words": [
+    {
+     "w": "Masih",
+     "start": 106.467,
+     "end": 106.667
+    },
+    {
+     "w": "ada",
+     "start": 106.734,
+     "end": 106.867
+    },
+    {
+     "w": "lagi",
+     "start": 106.967,
+     "end": 107.134
+    },
+    {
+     "w": "yang",
+     "start": 107.201,
+     "end": 107.267
+    },
+    {
+     "w": "jarang",
+     "start": 107.334,
+     "end": 107.467
+    },
+    {
+     "w": "dipake.",
+     "start": 107.501,
+     "end": 108.334
+    },
+    {
+     "w": "Kalo",
+     "start": 108.367,
+     "end": 108.534
+    },
+    {
+     "w": "tahun",
+     "start": 108.601,
+     "end": 108.801
+    },
+    {
+     "w": "ini",
+     "start": 108.901,
+     "end": 109.001
+    },
+    {
+     "w": "rugi,",
+     "start": 109.034,
+     "end": 109.667
+    },
+    {
+     "w": "ruginya",
+     "start": 109.734,
+     "end": 110.067
+    },
+    {
+     "w": "bisa",
+     "start": 110.134,
+     "end": 110.267
+    },
+    {
+     "w": "dibawa",
+     "start": 110.334,
+     "end": 110.667
+    },
+    {
+     "w": "buat",
+     "start": 110.734,
+     "end": 110.867
+    },
+    {
+     "w": "ngurangin",
+     "start": 110.901,
+     "end": 111.201
+    },
+    {
+     "w": "laba",
+     "start": 111.234,
+     "end": 111.667
+    },
+    {
+     "w": "sampai",
+     "start": 111.801,
+     "end": 112.067
+    },
+    {
+     "w": "lima",
+     "start": 112.134,
+     "end": 112.267
+    },
+    {
+     "w": "tahun",
+     "start": 112.334,
+     "end": 112.534
+    },
+    {
+     "w": "ke",
+     "start": 112.567,
+     "end": 112.601
+    },
+    {
+     "w": "depan.",
+     "start": 112.667,
+     "end": 113.434
+    },
+    {
+     "w": "Zakat",
+     "start": 113.467,
+     "end": 113.801
+    },
+    {
+     "w": "yang",
+     "start": 113.834,
+     "end": 113.867
+    },
+    {
+     "w": "dibayar",
+     "start": 113.934,
+     "end": 114.201
+    },
+    {
+     "w": "lewat",
+     "start": 114.267,
+     "end": 114.467
+    },
+    {
+     "w": "BAZNAS",
+     "start": 114.567,
+     "end": 115.001
+    },
+    {
+     "w": "atau",
+     "start": 115.067,
+     "end": 115.201
+    },
+    {
+     "w": "lembaga",
+     "start": 115.234,
+     "end": 115.534
+    },
+    {
+     "w": "zakat",
+     "start": 115.567,
+     "end": 115.801
+    },
+    {
+     "w": "resmi,",
+     "start": 115.901,
+     "end": 116.434
+    },
+    {
+     "w": "bisa",
+     "start": 116.467,
+     "end": 116.667
+    },
+    {
+     "w": "ngurangin",
+     "start": 116.734,
+     "end": 117.067
+    },
+    {
+     "w": "penghasilan",
+     "start": 117.134,
+     "end": 117.534
+    },
+    {
+     "w": "kena",
+     "start": 117.601,
+     "end": 117.734
+    },
+    {
+     "w": "pajak.",
+     "start": 117.767,
+     "end": 118.434
+    },
+    {
+     "w": "Dan",
+     "start": 118.467,
+     "end": 118.734
+    },
+    {
+     "w": "kalo",
+     "start": 118.767,
+     "end": 118.934
+    },
+    {
+     "w": "perusahaan",
+     "start": 119.001,
+     "end": 119.401
+    },
+    {
+     "w": "bikin",
+     "start": 119.467,
+     "end": 119.667
+    },
+    {
+     "w": "penelitian,",
+     "start": 119.734,
+     "end": 120.567
+    },
+    {
+     "w": "biayanya",
+     "start": 120.601,
+     "end": 121.001
+    },
+    {
+     "w": "bisa",
+     "start": 121.034,
+     "end": 121.201
+    },
+    {
+     "w": "dihitung",
+     "start": 121.234,
+     "end": 121.667
+    },
+    {
+     "w": "sampai",
+     "start": 121.734,
+     "end": 122.134
+    },
+    {
+     "w": "tiga",
+     "start": 122.201,
+     "end": 122.334
+    },
+    {
+     "w": "kali",
+     "start": 122.401,
+     "end": 122.534
+    },
+    {
+     "w": "lipat.",
+     "start": 122.634,
+     "end": 123.234
+    },
+    {
+     "w": "Semua",
+     "start": 123.267,
+     "end": 123.467
+    },
+    {
+     "w": "ini",
+     "start": 123.567,
+     "end": 123.667
+    },
+    {
+     "w": "legal,",
+     "start": 124.001,
+     "end": 124.356
+    },
+    {
+     "w": "karena",
+     "start": 124.378,
+     "end": 124.534
+    },
+    {
+     "w": "negara",
+     "start": 124.601,
+     "end": 125.001
+    },
+    {
+     "w": "emang",
+     "start": 125.067,
+     "end": 125.201
+    },
+    {
+     "w": "sengaja",
+     "start": 125.267,
+     "end": 125.601
+    },
+    {
+     "w": "ngasih",
+     "start": 125.667,
+     "end": 125.867
+    },
+    {
+     "w": "insentif.",
+     "start": 125.967,
+     "end": 126.934
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Sekarang jalur abu-abu. Yang paling rame, pecah usaha. Omzetnya udah lewat empat koma delapan miliar, terus dipecah jadi beberapa badan usaha, atas nama istri, anak, atau saudara, biar masing-masing tetep kecil. Data Ditjen Pajak nunjukin, ada empat belas wajib pajak yang megang lima puluh satu UMKM. Bahkan ada satu orang yang punya lima puluh UMKM sekaligus.",
+   "start": 127.365,
+   "end": 150.769,
+   "words": [
+    {
+     "w": "Sekarang",
+     "start": 127.365,
+     "end": 127.832
+    },
+    {
+     "w": "jalur",
+     "start": 127.898,
+     "end": 128.165
+    },
+    {
+     "w": "abu-abu.",
+     "start": 128.232,
+     "end": 129.032
+    },
+    {
+     "w": "Yang",
+     "start": 129.132,
+     "end": 129.232
+    },
+    {
+     "w": "paling",
+     "start": 129.265,
+     "end": 129.432
+    },
+    {
+     "w": "rame,",
+     "start": 129.498,
+     "end": 130.098
+    },
+    {
+     "w": "pecah",
+     "start": 130.165,
+     "end": 130.398
+    },
+    {
+     "w": "usaha.",
+     "start": 130.432,
+     "end": 131.432
+    },
+    {
+     "w": "Omzetnya",
+     "start": 131.532,
+     "end": 131.965
+    },
+    {
+     "w": "udah",
+     "start": 132.032,
+     "end": 132.165
+    },
+    {
+     "w": "lewat",
+     "start": 132.232,
+     "end": 132.498
+    },
+    {
+     "w": "empat",
+     "start": 132.598,
+     "end": 132.765
+    },
+    {
+     "w": "koma",
+     "start": 132.832,
+     "end": 133.032
+    },
+    {
+     "w": "delapan",
+     "start": 133.098,
+     "end": 133.298
+    },
+    {
+     "w": "miliar,",
+     "start": 133.432,
+     "end": 134.098
+    },
+    {
+     "w": "terus",
+     "start": 134.165,
+     "end": 134.365
+    },
+    {
+     "w": "dipecah",
+     "start": 134.398,
+     "end": 134.898
+    },
+    {
+     "w": "jadi",
+     "start": 134.998,
+     "end": 135.098
+    },
+    {
+     "w": "beberapa",
+     "start": 135.165,
+     "end": 135.498
+    },
+    {
+     "w": "badan",
+     "start": 135.565,
+     "end": 135.698
+    },
+    {
+     "w": "usaha,",
+     "start": 135.898,
+     "end": 136.432
+    },
+    {
+     "w": "atas",
+     "start": 136.565,
+     "end": 136.698
+    },
+    {
+     "w": "nama",
+     "start": 136.798,
+     "end": 136.898
+    },
+    {
+     "w": "istri,",
+     "start": 136.998,
+     "end": 137.565
+    },
+    {
+     "w": "anak,",
+     "start": 137.665,
+     "end": 138.032
+    },
+    {
+     "w": "atau",
+     "start": 138.098,
+     "end": 138.198
+    },
+    {
+     "w": "saudara,",
+     "start": 138.232,
+     "end": 138.965
+    },
+    {
+     "w": "biar",
+     "start": 139.032,
+     "end": 139.165
+    },
+    {
+     "w": "masing-masing",
+     "start": 139.198,
+     "end": 139.698
+    },
+    {
+     "w": "tetep",
+     "start": 139.765,
+     "end": 139.898
+    },
+    {
+     "w": "kecil.",
+     "start": 139.965,
+     "end": 140.832
+    },
+    {
+     "w": "Data",
+     "start": 140.965,
+     "end": 141.098
+    },
+    {
+     "w": "Ditjen",
+     "start": 141.132,
+     "end": 141.365
+    },
+    {
+     "w": "Pajak",
+     "start": 141.432,
+     "end": 141.698
+    },
+    {
+     "w": "nunjukin,",
+     "start": 141.732,
+     "end": 142.498
+    },
+    {
+     "w": "ada",
+     "start": 142.598,
+     "end": 142.698
+    },
+    {
+     "w": "empat",
+     "start": 142.765,
+     "end": 142.965
+    },
+    {
+     "w": "belas",
+     "start": 143.032,
+     "end": 143.165
+    },
+    {
+     "w": "wajib",
+     "start": 143.298,
+     "end": 143.498
+    },
+    {
+     "w": "pajak",
+     "start": 143.565,
+     "end": 143.898
+    },
+    {
+     "w": "yang",
+     "start": 144.032,
+     "end": 144.165
+    },
+    {
+     "w": "megang",
+     "start": 144.265,
+     "end": 144.565
+    },
+    {
+     "w": "lima",
+     "start": 144.698,
+     "end": 144.898
+    },
+    {
+     "w": "puluh",
+     "start": 144.965,
+     "end": 145.132
+    },
+    {
+     "w": "satu",
+     "start": 145.165,
+     "end": 145.432
+    },
+    {
+     "w": "UMKM.",
+     "start": 145.632,
+     "end": 146.898
+    },
+    {
+     "w": "Bahkan",
+     "start": 147.032,
+     "end": 147.298
+    },
+    {
+     "w": "ada",
+     "start": 147.432,
+     "end": 147.565
+    },
+    {
+     "w": "satu",
+     "start": 147.598,
+     "end": 147.765
+    },
+    {
+     "w": "orang",
+     "start": 147.832,
+     "end": 148.032
+    },
+    {
+     "w": "yang",
+     "start": 148.098,
+     "end": 148.232
+    },
+    {
+     "w": "punya",
+     "start": 148.298,
+     "end": 148.632
+    },
+    {
+     "w": "lima",
+     "start": 148.732,
+     "end": 148.898
+    },
+    {
+     "w": "puluh",
+     "start": 148.965,
+     "end": 149.165
+    },
+    {
+     "w": "UMKM",
+     "start": 149.298,
+     "end": 149.765
+    },
+    {
+     "w": "sekaligus.",
+     "start": 149.832,
+     "end": 150.765
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Kenapa abu-abu? Karena di atas kertas, tiap badan usaha itu sah. Tapi Ditjen Pajak sekarang bisa ngegabungin omzetnya, kalo ketahuan pemilik aslinya orang yang sama. Begitu digabung, lewat batas, fasilitasnya hilang, ditambah kekurangan pajak dan sanksinya. Yang tadinya hemat, malah jadi tagihan.",
+   "start": 151.069,
+   "end": 169.27,
+   "words": [
+    {
+     "w": "Kenapa",
+     "start": 151.069,
+     "end": 151.336
+    },
+    {
+     "w": "abu-abu?",
+     "start": 151.403,
+     "end": 152.403
+    },
+    {
+     "w": "Karena",
+     "start": 152.436,
+     "end": 152.736
+    },
+    {
+     "w": "di",
+     "start": 152.769,
+     "end": 152.803
+    },
+    {
+     "w": "atas",
+     "start": 152.869,
+     "end": 153.069
+    },
+    {
+     "w": "kertas,",
+     "start": 153.225,
+     "end": 153.736
+    },
+    {
+     "w": "tiap",
+     "start": 153.769,
+     "end": 153.936
+    },
+    {
+     "w": "badan",
+     "start": 154.003,
+     "end": 154.136
+    },
+    {
+     "w": "usaha",
+     "start": 154.203,
+     "end": 154.469
+    },
+    {
+     "w": "itu",
+     "start": 154.536,
+     "end": 154.803
+    },
+    {
+     "w": "sah.",
+     "start": 154.836,
+     "end": 155.569
+    },
+    {
+     "w": "Tapi",
+     "start": 155.603,
+     "end": 156.003
+    },
+    {
+     "w": "Ditjen",
+     "start": 156.069,
+     "end": 156.336
+    },
+    {
+     "w": "Pajak",
+     "start": 156.369,
+     "end": 156.603
+    },
+    {
+     "w": "sekarang",
+     "start": 156.669,
+     "end": 157.003
+    },
+    {
+     "w": "bisa",
+     "start": 157.069,
+     "end": 157.269
+    },
+    {
+     "w": "ngegabungin",
+     "start": 157.336,
+     "end": 157.736
+    },
+    {
+     "w": "omzetnya,",
+     "start": 157.803,
+     "end": 158.492
+    },
+    {
+     "w": "kalo",
+     "start": 158.514,
+     "end": 158.669
+    },
+    {
+     "w": "ketahuan",
+     "start": 158.736,
+     "end": 159.203
+    },
+    {
+     "w": "pemilik",
+     "start": 159.247,
+     "end": 159.469
+    },
+    {
+     "w": "aslinya",
+     "start": 159.536,
+     "end": 159.936
+    },
+    {
+     "w": "orang",
+     "start": 160.003,
+     "end": 160.136
+    },
+    {
+     "w": "yang",
+     "start": 160.203,
+     "end": 160.269
+    },
+    {
+     "w": "sama.",
+     "start": 160.336,
+     "end": 161.136
+    },
+    {
+     "w": "Begitu",
+     "start": 161.169,
+     "end": 161.403
+    },
+    {
+     "w": "digabung,",
+     "start": 161.503,
+     "end": 162.18
+    },
+    {
+     "w": "lewat",
+     "start": 162.225,
+     "end": 162.403
+    },
+    {
+     "w": "batas,",
+     "start": 162.536,
+     "end": 163.114
+    },
+    {
+     "w": "fasilitasnya",
+     "start": 163.159,
+     "end": 163.669
+    },
+    {
+     "w": "hilang,",
+     "start": 163.769,
+     "end": 164.403
+    },
+    {
+     "w": "ditambah",
+     "start": 164.469,
+     "end": 164.803
+    },
+    {
+     "w": "kekurangan",
+     "start": 164.869,
+     "end": 165.269
+    },
+    {
+     "w": "pajak",
+     "start": 165.303,
+     "end": 165.669
+    },
+    {
+     "w": "dan",
+     "start": 165.736,
+     "end": 165.803
+    },
+    {
+     "w": "sanksinya.",
+     "start": 165.869,
+     "end": 166.803
+    },
+    {
+     "w": "Yang",
+     "start": 166.869,
+     "end": 166.936
+    },
+    {
+     "w": "tadinya",
+     "start": 167.003,
+     "end": 167.269
+    },
+    {
+     "w": "hemat,",
+     "start": 167.336,
+     "end": 167.914
+    },
+    {
+     "w": "malah",
+     "start": 167.959,
+     "end": 168.069
+    },
+    {
+     "w": "jadi",
+     "start": 168.136,
+     "end": 168.269
+    },
+    {
+     "w": "tagihan.",
+     "start": 168.369,
+     "end": 169.336
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Di level perusahaan raksasa, ada versinya sendiri. Namanya transfer pricing. Grup perusahaan jual beli antar anak usahanya sendiri, dengan harga yang diatur, biar labanya numpuk di negara yang pajaknya rendah. Ditjen Pajak nyebut ini salah satu penyebab utama pajak perusahaan bocor. Makanya sejak tahun lalu, grup raksasa kena pajak minimum global, lima belas persen, di mana pun labanya diparkir.",
+   "start": 169.57,
+   "end": 193.165,
+   "words": [
+    {
+     "w": "Di",
+     "start": 169.57,
+     "end": 169.636
+    },
+    {
+     "w": "level",
+     "start": 169.703,
+     "end": 169.903
+    },
+    {
+     "w": "perusahaan",
+     "start": 169.97,
+     "end": 170.436
+    },
+    {
+     "w": "raksasa,",
+     "start": 170.47,
+     "end": 171.236
+    },
+    {
+     "w": "ada",
+     "start": 171.37,
+     "end": 171.503
+    },
+    {
+     "w": "versinya",
+     "start": 171.603,
+     "end": 171.836
+    },
+    {
+     "w": "sendiri.",
+     "start": 171.903,
+     "end": 172.703
+    },
+    {
+     "w": "Namanya",
+     "start": 172.77,
+     "end": 173.17
+    },
+    {
+     "w": "transfer",
+     "start": 173.37,
+     "end": 173.77
+    },
+    {
+     "w": "pricing.",
+     "start": 173.836,
+     "end": 174.836
+    },
+    {
+     "w": "Grup",
+     "start": 174.87,
+     "end": 174.97
+    },
+    {
+     "w": "perusahaan",
+     "start": 175.036,
+     "end": 175.57
+    },
+    {
+     "w": "jual",
+     "start": 175.636,
+     "end": 175.836
+    },
+    {
+     "w": "beli",
+     "start": 175.903,
+     "end": 176.17
+    },
+    {
+     "w": "antar",
+     "start": 176.236,
+     "end": 176.503
+    },
+    {
+     "w": "anak",
+     "start": 176.57,
+     "end": 176.703
+    },
+    {
+     "w": "usahanya",
+     "start": 176.77,
+     "end": 177.103
+    },
+    {
+     "w": "sendiri,",
+     "start": 177.203,
+     "end": 177.77
+    },
+    {
+     "w": "dengan",
+     "start": 177.803,
+     "end": 178.036
+    },
+    {
+     "w": "harga",
+     "start": 178.203,
+     "end": 178.37
+    },
+    {
+     "w": "yang",
+     "start": 178.436,
+     "end": 178.503
+    },
+    {
+     "w": "diatur,",
+     "start": 178.57,
+     "end": 179.236
+    },
+    {
+     "w": "biar",
+     "start": 179.303,
+     "end": 179.503
+    },
+    {
+     "w": "labanya",
+     "start": 179.57,
+     "end": 179.903
+    },
+    {
+     "w": "numpuk",
+     "start": 179.936,
+     "end": 180.436
+    },
+    {
+     "w": "di",
+     "start": 180.47,
+     "end": 180.503
+    },
+    {
+     "w": "negara",
+     "start": 180.603,
+     "end": 180.903
+    },
+    {
+     "w": "yang",
+     "start": 181.003,
+     "end": 181.103
+    },
+    {
+     "w": "pajaknya",
+     "start": 181.147,
+     "end": 181.436
+    },
+    {
+     "w": "rendah.",
+     "start": 181.503,
+     "end": 182.326
+    },
+    {
+     "w": "Ditjen",
+     "start": 182.347,
+     "end": 182.636
+    },
+    {
+     "w": "Pajak",
+     "start": 182.67,
+     "end": 182.97
+    },
+    {
+     "w": "nyebut",
+     "start": 183.003,
+     "end": 183.236
+    },
+    {
+     "w": "ini",
+     "start": 183.303,
+     "end": 183.57
+    },
+    {
+     "w": "salah",
+     "start": 183.636,
+     "end": 183.836
+    },
+    {
+     "w": "satu",
+     "start": 183.903,
+     "end": 184.17
+    },
+    {
+     "w": "penyebab",
+     "start": 184.236,
+     "end": 184.503
+    },
+    {
+     "w": "utama",
+     "start": 184.603,
+     "end": 184.97
+    },
+    {
+     "w": "pajak",
+     "start": 185.036,
+     "end": 185.303
+    },
+    {
+     "w": "perusahaan",
+     "start": 185.37,
+     "end": 185.836
+    },
+    {
+     "w": "bocor.",
+     "start": 185.87,
+     "end": 186.659
+    },
+    {
+     "w": "Makanya",
+     "start": 186.681,
+     "end": 187.236
+    },
+    {
+     "w": "sejak",
+     "start": 187.27,
+     "end": 187.436
+    },
+    {
+     "w": "tahun",
+     "start": 187.503,
+     "end": 187.636
+    },
+    {
+     "w": "lalu,",
+     "start": 187.703,
+     "end": 188.259
+    },
+    {
+     "w": "grup",
+     "start": 188.281,
+     "end": 188.436
+    },
+    {
+     "w": "raksasa",
+     "start": 188.47,
+     "end": 188.97
+    },
+    {
+     "w": "kena",
+     "start": 189.07,
+     "end": 189.236
+    },
+    {
+     "w": "pajak",
+     "start": 189.303,
+     "end": 189.57
+    },
+    {
+     "w": "minimum",
+     "start": 189.703,
+     "end": 189.836
+    },
+    {
+     "w": "global,",
+     "start": 189.903,
+     "end": 190.47
+    },
+    {
+     "w": "lima",
+     "start": 190.503,
+     "end": 190.67
+    },
+    {
+     "w": "belas",
+     "start": 190.703,
+     "end": 190.836
+    },
+    {
+     "w": "persen,",
+     "start": 190.903,
+     "end": 191.547
+    },
+    {
+     "w": "di",
+     "start": 191.592,
+     "end": 191.636
+    },
+    {
+     "w": "mana",
+     "start": 191.77,
+     "end": 191.903
+    },
+    {
+     "w": "pun",
+     "start": 191.97,
+     "end": 192.036
+    },
+    {
+     "w": "labanya",
+     "start": 192.103,
+     "end": 192.37
+    },
+    {
+     "w": "diparkir.",
+     "start": 192.414,
+     "end": 193.236
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Terus jalur gelap. Yang paling sering ketangkep, faktur pajak fiktif. Pembeliannya ngga pernah ada, tapi fakturnya dibuat, biar pajak yang disetor kelihatan kecil. Awal tahun ini, Ditjen Pajak nyerahin tersangka kasus kayak gini ke kejaksaan, kerugian negaranya seratus tujuh puluh miliar. Ancamannya penjara, plus denda yang berlipat-lipat dari pajaknya.",
+   "start": 193.665,
+   "end": 214.536,
+   "words": [
+    {
+     "w": "Terus",
+     "start": 193.665,
+     "end": 193.999
+    },
+    {
+     "w": "jalur",
+     "start": 194.132,
+     "end": 194.332
+    },
+    {
+     "w": "gelap.",
+     "start": 194.399,
+     "end": 195.132
+    },
+    {
+     "w": "Yang",
+     "start": 195.232,
+     "end": 195.332
+    },
+    {
+     "w": "paling",
+     "start": 195.399,
+     "end": 195.532
+    },
+    {
+     "w": "sering",
+     "start": 195.599,
+     "end": 195.732
+    },
+    {
+     "w": "ketangkep,",
+     "start": 195.832,
+     "end": 196.465
+    },
+    {
+     "w": "faktur",
+     "start": 196.532,
+     "end": 196.865
+    },
+    {
+     "w": "pajak",
+     "start": 196.932,
+     "end": 197.199
+    },
+    {
+     "w": "fiktif.",
+     "start": 197.265,
+     "end": 198.132
+    },
+    {
+     "w": "Pembeliannya",
+     "start": 198.176,
+     "end": 198.665
+    },
+    {
+     "w": "ngga",
+     "start": 198.699,
+     "end": 198.799
+    },
+    {
+     "w": "pernah",
+     "start": 198.865,
+     "end": 199.065
+    },
+    {
+     "w": "ada,",
+     "start": 199.132,
+     "end": 199.665
+    },
+    {
+     "w": "tapi",
+     "start": 199.699,
+     "end": 200.065
+    },
+    {
+     "w": "fakturnya",
+     "start": 200.132,
+     "end": 200.532
+    },
+    {
+     "w": "dibuat,",
+     "start": 200.576,
+     "end": 201.221
+    },
+    {
+     "w": "biar",
+     "start": 201.243,
+     "end": 201.399
+    },
+    {
+     "w": "pajak",
+     "start": 201.432,
+     "end": 201.665
+    },
+    {
+     "w": "yang",
+     "start": 201.732,
+     "end": 201.799
+    },
+    {
+     "w": "disetor",
+     "start": 201.865,
+     "end": 202.265
+    },
+    {
+     "w": "kelihatan",
+     "start": 202.332,
+     "end": 202.599
+    },
+    {
+     "w": "kecil.",
+     "start": 202.665,
+     "end": 203.499
+    },
+    {
+     "w": "Awal",
+     "start": 203.532,
+     "end": 203.665
+    },
+    {
+     "w": "tahun",
+     "start": 203.732,
+     "end": 203.932
+    },
+    {
+     "w": "ini,",
+     "start": 204.199,
+     "end": 204.499
+    },
+    {
+     "w": "Ditjen",
+     "start": 204.532,
+     "end": 204.732
+    },
+    {
+     "w": "Pajak",
+     "start": 204.799,
+     "end": 205.065
+    },
+    {
+     "w": "nyerahin",
+     "start": 205.099,
+     "end": 205.399
+    },
+    {
+     "w": "tersangka",
+     "start": 205.499,
+     "end": 205.799
+    },
+    {
+     "w": "kasus",
+     "start": 205.865,
+     "end": 206.065
+    },
+    {
+     "w": "kayak",
+     "start": 206.132,
+     "end": 206.332
+    },
+    {
+     "w": "gini",
+     "start": 206.399,
+     "end": 206.599
+    },
+    {
+     "w": "ke",
+     "start": 206.665,
+     "end": 206.732
+    },
+    {
+     "w": "kejaksaan,",
+     "start": 206.799,
+     "end": 207.71
+    },
+    {
+     "w": "kerugian",
+     "start": 207.755,
+     "end": 207.999
+    },
+    {
+     "w": "negaranya",
+     "start": 208.065,
+     "end": 208.665
+    },
+    {
+     "w": "seratus",
+     "start": 208.765,
+     "end": 209.132
+    },
+    {
+     "w": "tujuh",
+     "start": 209.199,
+     "end": 209.399
+    },
+    {
+     "w": "puluh",
+     "start": 209.465,
+     "end": 209.599
+    },
+    {
+     "w": "miliar.",
+     "start": 209.665,
+     "end": 210.599
+    },
+    {
+     "w": "Ancamannya",
+     "start": 210.665,
+     "end": 211.199
+    },
+    {
+     "w": "penjara,",
+     "start": 211.265,
+     "end": 212.043
+    },
+    {
+     "w": "plus",
+     "start": 212.155,
+     "end": 212.265
+    },
+    {
+     "w": "denda",
+     "start": 212.299,
+     "end": 212.599
+    },
+    {
+     "w": "yang",
+     "start": 212.665,
+     "end": 212.732
+    },
+    {
+     "w": "berlipat-lipat",
+     "start": 212.832,
+     "end": 213.532
+    },
+    {
+     "w": "dari",
+     "start": 213.565,
+     "end": 213.665
+    },
+    {
+     "w": "pajaknya.",
+     "start": 213.732,
+     "end": 214.599
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Sisanya, cara-cara klasik. Omzet ngga dilaporin, transaksi dibikin tunai semua biar ngga kelacak. Atau yang paling parah, nyuap pemeriksanya. Inget kasus Angin Prayitno, eks pejabat pajak yang divonis sembilan tahun karena nerima suap. Yang ngasih suap pun ikut kena. Jalur ini murah di depan, tapi mahal banget di belakang.",
+   "start": 214.836,
+   "end": 234.57,
+   "words": [
+    {
+     "w": "Sisanya,",
+     "start": 214.836,
+     "end": 215.569
+    },
+    {
+     "w": "cara-cara",
+     "start": 215.636,
+     "end": 216.036
+    },
+    {
+     "w": "klasik.",
+     "start": 216.102,
+     "end": 216.902
+    },
+    {
+     "w": "Omzet",
+     "start": 216.969,
+     "end": 217.302
+    },
+    {
+     "w": "ngga",
+     "start": 217.336,
+     "end": 217.402
+    },
+    {
+     "w": "dilaporin,",
+     "start": 217.436,
+     "end": 218.369
+    },
+    {
+     "w": "transaksi",
+     "start": 218.502,
+     "end": 218.902
+    },
+    {
+     "w": "dibikin",
+     "start": 218.936,
+     "end": 219.236
+    },
+    {
+     "w": "tunai",
+     "start": 219.302,
+     "end": 219.569
+    },
+    {
+     "w": "semua",
+     "start": 219.669,
+     "end": 219.969
+    },
+    {
+     "w": "biar",
+     "start": 220.169,
+     "end": 220.302
+    },
+    {
+     "w": "ngga",
+     "start": 220.336,
+     "end": 220.402
+    },
+    {
+     "w": "kelacak.",
+     "start": 220.436,
+     "end": 221.302
+    },
+    {
+     "w": "Atau",
+     "start": 221.402,
+     "end": 221.636
+    },
+    {
+     "w": "yang",
+     "start": 221.702,
+     "end": 221.769
+    },
+    {
+     "w": "paling",
+     "start": 221.802,
+     "end": 222.036
+    },
+    {
+     "w": "parah,",
+     "start": 222.136,
+     "end": 222.636
+    },
+    {
+     "w": "nyuap",
+     "start": 222.702,
+     "end": 223.036
+    },
+    {
+     "w": "pemeriksanya.",
+     "start": 223.102,
+     "end": 224.036
+    },
+    {
+     "w": "Inget",
+     "start": 224.102,
+     "end": 224.302
+    },
+    {
+     "w": "kasus",
+     "start": 224.369,
+     "end": 224.636
+    },
+    {
+     "w": "Angin",
+     "start": 224.702,
+     "end": 224.836
+    },
+    {
+     "w": "Prayitno,",
+     "start": 224.869,
+     "end": 225.569
+    },
+    {
+     "w": "eks",
+     "start": 225.669,
+     "end": 225.769
+    },
+    {
+     "w": "pejabat",
+     "start": 225.836,
+     "end": 226.102
+    },
+    {
+     "w": "pajak",
+     "start": 226.169,
+     "end": 226.502
+    },
+    {
+     "w": "yang",
+     "start": 226.569,
+     "end": 226.636
+    },
+    {
+     "w": "divonis",
+     "start": 226.736,
+     "end": 227.036
+    },
+    {
+     "w": "sembilan",
+     "start": 227.136,
+     "end": 227.436
+    },
+    {
+     "w": "tahun",
+     "start": 227.569,
+     "end": 227.902
+    },
+    {
+     "w": "karena",
+     "start": 228.036,
+     "end": 228.236
+    },
+    {
+     "w": "nerima",
+     "start": 228.302,
+     "end": 228.569
+    },
+    {
+     "w": "suap.",
+     "start": 228.636,
+     "end": 229.236
+    },
+    {
+     "w": "Yang",
+     "start": 229.302,
+     "end": 229.369
+    },
+    {
+     "w": "ngasih",
+     "start": 229.402,
+     "end": 229.636
+    },
+    {
+     "w": "suap",
+     "start": 229.702,
+     "end": 229.902
+    },
+    {
+     "w": "pun",
+     "start": 229.969,
+     "end": 230.036
+    },
+    {
+     "w": "ikut",
+     "start": 230.136,
+     "end": 230.236
+    },
+    {
+     "w": "kena.",
+     "start": 230.336,
+     "end": 230.802
+    },
+    {
+     "w": "Jalur",
+     "start": 231.036,
+     "end": 231.302
+    },
+    {
+     "w": "ini",
+     "start": 231.436,
+     "end": 231.569
+    },
+    {
+     "w": "murah",
+     "start": 231.702,
+     "end": 231.969
+    },
+    {
+     "w": "di",
+     "start": 232.002,
+     "end": 232.036
+    },
+    {
+     "w": "depan,",
+     "start": 232.102,
+     "end": 232.702
+    },
+    {
+     "w": "tapi",
+     "start": 232.736,
+     "end": 232.969
+    },
+    {
+     "w": "mahal",
+     "start": 233.036,
+     "end": 233.502
+    },
+    {
+     "w": "banget",
+     "start": 233.569,
+     "end": 233.902
+    },
+    {
+     "w": "di",
+     "start": 233.936,
+     "end": 233.969
+    },
+    {
+     "w": "belakang.",
+     "start": 234.036,
+     "end": 234.569
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Jadi, garis pemisahnya di mana? Cukup satu pertanyaan. Transaksinya nyata, atau cuma di atas kertas? Jalur terang itu semuanya nyata. Biayanya beneran keluar, usahanya beneran kecil, zakatnya beneran dibayar. Jalur abu-abu dan gelap, isinya bikin sesuatu kelihatan beda dari aslinya. Dan itu yang dikejar.",
+   "start": 235.07,
+   "end": 254.609,
+   "words": [
+    {
+     "w": "Jadi,",
+     "start": 235.07,
+     "end": 235.67
+    },
+    {
+     "w": "garis",
+     "start": 235.737,
+     "end": 235.937
+    },
+    {
+     "w": "pemisahnya",
+     "start": 235.981,
+     "end": 236.337
+    },
+    {
+     "w": "di",
+     "start": 236.404,
+     "end": 236.47
+    },
+    {
+     "w": "mana?",
+     "start": 236.637,
+     "end": 237.27
+    },
+    {
+     "w": "Cukup",
+     "start": 237.304,
+     "end": 237.537
+    },
+    {
+     "w": "satu",
+     "start": 237.57,
+     "end": 237.737
+    },
+    {
+     "w": "pertanyaan.",
+     "start": 237.837,
+     "end": 238.67
+    },
+    {
+     "w": "Transaksinya",
+     "start": 238.804,
+     "end": 239.27
+    },
+    {
+     "w": "nyata,",
+     "start": 239.337,
+     "end": 240.004
+    },
+    {
+     "w": "atau",
+     "start": 240.07,
+     "end": 240.337
+    },
+    {
+     "w": "cuma",
+     "start": 240.404,
+     "end": 240.537
+    },
+    {
+     "w": "di",
+     "start": 240.57,
+     "end": 240.604
+    },
+    {
+     "w": "atas",
+     "start": 240.67,
+     "end": 240.804
+    },
+    {
+     "w": "kertas?",
+     "start": 240.87,
+     "end": 241.737
+    },
+    {
+     "w": "Jalur",
+     "start": 241.804,
+     "end": 242.07
+    },
+    {
+     "w": "terang",
+     "start": 242.137,
+     "end": 242.27
+    },
+    {
+     "w": "itu",
+     "start": 242.337,
+     "end": 242.67
+    },
+    {
+     "w": "semuanya",
+     "start": 242.77,
+     "end": 243.137
+    },
+    {
+     "w": "nyata.",
+     "start": 243.204,
+     "end": 243.97
+    },
+    {
+     "w": "Biayanya",
+     "start": 244.004,
+     "end": 244.537
+    },
+    {
+     "w": "beneran",
+     "start": 244.604,
+     "end": 244.804
+    },
+    {
+     "w": "keluar,",
+     "start": 244.87,
+     "end": 245.57
+    },
+    {
+     "w": "usahanya",
+     "start": 245.604,
+     "end": 246.137
+    },
+    {
+     "w": "beneran",
+     "start": 246.204,
+     "end": 246.47
+    },
+    {
+     "w": "kecil,",
+     "start": 246.537,
+     "end": 247.17
+    },
+    {
+     "w": "zakatnya",
+     "start": 247.204,
+     "end": 247.737
+    },
+    {
+     "w": "beneran",
+     "start": 247.826,
+     "end": 248.07
+    },
+    {
+     "w": "dibayar.",
+     "start": 248.137,
+     "end": 248.97
+    },
+    {
+     "w": "Jalur",
+     "start": 249.004,
+     "end": 249.204
+    },
+    {
+     "w": "abu-abu",
+     "start": 249.27,
+     "end": 249.637
+    },
+    {
+     "w": "dan",
+     "start": 249.67,
+     "end": 249.804
+    },
+    {
+     "w": "gelap,",
+     "start": 249.904,
+     "end": 250.47
+    },
+    {
+     "w": "isinya",
+     "start": 250.537,
+     "end": 250.804
+    },
+    {
+     "w": "bikin",
+     "start": 250.837,
+     "end": 251.004
+    },
+    {
+     "w": "sesuatu",
+     "start": 251.07,
+     "end": 251.47
+    },
+    {
+     "w": "kelihatan",
+     "start": 251.537,
+     "end": 251.937
+    },
+    {
+     "w": "beda",
+     "start": 252.07,
+     "end": 252.237
+    },
+    {
+     "w": "dari",
+     "start": 252.27,
+     "end": 252.404
+    },
+    {
+     "w": "aslinya.",
+     "start": 252.47,
+     "end": 253.237
+    },
+    {
+     "w": "Dan",
+     "start": 253.27,
+     "end": 253.47
+    },
+    {
+     "w": "itu",
+     "start": 253.537,
+     "end": 253.737
+    },
+    {
+     "w": "yang",
+     "start": 253.77,
+     "end": 253.804
+    },
+    {
+     "w": "dikejar.",
+     "start": 253.87,
+     "end": 254.67
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Buat yang usahanya masih kecil, tiga hal ini udah cukup buat mulai. Pisahin rekening usaha sama rekening pribadi. Simpen semua bukti biaya. Dan cek, fasilitas mana yang usahamu berhak pake. Kalo ragu, tanya konsultan pajak. Bayarannya biasanya lebih murah dari denda.",
+   "start": 255.059,
+   "end": 271.594,
+   "words": [
+    {
+     "w": "Buat",
+     "start": 255.059,
+     "end": 255.259
+    },
+    {
+     "w": "yang",
+     "start": 255.325,
+     "end": 255.392
+    },
+    {
+     "w": "usahanya",
+     "start": 255.459,
+     "end": 255.859
+    },
+    {
+     "w": "masih",
+     "start": 255.925,
+     "end": 256.059
+    },
+    {
+     "w": "kecil,",
+     "start": 256.125,
+     "end": 256.881
+    },
+    {
+     "w": "tiga",
+     "start": 256.903,
+     "end": 257.059
+    },
+    {
+     "w": "hal",
+     "start": 257.125,
+     "end": 257.259
+    },
+    {
+     "w": "ini",
+     "start": 257.359,
+     "end": 257.459
+    },
+    {
+     "w": "udah",
+     "start": 257.525,
+     "end": 257.725
+    },
+    {
+     "w": "cukup",
+     "start": 257.759,
+     "end": 257.992
+    },
+    {
+     "w": "buat",
+     "start": 258.059,
+     "end": 258.192
+    },
+    {
+     "w": "mulai.",
+     "start": 258.259,
+     "end": 259.109
+    },
+    {
+     "w": "Pisahin",
+     "start": 259.159,
+     "end": 259.459
+    },
+    {
+     "w": "rekening",
+     "start": 259.492,
+     "end": 259.725
+    },
+    {
+     "w": "usaha",
+     "start": 259.792,
+     "end": 260.259
+    },
+    {
+     "w": "sama",
+     "start": 260.325,
+     "end": 260.525
+    },
+    {
+     "w": "rekening",
+     "start": 260.592,
+     "end": 260.859
+    },
+    {
+     "w": "pribadi.",
+     "start": 260.892,
+     "end": 261.859
+    },
+    {
+     "w": "Simpen",
+     "start": 261.992,
+     "end": 262.259
+    },
+    {
+     "w": "semua",
+     "start": 262.325,
+     "end": 262.592
+    },
+    {
+     "w": "bukti",
+     "start": 262.636,
+     "end": 262.792
+    },
+    {
+     "w": "biaya.",
+     "start": 262.859,
+     "end": 263.692
+    },
+    {
+     "w": "Dan",
+     "start": 263.725,
+     "end": 263.925
+    },
+    {
+     "w": "cek,",
+     "start": 264.192,
+     "end": 264.503
+    },
+    {
+     "w": "fasilitas",
+     "start": 264.548,
+     "end": 264.925
+    },
+    {
+     "w": "mana",
+     "start": 265.059,
+     "end": 265.192
+    },
+    {
+     "w": "yang",
+     "start": 265.259,
+     "end": 265.325
+    },
+    {
+     "w": "usahamu",
+     "start": 265.392,
+     "end": 265.792
+    },
+    {
+     "w": "berhak",
+     "start": 265.859,
+     "end": 266.059
+    },
+    {
+     "w": "pake.",
+     "start": 266.092,
+     "end": 266.881
+    },
+    {
+     "w": "Kalo",
+     "start": 266.903,
+     "end": 267.059
+    },
+    {
+     "w": "ragu,",
+     "start": 267.192,
+     "end": 267.759
+    },
+    {
+     "w": "tanya",
+     "start": 267.792,
+     "end": 267.992
+    },
+    {
+     "w": "konsultan",
+     "start": 268.025,
+     "end": 268.392
+    },
+    {
+     "w": "pajak.",
+     "start": 268.425,
+     "end": 269.092
+    },
+    {
+     "w": "Bayarannya",
+     "start": 269.125,
+     "end": 269.659
+    },
+    {
+     "w": "biasanya",
+     "start": 269.759,
+     "end": 270.059
+    },
+    {
+     "w": "lebih",
+     "start": 270.092,
+     "end": 270.259
+    },
+    {
+     "w": "murah",
+     "start": 270.325,
+     "end": 270.592
+    },
+    {
+     "w": "dari",
+     "start": 270.659,
+     "end": 270.792
+    },
+    {
+     "w": "denda.",
+     "start": 270.825,
+     "end": 271.659
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Tahun lalu, pajak yang masuk cuma sembilan koma tiga persen dari ekonomi kita. Turun dari tahun sebelumnya. Menurut saya, hemat pajak itu hak. Tapi ngakalin pajak, itu sama aja ngambil bagian orang lain. Kamu udah pake fasilitas yang mana? Tulis di komentar ya. Semoga bermanfaat.",
+   "start": 272.094,
+   "end": 289.098,
+   "words": [
+    {
+     "w": "Tahun",
+     "start": 272.094,
+     "end": 272.294
+    },
+    {
+     "w": "lalu,",
+     "start": 272.36,
+     "end": 272.894
+    },
+    {
+     "w": "pajak",
+     "start": 272.927,
+     "end": 273.16
+    },
+    {
+     "w": "yang",
+     "start": 273.227,
+     "end": 273.294
+    },
+    {
+     "w": "masuk",
+     "start": 273.36,
+     "end": 273.627
+    },
+    {
+     "w": "cuma",
+     "start": 273.694,
+     "end": 273.894
+    },
+    {
+     "w": "sembilan",
+     "start": 273.96,
+     "end": 274.36
+    },
+    {
+     "w": "koma",
+     "start": 274.494,
+     "end": 274.627
+    },
+    {
+     "w": "tiga",
+     "start": 274.694,
+     "end": 274.827
+    },
+    {
+     "w": "persen",
+     "start": 274.894,
+     "end": 275.227
+    },
+    {
+     "w": "dari",
+     "start": 275.294,
+     "end": 275.427
+    },
+    {
+     "w": "ekonomi",
+     "start": 275.494,
+     "end": 275.76
+    },
+    {
+     "w": "kita.",
+     "start": 275.827,
+     "end": 276.327
+    },
+    {
+     "w": "Turun",
+     "start": 276.56,
+     "end": 276.827
+    },
+    {
+     "w": "dari",
+     "start": 276.894,
+     "end": 277.027
+    },
+    {
+     "w": "tahun",
+     "start": 277.094,
+     "end": 277.227
+    },
+    {
+     "w": "sebelumnya.",
+     "start": 277.294,
+     "end": 277.994
+    },
+    {
+     "w": "Menurut",
+     "start": 278.227,
+     "end": 278.494
+    },
+    {
+     "w": "saya,",
+     "start": 278.56,
+     "end": 279.094
+    },
+    {
+     "w": "hemat",
+     "start": 279.194,
+     "end": 279.427
+    },
+    {
+     "w": "pajak",
+     "start": 279.46,
+     "end": 279.76
+    },
+    {
+     "w": "itu",
+     "start": 279.894,
+     "end": 280.027
+    },
+    {
+     "w": "hak.",
+     "start": 280.094,
+     "end": 280.76
+    },
+    {
+     "w": "Tapi",
+     "start": 280.894,
+     "end": 281.16
+    },
+    {
+     "w": "ngakalin",
+     "start": 281.294,
+     "end": 281.694
+    },
+    {
+     "w": "pajak,",
+     "start": 281.76,
+     "end": 282.427
+    },
+    {
+     "w": "itu",
+     "start": 282.527,
+     "end": 282.627
+    },
+    {
+     "w": "sama",
+     "start": 282.694,
+     "end": 282.827
+    },
+    {
+     "w": "aja",
+     "start": 282.927,
+     "end": 283.027
+    },
+    {
+     "w": "ngambil",
+     "start": 283.06,
+     "end": 283.294
+    },
+    {
+     "w": "bagian",
+     "start": 283.36,
+     "end": 283.56
+    },
+    {
+     "w": "orang",
+     "start": 283.66,
+     "end": 283.76
+    },
+    {
+     "w": "lain.",
+     "start": 283.827,
+     "end": 284.16
+    },
+    {
+     "w": "Kamu",
+     "start": 284.76,
+     "end": 285.094
+    },
+    {
+     "w": "udah",
+     "start": 285.227,
+     "end": 285.36
+    },
+    {
+     "w": "pake",
+     "start": 285.427,
+     "end": 285.56
+    },
+    {
+     "w": "fasilitas",
+     "start": 285.627,
+     "end": 285.96
+    },
+    {
+     "w": "yang",
+     "start": 286.027,
+     "end": 286.094
+    },
+    {
+     "w": "mana?",
+     "start": 286.16,
+     "end": 286.76
+    },
+    {
+     "w": "Tulis",
+     "start": 286.794,
+     "end": 286.96
+    },
+    {
+     "w": "di",
+     "start": 286.994,
+     "end": 287.027
+    },
+    {
+     "w": "komentar",
+     "start": 287.094,
+     "end": 287.36
+    },
+    {
+     "w": "ya.",
+     "start": 287.427,
+     "end": 287.894
+    },
+    {
+     "w": "Semoga",
+     "start": 287.994,
+     "end": 288.294
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 288.427,
+     "end": 289.16
+    }
+   ]
+  }
+ ]
+}

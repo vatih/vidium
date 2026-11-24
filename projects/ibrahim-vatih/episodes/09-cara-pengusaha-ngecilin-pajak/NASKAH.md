@@ -4,13 +4,13 @@
 - **Rubrik:** Selancar
 - **Format:** Reels 9:16 (1080×1920)
 - **Dibuat:** 2026-11-11
-- **Status:** draf naskah, menunggu ACC
+- **Status:** animasi + cover jadi, menunggu ACC di preview Studio
 - **Durasi:** bebas (aturan Selancar), perkiraan ±3,5 menit di 1,2x
 
 ## Alur (centang tiap langkah)
 
-- [ ] 1. Naskah voiceover di-ACC pengguna
-- [ ] 2. Voiceover dibuat dan dicek (`vo-preview.mp3`)
+- [x] 1. Naskah voiceover di-ACC pengguna
+- [x] 2. Voiceover dibuat dan dicek (`vo-preview.mp3`)
 - [ ] 3. Animasi + cover di-ACC pengguna di preview Studio
 - [ ] 4. Render MP4
 
@@ -73,7 +73,7 @@ Visual: struk-struk berjatuhan ke dua keranjang.. "untuk usaha" diterima (centan
 
 ### 06 · Terang 4, yang jarang dipake
 
-> Masih ada lagi yang jarang dipake. Kalo tahun ini rugi, ruginya bisa dibawa buat ngurangin laba sampai lima tahun ke depan. Zakat yang dibayar lewat BAZNAS atau lembaga zakat resmi, bisa ngurangin penghasilan kena pajak. Dan kalo perusahaan bikin riset, biayanya bisa dihitung sampai tiga kali lipat. Semua ini legal, karena negara emang sengaja ngasih insentif.
+> Masih ada lagi yang jarang dipake. Kalo tahun ini rugi, ruginya bisa dibawa buat ngurangin laba sampai lima tahun ke depan. Zakat yang dibayar lewat BAZNAS atau lembaga zakat resmi, bisa ngurangin penghasilan kena pajak. Dan kalo perusahaan bikin penelitian, biayanya bisa dihitung sampai tiga kali lipat. Semua ini legal, karena negara emang sengaja ngasih insentif.
 
 Visual: tiga rambu kecil berjajar vertikal.. Rugi dibawa 5 tahun / Zakat lewat BAZNAS / Riset dihitung sampai 300%. Masing-masing dengan ikon doodle. Sumber DDTC, CNBC Indonesia.
 
@@ -127,7 +127,7 @@ Visual: angka "9,31%" diketik di atas peta. Kamera pelan kembali ke kolom pencar
 
 ## Cover
 
-- [ ] `cover.png` 1080×1920 (standar seri, isi penting di pita 1080×1350), tanpa nama/foto/identitas, kicker SELANCAR, kata kunci besar "PAJAK".
+- [x] `cover.png` 1080×1920 (standar seri, isi penting di pita 1080×1350), tanpa nama/foto/identitas, kicker SELANCAR, kata kunci besar "PAJAK".
 
 ## Catatan
 

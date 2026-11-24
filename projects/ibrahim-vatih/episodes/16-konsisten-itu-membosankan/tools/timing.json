@@ -1,0 +1,2495 @@
+{
+ "total": 209.79,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Kita gampang banget tergoda sama hal baru. Strategi baru, teknik jualan baru, produk baru, aplikasi baru. Rasanya, kalau ada yang baru, berarti kita maju. Padahal sering kali, strategi yang lama belum sempat ngasih hasil. Bukan karena salah. Tapi karena belum cukup lama dijalanin.",
+   "start": 0.15,
+   "end": 17.417,
+   "words": [
+    {
+     "w": "Kita",
+     "start": 0.15,
+     "end": 0.35
+    },
+    {
+     "w": "gampang",
+     "start": 0.383,
+     "end": 0.683
+    },
+    {
+     "w": "banget",
+     "start": 0.75,
+     "end": 1.083
+    },
+    {
+     "w": "tergoda",
+     "start": 1.15,
+     "end": 1.417
+    },
+    {
+     "w": "sama",
+     "start": 1.483,
+     "end": 1.617
+    },
+    {
+     "w": "hal",
+     "start": 1.683,
+     "end": 1.75
+    },
+    {
+     "w": "baru.",
+     "start": 1.817,
+     "end": 2.25
+    },
+    {
+     "w": "Strategi",
+     "start": 2.417,
+     "end": 2.817
+    },
+    {
+     "w": "baru,",
+     "start": 2.883,
+     "end": 3.483
+    },
+    {
+     "w": "teknik",
+     "start": 3.55,
+     "end": 3.75
+    },
+    {
+     "w": "jualan",
+     "start": 3.817,
+     "end": 4.083
+    },
+    {
+     "w": "baru,",
+     "start": 4.15,
+     "end": 4.817
+    },
+    {
+     "w": "produk",
+     "start": 4.95,
+     "end": 5.083
+    },
+    {
+     "w": "baru,",
+     "start": 5.15,
+     "end": 5.817
+    },
+    {
+     "w": "aplikasi",
+     "start": 5.883,
+     "end": 6.217
+    },
+    {
+     "w": "baru.",
+     "start": 6.283,
+     "end": 6.683
+    },
+    {
+     "w": "Rasanya,",
+     "start": 7.083,
+     "end": 7.883
+    },
+    {
+     "w": "kalau",
+     "start": 7.95,
+     "end": 8.083
+    },
+    {
+     "w": "ada",
+     "start": 8.15,
+     "end": 8.283
+    },
+    {
+     "w": "yang",
+     "start": 8.35,
+     "end": 8.417
+    },
+    {
+     "w": "baru,",
+     "start": 8.483,
+     "end": 9.017
+    },
+    {
+     "w": "berarti",
+     "start": 9.083,
+     "end": 9.35
+    },
+    {
+     "w": "kita",
+     "start": 9.383,
+     "end": 9.483
+    },
+    {
+     "w": "maju.",
+     "start": 9.55,
+     "end": 9.95
+    },
+    {
+     "w": "Padahal",
+     "start": 10.35,
+     "end": 10.883
+    },
+    {
+     "w": "sering",
+     "start": 10.95,
+     "end": 11.15
+    },
+    {
+     "w": "kali,",
+     "start": 11.183,
+     "end": 11.75
+    },
+    {
+     "w": "strategi",
+     "start": 11.817,
+     "end": 12.183
+    },
+    {
+     "w": "yang",
+     "start": 12.217,
+     "end": 12.283
+    },
+    {
+     "w": "lama",
+     "start": 12.35,
+     "end": 12.617
+    },
+    {
+     "w": "belum",
+     "start": 12.683,
+     "end": 12.817
+    },
+    {
+     "w": "sempat",
+     "start": 12.883,
+     "end": 13.083
+    },
+    {
+     "w": "ngasih",
+     "start": 13.117,
+     "end": 13.35
+    },
+    {
+     "w": "hasil.",
+     "start": 13.55,
+     "end": 13.817
+    },
+    {
+     "w": "Bukan",
+     "start": 14.15,
+     "end": 14.35
+    },
+    {
+     "w": "karena",
+     "start": 14.417,
+     "end": 14.55
+    },
+    {
+     "w": "salah.",
+     "start": 14.617,
+     "end": 15.183
+    },
+    {
+     "w": "Tapi",
+     "start": 15.35,
+     "end": 15.683
+    },
+    {
+     "w": "karena",
+     "start": 15.75,
+     "end": 15.95
+    },
+    {
+     "w": "belum",
+     "start": 16.017,
+     "end": 16.15
+    },
+    {
+     "w": "cukup",
+     "start": 16.217,
+     "end": 16.417
+    },
+    {
+     "w": "lama",
+     "start": 16.55,
+     "end": 16.683
+    },
+    {
+     "w": "dijalanin.",
+     "start": 16.727,
+     "end": 17.417
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Polanya sering begini. Coba satu cara, dua minggu belum kelihatan hasilnya, ganti. Coba cara lain, sebulan belum rame, ganti lagi. Tiap ganti, kita mulai dari nol. Akhirnya capek, tapi ngga ke mana-mana. Banyak yang gagal bukan karena salah milih strategi, tapi karena terlalu cepat ninggalin strategi yang belum sempat menghasilkan.",
+   "start": 17.867,
+   "end": 38.867,
+   "words": [
+    {
+     "w": "Polanya",
+     "start": 17.867,
+     "end": 18.2
+    },
+    {
+     "w": "sering",
+     "start": 18.267,
+     "end": 18.4
+    },
+    {
+     "w": "begini.",
+     "start": 18.567,
+     "end": 19.267
+    },
+    {
+     "w": "Coba",
+     "start": 19.3,
+     "end": 19.467
+    },
+    {
+     "w": "satu",
+     "start": 19.533,
+     "end": 19.733
+    },
+    {
+     "w": "cara,",
+     "start": 19.767,
+     "end": 20.467
+    },
+    {
+     "w": "dua",
+     "start": 20.533,
+     "end": 20.667
+    },
+    {
+     "w": "minggu",
+     "start": 20.733,
+     "end": 21.0
+    },
+    {
+     "w": "belum",
+     "start": 21.1,
+     "end": 21.2
+    },
+    {
+     "w": "kelihatan",
+     "start": 21.267,
+     "end": 21.533
+    },
+    {
+     "w": "hasilnya,",
+     "start": 21.7,
+     "end": 22.333
+    },
+    {
+     "w": "ganti.",
+     "start": 22.4,
+     "end": 23.2
+    },
+    {
+     "w": "Coba",
+     "start": 23.267,
+     "end": 23.4
+    },
+    {
+     "w": "cara",
+     "start": 23.467,
+     "end": 23.6
+    },
+    {
+     "w": "lain,",
+     "start": 23.667,
+     "end": 24.233
+    },
+    {
+     "w": "sebulan",
+     "start": 24.267,
+     "end": 24.6
+    },
+    {
+     "w": "belum",
+     "start": 24.667,
+     "end": 24.8
+    },
+    {
+     "w": "rame,",
+     "start": 24.867,
+     "end": 25.433
+    },
+    {
+     "w": "ganti",
+     "start": 25.467,
+     "end": 25.733
+    },
+    {
+     "w": "lagi.",
+     "start": 25.867,
+     "end": 26.567
+    },
+    {
+     "w": "Tiap",
+     "start": 26.6,
+     "end": 26.8
+    },
+    {
+     "w": "ganti,",
+     "start": 26.833,
+     "end": 27.423
+    },
+    {
+     "w": "kita",
+     "start": 27.444,
+     "end": 27.667
+    },
+    {
+     "w": "mulai",
+     "start": 27.767,
+     "end": 28.0
+    },
+    {
+     "w": "dari",
+     "start": 28.033,
+     "end": 28.2
+    },
+    {
+     "w": "nol.",
+     "start": 28.267,
+     "end": 28.9
+    },
+    {
+     "w": "Akhirnya",
+     "start": 28.933,
+     "end": 29.267
+    },
+    {
+     "w": "capek,",
+     "start": 29.333,
+     "end": 30.033
+    },
+    {
+     "w": "tapi",
+     "start": 30.05,
+     "end": 30.467
+    },
+    {
+     "w": "ngga",
+     "start": 30.533,
+     "end": 30.6
+    },
+    {
+     "w": "ke",
+     "start": 30.667,
+     "end": 30.733
+    },
+    {
+     "w": "mana-mana.",
+     "start": 30.833,
+     "end": 31.767
+    },
+    {
+     "w": "Banyak",
+     "start": 31.8,
+     "end": 32.0
+    },
+    {
+     "w": "yang",
+     "start": 32.067,
+     "end": 32.2
+    },
+    {
+     "w": "gagal",
+     "start": 32.233,
+     "end": 32.667
+    },
+    {
+     "w": "bukan",
+     "start": 32.756,
+     "end": 32.933
+    },
+    {
+     "w": "karena",
+     "start": 33.0,
+     "end": 33.133
+    },
+    {
+     "w": "salah",
+     "start": 33.2,
+     "end": 33.4
+    },
+    {
+     "w": "milih",
+     "start": 33.433,
+     "end": 33.6
+    },
+    {
+     "w": "strategi,",
+     "start": 33.667,
+     "end": 34.556
+    },
+    {
+     "w": "tapi",
+     "start": 34.578,
+     "end": 34.933
+    },
+    {
+     "w": "karena",
+     "start": 35.0,
+     "end": 35.2
+    },
+    {
+     "w": "terlalu",
+     "start": 35.267,
+     "end": 35.6
+    },
+    {
+     "w": "cepat",
+     "start": 35.667,
+     "end": 35.933
+    },
+    {
+     "w": "ninggalin",
+     "start": 36.0,
+     "end": 36.333
+    },
+    {
+     "w": "strategi",
+     "start": 36.4,
+     "end": 37.0
+    },
+    {
+     "w": "yang",
+     "start": 37.067,
+     "end": 37.267
+    },
+    {
+     "w": "belum",
+     "start": 37.4,
+     "end": 37.533
+    },
+    {
+     "w": "sempat",
+     "start": 37.6,
+     "end": 37.8
+    },
+    {
+     "w": "menghasilkan.",
+     "start": 37.867,
+     "end": 38.933
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Coba lihat, hal-hal yang bikin orang berhasil, kebanyakan biasa banget. Restoran cepat saji bikin burger dengan standar yang sama tiap hari. Atlet ngulang gerakan yang sama ribuan kali. Sales nge-follow-up prospeknya tiap hari. Kreator bikin konten rutin. Kalau dilakuin sekali, ngga ada istimewanya. Tapi kalau dilakuin bertahun-tahun, hasilnya jadi luar biasa.",
+   "start": 39.367,
+   "end": 60.969,
+   "words": [
+    {
+     "w": "Coba",
+     "start": 39.367,
+     "end": 39.567
+    },
+    {
+     "w": "lihat,",
+     "start": 39.633,
+     "end": 40.233
+    },
+    {
+     "w": "hal-hal",
+     "start": 40.333,
+     "end": 40.633
+    },
+    {
+     "w": "yang",
+     "start": 40.7,
+     "end": 40.767
+    },
+    {
+     "w": "bikin",
+     "start": 40.811,
+     "end": 40.967
+    },
+    {
+     "w": "orang",
+     "start": 41.033,
+     "end": 41.167
+    },
+    {
+     "w": "berhasil,",
+     "start": 41.267,
+     "end": 41.967
+    },
+    {
+     "w": "kebanyakan",
+     "start": 42.033,
+     "end": 42.5
+    },
+    {
+     "w": "biasa",
+     "start": 42.633,
+     "end": 42.833
+    },
+    {
+     "w": "banget.",
+     "start": 42.9,
+     "end": 43.7
+    },
+    {
+     "w": "Restoran",
+     "start": 43.767,
+     "end": 44.1
+    },
+    {
+     "w": "cepat",
+     "start": 44.167,
+     "end": 44.3
+    },
+    {
+     "w": "saji",
+     "start": 44.367,
+     "end": 44.767
+    },
+    {
+     "w": "bikin",
+     "start": 44.811,
+     "end": 45.033
+    },
+    {
+     "w": "burger",
+     "start": 45.2,
+     "end": 45.367
+    },
+    {
+     "w": "dengan",
+     "start": 45.4,
+     "end": 45.633
+    },
+    {
+     "w": "standar",
+     "start": 45.7,
+     "end": 45.967
+    },
+    {
+     "w": "yang",
+     "start": 46.067,
+     "end": 46.167
+    },
+    {
+     "w": "sama",
+     "start": 46.233,
+     "end": 46.5
+    },
+    {
+     "w": "tiap",
+     "start": 46.567,
+     "end": 46.7
+    },
+    {
+     "w": "hari.",
+     "start": 47.067,
+     "end": 47.467
+    },
+    {
+     "w": "Atlet",
+     "start": 47.5,
+     "end": 47.967
+    },
+    {
+     "w": "ngulang",
+     "start": 48.0,
+     "end": 48.233
+    },
+    {
+     "w": "gerakan",
+     "start": 48.3,
+     "end": 48.567
+    },
+    {
+     "w": "yang",
+     "start": 48.667,
+     "end": 48.767
+    },
+    {
+     "w": "sama",
+     "start": 48.8,
+     "end": 49.1
+    },
+    {
+     "w": "ribuan",
+     "start": 49.2,
+     "end": 49.5
+    },
+    {
+     "w": "kali.",
+     "start": 49.533,
+     "end": 50.456
+    },
+    {
+     "w": "Sales",
+     "start": 50.611,
+     "end": 50.767
+    },
+    {
+     "w": "nge-follow-up",
+     "start": 50.833,
+     "end": 51.3
+    },
+    {
+     "w": "prospeknya",
+     "start": 51.367,
+     "end": 51.833
+    },
+    {
+     "w": "tiap",
+     "start": 51.9,
+     "end": 52.1
+    },
+    {
+     "w": "hari.",
+     "start": 52.167,
+     "end": 52.8
+    },
+    {
+     "w": "Kreator",
+     "start": 52.833,
+     "end": 53.367
+    },
+    {
+     "w": "bikin",
+     "start": 53.411,
+     "end": 53.633
+    },
+    {
+     "w": "konten",
+     "start": 53.7,
+     "end": 53.9
+    },
+    {
+     "w": "rutin.",
+     "start": 54.0,
+     "end": 54.744
+    },
+    {
+     "w": "Kalau",
+     "start": 54.789,
+     "end": 54.9
+    },
+    {
+     "w": "dilakuin",
+     "start": 54.933,
+     "end": 55.3
+    },
+    {
+     "w": "sekali,",
+     "start": 55.4,
+     "end": 55.923
+    },
+    {
+     "w": "ngga",
+     "start": 55.944,
+     "end": 56.033
+    },
+    {
+     "w": "ada",
+     "start": 56.1,
+     "end": 56.233
+    },
+    {
+     "w": "istimewanya.",
+     "start": 56.3,
+     "end": 57.256
+    },
+    {
+     "w": "Tapi",
+     "start": 57.278,
+     "end": 57.633
+    },
+    {
+     "w": "kalau",
+     "start": 57.7,
+     "end": 57.833
+    },
+    {
+     "w": "dilakuin",
+     "start": 57.878,
+     "end": 58.167
+    },
+    {
+     "w": "bertahun-tahun,",
+     "start": 58.267,
+     "end": 59.278
+    },
+    {
+     "w": "hasilnya",
+     "start": 59.389,
+     "end": 59.633
+    },
+    {
+     "w": "jadi",
+     "start": 59.7,
+     "end": 59.9
+    },
+    {
+     "w": "luar",
+     "start": 60.0,
+     "end": 60.233
+    },
+    {
+     "w": "biasa.",
+     "start": 60.367,
+     "end": 61.033
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Kenapa bisa gitu? Karena hasil dari konsistensi itu numpuk, bukan nambah biasa. Kalau dihitung, jadi satu persen lebih baik tiap hari, setahun kemudian hasilnya bukan tiga ratus enam puluh lima persen, tapi hampir tiga puluh delapan kali lipat. Sama kayak nambah satu relasi bagus tiap minggu, atau ngumpulin data pelanggan sedikit-sedikit. Sebulan ngga kerasa. Beberapa tahun, jadi keunggulan yang susah dikejar.",
+   "start": 61.469,
+   "end": 84.939,
+   "words": [
+    {
+     "w": "Kenapa",
+     "start": 61.469,
+     "end": 61.736
+    },
+    {
+     "w": "bisa",
+     "start": 61.802,
+     "end": 61.936
+    },
+    {
+     "w": "gitu?",
+     "start": 62.002,
+     "end": 62.736
+    },
+    {
+     "w": "Karena",
+     "start": 62.769,
+     "end": 63.069
+    },
+    {
+     "w": "hasil",
+     "start": 63.236,
+     "end": 63.402
+    },
+    {
+     "w": "dari",
+     "start": 63.469,
+     "end": 63.602
+    },
+    {
+     "w": "konsistensi",
+     "start": 63.636,
+     "end": 64.202
+    },
+    {
+     "w": "itu",
+     "start": 64.302,
+     "end": 64.402
+    },
+    {
+     "w": "numpuk,",
+     "start": 64.469,
+     "end": 65.202
+    },
+    {
+     "w": "bukan",
+     "start": 65.269,
+     "end": 65.402
+    },
+    {
+     "w": "nambah",
+     "start": 65.436,
+     "end": 65.669
+    },
+    {
+     "w": "biasa.",
+     "start": 65.836,
+     "end": 66.469
+    },
+    {
+     "w": "Kalau",
+     "start": 66.536,
+     "end": 66.669
+    },
+    {
+     "w": "dihitung,",
+     "start": 66.713,
+     "end": 67.369
+    },
+    {
+     "w": "jadi",
+     "start": 67.402,
+     "end": 67.602
+    },
+    {
+     "w": "satu",
+     "start": 67.636,
+     "end": 67.802
+    },
+    {
+     "w": "persen",
+     "start": 67.902,
+     "end": 68.069
+    },
+    {
+     "w": "lebih",
+     "start": 68.136,
+     "end": 68.336
+    },
+    {
+     "w": "baik",
+     "start": 68.402,
+     "end": 68.602
+    },
+    {
+     "w": "tiap",
+     "start": 68.636,
+     "end": 68.802
+    },
+    {
+     "w": "hari,",
+     "start": 68.869,
+     "end": 69.502
+    },
+    {
+     "w": "setahun",
+     "start": 69.536,
+     "end": 69.802
+    },
+    {
+     "w": "kemudian",
+     "start": 69.836,
+     "end": 70.402
+    },
+    {
+     "w": "hasilnya",
+     "start": 70.569,
+     "end": 70.802
+    },
+    {
+     "w": "bukan",
+     "start": 70.869,
+     "end": 71.069
+    },
+    {
+     "w": "tiga",
+     "start": 71.102,
+     "end": 71.269
+    },
+    {
+     "w": "ratus",
+     "start": 71.302,
+     "end": 71.536
+    },
+    {
+     "w": "enam",
+     "start": 71.569,
+     "end": 71.669
+    },
+    {
+     "w": "puluh",
+     "start": 71.736,
+     "end": 71.836
+    },
+    {
+     "w": "lima",
+     "start": 71.869,
+     "end": 72.002
+    },
+    {
+     "w": "persen,",
+     "start": 72.069,
+     "end": 72.702
+    },
+    {
+     "w": "tapi",
+     "start": 72.736,
+     "end": 73.002
+    },
+    {
+     "w": "hampir",
+     "start": 73.069,
+     "end": 73.536
+    },
+    {
+     "w": "tiga",
+     "start": 73.602,
+     "end": 73.869
+    },
+    {
+     "w": "puluh",
+     "start": 73.936,
+     "end": 74.069
+    },
+    {
+     "w": "delapan",
+     "start": 74.136,
+     "end": 74.402
+    },
+    {
+     "w": "kali",
+     "start": 74.469,
+     "end": 74.602
+    },
+    {
+     "w": "lipat.",
+     "start": 74.702,
+     "end": 75.358
+    },
+    {
+     "w": "Sama",
+     "start": 75.38,
+     "end": 75.602
+    },
+    {
+     "w": "kayak",
+     "start": 75.736,
+     "end": 75.936
+    },
+    {
+     "w": "nambah",
+     "start": 75.969,
+     "end": 76.202
+    },
+    {
+     "w": "satu",
+     "start": 76.269,
+     "end": 76.402
+    },
+    {
+     "w": "relasi",
+     "start": 76.469,
+     "end": 76.802
+    },
+    {
+     "w": "bagus",
+     "start": 76.902,
+     "end": 77.136
+    },
+    {
+     "w": "tiap",
+     "start": 77.169,
+     "end": 77.336
+    },
+    {
+     "w": "minggu,",
+     "start": 77.436,
+     "end": 77.969
+    },
+    {
+     "w": "atau",
+     "start": 78.002,
+     "end": 78.269
+    },
+    {
+     "w": "ngumpulin",
+     "start": 78.302,
+     "end": 78.669
+    },
+    {
+     "w": "data",
+     "start": 78.769,
+     "end": 78.869
+    },
+    {
+     "w": "pelanggan",
+     "start": 78.936,
+     "end": 79.269
+    },
+    {
+     "w": "sedikit-sedikit.",
+     "start": 79.336,
+     "end": 80.369
+    },
+    {
+     "w": "Sebulan",
+     "start": 80.402,
+     "end": 80.869
+    },
+    {
+     "w": "ngga",
+     "start": 80.902,
+     "end": 81.002
+    },
+    {
+     "w": "kerasa.",
+     "start": 81.069,
+     "end": 81.825
+    },
+    {
+     "w": "Beberapa",
+     "start": 81.846,
+     "end": 82.136
+    },
+    {
+     "w": "tahun,",
+     "start": 82.202,
+     "end": 82.869
+    },
+    {
+     "w": "jadi",
+     "start": 82.936,
+     "end": 83.002
+    },
+    {
+     "w": "keunggulan",
+     "start": 83.069,
+     "end": 83.536
+    },
+    {
+     "w": "yang",
+     "start": 83.636,
+     "end": 83.736
+    },
+    {
+     "w": "susah",
+     "start": 83.802,
+     "end": 84.069
+    },
+    {
+     "w": "dikejar.",
+     "start": 84.136,
+     "end": 85.002
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Masalahnya, konsisten itu emang ngga enak. Otak kita suka hal baru, karena hal baru bikin semangat. Kita juga pengen hasilnya sekarang, padahal konsistensi butuh waktu. Jadi waktu hasilnya belum kelihatan, kita ngerasa gagal. Memulai sesuatu itu seru. Mempertahankannya bertahun-tahun dengan kualitas yang sama, itu yang berat.",
+   "start": 85.439,
+   "end": 105.511,
+   "words": [
+    {
+     "w": "Masalahnya,",
+     "start": 85.439,
+     "end": 86.306
+    },
+    {
+     "w": "konsisten",
+     "start": 86.373,
+     "end": 86.839
+    },
+    {
+     "w": "itu",
+     "start": 86.973,
+     "end": 87.106
+    },
+    {
+     "w": "emang",
+     "start": 87.173,
+     "end": 87.306
+    },
+    {
+     "w": "ngga",
+     "start": 87.339,
+     "end": 87.439
+    },
+    {
+     "w": "enak.",
+     "start": 87.506,
+     "end": 88.306
+    },
+    {
+     "w": "Otak",
+     "start": 88.373,
+     "end": 88.573
+    },
+    {
+     "w": "kita",
+     "start": 88.639,
+     "end": 88.839
+    },
+    {
+     "w": "suka",
+     "start": 88.873,
+     "end": 89.106
+    },
+    {
+     "w": "hal",
+     "start": 89.173,
+     "end": 89.239
+    },
+    {
+     "w": "baru,",
+     "start": 89.306,
+     "end": 89.873
+    },
+    {
+     "w": "karena",
+     "start": 89.906,
+     "end": 90.106
+    },
+    {
+     "w": "hal",
+     "start": 90.173,
+     "end": 90.306
+    },
+    {
+     "w": "baru",
+     "start": 90.439,
+     "end": 90.573
+    },
+    {
+     "w": "bikin",
+     "start": 90.606,
+     "end": 90.773
+    },
+    {
+     "w": "semangat.",
+     "start": 90.839,
+     "end": 91.739
+    },
+    {
+     "w": "Kita",
+     "start": 91.773,
+     "end": 91.906
+    },
+    {
+     "w": "juga",
+     "start": 91.973,
+     "end": 92.173
+    },
+    {
+     "w": "pengen",
+     "start": 92.273,
+     "end": 92.439
+    },
+    {
+     "w": "hasilnya",
+     "start": 92.573,
+     "end": 92.773
+    },
+    {
+     "w": "sekarang,",
+     "start": 92.839,
+     "end": 93.539
+    },
+    {
+     "w": "padahal",
+     "start": 93.573,
+     "end": 94.173
+    },
+    {
+     "w": "konsistensi",
+     "start": 94.239,
+     "end": 94.839
+    },
+    {
+     "w": "butuh",
+     "start": 94.906,
+     "end": 95.039
+    },
+    {
+     "w": "waktu.",
+     "start": 95.106,
+     "end": 96.006
+    },
+    {
+     "w": "Jadi",
+     "start": 96.039,
+     "end": 96.239
+    },
+    {
+     "w": "waktu",
+     "start": 96.306,
+     "end": 96.506
+    },
+    {
+     "w": "hasilnya",
+     "start": 96.673,
+     "end": 96.906
+    },
+    {
+     "w": "belum",
+     "start": 96.973,
+     "end": 97.106
+    },
+    {
+     "w": "kelihatan,",
+     "start": 97.173,
+     "end": 97.939
+    },
+    {
+     "w": "kita",
+     "start": 97.973,
+     "end": 98.173
+    },
+    {
+     "w": "ngerasa",
+     "start": 98.206,
+     "end": 98.506
+    },
+    {
+     "w": "gagal.",
+     "start": 98.573,
+     "end": 99.539
+    },
+    {
+     "w": "Memulai",
+     "start": 99.573,
+     "end": 99.839
+    },
+    {
+     "w": "sesuatu",
+     "start": 99.906,
+     "end": 100.306
+    },
+    {
+     "w": "itu",
+     "start": 100.406,
+     "end": 100.506
+    },
+    {
+     "w": "seru.",
+     "start": 100.573,
+     "end": 101.273
+    },
+    {
+     "w": "Mempertahankannya",
+     "start": 101.306,
+     "end": 102.039
+    },
+    {
+     "w": "bertahun-tahun",
+     "start": 102.106,
+     "end": 102.839
+    },
+    {
+     "w": "dengan",
+     "start": 102.906,
+     "end": 103.106
+    },
+    {
+     "w": "kualitas",
+     "start": 103.139,
+     "end": 103.506
+    },
+    {
+     "w": "yang",
+     "start": 103.606,
+     "end": 103.706
+    },
+    {
+     "w": "sama,",
+     "start": 103.739,
+     "end": 104.339
+    },
+    {
+     "w": "itu",
+     "start": 104.373,
+     "end": 104.639
+    },
+    {
+     "w": "yang",
+     "start": 104.706,
+     "end": 104.773
+    },
+    {
+     "w": "berat.",
+     "start": 104.873,
+     "end": 105.573
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Di sini bedanya. Motivasi itu naik turun. Ada hari semangat, ada hari pengen rebahan aja. Kalau bisnis bergantung sama mood pemiliknya, hasilnya ikut naik turun. Yang bikin tetap jalan itu sistem. es-o-pe buat jaga kualitas, jadwal buat jaga ritme, target yang diukur, dan orang yang ngingetin. Bisnis yang baik tetap jalan, bahkan waktu pemiliknya lagi ngga semangat.",
+   "start": 106.011,
+   "end": 129.279,
+   "words": [
+    {
+     "w": "Di",
+     "start": 106.011,
+     "end": 106.077
+    },
+    {
+     "w": "sini",
+     "start": 106.211,
+     "end": 106.411
+    },
+    {
+     "w": "bedanya.",
+     "start": 106.511,
+     "end": 107.411
+    },
+    {
+     "w": "Motivasi",
+     "start": 107.511,
+     "end": 107.944
+    },
+    {
+     "w": "itu",
+     "start": 108.111,
+     "end": 108.277
+    },
+    {
+     "w": "naik",
+     "start": 108.344,
+     "end": 108.544
+    },
+    {
+     "w": "turun.",
+     "start": 108.644,
+     "end": 109.277
+    },
+    {
+     "w": "Ada",
+     "start": 109.344,
+     "end": 109.477
+    },
+    {
+     "w": "hari",
+     "start": 109.544,
+     "end": 109.677
+    },
+    {
+     "w": "semangat,",
+     "start": 109.777,
+     "end": 110.477
+    },
+    {
+     "w": "ada",
+     "start": 110.544,
+     "end": 110.677
+    },
+    {
+     "w": "hari",
+     "start": 110.844,
+     "end": 111.011
+    },
+    {
+     "w": "pengen",
+     "start": 111.077,
+     "end": 111.277
+    },
+    {
+     "w": "rebahan",
+     "start": 111.344,
+     "end": 111.611
+    },
+    {
+     "w": "aja.",
+     "start": 111.677,
+     "end": 112.511
+    },
+    {
+     "w": "Kalau",
+     "start": 112.544,
+     "end": 112.744
+    },
+    {
+     "w": "bisnis",
+     "start": 112.844,
+     "end": 113.077
+    },
+    {
+     "w": "bergantung",
+     "start": 113.144,
+     "end": 113.611
+    },
+    {
+     "w": "sama",
+     "start": 113.644,
+     "end": 113.811
+    },
+    {
+     "w": "mood",
+     "start": 113.877,
+     "end": 114.011
+    },
+    {
+     "w": "pemiliknya,",
+     "start": 114.044,
+     "end": 114.988
+    },
+    {
+     "w": "hasilnya",
+     "start": 115.1,
+     "end": 115.477
+    },
+    {
+     "w": "ikut",
+     "start": 115.577,
+     "end": 115.677
+    },
+    {
+     "w": "naik",
+     "start": 115.711,
+     "end": 115.877
+    },
+    {
+     "w": "turun.",
+     "start": 115.977,
+     "end": 116.711
+    },
+    {
+     "w": "Yang",
+     "start": 116.744,
+     "end": 116.877
+    },
+    {
+     "w": "bikin",
+     "start": 116.911,
+     "end": 117.077
+    },
+    {
+     "w": "tetap",
+     "start": 117.144,
+     "end": 117.344
+    },
+    {
+     "w": "jalan",
+     "start": 117.377,
+     "end": 117.544
+    },
+    {
+     "w": "itu",
+     "start": 117.611,
+     "end": 118.011
+    },
+    {
+     "w": "sistem.",
+     "start": 118.077,
+     "end": 119.044
+    },
+    {
+     "w": "es-o-pe",
+     "start": 119.077,
+     "end": 119.544
+    },
+    {
+     "w": "buat",
+     "start": 119.611,
+     "end": 119.744
+    },
+    {
+     "w": "jaga",
+     "start": 119.777,
+     "end": 119.944
+    },
+    {
+     "w": "kualitas,",
+     "start": 120.011,
+     "end": 120.911
+    },
+    {
+     "w": "jadwal",
+     "start": 120.944,
+     "end": 121.344
+    },
+    {
+     "w": "buat",
+     "start": 121.411,
+     "end": 121.544
+    },
+    {
+     "w": "jaga",
+     "start": 121.577,
+     "end": 121.744
+    },
+    {
+     "w": "ritme,",
+     "start": 121.844,
+     "end": 122.377
+    },
+    {
+     "w": "target",
+     "start": 122.411,
+     "end": 122.744
+    },
+    {
+     "w": "yang",
+     "start": 122.777,
+     "end": 122.811
+    },
+    {
+     "w": "diukur,",
+     "start": 122.877,
+     "end": 123.633
+    },
+    {
+     "w": "dan",
+     "start": 123.721,
+     "end": 123.811
+    },
+    {
+     "w": "orang",
+     "start": 123.877,
+     "end": 124.077
+    },
+    {
+     "w": "yang",
+     "start": 124.111,
+     "end": 124.144
+    },
+    {
+     "w": "ngingetin.",
+     "start": 124.177,
+     "end": 125.111
+    },
+    {
+     "w": "Bisnis",
+     "start": 125.144,
+     "end": 125.411
+    },
+    {
+     "w": "yang",
+     "start": 125.477,
+     "end": 125.611
+    },
+    {
+     "w": "baik",
+     "start": 125.677,
+     "end": 125.877
+    },
+    {
+     "w": "tetap",
+     "start": 125.944,
+     "end": 126.144
+    },
+    {
+     "w": "jalan,",
+     "start": 126.211,
+     "end": 126.877
+    },
+    {
+     "w": "bahkan",
+     "start": 126.944,
+     "end": 127.344
+    },
+    {
+     "w": "waktu",
+     "start": 127.411,
+     "end": 127.677
+    },
+    {
+     "w": "pemiliknya",
+     "start": 127.721,
+     "end": 128.077
+    },
+    {
+     "w": "lagi",
+     "start": 128.144,
+     "end": 128.3
+    },
+    {
+     "w": "ngga",
+     "start": 128.321,
+     "end": 128.411
+    },
+    {
+     "w": "semangat.",
+     "start": 128.477,
+     "end": 129.344
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Tapi hati-hati. Konsisten bukan berarti ngulang kesalahan yang sama. Yang dijaga itu tujuannya, caranya boleh terus diperbaiki. Tujuannya pelanggan balik lagi, caranya boleh dicoba-coba. Tujuannya kualitas naik, prosesnya boleh dibenahi. Orang Jepang punya istilah kaizen. Perbaikan kecil, tapi terus-menerus.",
+   "start": 129.779,
+   "end": 150.047,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 129.779,
+     "end": 130.045
+    },
+    {
+     "w": "hati-hati.",
+     "start": 130.179,
+     "end": 130.979
+    },
+    {
+     "w": "Konsisten",
+     "start": 131.179,
+     "end": 131.779
+    },
+    {
+     "w": "bukan",
+     "start": 131.845,
+     "end": 132.045
+    },
+    {
+     "w": "berarti",
+     "start": 132.112,
+     "end": 132.512
+    },
+    {
+     "w": "ngulang",
+     "start": 132.579,
+     "end": 132.845
+    },
+    {
+     "w": "kesalahan",
+     "start": 132.945,
+     "end": 133.312
+    },
+    {
+     "w": "yang",
+     "start": 133.379,
+     "end": 133.445
+    },
+    {
+     "w": "sama.",
+     "start": 133.512,
+     "end": 134.312
+    },
+    {
+     "w": "Yang",
+     "start": 134.379,
+     "end": 134.445
+    },
+    {
+     "w": "dijaga",
+     "start": 134.512,
+     "end": 134.845
+    },
+    {
+     "w": "itu",
+     "start": 135.012,
+     "end": 135.179
+    },
+    {
+     "w": "tujuannya,",
+     "start": 135.245,
+     "end": 136.112
+    },
+    {
+     "w": "caranya",
+     "start": 136.212,
+     "end": 136.645
+    },
+    {
+     "w": "boleh",
+     "start": 136.779,
+     "end": 137.079
+    },
+    {
+     "w": "terus",
+     "start": 137.112,
+     "end": 137.245
+    },
+    {
+     "w": "diperbaiki.",
+     "start": 137.312,
+     "end": 138.079
+    },
+    {
+     "w": "Tujuannya",
+     "start": 138.312,
+     "end": 138.779
+    },
+    {
+     "w": "pelanggan",
+     "start": 138.845,
+     "end": 139.179
+    },
+    {
+     "w": "balik",
+     "start": 139.245,
+     "end": 139.445
+    },
+    {
+     "w": "lagi,",
+     "start": 139.512,
+     "end": 140.112
+    },
+    {
+     "w": "caranya",
+     "start": 140.179,
+     "end": 140.712
+    },
+    {
+     "w": "boleh",
+     "start": 140.779,
+     "end": 141.012
+    },
+    {
+     "w": "dicoba-coba.",
+     "start": 141.045,
+     "end": 141.845
+    },
+    {
+     "w": "Tujuannya",
+     "start": 142.045,
+     "end": 142.579
+    },
+    {
+     "w": "kualitas",
+     "start": 142.612,
+     "end": 143.045
+    },
+    {
+     "w": "naik,",
+     "start": 143.145,
+     "end": 143.712
+    },
+    {
+     "w": "prosesnya",
+     "start": 143.779,
+     "end": 144.312
+    },
+    {
+     "w": "boleh",
+     "start": 144.512,
+     "end": 144.712
+    },
+    {
+     "w": "dibenahi.",
+     "start": 144.745,
+     "end": 145.245
+    },
+    {
+     "w": "Orang",
+     "start": 145.712,
+     "end": 145.845
+    },
+    {
+     "w": "Jepang",
+     "start": 145.912,
+     "end": 146.179
+    },
+    {
+     "w": "punya",
+     "start": 146.245,
+     "end": 146.379
+    },
+    {
+     "w": "istilah",
+     "start": 146.445,
+     "end": 146.779
+    },
+    {
+     "w": "kaizen.",
+     "start": 146.912,
+     "end": 147.579
+    },
+    {
+     "w": "Perbaikan",
+     "start": 147.779,
+     "end": 148.179
+    },
+    {
+     "w": "kecil,",
+     "start": 148.245,
+     "end": 148.779
+    },
+    {
+     "w": "tapi",
+     "start": 148.89,
+     "end": 149.112
+    },
+    {
+     "w": "terus-menerus.",
+     "start": 149.245,
+     "end": 150.045
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Jadi mulainya gimana? Pilih satu hal yang udah kelihatan jalan, jangan buru-buru diganti. Tentuin berapa lama mau dijalanin sebelum dinilai, misalnya tiga bulan. Bikin sistemnya, biar ngga nunggu mood. Dan tiap minggu, perbaiki satu hal kecil. Kayak nanem bambu, tahun-tahun awal yang tumbuh akarnya dulu. Batangnya nyusul belakangan.",
+   "start": 150.547,
+   "end": 170.885,
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 150.547,
+     "end": 150.747
+    },
+    {
+     "w": "mulainya",
+     "start": 150.947,
+     "end": 151.28
+    },
+    {
+     "w": "gimana?",
+     "start": 151.313,
+     "end": 151.913
+    },
+    {
+     "w": "Pilih",
+     "start": 152.147,
+     "end": 152.413
+    },
+    {
+     "w": "satu",
+     "start": 152.447,
+     "end": 152.68
+    },
+    {
+     "w": "hal",
+     "start": 152.747,
+     "end": 152.88
+    },
+    {
+     "w": "yang",
+     "start": 152.947,
+     "end": 153.08
+    },
+    {
+     "w": "udah",
+     "start": 153.147,
+     "end": 153.28
+    },
+    {
+     "w": "kelihatan",
+     "start": 153.347,
+     "end": 153.68
+    },
+    {
+     "w": "jalan,",
+     "start": 153.747,
+     "end": 154.413
+    },
+    {
+     "w": "jangan",
+     "start": 154.447,
+     "end": 154.68
+    },
+    {
+     "w": "buru-buru",
+     "start": 154.747,
+     "end": 155.08
+    },
+    {
+     "w": "diganti.",
+     "start": 155.147,
+     "end": 155.747
+    },
+    {
+     "w": "Tentuin",
+     "start": 155.947,
+     "end": 156.413
+    },
+    {
+     "w": "berapa",
+     "start": 156.547,
+     "end": 156.88
+    },
+    {
+     "w": "lama",
+     "start": 157.013,
+     "end": 157.147
+    },
+    {
+     "w": "mau",
+     "start": 157.213,
+     "end": 157.347
+    },
+    {
+     "w": "dijalanin",
+     "start": 157.413,
+     "end": 157.88
+    },
+    {
+     "w": "sebelum",
+     "start": 157.947,
+     "end": 158.28
+    },
+    {
+     "w": "dinilai,",
+     "start": 158.347,
+     "end": 159.013
+    },
+    {
+     "w": "misalnya",
+     "start": 159.08,
+     "end": 159.48
+    },
+    {
+     "w": "tiga",
+     "start": 159.68,
+     "end": 159.813
+    },
+    {
+     "w": "bulan.",
+     "start": 159.88,
+     "end": 160.413
+    },
+    {
+     "w": "Bikin",
+     "start": 160.613,
+     "end": 160.88
+    },
+    {
+     "w": "sistemnya,",
+     "start": 160.947,
+     "end": 161.68
+    },
+    {
+     "w": "biar",
+     "start": 161.747,
+     "end": 161.88
+    },
+    {
+     "w": "ngga",
+     "start": 161.913,
+     "end": 162.013
+    },
+    {
+     "w": "nunggu",
+     "start": 162.08,
+     "end": 162.28
+    },
+    {
+     "w": "mood.",
+     "start": 162.347,
+     "end": 162.68
+    },
+    {
+     "w": "Dan",
+     "start": 163.013,
+     "end": 163.147
+    },
+    {
+     "w": "tiap",
+     "start": 163.213,
+     "end": 163.347
+    },
+    {
+     "w": "minggu,",
+     "start": 163.413,
+     "end": 163.847
+    },
+    {
+     "w": "perbaiki",
+     "start": 163.947,
+     "end": 164.48
+    },
+    {
+     "w": "satu",
+     "start": 164.547,
+     "end": 164.747
+    },
+    {
+     "w": "hal",
+     "start": 164.813,
+     "end": 164.947
+    },
+    {
+     "w": "kecil.",
+     "start": 165.013,
+     "end": 165.48
+    },
+    {
+     "w": "Kayak",
+     "start": 165.68,
+     "end": 165.88
+    },
+    {
+     "w": "nanem",
+     "start": 165.947,
+     "end": 166.08
+    },
+    {
+     "w": "bambu,",
+     "start": 166.147,
+     "end": 166.747
+    },
+    {
+     "w": "tahun-tahun",
+     "start": 166.847,
+     "end": 167.147
+    },
+    {
+     "w": "awal",
+     "start": 167.213,
+     "end": 167.547
+    },
+    {
+     "w": "yang",
+     "start": 167.747,
+     "end": 167.88
+    },
+    {
+     "w": "tumbuh",
+     "start": 167.947,
+     "end": 168.28
+    },
+    {
+     "w": "akarnya",
+     "start": 168.347,
+     "end": 168.68
+    },
+    {
+     "w": "dulu.",
+     "start": 168.713,
+     "end": 169.18
+    },
+    {
+     "w": "Batangnya",
+     "start": 169.347,
+     "end": 169.88
+    },
+    {
+     "w": "nyusul",
+     "start": 170.013,
+     "end": 170.28
+    },
+    {
+     "w": "belakangan.",
+     "start": 170.347,
+     "end": 170.88
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Banyak orang sanggup ngelakuin sesuatu tiga hari. Lebih sedikit yang sanggup tiga bulan. Lebih sedikit lagi yang tiga tahun. Dan yang bisa jaga kualitasnya sepuluh tahun, jarang banget. Produk, harga, bahkan iklan kita bisa ditiru kompetitor. Tapi pengalaman, kepercayaan pelanggan, dan disiplin yang dibangun bertahun-tahun, itu yang susah ditiru.",
+   "start": 171.385,
+   "end": 192.39,
+   "words": [
+    {
+     "w": "Banyak",
+     "start": 171.385,
+     "end": 171.652
+    },
+    {
+     "w": "orang",
+     "start": 171.718,
+     "end": 171.918
+    },
+    {
+     "w": "sanggup",
+     "start": 171.985,
+     "end": 172.318
+    },
+    {
+     "w": "ngelakuin",
+     "start": 172.385,
+     "end": 172.718
+    },
+    {
+     "w": "sesuatu",
+     "start": 172.818,
+     "end": 173.185
+    },
+    {
+     "w": "tiga",
+     "start": 173.218,
+     "end": 173.385
+    },
+    {
+     "w": "hari.",
+     "start": 173.452,
+     "end": 174.185
+    },
+    {
+     "w": "Lebih",
+     "start": 174.252,
+     "end": 174.385
+    },
+    {
+     "w": "sedikit",
+     "start": 174.452,
+     "end": 174.918
+    },
+    {
+     "w": "yang",
+     "start": 175.018,
+     "end": 175.118
+    },
+    {
+     "w": "sanggup",
+     "start": 175.152,
+     "end": 175.452
+    },
+    {
+     "w": "tiga",
+     "start": 175.518,
+     "end": 175.652
+    },
+    {
+     "w": "bulan.",
+     "start": 175.718,
+     "end": 176.485
+    },
+    {
+     "w": "Lebih",
+     "start": 176.518,
+     "end": 176.718
+    },
+    {
+     "w": "sedikit",
+     "start": 176.785,
+     "end": 177.052
+    },
+    {
+     "w": "lagi",
+     "start": 177.185,
+     "end": 177.518
+    },
+    {
+     "w": "yang",
+     "start": 177.618,
+     "end": 177.718
+    },
+    {
+     "w": "tiga",
+     "start": 177.785,
+     "end": 177.985
+    },
+    {
+     "w": "tahun.",
+     "start": 178.052,
+     "end": 178.818
+    },
+    {
+     "w": "Dan",
+     "start": 178.852,
+     "end": 178.985
+    },
+    {
+     "w": "yang",
+     "start": 179.052,
+     "end": 179.118
+    },
+    {
+     "w": "bisa",
+     "start": 179.152,
+     "end": 179.318
+    },
+    {
+     "w": "jaga",
+     "start": 179.385,
+     "end": 179.585
+    },
+    {
+     "w": "kualitasnya",
+     "start": 179.618,
+     "end": 180.118
+    },
+    {
+     "w": "sepuluh",
+     "start": 180.185,
+     "end": 180.452
+    },
+    {
+     "w": "tahun,",
+     "start": 180.785,
+     "end": 181.152
+    },
+    {
+     "w": "jarang",
+     "start": 181.185,
+     "end": 181.518
+    },
+    {
+     "w": "banget.",
+     "start": 181.585,
+     "end": 182.741
+    },
+    {
+     "w": "Produk,",
+     "start": 182.962,
+     "end": 183.485
+    },
+    {
+     "w": "harga,",
+     "start": 183.635,
+     "end": 183.852
+    },
+    {
+     "w": "bahkan",
+     "start": 183.952,
+     "end": 184.185
+    },
+    {
+     "w": "iklan",
+     "start": 184.252,
+     "end": 184.452
+    },
+    {
+     "w": "kita",
+     "start": 184.485,
+     "end": 184.852
+    },
+    {
+     "w": "bisa",
+     "start": 184.885,
+     "end": 185.118
+    },
+    {
+     "w": "ditiru",
+     "start": 185.185,
+     "end": 185.418
+    },
+    {
+     "w": "kompetitor.",
+     "start": 185.452,
+     "end": 186.474
+    },
+    {
+     "w": "Tapi",
+     "start": 186.496,
+     "end": 186.652
+    },
+    {
+     "w": "pengalaman,",
+     "start": 186.718,
+     "end": 187.496
+    },
+    {
+     "w": "kepercayaan",
+     "start": 187.541,
+     "end": 187.918
+    },
+    {
+     "w": "pelanggan,",
+     "start": 187.985,
+     "end": 188.696
+    },
+    {
+     "w": "dan",
+     "start": 188.741,
+     "end": 188.785
+    },
+    {
+     "w": "disiplin",
+     "start": 188.885,
+     "end": 189.252
+    },
+    {
+     "w": "yang",
+     "start": 189.318,
+     "end": 189.385
+    },
+    {
+     "w": "dibangun",
+     "start": 189.452,
+     "end": 189.718
+    },
+    {
+     "w": "bertahun-tahun,",
+     "start": 189.785,
+     "end": 190.818
+    },
+    {
+     "w": "itu",
+     "start": 190.852,
+     "end": 191.052
+    },
+    {
+     "w": "yang",
+     "start": 191.118,
+     "end": 191.185
+    },
+    {
+     "w": "susah",
+     "start": 191.252,
+     "end": 191.385
+    },
+    {
+     "w": "ditiru.",
+     "start": 191.452,
+     "end": 192.452
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Menurut saya, keunggulan itu ngga selalu datang dari hal yang ngga bisa dilakuin orang lain. Kadang justru dari hal yang bisa dilakuin semua orang, tapi ngga semua orang sanggup ngelakuinnya terus-menerus. Membosankan, memang. Justru itu kuncinya. Semoga bermanfaat.",
+   "start": 192.99,
+   "end": 208.391,
+   "words": [
+    {
+     "w": "Menurut",
+     "start": 192.99,
+     "end": 193.256
+    },
+    {
+     "w": "saya,",
+     "start": 193.29,
+     "end": 193.856
+    },
+    {
+     "w": "keunggulan",
+     "start": 193.923,
+     "end": 194.256
+    },
+    {
+     "w": "itu",
+     "start": 194.323,
+     "end": 194.523
+    },
+    {
+     "w": "ngga",
+     "start": 194.556,
+     "end": 194.656
+    },
+    {
+     "w": "selalu",
+     "start": 194.723,
+     "end": 194.99
+    },
+    {
+     "w": "datang",
+     "start": 195.056,
+     "end": 195.39
+    },
+    {
+     "w": "dari",
+     "start": 195.423,
+     "end": 195.59
+    },
+    {
+     "w": "hal",
+     "start": 195.656,
+     "end": 195.79
+    },
+    {
+     "w": "yang",
+     "start": 195.856,
+     "end": 195.923
+    },
+    {
+     "w": "ngga",
+     "start": 195.956,
+     "end": 196.123
+    },
+    {
+     "w": "bisa",
+     "start": 196.156,
+     "end": 196.39
+    },
+    {
+     "w": "dilakuin",
+     "start": 196.423,
+     "end": 196.723
+    },
+    {
+     "w": "orang",
+     "start": 196.79,
+     "end": 196.923
+    },
+    {
+     "w": "lain.",
+     "start": 196.99,
+     "end": 197.723
+    },
+    {
+     "w": "Kadang",
+     "start": 197.756,
+     "end": 198.323
+    },
+    {
+     "w": "justru",
+     "start": 198.39,
+     "end": 198.723
+    },
+    {
+     "w": "dari",
+     "start": 198.756,
+     "end": 198.923
+    },
+    {
+     "w": "hal",
+     "start": 198.99,
+     "end": 199.123
+    },
+    {
+     "w": "yang",
+     "start": 199.19,
+     "end": 199.323
+    },
+    {
+     "w": "bisa",
+     "start": 199.39,
+     "end": 199.59
+    },
+    {
+     "w": "dilakuin",
+     "start": 199.623,
+     "end": 199.99
+    },
+    {
+     "w": "semua",
+     "start": 200.056,
+     "end": 200.19
+    },
+    {
+     "w": "orang,",
+     "start": 200.256,
+     "end": 200.856
+    },
+    {
+     "w": "tapi",
+     "start": 200.89,
+     "end": 201.256
+    },
+    {
+     "w": "ngga",
+     "start": 201.323,
+     "end": 201.456
+    },
+    {
+     "w": "semua",
+     "start": 201.523,
+     "end": 201.723
+    },
+    {
+     "w": "orang",
+     "start": 201.79,
+     "end": 201.99
+    },
+    {
+     "w": "sanggup",
+     "start": 202.056,
+     "end": 202.39
+    },
+    {
+     "w": "ngelakuinnya",
+     "start": 202.423,
+     "end": 202.923
+    },
+    {
+     "w": "terus-menerus.",
+     "start": 202.99,
+     "end": 204.123
+    },
+    {
+     "w": "Membosankan,",
+     "start": 204.19,
+     "end": 205.123
+    },
+    {
+     "w": "memang.",
+     "start": 205.223,
+     "end": 205.923
+    },
+    {
+     "w": "Justru",
+     "start": 205.956,
+     "end": 206.256
+    },
+    {
+     "w": "itu",
+     "start": 206.323,
+     "end": 206.523
+    },
+    {
+     "w": "kuncinya.",
+     "start": 206.59,
+     "end": 207.456
+    },
+    {
+     "w": "Semoga",
+     "start": 207.523,
+     "end": 207.723
+    },
+    {
+     "w": "bermanfaat.",
+     "start": 207.856,
+     "end": 208.456
+    }
+   ]
+  }
+ ]
+}

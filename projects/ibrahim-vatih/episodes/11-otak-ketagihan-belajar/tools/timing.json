@@ -1,0 +1,2415 @@
+{
+ "total": 188.12,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Scroll dua jam, ngga berasa. Buka buku sepuluh menit, udah pengin nyerah. Biasanya kita langsung nyalahin diri sendiri. Kurang disiplin, ngga bisa fokus. Padahal, waktu scroll dan waktu belajar, otak kita digerakin zat yang sama. Namanya dopamin.",
+   "start": 0.15,
+   "end": 15.421,
+   "words": [
+    {
+     "w": "Scroll",
+     "start": 0.15,
+     "end": 0.483
+    },
+    {
+     "w": "dua",
+     "start": 0.55,
+     "end": 0.717
+    },
+    {
+     "w": "jam,",
+     "start": 0.817,
+     "end": 1.183
+    },
+    {
+     "w": "ngga",
+     "start": 1.283,
+     "end": 1.383
+    },
+    {
+     "w": "berasa.",
+     "start": 1.417,
+     "end": 2.217
+    },
+    {
+     "w": "Buka",
+     "start": 2.417,
+     "end": 2.617
+    },
+    {
+     "w": "buku",
+     "start": 2.683,
+     "end": 2.817
+    },
+    {
+     "w": "sepuluh",
+     "start": 2.883,
+     "end": 3.083
+    },
+    {
+     "w": "menit,",
+     "start": 3.15,
+     "end": 3.617
+    },
+    {
+     "w": "udah",
+     "start": 3.683,
+     "end": 3.817
+    },
+    {
+     "w": "pengin",
+     "start": 3.883,
+     "end": 4.017
+    },
+    {
+     "w": "nyerah.",
+     "start": 4.05,
+     "end": 4.717
+    },
+    {
+     "w": "Biasanya",
+     "start": 4.95,
+     "end": 5.483
+    },
+    {
+     "w": "kita",
+     "start": 5.617,
+     "end": 5.75
+    },
+    {
+     "w": "langsung",
+     "start": 5.817,
+     "end": 6.017
+    },
+    {
+     "w": "nyalahin",
+     "start": 6.05,
+     "end": 6.35
+    },
+    {
+     "w": "diri",
+     "start": 6.417,
+     "end": 6.517
+    },
+    {
+     "w": "sendiri.",
+     "start": 6.55,
+     "end": 7.15
+    },
+    {
+     "w": "Kurang",
+     "start": 7.35,
+     "end": 7.55
+    },
+    {
+     "w": "disiplin,",
+     "start": 7.617,
+     "end": 8.217
+    },
+    {
+     "w": "ngga",
+     "start": 8.417,
+     "end": 8.517
+    },
+    {
+     "w": "bisa",
+     "start": 8.55,
+     "end": 8.683
+    },
+    {
+     "w": "fokus.",
+     "start": 8.75,
+     "end": 9.45
+    },
+    {
+     "w": "Padahal,",
+     "start": 9.617,
+     "end": 10.283
+    },
+    {
+     "w": "waktu",
+     "start": 10.417,
+     "end": 10.683
+    },
+    {
+     "w": "scroll",
+     "start": 10.75,
+     "end": 11.083
+    },
+    {
+     "w": "dan",
+     "start": 11.15,
+     "end": 11.217
+    },
+    {
+     "w": "waktu",
+     "start": 11.25,
+     "end": 11.417
+    },
+    {
+     "w": "belajar,",
+     "start": 11.483,
+     "end": 12.05
+    },
+    {
+     "w": "otak",
+     "start": 12.15,
+     "end": 12.35
+    },
+    {
+     "w": "kita",
+     "start": 12.417,
+     "end": 12.617
+    },
+    {
+     "w": "digerakin",
+     "start": 12.65,
+     "end": 13.083
+    },
+    {
+     "w": "zat",
+     "start": 13.15,
+     "end": 13.35
+    },
+    {
+     "w": "yang",
+     "start": 13.417,
+     "end": 13.483
+    },
+    {
+     "w": "sama.",
+     "start": 13.55,
+     "end": 14.05
+    },
+    {
+     "w": "Namanya",
+     "start": 14.217,
+     "end": 14.617
+    },
+    {
+     "w": "dopamin.",
+     "start": 14.817,
+     "end": 15.417
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Dopamin itu bukan zat senang. Lebih tepatnya, zat pengen. Dia naik justru waktu kita nunggu sesuatu yang menyenangkan, bukan pas udah dapet. Menurut psikiater Anna Lembke di buku Dopamine Nation, tiap kali naik, dia bakal turun sampai di bawah titik normal, baru pelan-pelan balik. Makin tinggi naiknya, makin dalam jatuhnya.",
+   "start": 15.871,
+   "end": 35.263,
+   "words": [
+    {
+     "w": "Dopamin",
+     "start": 15.871,
+     "end": 16.271
+    },
+    {
+     "w": "itu",
+     "start": 16.338,
+     "end": 16.605
+    },
+    {
+     "w": "bukan",
+     "start": 16.694,
+     "end": 16.871
+    },
+    {
+     "w": "zat",
+     "start": 16.905,
+     "end": 17.071
+    },
+    {
+     "w": "senang.",
+     "start": 17.171,
+     "end": 17.871
+    },
+    {
+     "w": "Lebih",
+     "start": 17.938,
+     "end": 18.071
+    },
+    {
+     "w": "tepatnya,",
+     "start": 18.138,
+     "end": 18.838
+    },
+    {
+     "w": "zat",
+     "start": 18.871,
+     "end": 19.071
+    },
+    {
+     "w": "pengen.",
+     "start": 19.138,
+     "end": 19.971
+    },
+    {
+     "w": "Dia",
+     "start": 20.005,
+     "end": 20.138
+    },
+    {
+     "w": "naik",
+     "start": 20.205,
+     "end": 20.605
+    },
+    {
+     "w": "justru",
+     "start": 20.638,
+     "end": 20.971
+    },
+    {
+     "w": "waktu",
+     "start": 21.005,
+     "end": 21.205
+    },
+    {
+     "w": "kita",
+     "start": 21.238,
+     "end": 21.405
+    },
+    {
+     "w": "nunggu",
+     "start": 21.471,
+     "end": 21.738
+    },
+    {
+     "w": "sesuatu",
+     "start": 21.838,
+     "end": 22.138
+    },
+    {
+     "w": "yang",
+     "start": 22.171,
+     "end": 22.205
+    },
+    {
+     "w": "menyenangkan,",
+     "start": 22.271,
+     "end": 23.105
+    },
+    {
+     "w": "bukan",
+     "start": 23.138,
+     "end": 23.471
+    },
+    {
+     "w": "pas",
+     "start": 23.538,
+     "end": 23.605
+    },
+    {
+     "w": "udah",
+     "start": 23.638,
+     "end": 23.738
+    },
+    {
+     "w": "dapet.",
+     "start": 23.805,
+     "end": 24.571
+    },
+    {
+     "w": "Menurut",
+     "start": 24.605,
+     "end": 24.871
+    },
+    {
+     "w": "psikiater",
+     "start": 24.938,
+     "end": 25.405
+    },
+    {
+     "w": "Anna",
+     "start": 25.471,
+     "end": 25.605
+    },
+    {
+     "w": "Lembke",
+     "start": 25.638,
+     "end": 26.138
+    },
+    {
+     "w": "di",
+     "start": 26.205,
+     "end": 26.271
+    },
+    {
+     "w": "buku",
+     "start": 26.305,
+     "end": 26.605
+    },
+    {
+     "w": "Dopamine",
+     "start": 26.638,
+     "end": 27.005
+    },
+    {
+     "w": "Nation,",
+     "start": 27.071,
+     "end": 27.771
+    },
+    {
+     "w": "tiap",
+     "start": 27.805,
+     "end": 28.005
+    },
+    {
+     "w": "kali",
+     "start": 28.038,
+     "end": 28.205
+    },
+    {
+     "w": "naik,",
+     "start": 28.305,
+     "end": 28.805
+    },
+    {
+     "w": "dia",
+     "start": 28.871,
+     "end": 28.938
+    },
+    {
+     "w": "bakal",
+     "start": 29.005,
+     "end": 29.205
+    },
+    {
+     "w": "turun",
+     "start": 29.305,
+     "end": 29.538
+    },
+    {
+     "w": "sampai",
+     "start": 29.605,
+     "end": 29.938
+    },
+    {
+     "w": "di",
+     "start": 30.005,
+     "end": 30.071
+    },
+    {
+     "w": "bawah",
+     "start": 30.105,
+     "end": 30.271
+    },
+    {
+     "w": "titik",
+     "start": 30.338,
+     "end": 30.471
+    },
+    {
+     "w": "normal,",
+     "start": 30.538,
+     "end": 31.138
+    },
+    {
+     "w": "baru",
+     "start": 31.205,
+     "end": 31.471
+    },
+    {
+     "w": "pelan-pelan",
+     "start": 31.538,
+     "end": 31.871
+    },
+    {
+     "w": "balik.",
+     "start": 31.938,
+     "end": 32.494
+    },
+    {
+     "w": "Makin",
+     "start": 32.516,
+     "end": 32.805
+    },
+    {
+     "w": "tinggi",
+     "start": 32.905,
+     "end": 33.071
+    },
+    {
+     "w": "naiknya,",
+     "start": 33.138,
+     "end": 33.771
+    },
+    {
+     "w": "makin",
+     "start": 33.805,
+     "end": 34.071
+    },
+    {
+     "w": "dalam",
+     "start": 34.138,
+     "end": 34.405
+    },
+    {
+     "w": "jatuhnya.",
+     "start": 34.471,
+     "end": 35.338
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Scroll bikin dopamin naik tinggi berkali-kali dalam semenit, karena konten berikutnya ngga ketebak. Habis itu jatuhnya dalam, makanya selesai scroll malah berasa hampa. Kalo kejadian tiap hari, titik normalnya ikut turun. Belajar, yang naiknya kecil dan pelan, jadi berasa hambar. Jadi masalahnya bukan malas. Kalibrasinya yang geser. Dan kabar baiknya, kebiasaan bisa didesain ulang. Ada enam caranya.",
+   "start": 35.563,
+   "end": 59.969,
+   "words": [
+    {
+     "w": "Scroll",
+     "start": 35.563,
+     "end": 35.963
+    },
+    {
+     "w": "bikin",
+     "start": 35.996,
+     "end": 36.163
+    },
+    {
+     "w": "dopamin",
+     "start": 36.229,
+     "end": 36.563
+    },
+    {
+     "w": "naik",
+     "start": 36.629,
+     "end": 36.829
+    },
+    {
+     "w": "tinggi",
+     "start": 36.929,
+     "end": 37.163
+    },
+    {
+     "w": "berkali-kali",
+     "start": 37.263,
+     "end": 37.896
+    },
+    {
+     "w": "dalam",
+     "start": 37.929,
+     "end": 38.096
+    },
+    {
+     "w": "semenit,",
+     "start": 38.163,
+     "end": 38.763
+    },
+    {
+     "w": "karena",
+     "start": 38.852,
+     "end": 39.029
+    },
+    {
+     "w": "konten",
+     "start": 39.096,
+     "end": 39.296
+    },
+    {
+     "w": "berikutnya",
+     "start": 39.363,
+     "end": 39.696
+    },
+    {
+     "w": "ngga",
+     "start": 39.763,
+     "end": 39.829
+    },
+    {
+     "w": "ketebak.",
+     "start": 39.896,
+     "end": 40.696
+    },
+    {
+     "w": "Habis",
+     "start": 40.729,
+     "end": 40.963
+    },
+    {
+     "w": "itu",
+     "start": 41.029,
+     "end": 41.363
+    },
+    {
+     "w": "jatuhnya",
+     "start": 41.429,
+     "end": 41.829
+    },
+    {
+     "w": "dalam,",
+     "start": 41.94,
+     "end": 42.496
+    },
+    {
+     "w": "makanya",
+     "start": 42.596,
+     "end": 43.096
+    },
+    {
+     "w": "selesai",
+     "start": 43.163,
+     "end": 43.429
+    },
+    {
+     "w": "scroll",
+     "start": 43.496,
+     "end": 43.829
+    },
+    {
+     "w": "malah",
+     "start": 43.963,
+     "end": 44.163
+    },
+    {
+     "w": "berasa",
+     "start": 44.229,
+     "end": 44.496
+    },
+    {
+     "w": "hampa.",
+     "start": 44.629,
+     "end": 45.363
+    },
+    {
+     "w": "Kalo",
+     "start": 45.429,
+     "end": 45.563
+    },
+    {
+     "w": "kejadian",
+     "start": 45.629,
+     "end": 45.963
+    },
+    {
+     "w": "tiap",
+     "start": 45.996,
+     "end": 46.163
+    },
+    {
+     "w": "hari,",
+     "start": 46.229,
+     "end": 46.807
+    },
+    {
+     "w": "titik",
+     "start": 46.852,
+     "end": 46.963
+    },
+    {
+     "w": "normalnya",
+     "start": 47.029,
+     "end": 47.429
+    },
+    {
+     "w": "ikut",
+     "start": 47.529,
+     "end": 47.629
+    },
+    {
+     "w": "turun.",
+     "start": 47.729,
+     "end": 48.463
+    },
+    {
+     "w": "Belajar,",
+     "start": 48.496,
+     "end": 49.207
+    },
+    {
+     "w": "yang",
+     "start": 49.252,
+     "end": 49.296
+    },
+    {
+     "w": "naiknya",
+     "start": 49.363,
+     "end": 49.696
+    },
+    {
+     "w": "kecil",
+     "start": 49.796,
+     "end": 50.096
+    },
+    {
+     "w": "dan",
+     "start": 50.163,
+     "end": 50.296
+    },
+    {
+     "w": "pelan,",
+     "start": 50.396,
+     "end": 50.963
+    },
+    {
+     "w": "jadi",
+     "start": 51.029,
+     "end": 51.096
+    },
+    {
+     "w": "berasa",
+     "start": 51.163,
+     "end": 51.429
+    },
+    {
+     "w": "hambar.",
+     "start": 51.529,
+     "end": 52.329
+    },
+    {
+     "w": "Jadi",
+     "start": 52.363,
+     "end": 52.696
+    },
+    {
+     "w": "masalahnya",
+     "start": 52.763,
+     "end": 53.163
+    },
+    {
+     "w": "bukan",
+     "start": 53.229,
+     "end": 53.363
+    },
+    {
+     "w": "malas.",
+     "start": 53.463,
+     "end": 54.074
+    },
+    {
+     "w": "Kalibrasinya",
+     "start": 54.119,
+     "end": 54.696
+    },
+    {
+     "w": "yang",
+     "start": 54.763,
+     "end": 54.829
+    },
+    {
+     "w": "geser.",
+     "start": 54.896,
+     "end": 55.596
+    },
+    {
+     "w": "Dan",
+     "start": 55.629,
+     "end": 55.829
+    },
+    {
+     "w": "kabar",
+     "start": 55.896,
+     "end": 56.029
+    },
+    {
+     "w": "baiknya,",
+     "start": 56.096,
+     "end": 56.74
+    },
+    {
+     "w": "kebiasaan",
+     "start": 56.785,
+     "end": 57.363
+    },
+    {
+     "w": "bisa",
+     "start": 57.429,
+     "end": 57.629
+    },
+    {
+     "w": "didesain",
+     "start": 57.696,
+     "end": 58.029
+    },
+    {
+     "w": "ulang.",
+     "start": 58.096,
+     "end": 58.663
+    },
+    {
+     "w": "Ada",
+     "start": 58.696,
+     "end": 58.896
+    },
+    {
+     "w": "enam",
+     "start": 58.963,
+     "end": 59.096
+    },
+    {
+     "w": "caranya.",
+     "start": 59.163,
+     "end": 60.029
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Pertama, reset dulu sebelum mulai. Tiga puluh menit pertama setelah bangun, jauhin layar. Sebelum belajar, bayangin diri kita selesai dengan puas, biar dopaminnya naik duluan. Terus pake Pomodoro. Dua puluh lima menit fokus, lima menit istirahat. Istirahatnya minum atau peregangan, bukan buka hape.",
+   "start": 60.569,
+   "end": 78.236,
+   "words": [
+    {
+     "w": "Pertama,",
+     "start": 60.569,
+     "end": 61.236
+    },
+    {
+     "w": "riset",
+     "start": 61.303,
+     "end": 61.569
+    },
+    {
+     "w": "dulu",
+     "start": 61.636,
+     "end": 61.836
+    },
+    {
+     "w": "sebelum",
+     "start": 61.903,
+     "end": 62.103
+    },
+    {
+     "w": "mulai.",
+     "start": 62.169,
+     "end": 62.836
+    },
+    {
+     "w": "Tiga",
+     "start": 62.869,
+     "end": 62.969
+    },
+    {
+     "w": "puluh",
+     "start": 63.036,
+     "end": 63.169
+    },
+    {
+     "w": "menit",
+     "start": 63.236,
+     "end": 63.436
+    },
+    {
+     "w": "pertama",
+     "start": 63.536,
+     "end": 63.769
+    },
+    {
+     "w": "setelah",
+     "start": 63.836,
+     "end": 64.103
+    },
+    {
+     "w": "bangun,",
+     "start": 64.169,
+     "end": 64.769
+    },
+    {
+     "w": "jauhin",
+     "start": 64.803,
+     "end": 65.169
+    },
+    {
+     "w": "layar.",
+     "start": 65.269,
+     "end": 65.903
+    },
+    {
+     "w": "Sebelum",
+     "start": 65.969,
+     "end": 66.169
+    },
+    {
+     "w": "belajar,",
+     "start": 66.236,
+     "end": 66.836
+    },
+    {
+     "w": "bayangin",
+     "start": 66.936,
+     "end": 67.236
+    },
+    {
+     "w": "diri",
+     "start": 67.303,
+     "end": 67.436
+    },
+    {
+     "w": "kita",
+     "start": 67.469,
+     "end": 67.636
+    },
+    {
+     "w": "selesai",
+     "start": 67.703,
+     "end": 68.036
+    },
+    {
+     "w": "dengan",
+     "start": 68.103,
+     "end": 68.236
+    },
+    {
+     "w": "puas,",
+     "start": 68.303,
+     "end": 68.903
+    },
+    {
+     "w": "biar",
+     "start": 68.969,
+     "end": 69.103
+    },
+    {
+     "w": "dopaminnya",
+     "start": 69.136,
+     "end": 69.703
+    },
+    {
+     "w": "naik",
+     "start": 69.769,
+     "end": 69.903
+    },
+    {
+     "w": "duluan.",
+     "start": 69.969,
+     "end": 70.769
+    },
+    {
+     "w": "Terus",
+     "start": 70.836,
+     "end": 71.103
+    },
+    {
+     "w": "pake",
+     "start": 71.169,
+     "end": 71.369
+    },
+    {
+     "w": "Pomodoro.",
+     "start": 71.413,
+     "end": 72.169
+    },
+    {
+     "w": "Dua",
+     "start": 72.236,
+     "end": 72.303
+    },
+    {
+     "w": "puluh",
+     "start": 72.436,
+     "end": 72.503
+    },
+    {
+     "w": "lima",
+     "start": 72.569,
+     "end": 72.703
+    },
+    {
+     "w": "menit",
+     "start": 72.769,
+     "end": 72.969
+    },
+    {
+     "w": "fokus,",
+     "start": 73.003,
+     "end": 73.636
+    },
+    {
+     "w": "lima",
+     "start": 73.703,
+     "end": 73.803
+    },
+    {
+     "w": "menit",
+     "start": 73.836,
+     "end": 74.103
+    },
+    {
+     "w": "istirahat.",
+     "start": 74.169,
+     "end": 74.903
+    },
+    {
+     "w": "Istirahatnya",
+     "start": 74.936,
+     "end": 75.636
+    },
+    {
+     "w": "minum",
+     "start": 75.736,
+     "end": 76.036
+    },
+    {
+     "w": "atau",
+     "start": 76.103,
+     "end": 76.203
+    },
+    {
+     "w": "peregangan,",
+     "start": 76.236,
+     "end": 76.969
+    },
+    {
+     "w": "bukan",
+     "start": 77.058,
+     "end": 77.236
+    },
+    {
+     "w": "buka",
+     "start": 77.269,
+     "end": 77.436
+    },
+    {
+     "w": "hape.",
+     "start": 77.636,
+     "end": 78.236
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Kedua, cari alasan yang spesifik. Daniel Pink di buku Drive bilang, motivasi yang awet datang dari tiga hal. Rasa punya kendali, rasa makin jago, dan tahu buat apa. \"Penting buat bisnis\" itu terlalu umum. \"Biar bulan depan bisa baca laporan keuangan sendiri\", nah, itu otak punya target yang jelas buat dikejar.",
+   "start": 78.636,
+   "end": 98.174,
+   "words": [
+    {
+     "w": "Kedua,",
+     "start": 78.636,
+     "end": 79.37
+    },
+    {
+     "w": "cari",
+     "start": 79.403,
+     "end": 79.636
+    },
+    {
+     "w": "alasan",
+     "start": 79.703,
+     "end": 80.036
+    },
+    {
+     "w": "yang",
+     "start": 80.103,
+     "end": 80.17
+    },
+    {
+     "w": "spesifik.",
+     "start": 80.236,
+     "end": 81.303
+    },
+    {
+     "w": "Daniel",
+     "start": 81.47,
+     "end": 81.636
+    },
+    {
+     "w": "Pink",
+     "start": 81.703,
+     "end": 81.903
+    },
+    {
+     "w": "di",
+     "start": 81.97,
+     "end": 82.036
+    },
+    {
+     "w": "buku",
+     "start": 82.07,
+     "end": 82.236
+    },
+    {
+     "w": "Drive",
+     "start": 82.303,
+     "end": 82.636
+    },
+    {
+     "w": "bilang,",
+     "start": 82.703,
+     "end": 83.303
+    },
+    {
+     "w": "motivasi",
+     "start": 83.37,
+     "end": 83.77
+    },
+    {
+     "w": "yang",
+     "start": 83.836,
+     "end": 83.903
+    },
+    {
+     "w": "awet",
+     "start": 83.97,
+     "end": 84.303
+    },
+    {
+     "w": "datang",
+     "start": 84.37,
+     "end": 84.636
+    },
+    {
+     "w": "dari",
+     "start": 84.67,
+     "end": 84.836
+    },
+    {
+     "w": "tiga",
+     "start": 84.87,
+     "end": 85.036
+    },
+    {
+     "w": "hal.",
+     "start": 85.103,
+     "end": 85.703
+    },
+    {
+     "w": "Rasa",
+     "start": 85.736,
+     "end": 85.97
+    },
+    {
+     "w": "punya",
+     "start": 86.036,
+     "end": 86.17
+    },
+    {
+     "w": "kendali,",
+     "start": 86.236,
+     "end": 86.97
+    },
+    {
+     "w": "rasa",
+     "start": 87.036,
+     "end": 87.236
+    },
+    {
+     "w": "makin",
+     "start": 87.303,
+     "end": 87.503
+    },
+    {
+     "w": "jago,",
+     "start": 87.57,
+     "end": 88.192
+    },
+    {
+     "w": "dan",
+     "start": 88.281,
+     "end": 88.37
+    },
+    {
+     "w": "tahu",
+     "start": 88.403,
+     "end": 88.636
+    },
+    {
+     "w": "buat",
+     "start": 88.736,
+     "end": 88.836
+    },
+    {
+     "w": "apa.",
+     "start": 88.903,
+     "end": 89.726
+    },
+    {
+     "w": "\"Penting",
+     "start": 89.747,
+     "end": 90.036
+    },
+    {
+     "w": "buat",
+     "start": 90.136,
+     "end": 90.236
+    },
+    {
+     "w": "bisnis\"",
+     "start": 90.336,
+     "end": 90.947
+    },
+    {
+     "w": "itu",
+     "start": 91.059,
+     "end": 91.17
+    },
+    {
+     "w": "terlalu",
+     "start": 91.236,
+     "end": 91.503
+    },
+    {
+     "w": "umum.",
+     "start": 91.57,
+     "end": 92.392
+    },
+    {
+     "w": "\"Biar",
+     "start": 92.414,
+     "end": 92.57
+    },
+    {
+     "w": "bulan",
+     "start": 92.636,
+     "end": 92.77
+    },
+    {
+     "w": "depan",
+     "start": 92.836,
+     "end": 93.036
+    },
+    {
+     "w": "bisa",
+     "start": 93.103,
+     "end": 93.236
+    },
+    {
+     "w": "baca",
+     "start": 93.303,
+     "end": 93.436
+    },
+    {
+     "w": "laporan",
+     "start": 93.503,
+     "end": 93.77
+    },
+    {
+     "w": "keuangan",
+     "start": 93.836,
+     "end": 94.103
+    },
+    {
+     "w": "sendiri\",",
+     "start": 94.17,
+     "end": 94.87
+    },
+    {
+     "w": "nah,",
+     "start": 94.903,
+     "end": 95.403
+    },
+    {
+     "w": "itu",
+     "start": 95.436,
+     "end": 95.77
+    },
+    {
+     "w": "otak",
+     "start": 95.836,
+     "end": 96.036
+    },
+    {
+     "w": "punya",
+     "start": 96.103,
+     "end": 96.303
+    },
+    {
+     "w": "target",
+     "start": 96.436,
+     "end": 96.57
+    },
+    {
+     "w": "yang",
+     "start": 96.67,
+     "end": 96.77
+    },
+    {
+     "w": "jelas",
+     "start": 96.803,
+     "end": 97.103
+    },
+    {
+     "w": "buat",
+     "start": 97.17,
+     "end": 97.236
+    },
+    {
+     "w": "dikejar.",
+     "start": 97.303,
+     "end": 98.236
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Ketiga, atur tempatnya. James Clear di Atomic Habits bilang, lingkungan itu tangan tak kelihatan yang ngebentuk kebiasaan. Kasur ngirim sinyal istirahat. Ruang tengah yang rame ngirim sinyal ngobrol. Jadi pilih satu tempat yang cuma buat fokus. Dan hape jangan di sebelah, walau udah di-silent. Cukup satu gerakan tangan, fokusnya ilang.",
+   "start": 98.574,
+   "end": 118.374,
+   "words": [
+    {
+     "w": "Ketiga,",
+     "start": 98.574,
+     "end": 99.374
+    },
+    {
+     "w": "atur",
+     "start": 99.441,
+     "end": 99.708
+    },
+    {
+     "w": "tempatnya.",
+     "start": 99.774,
+     "end": 100.774
+    },
+    {
+     "w": "James",
+     "start": 100.908,
+     "end": 101.041
+    },
+    {
+     "w": "Clear",
+     "start": 101.108,
+     "end": 101.374
+    },
+    {
+     "w": "di",
+     "start": 101.441,
+     "end": 101.508
+    },
+    {
+     "w": "Atomic",
+     "start": 101.674,
+     "end": 101.841
+    },
+    {
+     "w": "Habits",
+     "start": 101.874,
+     "end": 102.241
+    },
+    {
+     "w": "bilang,",
+     "start": 102.341,
+     "end": 102.908
+    },
+    {
+     "w": "lingkungan",
+     "start": 102.974,
+     "end": 103.308
+    },
+    {
+     "w": "itu",
+     "start": 103.374,
+     "end": 103.641
+    },
+    {
+     "w": "tangan",
+     "start": 103.674,
+     "end": 103.908
+    },
+    {
+     "w": "tak",
+     "start": 103.941,
+     "end": 104.041
+    },
+    {
+     "w": "kelihatan",
+     "start": 104.108,
+     "end": 104.574
+    },
+    {
+     "w": "yang",
+     "start": 104.608,
+     "end": 104.641
+    },
+    {
+     "w": "ngebentuk",
+     "start": 104.708,
+     "end": 105.041
+    },
+    {
+     "w": "kebiasaan.",
+     "start": 105.108,
+     "end": 106.141
+    },
+    {
+     "w": "Kasur",
+     "start": 106.174,
+     "end": 106.508
+    },
+    {
+     "w": "ngirim",
+     "start": 106.574,
+     "end": 106.774
+    },
+    {
+     "w": "sinyal",
+     "start": 106.841,
+     "end": 107.041
+    },
+    {
+     "w": "istirahat.",
+     "start": 107.108,
+     "end": 107.941
+    },
+    {
+     "w": "Ruang",
+     "start": 107.974,
+     "end": 108.174
+    },
+    {
+     "w": "tengah",
+     "start": 108.218,
+     "end": 108.374
+    },
+    {
+     "w": "yang",
+     "start": 108.441,
+     "end": 108.574
+    },
+    {
+     "w": "rame",
+     "start": 108.774,
+     "end": 108.974
+    },
+    {
+     "w": "ngirim",
+     "start": 109.008,
+     "end": 109.241
+    },
+    {
+     "w": "sinyal",
+     "start": 109.274,
+     "end": 109.441
+    },
+    {
+     "w": "ngobrol.",
+     "start": 109.508,
+     "end": 110.374
+    },
+    {
+     "w": "Jadi",
+     "start": 110.408,
+     "end": 110.841
+    },
+    {
+     "w": "pilih",
+     "start": 110.874,
+     "end": 111.108
+    },
+    {
+     "w": "satu",
+     "start": 111.174,
+     "end": 111.374
+    },
+    {
+     "w": "tempat",
+     "start": 111.474,
+     "end": 111.708
+    },
+    {
+     "w": "yang",
+     "start": 111.808,
+     "end": 111.908
+    },
+    {
+     "w": "cuma",
+     "start": 111.974,
+     "end": 112.174
+    },
+    {
+     "w": "buat",
+     "start": 112.241,
+     "end": 112.374
+    },
+    {
+     "w": "fokus.",
+     "start": 112.408,
+     "end": 113.208
+    },
+    {
+     "w": "Dan",
+     "start": 113.241,
+     "end": 113.374
+    },
+    {
+     "w": "hape",
+     "start": 113.574,
+     "end": 113.774
+    },
+    {
+     "w": "jangan",
+     "start": 113.808,
+     "end": 113.974
+    },
+    {
+     "w": "di",
+     "start": 114.008,
+     "end": 114.041
+    },
+    {
+     "w": "sebelah,",
+     "start": 114.108,
+     "end": 114.674
+    },
+    {
+     "w": "walau",
+     "start": 114.708,
+     "end": 114.908
+    },
+    {
+     "w": "udah",
+     "start": 114.941,
+     "end": 115.041
+    },
+    {
+     "w": "di-silent.",
+     "start": 115.108,
+     "end": 115.93
+    },
+    {
+     "w": "Cukup",
+     "start": 115.952,
+     "end": 116.174
+    },
+    {
+     "w": "satu",
+     "start": 116.241,
+     "end": 116.374
+    },
+    {
+     "w": "gerakan",
+     "start": 116.441,
+     "end": 116.708
+    },
+    {
+     "w": "tangan,",
+     "start": 116.774,
+     "end": 117.274
+    },
+    {
+     "w": "fokusnya",
+     "start": 117.308,
+     "end": 117.641
+    },
+    {
+     "w": "ilang.",
+     "start": 117.708,
+     "end": 118.441
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Keempat, cari rival yang sehat. Ngalahin diri sendiri yang kemarin itu bagus, tapi standarnya gampang ditawar pas lagi males. Buku Top Dog nunjukin, punya rival bikin performa naik, karena ada patokan yang nyata. Cari satu orang di circle yang levelnya mirip, terus belajar barengan.",
+   "start": 118.774,
+   "end": 135.246,
+   "words": [
+    {
+     "w": "Keempat,",
+     "start": 118.774,
+     "end": 119.574
+    },
+    {
+     "w": "cari",
+     "start": 119.607,
+     "end": 119.841
+    },
+    {
+     "w": "rival",
+     "start": 119.907,
+     "end": 120.174
+    },
+    {
+     "w": "yang",
+     "start": 120.241,
+     "end": 120.307
+    },
+    {
+     "w": "sehat.",
+     "start": 120.374,
+     "end": 121.241
+    },
+    {
+     "w": "Ngalahin",
+     "start": 121.274,
+     "end": 121.574
+    },
+    {
+     "w": "diri",
+     "start": 121.641,
+     "end": 121.774
+    },
+    {
+     "w": "sendiri",
+     "start": 121.874,
+     "end": 122.041
+    },
+    {
+     "w": "yang",
+     "start": 122.107,
+     "end": 122.174
+    },
+    {
+     "w": "kemarin",
+     "start": 122.207,
+     "end": 122.641
+    },
+    {
+     "w": "itu",
+     "start": 122.741,
+     "end": 122.841
+    },
+    {
+     "w": "bagus,",
+     "start": 122.974,
+     "end": 123.574
+    },
+    {
+     "w": "tapi",
+     "start": 123.607,
+     "end": 123.974
+    },
+    {
+     "w": "standarnya",
+     "start": 124.041,
+     "end": 124.507
+    },
+    {
+     "w": "gampang",
+     "start": 124.541,
+     "end": 124.841
+    },
+    {
+     "w": "ditawar",
+     "start": 124.907,
+     "end": 125.307
+    },
+    {
+     "w": "pas",
+     "start": 125.374,
+     "end": 125.441
+    },
+    {
+     "w": "lagi",
+     "start": 125.507,
+     "end": 125.607
+    },
+    {
+     "w": "males.",
+     "start": 125.641,
+     "end": 126.463
+    },
+    {
+     "w": "Buku",
+     "start": 126.485,
+     "end": 126.641
+    },
+    {
+     "w": "Top",
+     "start": 126.707,
+     "end": 126.841
+    },
+    {
+     "w": "Dog",
+     "start": 126.907,
+     "end": 127.107
+    },
+    {
+     "w": "nunjukin,",
+     "start": 127.141,
+     "end": 127.941
+    },
+    {
+     "w": "punya",
+     "start": 127.974,
+     "end": 128.174
+    },
+    {
+     "w": "rival",
+     "start": 128.307,
+     "end": 128.574
+    },
+    {
+     "w": "bikin",
+     "start": 128.641,
+     "end": 128.841
+    },
+    {
+     "w": "performa",
+     "start": 129.007,
+     "end": 129.241
+    },
+    {
+     "w": "naik,",
+     "start": 129.341,
+     "end": 129.807
+    },
+    {
+     "w": "karena",
+     "start": 129.841,
+     "end": 130.107
+    },
+    {
+     "w": "ada",
+     "start": 130.174,
+     "end": 130.241
+    },
+    {
+     "w": "patokan",
+     "start": 130.307,
+     "end": 130.641
+    },
+    {
+     "w": "yang",
+     "start": 130.707,
+     "end": 130.774
+    },
+    {
+     "w": "nyata.",
+     "start": 130.841,
+     "end": 131.607
+    },
+    {
+     "w": "Cari",
+     "start": 131.641,
+     "end": 131.774
+    },
+    {
+     "w": "satu",
+     "start": 131.841,
+     "end": 132.041
+    },
+    {
+     "w": "orang",
+     "start": 132.107,
+     "end": 132.241
+    },
+    {
+     "w": "di",
+     "start": 132.307,
+     "end": 132.374
+    },
+    {
+     "w": "circle",
+     "start": 132.574,
+     "end": 132.774
+    },
+    {
+     "w": "yang",
+     "start": 132.841,
+     "end": 132.907
+    },
+    {
+     "w": "levelnya",
+     "start": 133.041,
+     "end": 133.241
+    },
+    {
+     "w": "mirip,",
+     "start": 133.307,
+     "end": 133.818
+    },
+    {
+     "w": "terus",
+     "start": 133.863,
+     "end": 134.174
+    },
+    {
+     "w": "belajar",
+     "start": 134.241,
+     "end": 134.507
+    },
+    {
+     "w": "barengan.",
+     "start": 134.574,
+     "end": 135.307
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Kelima, ingat ulang, jangan baca ulang. Baca ulang bikin materi berasa familiar, dan familiar itu gampang dikira udah paham. Buku Make It Stick nyaranin tiga cara. Uji diri sendiri tanpa liat catatan. Kasih jeda beberapa hari sebelum ngulang. Dan jelasin pakai kata-kata sendiri.",
+   "start": 135.646,
+   "end": 153.38,
+   "words": [
+    {
+     "w": "Kelima,",
+     "start": 135.646,
+     "end": 136.446
+    },
+    {
+     "w": "ingat",
+     "start": 136.512,
+     "end": 136.779
+    },
+    {
+     "w": "ulang,",
+     "start": 136.846,
+     "end": 137.512
+    },
+    {
+     "w": "jangan",
+     "start": 137.579,
+     "end": 137.846
+    },
+    {
+     "w": "baca",
+     "start": 137.912,
+     "end": 138.112
+    },
+    {
+     "w": "ulang.",
+     "start": 138.246,
+     "end": 139.046
+    },
+    {
+     "w": "Baca",
+     "start": 139.079,
+     "end": 139.312
+    },
+    {
+     "w": "ulang",
+     "start": 139.379,
+     "end": 139.646
+    },
+    {
+     "w": "bikin",
+     "start": 139.679,
+     "end": 139.846
+    },
+    {
+     "w": "materi",
+     "start": 139.912,
+     "end": 140.246
+    },
+    {
+     "w": "berasa",
+     "start": 140.312,
+     "end": 140.579
+    },
+    {
+     "w": "familiar,",
+     "start": 140.612,
+     "end": 141.479
+    },
+    {
+     "w": "dan",
+     "start": 141.512,
+     "end": 141.646
+    },
+    {
+     "w": "familiar",
+     "start": 141.679,
+     "end": 142.046
+    },
+    {
+     "w": "itu",
+     "start": 142.112,
+     "end": 142.512
+    },
+    {
+     "w": "gampang",
+     "start": 142.579,
+     "end": 142.912
+    },
+    {
+     "w": "dikira",
+     "start": 142.979,
+     "end": 143.246
+    },
+    {
+     "w": "udah",
+     "start": 143.312,
+     "end": 143.446
+    },
+    {
+     "w": "paham.",
+     "start": 143.512,
+     "end": 144.279
+    },
+    {
+     "w": "Buku",
+     "start": 144.312,
+     "end": 144.512
+    },
+    {
+     "w": "Make",
+     "start": 144.579,
+     "end": 144.712
+    },
+    {
+     "w": "It",
+     "start": 144.779,
+     "end": 144.846
+    },
+    {
+     "w": "Stick",
+     "start": 144.912,
+     "end": 145.246
+    },
+    {
+     "w": "nyaranin",
+     "start": 145.279,
+     "end": 145.712
+    },
+    {
+     "w": "tiga",
+     "start": 145.779,
+     "end": 145.979
+    },
+    {
+     "w": "cara.",
+     "start": 146.046,
+     "end": 146.679
+    },
+    {
+     "w": "Uji",
+     "start": 146.712,
+     "end": 146.912
+    },
+    {
+     "w": "diri",
+     "start": 146.979,
+     "end": 147.112
+    },
+    {
+     "w": "sendiri",
+     "start": 147.212,
+     "end": 147.579
+    },
+    {
+     "w": "tanpa",
+     "start": 147.679,
+     "end": 147.846
+    },
+    {
+     "w": "liat",
+     "start": 147.912,
+     "end": 148.046
+    },
+    {
+     "w": "catatan.",
+     "start": 148.146,
+     "end": 148.935
+    },
+    {
+     "w": "Kasih",
+     "start": 148.957,
+     "end": 149.179
+    },
+    {
+     "w": "jeda",
+     "start": 149.246,
+     "end": 149.512
+    },
+    {
+     "w": "beberapa",
+     "start": 149.579,
+     "end": 149.912
+    },
+    {
+     "w": "hari",
+     "start": 149.979,
+     "end": 150.179
+    },
+    {
+     "w": "sebelum",
+     "start": 150.246,
+     "end": 150.512
+    },
+    {
+     "w": "ngulang.",
+     "start": 150.546,
+     "end": 151.246
+    },
+    {
+     "w": "Dan",
+     "start": 151.379,
+     "end": 151.512
+    },
+    {
+     "w": "jelasin",
+     "start": 151.579,
+     "end": 152.046
+    },
+    {
+     "w": "pakai",
+     "start": 152.112,
+     "end": 152.246
+    },
+    {
+     "w": "kata-kata",
+     "start": 152.279,
+     "end": 152.579
+    },
+    {
+     "w": "sendiri.",
+     "start": 152.646,
+     "end": 153.446
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Keenam, catat progresnya, sekecil apa pun. Banyak yang berhenti belajar bukan karena susah, tapi karena ngerasa jalan di tempat. Tiap centang di habit tracker itu bukti kecil kalo kita maju. Dan bukti itu yang bikin pengin lanjut ke centang berikutnya.",
+   "start": 153.78,
+   "end": 167.981,
+   "words": [
+    {
+     "w": "Keenam,",
+     "start": 153.78,
+     "end": 154.58
+    },
+    {
+     "w": "catat",
+     "start": 154.647,
+     "end": 154.914
+    },
+    {
+     "w": "progresnya,",
+     "start": 155.014,
+     "end": 155.78
+    },
+    {
+     "w": "sekecil",
+     "start": 155.847,
+     "end": 156.38
+    },
+    {
+     "w": "apa",
+     "start": 156.48,
+     "end": 156.58
+    },
+    {
+     "w": "pun.",
+     "start": 156.88,
+     "end": 157.203
+    },
+    {
+     "w": "Banyak",
+     "start": 157.225,
+     "end": 157.447
+    },
+    {
+     "w": "yang",
+     "start": 157.514,
+     "end": 157.58
+    },
+    {
+     "w": "berhenti",
+     "start": 157.647,
+     "end": 157.914
+    },
+    {
+     "w": "belajar",
+     "start": 157.98,
+     "end": 158.447
+    },
+    {
+     "w": "bukan",
+     "start": 158.514,
+     "end": 158.647
+    },
+    {
+     "w": "karena",
+     "start": 158.68,
+     "end": 158.914
+    },
+    {
+     "w": "susah,",
+     "start": 159.047,
+     "end": 159.603
+    },
+    {
+     "w": "tapi",
+     "start": 159.625,
+     "end": 159.847
+    },
+    {
+     "w": "karena",
+     "start": 159.914,
+     "end": 160.114
+    },
+    {
+     "w": "ngerasa",
+     "start": 160.147,
+     "end": 160.514
+    },
+    {
+     "w": "jalan",
+     "start": 160.547,
+     "end": 160.714
+    },
+    {
+     "w": "di",
+     "start": 160.78,
+     "end": 160.847
+    },
+    {
+     "w": "tempat.",
+     "start": 160.98,
+     "end": 161.536
+    },
+    {
+     "w": "Tiap",
+     "start": 161.558,
+     "end": 161.714
+    },
+    {
+     "w": "centang",
+     "start": 161.847,
+     "end": 162.047
+    },
+    {
+     "w": "di",
+     "start": 162.114,
+     "end": 162.18
+    },
+    {
+     "w": "habit",
+     "start": 162.28,
+     "end": 162.38
+    },
+    {
+     "w": "tracker",
+     "start": 162.514,
+     "end": 162.647
+    },
+    {
+     "w": "itu",
+     "start": 162.714,
+     "end": 163.114
+    },
+    {
+     "w": "bukti",
+     "start": 163.147,
+     "end": 163.38
+    },
+    {
+     "w": "kecil",
+     "start": 163.48,
+     "end": 163.78
+    },
+    {
+     "w": "kalo",
+     "start": 163.847,
+     "end": 163.98
+    },
+    {
+     "w": "kita",
+     "start": 164.014,
+     "end": 164.18
+    },
+    {
+     "w": "maju.",
+     "start": 164.214,
+     "end": 164.814
+    },
+    {
+     "w": "Dan",
+     "start": 164.847,
+     "end": 164.98
+    },
+    {
+     "w": "bukti",
+     "start": 165.025,
+     "end": 165.247
+    },
+    {
+     "w": "itu",
+     "start": 165.314,
+     "end": 165.647
+    },
+    {
+     "w": "yang",
+     "start": 165.714,
+     "end": 165.847
+    },
+    {
+     "w": "bikin",
+     "start": 165.891,
+     "end": 166.114
+    },
+    {
+     "w": "pengin",
+     "start": 166.18,
+     "end": 166.314
+    },
+    {
+     "w": "lanjut",
+     "start": 166.414,
+     "end": 166.714
+    },
+    {
+     "w": "ke",
+     "start": 166.78,
+     "end": 166.847
+    },
+    {
+     "w": "centang",
+     "start": 166.98,
+     "end": 167.18
+    },
+    {
+     "w": "berikutnya.",
+     "start": 167.247,
+     "end": 168.047
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Jadi, kalo belajar masih berasa berat, mungkin bukan kitanya yang malas. Desain kebiasaannya aja yang belum pas. Menurut saya, skill paling mahal buat pelaku usaha itu kemampuan belajar hal baru dengan cepat. Dari enam tadi, mana yang paling perlu kamu coba duluan? Tulis nomornya di komentar. Sampai jumpa di video berikutnya.",
+   "start": 168.581,
+   "end": 186.717,
+   "words": [
+    {
+     "w": "Jadi,",
+     "start": 168.581,
+     "end": 169.181
+    },
+    {
+     "w": "kalo",
+     "start": 169.248,
+     "end": 169.381
+    },
+    {
+     "w": "belajar",
+     "start": 169.448,
+     "end": 169.781
+    },
+    {
+     "w": "masih",
+     "start": 169.848,
+     "end": 170.048
+    },
+    {
+     "w": "berasa",
+     "start": 170.114,
+     "end": 170.314
+    },
+    {
+     "w": "berat,",
+     "start": 170.381,
+     "end": 170.914
+    },
+    {
+     "w": "mungkin",
+     "start": 170.981,
+     "end": 171.248
+    },
+    {
+     "w": "bukan",
+     "start": 171.281,
+     "end": 171.448
+    },
+    {
+     "w": "kitanya",
+     "start": 171.514,
+     "end": 171.848
+    },
+    {
+     "w": "yang",
+     "start": 171.914,
+     "end": 171.981
+    },
+    {
+     "w": "malas.",
+     "start": 172.081,
+     "end": 172.781
+    },
+    {
+     "w": "Desain",
+     "start": 172.881,
+     "end": 173.114
+    },
+    {
+     "w": "kebiasaannya",
+     "start": 173.181,
+     "end": 173.714
+    },
+    {
+     "w": "aja",
+     "start": 173.781,
+     "end": 173.981
+    },
+    {
+     "w": "yang",
+     "start": 174.048,
+     "end": 174.114
+    },
+    {
+     "w": "belum",
+     "start": 174.214,
+     "end": 174.314
+    },
+    {
+     "w": "pas.",
+     "start": 174.381,
+     "end": 175.048
+    },
+    {
+     "w": "Menurut",
+     "start": 175.114,
+     "end": 175.314
+    },
+    {
+     "w": "saya,",
+     "start": 175.381,
+     "end": 175.948
+    },
+    {
+     "w": "skill",
+     "start": 175.981,
+     "end": 176.248
+    },
+    {
+     "w": "paling",
+     "start": 176.314,
+     "end": 176.514
+    },
+    {
+     "w": "mahal",
+     "start": 176.614,
+     "end": 176.848
+    },
+    {
+     "w": "buat",
+     "start": 176.914,
+     "end": 177.048
+    },
+    {
+     "w": "pelaku",
+     "start": 177.114,
+     "end": 177.314
+    },
+    {
+     "w": "usaha",
+     "start": 177.481,
+     "end": 177.648
+    },
+    {
+     "w": "itu",
+     "start": 177.881,
+     "end": 178.114
+    },
+    {
+     "w": "kemampuan",
+     "start": 178.159,
+     "end": 178.581
+    },
+    {
+     "w": "belajar",
+     "start": 178.648,
+     "end": 178.981
+    },
+    {
+     "w": "hal",
+     "start": 179.081,
+     "end": 179.181
+    },
+    {
+     "w": "baru",
+     "start": 179.381,
+     "end": 179.581
+    },
+    {
+     "w": "dengan",
+     "start": 179.67,
+     "end": 179.848
+    },
+    {
+     "w": "cepat.",
+     "start": 179.914,
+     "end": 180.581
+    },
+    {
+     "w": "Dari",
+     "start": 180.614,
+     "end": 180.781
+    },
+    {
+     "w": "enam",
+     "start": 180.848,
+     "end": 180.981
+    },
+    {
+     "w": "tadi,",
+     "start": 181.048,
+     "end": 181.648
+    },
+    {
+     "w": "mana",
+     "start": 181.714,
+     "end": 181.781
+    },
+    {
+     "w": "yang",
+     "start": 181.848,
+     "end": 181.981
+    },
+    {
+     "w": "paling",
+     "start": 182.048,
+     "end": 182.181
+    },
+    {
+     "w": "perlu",
+     "start": 182.214,
+     "end": 182.381
+    },
+    {
+     "w": "kamu",
+     "start": 182.414,
+     "end": 182.514
+    },
+    {
+     "w": "coba",
+     "start": 182.581,
+     "end": 182.714
+    },
+    {
+     "w": "duluan?",
+     "start": 182.781,
+     "end": 183.537
+    },
+    {
+     "w": "Tulis",
+     "start": 183.559,
+     "end": 183.714
+    },
+    {
+     "w": "nomornya",
+     "start": 183.781,
+     "end": 184.048
+    },
+    {
+     "w": "di",
+     "start": 184.081,
+     "end": 184.114
+    },
+    {
+     "w": "komentar.",
+     "start": 184.181,
+     "end": 184.948
+    },
+    {
+     "w": "Sampai",
+     "start": 184.981,
+     "end": 185.181
+    },
+    {
+     "w": "jumpa",
+     "start": 185.314,
+     "end": 185.648
+    },
+    {
+     "w": "di",
+     "start": 185.714,
+     "end": 185.781
+    },
+    {
+     "w": "video",
+     "start": 185.914,
+     "end": 186.048
+    },
+    {
+     "w": "berikutnya.",
+     "start": 186.081,
+     "end": 186.781
+    }
+   ]
+  }
+ ]
+}

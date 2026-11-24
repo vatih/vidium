@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Open Sans"; src: url("../assets/fonts/open-sans.woff2") format("woff2"); font-weight: 300 800; }
+  @font-face { font-family: "Rubik"; src: url("../assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  body { position: relative; background-color: #f3ead2;
+    background-image: linear-gradient(rgba(43,33,24,.07) 3px, transparent 3px), linear-gradient(90deg, rgba(43,33,24,.07) 3px, transparent 3px);
+    background-size: 90px 90px; font-family: "Open Sans", sans-serif; color: #2b2118; }
+  div, img { position: absolute; }
+  #kick { left: 90px; top: 330px; font: 800 40px "Rubik"; letter-spacing: .22em; color: #d4560a; }
+  #t1 { left: 86px; top: 392px; font: 800 104px/1.02 "Rubik"; letter-spacing: -.02em; }
+  #t2 { left: 80px; top: 500px; font: 900 190px/1 "Rubik"; letter-spacing: -.03em; color: #d4560a; }
+  #t3 { left: 86px; top: 690px; font: 800 104px/1 "Rubik"; letter-spacing: -.02em; }
+  #string { left: 0; top: 0; }
+  #tag { left: 230px; top: 930px; width: 730px; height: 440px; border: 10px solid #2b2118; border-radius: 40px; background: #ffc83d;
+    box-shadow: 18px 18px 0 rgba(43,33,24,.18); rotate: -7deg; }
+  #tag .hole { left: 44px; top: 190px; width: 46px; height: 46px; border-radius: 50%; border: 9px solid #2b2118; background: #f3ead2; }
+  #tag .old { left: 130px; top: 76px; font: 800 58px "Rubik"; color: rgba(43,33,24,.55); white-space: nowrap; }
+  #tag .x { left: 115px; top: 104px; width: 470px; height: 12px; background: #d93a26; border-radius: 6px; rotate: -4deg; }
+  #tag .new { left: 130px; top: 196px; font: 900 86px/1 "Rubik"; color: #2b2118; white-space: nowrap; }
+  #tag .new b { color: #d4560a; }
+  #tag .sub { left: 132px; top: 320px; font: 700 40px "Open Sans"; color: #2b2118; white-space: nowrap; }
+  #db { left: 760px; top: 560px; width: 260px; rotate: 12deg; filter: drop-shadow(10px 12px 0 rgba(43,33,24,.18)); }
+</style></head>
+<body>
+  <svg id="string" width="1080" height="1920"><path d="M300 1160 C 200 1120, 160 1000, 230 900" fill="none" stroke="#2b2118" stroke-width="8" stroke-linecap="round"/></svg>
+  <div id="kick">MARKETHINK</div>
+  <div id="t1">Harga yang pas</div>
+  <div id="t2">BUKAN</div>
+  <div id="t3">dari modal.</div>
+  <div id="tag"><div class="hole"></div><div class="old">modal + untung</div><div class="x"></div>
+    <div class="new">rela <b>dibayar</b></div><div class="sub">oleh pembeli</div></div>
+  <img id="db" src="../assets/images/st/dumbbell.png" />
+</body></html>

@@ -1,0 +1,2180 @@
+{
+ "total": 173.2,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Jual seratus kotak kue, kita harus bikin seratus kotak kue. Bahan, kemasan, ongkir, semuanya ikut nambah. Tapi ada jenis produk yang, mau kejual sepuluh atau sepuluh ribu, bikinnya cukup sekali. Kuncinya ada di satu istilah. Marginal cost.",
+   "start": 0.15,
+   "end": 16.022,
+   "words": [
+    {
+     "w": "Jual",
+     "start": 0.15,
+     "end": 0.417
+    },
+    {
+     "w": "seratus",
+     "start": 0.483,
+     "end": 0.75
+    },
+    {
+     "w": "kotak",
+     "start": 0.817,
+     "end": 1.017
+    },
+    {
+     "w": "kue,",
+     "start": 1.083,
+     "end": 1.683
+    },
+    {
+     "w": "kita",
+     "start": 1.75,
+     "end": 1.95
+    },
+    {
+     "w": "harus",
+     "start": 2.017,
+     "end": 2.15
+    },
+    {
+     "w": "bikin",
+     "start": 2.217,
+     "end": 2.55
+    },
+    {
+     "w": "seratus",
+     "start": 2.617,
+     "end": 2.95
+    },
+    {
+     "w": "kotak",
+     "start": 3.083,
+     "end": 3.283
+    },
+    {
+     "w": "kue.",
+     "start": 3.317,
+     "end": 3.883
+    },
+    {
+     "w": "Bahan,",
+     "start": 3.95,
+     "end": 4.55
+    },
+    {
+     "w": "kemasan,",
+     "start": 4.617,
+     "end": 5.35
+    },
+    {
+     "w": "ongkir,",
+     "start": 5.483,
+     "end": 6.017
+    },
+    {
+     "w": "semuanya",
+     "start": 6.083,
+     "end": 6.55
+    },
+    {
+     "w": "ikut",
+     "start": 6.65,
+     "end": 6.75
+    },
+    {
+     "w": "nambah.",
+     "start": 6.783,
+     "end": 7.217
+    },
+    {
+     "w": "Tapi",
+     "start": 7.55,
+     "end": 7.95
+    },
+    {
+     "w": "ada",
+     "start": 8.15,
+     "end": 8.283
+    },
+    {
+     "w": "jenis",
+     "start": 8.35,
+     "end": 8.55
+    },
+    {
+     "w": "produk",
+     "start": 8.717,
+     "end": 8.883
+    },
+    {
+     "w": "yang,",
+     "start": 8.95,
+     "end": 9.283
+    },
+    {
+     "w": "mau",
+     "start": 9.417,
+     "end": 9.517
+    },
+    {
+     "w": "kejual",
+     "start": 9.55,
+     "end": 9.883
+    },
+    {
+     "w": "sepuluh",
+     "start": 9.983,
+     "end": 10.283
+    },
+    {
+     "w": "atau",
+     "start": 10.417,
+     "end": 10.583
+    },
+    {
+     "w": "sepuluh",
+     "start": 10.617,
+     "end": 10.817
+    },
+    {
+     "w": "ribu,",
+     "start": 10.883,
+     "end": 11.217
+    },
+    {
+     "w": "bikinnya",
+     "start": 11.483,
+     "end": 11.817
+    },
+    {
+     "w": "cukup",
+     "start": 11.839,
+     "end": 12.017
+    },
+    {
+     "w": "sekali.",
+     "start": 12.117,
+     "end": 12.617
+    },
+    {
+     "w": "Kuncinya",
+     "start": 12.817,
+     "end": 13.35
+    },
+    {
+     "w": "ada",
+     "start": 13.483,
+     "end": 13.683
+    },
+    {
+     "w": "di",
+     "start": 13.717,
+     "end": 13.75
+    },
+    {
+     "w": "satu",
+     "start": 13.883,
+     "end": 14.083
+    },
+    {
+     "w": "istilah.",
+     "start": 14.15,
+     "end": 14.75
+    },
+    {
+     "w": "Marginal",
+     "start": 14.95,
+     "end": 15.417
+    },
+    {
+     "w": "cost.",
+     "start": 15.483,
+     "end": 16.017
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Marginal cost itu biaya tambahan buat ngehasilin satu unit lagi. Di produk fisik, angka ini ngga pernah nol. Tiap ada pesanan baru, ada bahan baru, ada tenaga, ada kurir. Makin banyak yang beli, makin banyak juga yang harus disiapin. Tumbuhnya jadi berat, karena tiap langkah maju, biayanya ikut nempel.",
+   "start": 16.472,
+   "end": 34.524,
+   "words": [
+    {
+     "w": "Marginal",
+     "start": 16.472,
+     "end": 16.872
+    },
+    {
+     "w": "cost",
+     "start": 16.939,
+     "end": 17.139
+    },
+    {
+     "w": "itu",
+     "start": 17.339,
+     "end": 17.539
+    },
+    {
+     "w": "biaya",
+     "start": 17.605,
+     "end": 17.872
+    },
+    {
+     "w": "tambahan",
+     "start": 17.939,
+     "end": 18.472
+    },
+    {
+     "w": "buat",
+     "start": 18.539,
+     "end": 18.672
+    },
+    {
+     "w": "ngehasilin",
+     "start": 18.739,
+     "end": 19.205
+    },
+    {
+     "w": "satu",
+     "start": 19.272,
+     "end": 19.472
+    },
+    {
+     "w": "unit",
+     "start": 19.539,
+     "end": 19.739
+    },
+    {
+     "w": "lagi.",
+     "start": 19.805,
+     "end": 20.539
+    },
+    {
+     "w": "Di",
+     "start": 20.605,
+     "end": 20.672
+    },
+    {
+     "w": "produk",
+     "start": 20.805,
+     "end": 20.939
+    },
+    {
+     "w": "fisik,",
+     "start": 20.972,
+     "end": 21.505
+    },
+    {
+     "w": "angka",
+     "start": 21.539,
+     "end": 21.739
+    },
+    {
+     "w": "ini",
+     "start": 21.805,
+     "end": 21.939
+    },
+    {
+     "w": "ngga",
+     "start": 21.972,
+     "end": 22.139
+    },
+    {
+     "w": "pernah",
+     "start": 22.205,
+     "end": 22.405
+    },
+    {
+     "w": "nol.",
+     "start": 22.472,
+     "end": 23.172
+    },
+    {
+     "w": "Tiap",
+     "start": 23.205,
+     "end": 23.405
+    },
+    {
+     "w": "ada",
+     "start": 23.472,
+     "end": 23.539
+    },
+    {
+     "w": "pesanan",
+     "start": 23.605,
+     "end": 23.872
+    },
+    {
+     "w": "baru,",
+     "start": 24.139,
+     "end": 24.439
+    },
+    {
+     "w": "ada",
+     "start": 24.472,
+     "end": 24.605
+    },
+    {
+     "w": "bahan",
+     "start": 24.639,
+     "end": 24.872
+    },
+    {
+     "w": "baru,",
+     "start": 25.172,
+     "end": 25.505
+    },
+    {
+     "w": "ada",
+     "start": 25.539,
+     "end": 25.672
+    },
+    {
+     "w": "tenaga,",
+     "start": 25.772,
+     "end": 26.372
+    },
+    {
+     "w": "ada",
+     "start": 26.405,
+     "end": 26.539
+    },
+    {
+     "w": "kurir.",
+     "start": 26.605,
+     "end": 27.339
+    },
+    {
+     "w": "Makin",
+     "start": 27.372,
+     "end": 27.605
+    },
+    {
+     "w": "banyak",
+     "start": 27.639,
+     "end": 27.872
+    },
+    {
+     "w": "yang",
+     "start": 27.939,
+     "end": 28.005
+    },
+    {
+     "w": "beli,",
+     "start": 28.105,
+     "end": 28.495
+    },
+    {
+     "w": "makin",
+     "start": 28.516,
+     "end": 28.739
+    },
+    {
+     "w": "banyak",
+     "start": 28.828,
+     "end": 29.005
+    },
+    {
+     "w": "juga",
+     "start": 29.039,
+     "end": 29.205
+    },
+    {
+     "w": "yang",
+     "start": 29.272,
+     "end": 29.339
+    },
+    {
+     "w": "harus",
+     "start": 29.405,
+     "end": 29.539
+    },
+    {
+     "w": "disiapin.",
+     "start": 29.639,
+     "end": 30.439
+    },
+    {
+     "w": "Tumbuhnya",
+     "start": 30.472,
+     "end": 30.872
+    },
+    {
+     "w": "jadi",
+     "start": 30.939,
+     "end": 31.072
+    },
+    {
+     "w": "berat,",
+     "start": 31.139,
+     "end": 31.705
+    },
+    {
+     "w": "karena",
+     "start": 31.739,
+     "end": 31.939
+    },
+    {
+     "w": "tiap",
+     "start": 32.005,
+     "end": 32.139
+    },
+    {
+     "w": "langkah",
+     "start": 32.205,
+     "end": 32.405
+    },
+    {
+     "w": "maju,",
+     "start": 32.472,
+     "end": 33.05
+    },
+    {
+     "w": "biayanya",
+     "start": 33.095,
+     "end": 33.405
+    },
+    {
+     "w": "ikut",
+     "start": 33.472,
+     "end": 33.672
+    },
+    {
+     "w": "nempel.",
+     "start": 33.705,
+     "end": 34.605
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Beda sama produk digital. Video kelas, e-book, template, rekaman pertunjukan. Biaya terbesarnya ada di depan, waktu bikin. Setelah jadi, satu pembeli tambahan cuma butuh satu salinan lagi. Biayanya hampir nol, paling potongan platform sama biaya pembayaran. Makanya produk kayak gini bisa membesar tanpa harus bikin pabrik baru.",
+   "start": 34.824,
+   "end": 55.283,
+   "words": [
+    {
+     "w": "Beda",
+     "start": 34.824,
+     "end": 35.158
+    },
+    {
+     "w": "sama",
+     "start": 35.224,
+     "end": 35.424
+    },
+    {
+     "w": "produk",
+     "start": 35.558,
+     "end": 35.691
+    },
+    {
+     "w": "digital.",
+     "start": 35.924,
+     "end": 36.624
+    },
+    {
+     "w": "Video",
+     "start": 36.691,
+     "end": 36.891
+    },
+    {
+     "w": "kelas,",
+     "start": 36.958,
+     "end": 37.624
+    },
+    {
+     "w": "e-book,",
+     "start": 37.691,
+     "end": 38.258
+    },
+    {
+     "w": "template,",
+     "start": 38.291,
+     "end": 38.924
+    },
+    {
+     "w": "rekaman",
+     "start": 38.958,
+     "end": 39.224
+    },
+    {
+     "w": "pertunjukan.",
+     "start": 39.291,
+     "end": 40.324
+    },
+    {
+     "w": "Biaya",
+     "start": 40.358,
+     "end": 40.558
+    },
+    {
+     "w": "terbesarnya",
+     "start": 40.624,
+     "end": 41.224
+    },
+    {
+     "w": "ada",
+     "start": 41.291,
+     "end": 41.424
+    },
+    {
+     "w": "di",
+     "start": 41.458,
+     "end": 41.491
+    },
+    {
+     "w": "depan,",
+     "start": 41.591,
+     "end": 42.18
+    },
+    {
+     "w": "waktu",
+     "start": 42.202,
+     "end": 42.424
+    },
+    {
+     "w": "bikin.",
+     "start": 42.458,
+     "end": 43.224
+    },
+    {
+     "w": "Setelah",
+     "start": 43.291,
+     "end": 43.558
+    },
+    {
+     "w": "jadi,",
+     "start": 43.891,
+     "end": 44.247
+    },
+    {
+     "w": "satu",
+     "start": 44.269,
+     "end": 44.491
+    },
+    {
+     "w": "pembeli",
+     "start": 44.535,
+     "end": 44.758
+    },
+    {
+     "w": "tambahan",
+     "start": 44.791,
+     "end": 45.291
+    },
+    {
+     "w": "cuma",
+     "start": 45.324,
+     "end": 45.491
+    },
+    {
+     "w": "butuh",
+     "start": 45.558,
+     "end": 45.891
+    },
+    {
+     "w": "satu",
+     "start": 45.958,
+     "end": 46.224
+    },
+    {
+     "w": "salinan",
+     "start": 46.291,
+     "end": 46.558
+    },
+    {
+     "w": "lagi.",
+     "start": 46.658,
+     "end": 47.258
+    },
+    {
+     "w": "Biayanya",
+     "start": 47.291,
+     "end": 47.691
+    },
+    {
+     "w": "hampir",
+     "start": 47.724,
+     "end": 47.958
+    },
+    {
+     "w": "nol,",
+     "start": 48.091,
+     "end": 48.658
+    },
+    {
+     "w": "paling",
+     "start": 48.691,
+     "end": 49.024
+    },
+    {
+     "w": "potongan",
+     "start": 49.091,
+     "end": 49.358
+    },
+    {
+     "w": "platform",
+     "start": 49.424,
+     "end": 49.824
+    },
+    {
+     "w": "sama",
+     "start": 49.891,
+     "end": 50.091
+    },
+    {
+     "w": "biaya",
+     "start": 50.158,
+     "end": 50.291
+    },
+    {
+     "w": "pembayaran.",
+     "start": 50.358,
+     "end": 51.258
+    },
+    {
+     "w": "Makanya",
+     "start": 51.291,
+     "end": 51.891
+    },
+    {
+     "w": "produk",
+     "start": 51.991,
+     "end": 52.091
+    },
+    {
+     "w": "kayak",
+     "start": 52.158,
+     "end": 52.358
+    },
+    {
+     "w": "gini",
+     "start": 52.391,
+     "end": 52.691
+    },
+    {
+     "w": "bisa",
+     "start": 52.724,
+     "end": 52.891
+    },
+    {
+     "w": "membesar",
+     "start": 52.924,
+     "end": 53.491
+    },
+    {
+     "w": "tanpa",
+     "start": 53.558,
+     "end": 53.824
+    },
+    {
+     "w": "harus",
+     "start": 53.891,
+     "end": 54.091
+    },
+    {
+     "w": "bikin",
+     "start": 54.124,
+     "end": 54.291
+    },
+    {
+     "w": "pabrik",
+     "start": 54.358,
+     "end": 54.558
+    },
+    {
+     "w": "baru.",
+     "start": 54.624,
+     "end": 55.358
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Raditya Dika pernah cerita di sebuah podcast. Dia nyari cara biar tiap hal yang dia kerjain punya turunan produk digital. Pertunjukan stand-up-nya dijual versi unduhan. Kelas menulisnya dibikin online. Sekarang dia lagi serius garap membership. Hasilnya, kata dia sendiri, pendapatan dari situ gede banget.",
+   "start": 55.883,
+   "end": 74.151,
+   "words": [
+    {
+     "w": "Raditya",
+     "start": 55.883,
+     "end": 56.216
+    },
+    {
+     "w": "Dika",
+     "start": 56.283,
+     "end": 56.55
+    },
+    {
+     "w": "pernah",
+     "start": 56.616,
+     "end": 56.816
+    },
+    {
+     "w": "cerita",
+     "start": 56.883,
+     "end": 57.15
+    },
+    {
+     "w": "di",
+     "start": 57.183,
+     "end": 57.216
+    },
+    {
+     "w": "sebuah",
+     "start": 57.283,
+     "end": 57.483
+    },
+    {
+     "w": "podcast.",
+     "start": 57.583,
+     "end": 58.45
+    },
+    {
+     "w": "Dia",
+     "start": 58.483,
+     "end": 58.683
+    },
+    {
+     "w": "nyari",
+     "start": 58.75,
+     "end": 58.95
+    },
+    {
+     "w": "cara",
+     "start": 58.983,
+     "end": 59.35
+    },
+    {
+     "w": "biar",
+     "start": 59.416,
+     "end": 59.616
+    },
+    {
+     "w": "tiap",
+     "start": 59.683,
+     "end": 59.883
+    },
+    {
+     "w": "hal",
+     "start": 59.983,
+     "end": 60.083
+    },
+    {
+     "w": "yang",
+     "start": 60.15,
+     "end": 60.216
+    },
+    {
+     "w": "dia",
+     "start": 60.283,
+     "end": 60.35
+    },
+    {
+     "w": "kerjain",
+     "start": 60.45,
+     "end": 61.016
+    },
+    {
+     "w": "punya",
+     "start": 61.083,
+     "end": 61.283
+    },
+    {
+     "w": "turunan",
+     "start": 61.35,
+     "end": 61.616
+    },
+    {
+     "w": "produk",
+     "start": 61.75,
+     "end": 61.883
+    },
+    {
+     "w": "digital.",
+     "start": 62.35,
+     "end": 62.85
+    },
+    {
+     "w": "Pertunjukan",
+     "start": 62.883,
+     "end": 63.283
+    },
+    {
+     "w": "stand-up-nya",
+     "start": 63.35,
+     "end": 63.95
+    },
+    {
+     "w": "dijual",
+     "start": 64.016,
+     "end": 64.35
+    },
+    {
+     "w": "versi",
+     "start": 64.45,
+     "end": 64.616
+    },
+    {
+     "w": "unduhan.",
+     "start": 64.716,
+     "end": 65.572
+    },
+    {
+     "w": "Kelas",
+     "start": 65.594,
+     "end": 65.75
+    },
+    {
+     "w": "menulisnya",
+     "start": 65.816,
+     "end": 66.483
+    },
+    {
+     "w": "dibikin",
+     "start": 66.527,
+     "end": 66.816
+    },
+    {
+     "w": "online.",
+     "start": 67.25,
+     "end": 67.716
+    },
+    {
+     "w": "Sekarang",
+     "start": 67.75,
+     "end": 68.283
+    },
+    {
+     "w": "dia",
+     "start": 68.35,
+     "end": 68.416
+    },
+    {
+     "w": "lagi",
+     "start": 68.483,
+     "end": 68.616
+    },
+    {
+     "w": "serius",
+     "start": 68.683,
+     "end": 69.016
+    },
+    {
+     "w": "garap",
+     "start": 69.083,
+     "end": 69.216
+    },
+    {
+     "w": "membership.",
+     "start": 69.683,
+     "end": 70.216
+    },
+    {
+     "w": "Hasilnya,",
+     "start": 70.283,
+     "end": 70.972
+    },
+    {
+     "w": "kata",
+     "start": 70.994,
+     "end": 71.15
+    },
+    {
+     "w": "dia",
+     "start": 71.216,
+     "end": 71.283
+    },
+    {
+     "w": "sendiri,",
+     "start": 71.383,
+     "end": 72.05
+    },
+    {
+     "w": "pendapatan",
+     "start": 72.083,
+     "end": 72.483
+    },
+    {
+     "w": "dari",
+     "start": 72.516,
+     "end": 72.683
+    },
+    {
+     "w": "situ",
+     "start": 72.716,
+     "end": 73.016
+    },
+    {
+     "w": "gede",
+     "start": 73.15,
+     "end": 73.35
+    },
+    {
+     "w": "banget.",
+     "start": 73.416,
+     "end": 74.216
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Tapi ngga semua produk digital sama nolnya. Rekaman pertunjukan, sekali jadi, bisa dijual terus. Kelas yang masih ada sesi tanya jawab tetap nuker waktu kita, walau masih jauh lebih gampang dibesarin. Membership ada di tengah. Kontennya harus rutin dibikin, tapi pemasukannya datang tiap bulan.",
+   "start": 74.551,
+   "end": 91.885,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 74.551,
+     "end": 74.817
+    },
+    {
+     "w": "ngga",
+     "start": 74.884,
+     "end": 75.017
+    },
+    {
+     "w": "semua",
+     "start": 75.084,
+     "end": 75.284
+    },
+    {
+     "w": "produk",
+     "start": 75.417,
+     "end": 75.551
+    },
+    {
+     "w": "digital",
+     "start": 75.784,
+     "end": 76.017
+    },
+    {
+     "w": "sama",
+     "start": 76.051,
+     "end": 76.284
+    },
+    {
+     "w": "nolnya.",
+     "start": 76.351,
+     "end": 77.151
+    },
+    {
+     "w": "Rekaman",
+     "start": 77.217,
+     "end": 77.484
+    },
+    {
+     "w": "pertunjukan,",
+     "start": 77.551,
+     "end": 78.351
+    },
+    {
+     "w": "sekali",
+     "start": 78.417,
+     "end": 78.684
+    },
+    {
+     "w": "jadi,",
+     "start": 78.851,
+     "end": 79.217
+    },
+    {
+     "w": "bisa",
+     "start": 79.251,
+     "end": 79.484
+    },
+    {
+     "w": "dijual",
+     "start": 79.528,
+     "end": 79.751
+    },
+    {
+     "w": "terus.",
+     "start": 79.817,
+     "end": 80.551
+    },
+    {
+     "w": "Kelas",
+     "start": 80.584,
+     "end": 80.817
+    },
+    {
+     "w": "yang",
+     "start": 80.884,
+     "end": 80.951
+    },
+    {
+     "w": "masih",
+     "start": 81.051,
+     "end": 81.184
+    },
+    {
+     "w": "ada",
+     "start": 81.217,
+     "end": 81.351
+    },
+    {
+     "w": "sesi",
+     "start": 81.417,
+     "end": 81.584
+    },
+    {
+     "w": "tanya",
+     "start": 81.617,
+     "end": 81.817
+    },
+    {
+     "w": "jawab",
+     "start": 81.884,
+     "end": 82.351
+    },
+    {
+     "w": "tetap",
+     "start": 82.451,
+     "end": 82.684
+    },
+    {
+     "w": "nuker",
+     "start": 82.728,
+     "end": 82.884
+    },
+    {
+     "w": "waktu",
+     "start": 82.917,
+     "end": 83.151
+    },
+    {
+     "w": "kita,",
+     "start": 83.184,
+     "end": 83.817
+    },
+    {
+     "w": "walau",
+     "start": 83.884,
+     "end": 84.151
+    },
+    {
+     "w": "masih",
+     "start": 84.251,
+     "end": 84.484
+    },
+    {
+     "w": "jauh",
+     "start": 84.551,
+     "end": 84.817
+    },
+    {
+     "w": "lebih",
+     "start": 84.851,
+     "end": 85.017
+    },
+    {
+     "w": "gampang",
+     "start": 85.051,
+     "end": 85.284
+    },
+    {
+     "w": "dibesarin.",
+     "start": 85.328,
+     "end": 86.417
+    },
+    {
+     "w": "Membership",
+     "start": 86.617,
+     "end": 86.817
+    },
+    {
+     "w": "ada",
+     "start": 86.884,
+     "end": 87.017
+    },
+    {
+     "w": "di",
+     "start": 87.084,
+     "end": 87.151
+    },
+    {
+     "w": "tengah.",
+     "start": 87.217,
+     "end": 87.84
+    },
+    {
+     "w": "Kontennya",
+     "start": 87.862,
+     "end": 88.351
+    },
+    {
+     "w": "harus",
+     "start": 88.417,
+     "end": 88.617
+    },
+    {
+     "w": "rutin",
+     "start": 88.717,
+     "end": 88.884
+    },
+    {
+     "w": "dibikin,",
+     "start": 88.928,
+     "end": 89.64
+    },
+    {
+     "w": "tapi",
+     "start": 89.662,
+     "end": 90.017
+    },
+    {
+     "w": "pemasukannya",
+     "start": 90.107,
+     "end": 90.751
+    },
+    {
+     "w": "datang",
+     "start": 90.851,
+     "end": 91.017
+    },
+    {
+     "w": "tiap",
+     "start": 91.084,
+     "end": 91.217
+    },
+    {
+     "w": "bulan.",
+     "start": 91.284,
+     "end": 91.951
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Tentu ada harganya. Pertama, biaya di depan itu nyata. Berminggu-minggu bikin, belum tentu ada yang beli. Kedua, yang gampang disalin, gampang juga dibajak. Ketiga, karena siapa pun bisa bikin, pasarnya rame. Produk digital dari orang yang belum dipercaya, susah dilirik.",
+   "start": 92.385,
+   "end": 109.655,
+   "words": [
+    {
+     "w": "Tentu",
+     "start": 92.385,
+     "end": 92.718
+    },
+    {
+     "w": "ada",
+     "start": 92.818,
+     "end": 92.918
+    },
+    {
+     "w": "harganya.",
+     "start": 92.985,
+     "end": 93.851
+    },
+    {
+     "w": "Pertama,",
+     "start": 93.918,
+     "end": 94.651
+    },
+    {
+     "w": "biaya",
+     "start": 94.718,
+     "end": 94.985
+    },
+    {
+     "w": "di",
+     "start": 95.018,
+     "end": 95.051
+    },
+    {
+     "w": "depan",
+     "start": 95.118,
+     "end": 95.318
+    },
+    {
+     "w": "itu",
+     "start": 95.385,
+     "end": 95.585
+    },
+    {
+     "w": "nyata.",
+     "start": 95.618,
+     "end": 96.385
+    },
+    {
+     "w": "Berminggu-minggu",
+     "start": 96.451,
+     "end": 97.051
+    },
+    {
+     "w": "bikin,",
+     "start": 97.085,
+     "end": 97.651
+    },
+    {
+     "w": "belum",
+     "start": 97.751,
+     "end": 97.851
+    },
+    {
+     "w": "tentu",
+     "start": 97.918,
+     "end": 98.151
+    },
+    {
+     "w": "ada",
+     "start": 98.185,
+     "end": 98.318
+    },
+    {
+     "w": "yang",
+     "start": 98.385,
+     "end": 98.451
+    },
+    {
+     "w": "beli.",
+     "start": 98.551,
+     "end": 99.185
+    },
+    {
+     "w": "Kedua,",
+     "start": 99.251,
+     "end": 99.918
+    },
+    {
+     "w": "yang",
+     "start": 99.985,
+     "end": 100.118
+    },
+    {
+     "w": "gampang",
+     "start": 100.151,
+     "end": 100.451
+    },
+    {
+     "w": "disalin,",
+     "start": 100.551,
+     "end": 101.185
+    },
+    {
+     "w": "gampang",
+     "start": 101.218,
+     "end": 101.518
+    },
+    {
+     "w": "juga",
+     "start": 101.585,
+     "end": 101.785
+    },
+    {
+     "w": "dibajak.",
+     "start": 101.818,
+     "end": 102.651
+    },
+    {
+     "w": "Ketiga,",
+     "start": 102.695,
+     "end": 103.385
+    },
+    {
+     "w": "karena",
+     "start": 103.451,
+     "end": 103.651
+    },
+    {
+     "w": "siapa",
+     "start": 103.718,
+     "end": 103.985
+    },
+    {
+     "w": "pun",
+     "start": 104.051,
+     "end": 104.185
+    },
+    {
+     "w": "bisa",
+     "start": 104.251,
+     "end": 104.385
+    },
+    {
+     "w": "bikin,",
+     "start": 104.451,
+     "end": 104.985
+    },
+    {
+     "w": "pasarnya",
+     "start": 105.085,
+     "end": 105.385
+    },
+    {
+     "w": "rame.",
+     "start": 105.451,
+     "end": 106.185
+    },
+    {
+     "w": "Produk",
+     "start": 106.285,
+     "end": 106.451
+    },
+    {
+     "w": "digital",
+     "start": 106.651,
+     "end": 106.851
+    },
+    {
+     "w": "dari",
+     "start": 106.918,
+     "end": 107.051
+    },
+    {
+     "w": "orang",
+     "start": 107.118,
+     "end": 107.318
+    },
+    {
+     "w": "yang",
+     "start": 107.385,
+     "end": 107.451
+    },
+    {
+     "w": "belum",
+     "start": 107.551,
+     "end": 107.651
+    },
+    {
+     "w": "dipercaya,",
+     "start": 107.685,
+     "end": 108.518
+    },
+    {
+     "w": "susah",
+     "start": 108.585,
+     "end": 108.851
+    },
+    {
+     "w": "dilirik.",
+     "start": 108.918,
+     "end": 109.651
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Jadi kuncinya bukan di formatnya, tapi di keahlian yang dihargai orang. Uang itu alat tukar nilai. Makin jago kita di satu hal, makin besar nilai yang bisa ditukar. Produk digital cuma bikin satu keahlian bisa ditukar berkali-kali, tanpa kita harus hadir tiap kali.",
+   "start": 110.155,
+   "end": 125.954,
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 110.155,
+     "end": 110.421
+    },
+    {
+     "w": "kuncinya",
+     "start": 110.555,
+     "end": 110.955
+    },
+    {
+     "w": "bukan",
+     "start": 111.021,
+     "end": 111.155
+    },
+    {
+     "w": "di",
+     "start": 111.221,
+     "end": 111.288
+    },
+    {
+     "w": "formatnya,",
+     "start": 111.488,
+     "end": 112.155
+    },
+    {
+     "w": "tapi",
+     "start": 112.188,
+     "end": 112.555
+    },
+    {
+     "w": "di",
+     "start": 112.621,
+     "end": 112.688
+    },
+    {
+     "w": "keahlian",
+     "start": 112.755,
+     "end": 113.221
+    },
+    {
+     "w": "yang",
+     "start": 113.288,
+     "end": 113.355
+    },
+    {
+     "w": "dihargai",
+     "start": 113.399,
+     "end": 113.755
+    },
+    {
+     "w": "orang.",
+     "start": 113.821,
+     "end": 114.621
+    },
+    {
+     "w": "Uang",
+     "start": 114.688,
+     "end": 114.888
+    },
+    {
+     "w": "itu",
+     "start": 115.055,
+     "end": 115.221
+    },
+    {
+     "w": "alat",
+     "start": 115.288,
+     "end": 115.421
+    },
+    {
+     "w": "tukar",
+     "start": 115.488,
+     "end": 115.688
+    },
+    {
+     "w": "nilai.",
+     "start": 115.755,
+     "end": 116.51
+    },
+    {
+     "w": "Makin",
+     "start": 116.532,
+     "end": 116.755
+    },
+    {
+     "w": "jago",
+     "start": 116.821,
+     "end": 117.088
+    },
+    {
+     "w": "kita",
+     "start": 117.132,
+     "end": 117.221
+    },
+    {
+     "w": "di",
+     "start": 117.288,
+     "end": 117.355
+    },
+    {
+     "w": "satu",
+     "start": 117.388,
+     "end": 117.621
+    },
+    {
+     "w": "hal,",
+     "start": 117.855,
+     "end": 118.121
+    },
+    {
+     "w": "makin",
+     "start": 118.155,
+     "end": 118.421
+    },
+    {
+     "w": "besar",
+     "start": 118.521,
+     "end": 118.688
+    },
+    {
+     "w": "nilai",
+     "start": 118.755,
+     "end": 118.955
+    },
+    {
+     "w": "yang",
+     "start": 119.021,
+     "end": 119.088
+    },
+    {
+     "w": "bisa",
+     "start": 119.132,
+     "end": 119.221
+    },
+    {
+     "w": "ditukar.",
+     "start": 119.288,
+     "end": 120.244
+    },
+    {
+     "w": "Produk",
+     "start": 120.332,
+     "end": 120.455
+    },
+    {
+     "w": "digital",
+     "start": 120.488,
+     "end": 120.888
+    },
+    {
+     "w": "cuma",
+     "start": 120.921,
+     "end": 121.088
+    },
+    {
+     "w": "bikin",
+     "start": 121.121,
+     "end": 121.355
+    },
+    {
+     "w": "satu",
+     "start": 121.421,
+     "end": 121.621
+    },
+    {
+     "w": "keahlian",
+     "start": 121.688,
+     "end": 122.288
+    },
+    {
+     "w": "bisa",
+     "start": 122.355,
+     "end": 122.488
+    },
+    {
+     "w": "ditukar",
+     "start": 122.588,
+     "end": 122.888
+    },
+    {
+     "w": "berkali-kali,",
+     "start": 122.955,
+     "end": 123.888
+    },
+    {
+     "w": "tanpa",
+     "start": 123.955,
+     "end": 124.155
+    },
+    {
+     "w": "kita",
+     "start": 124.188,
+     "end": 124.355
+    },
+    {
+     "w": "harus",
+     "start": 124.421,
+     "end": 124.621
+    },
+    {
+     "w": "hadir",
+     "start": 124.721,
+     "end": 124.955
+    },
+    {
+     "w": "tiap",
+     "start": 124.988,
+     "end": 125.155
+    },
+    {
+     "w": "kali.",
+     "start": 125.188,
+     "end": 125.955
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Buat pelaku usaha, coba liat lagi apa yang tiap hari udah kita kerjain. Usaha katering bisa jual kelas resep. Toko bahan kue bisa jual kelas baking online. Konsultan bisa jual template. Produk utamanya tetap jalan, turunan digitalnya jadi pemasukan tambahan yang biayanya ngga ikut nambah.",
+   "start": 126.454,
+   "end": 143.594,
+   "words": [
+    {
+     "w": "Buat",
+     "start": 126.454,
+     "end": 126.654
+    },
+    {
+     "w": "pelaku",
+     "start": 126.721,
+     "end": 126.921
+    },
+    {
+     "w": "usaha,",
+     "start": 126.988,
+     "end": 127.654
+    },
+    {
+     "w": "coba",
+     "start": 127.688,
+     "end": 127.854
+    },
+    {
+     "w": "liat",
+     "start": 127.921,
+     "end": 128.054
+    },
+    {
+     "w": "lagi",
+     "start": 128.121,
+     "end": 128.321
+    },
+    {
+     "w": "apa",
+     "start": 128.521,
+     "end": 128.788
+    },
+    {
+     "w": "yang",
+     "start": 128.854,
+     "end": 128.921
+    },
+    {
+     "w": "tiap",
+     "start": 128.988,
+     "end": 129.121
+    },
+    {
+     "w": "hari",
+     "start": 129.188,
+     "end": 129.388
+    },
+    {
+     "w": "udah",
+     "start": 129.454,
+     "end": 129.588
+    },
+    {
+     "w": "kita",
+     "start": 129.654,
+     "end": 129.788
+    },
+    {
+     "w": "kerjain.",
+     "start": 129.854,
+     "end": 130.321
+    },
+    {
+     "w": "Usaha",
+     "start": 130.788,
+     "end": 131.054
+    },
+    {
+     "w": "katering",
+     "start": 131.121,
+     "end": 131.588
+    },
+    {
+     "w": "bisa",
+     "start": 131.621,
+     "end": 131.788
+    },
+    {
+     "w": "jual",
+     "start": 131.854,
+     "end": 131.988
+    },
+    {
+     "w": "kelas",
+     "start": 132.054,
+     "end": 132.188
+    },
+    {
+     "w": "resep.",
+     "start": 132.254,
+     "end": 132.654
+    },
+    {
+     "w": "Toko",
+     "start": 132.988,
+     "end": 133.188
+    },
+    {
+     "w": "bahan",
+     "start": 133.254,
+     "end": 133.454
+    },
+    {
+     "w": "kue",
+     "start": 133.521,
+     "end": 133.788
+    },
+    {
+     "w": "bisa",
+     "start": 133.921,
+     "end": 134.121
+    },
+    {
+     "w": "jual",
+     "start": 134.188,
+     "end": 134.388
+    },
+    {
+     "w": "kelas",
+     "start": 134.454,
+     "end": 134.654
+    },
+    {
+     "w": "baking",
+     "start": 134.721,
+     "end": 134.988
+    },
+    {
+     "w": "online.",
+     "start": 135.054,
+     "end": 135.454
+    },
+    {
+     "w": "Konsultan",
+     "start": 135.854,
+     "end": 136.454
+    },
+    {
+     "w": "bisa",
+     "start": 136.588,
+     "end": 136.788
+    },
+    {
+     "w": "jual",
+     "start": 136.888,
+     "end": 136.988
+    },
+    {
+     "w": "template.",
+     "start": 137.054,
+     "end": 137.521
+    },
+    {
+     "w": "Produk",
+     "start": 137.854,
+     "end": 138.121
+    },
+    {
+     "w": "utamanya",
+     "start": 138.188,
+     "end": 138.588
+    },
+    {
+     "w": "tetap",
+     "start": 138.654,
+     "end": 138.788
+    },
+    {
+     "w": "jalan,",
+     "start": 138.854,
+     "end": 139.454
+    },
+    {
+     "w": "turunan",
+     "start": 139.521,
+     "end": 139.788
+    },
+    {
+     "w": "digitalnya",
+     "start": 140.021,
+     "end": 140.388
+    },
+    {
+     "w": "jadi",
+     "start": 140.588,
+     "end": 140.788
+    },
+    {
+     "w": "pemasukan",
+     "start": 140.854,
+     "end": 141.254
+    },
+    {
+     "w": "tambahan",
+     "start": 141.321,
+     "end": 141.788
+    },
+    {
+     "w": "yang",
+     "start": 141.921,
+     "end": 142.054
+    },
+    {
+     "w": "biayanya",
+     "start": 142.121,
+     "end": 142.588
+    },
+    {
+     "w": "ngga",
+     "start": 142.721,
+     "end": 142.854
+    },
+    {
+     "w": "ikut",
+     "start": 142.954,
+     "end": 143.054
+    },
+    {
+     "w": "nambah.",
+     "start": 143.088,
+     "end": 143.588
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Mulainya ngga harus mahal. Ambil pertanyaan yang paling sering ditanyain pelanggan, terus bikin satu produk kecil dari situ. Liat ada yang beli atau ngga. Kalo ada, perbaiki, terus tambah etalasenya pelan-pelan.",
+   "start": 143.994,
+   "end": 156.593,
+   "words": [
+    {
+     "w": "Mulainya",
+     "start": 143.994,
+     "end": 144.394
+    },
+    {
+     "w": "ngga",
+     "start": 144.427,
+     "end": 144.527
+    },
+    {
+     "w": "harus",
+     "start": 144.594,
+     "end": 144.794
+    },
+    {
+     "w": "mahal.",
+     "start": 144.894,
+     "end": 145.66
+    },
+    {
+     "w": "Ambil",
+     "start": 145.76,
+     "end": 145.927
+    },
+    {
+     "w": "pertanyaan",
+     "start": 145.994,
+     "end": 146.46
+    },
+    {
+     "w": "yang",
+     "start": 146.56,
+     "end": 146.66
+    },
+    {
+     "w": "paling",
+     "start": 146.727,
+     "end": 146.994
+    },
+    {
+     "w": "sering",
+     "start": 147.06,
+     "end": 147.194
+    },
+    {
+     "w": "ditanyain",
+     "start": 147.26,
+     "end": 147.594
+    },
+    {
+     "w": "pelanggan,",
+     "start": 147.66,
+     "end": 148.394
+    },
+    {
+     "w": "terus",
+     "start": 148.494,
+     "end": 148.86
+    },
+    {
+     "w": "bikin",
+     "start": 148.927,
+     "end": 149.194
+    },
+    {
+     "w": "satu",
+     "start": 149.227,
+     "end": 149.394
+    },
+    {
+     "w": "produk",
+     "start": 149.527,
+     "end": 149.66
+    },
+    {
+     "w": "kecil",
+     "start": 149.727,
+     "end": 149.994
+    },
+    {
+     "w": "dari",
+     "start": 150.038,
+     "end": 150.127
+    },
+    {
+     "w": "situ.",
+     "start": 150.194,
+     "end": 150.86
+    },
+    {
+     "w": "Liat",
+     "start": 150.894,
+     "end": 151.26
+    },
+    {
+     "w": "ada",
+     "start": 151.327,
+     "end": 151.46
+    },
+    {
+     "w": "yang",
+     "start": 151.527,
+     "end": 151.594
+    },
+    {
+     "w": "beli",
+     "start": 151.694,
+     "end": 151.927
+    },
+    {
+     "w": "atau",
+     "start": 151.994,
+     "end": 152.094
+    },
+    {
+     "w": "ngga.",
+     "start": 152.127,
+     "end": 152.794
+    },
+    {
+     "w": "Kalo",
+     "start": 152.827,
+     "end": 152.994
+    },
+    {
+     "w": "ada,",
+     "start": 153.294,
+     "end": 153.638
+    },
+    {
+     "w": "perbaiki,",
+     "start": 153.683,
+     "end": 154.394
+    },
+    {
+     "w": "terus",
+     "start": 154.46,
+     "end": 154.794
+    },
+    {
+     "w": "tambah",
+     "start": 154.827,
+     "end": 155.127
+    },
+    {
+     "w": "etalasenya",
+     "start": 155.227,
+     "end": 155.66
+    },
+    {
+     "w": "pelan-pelan.",
+     "start": 155.727,
+     "end": 156.66
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Menurut saya, usaha yang tahan lama biasanya punya dua mesin. Satu yang ngehasilin dari kerja tiap hari. Satu lagi yang tetap ngehasilin walau kita lagi ngga kerja. Coba pikirin, usahamu bisa punya turunan digital apa. Terima kasih udah nonton.",
+   "start": 157.193,
+   "end": 171.799,
+   "words": [
+    {
+     "w": "Menurut",
+     "start": 157.193,
+     "end": 157.526
+    },
+    {
+     "w": "saya,",
+     "start": 157.559,
+     "end": 158.193
+    },
+    {
+     "w": "usaha",
+     "start": 158.259,
+     "end": 158.593
+    },
+    {
+     "w": "yang",
+     "start": 158.659,
+     "end": 158.726
+    },
+    {
+     "w": "tahan",
+     "start": 158.793,
+     "end": 158.993
+    },
+    {
+     "w": "lama",
+     "start": 159.193,
+     "end": 159.393
+    },
+    {
+     "w": "biasanya",
+     "start": 159.459,
+     "end": 159.926
+    },
+    {
+     "w": "punya",
+     "start": 159.993,
+     "end": 160.126
+    },
+    {
+     "w": "dua",
+     "start": 160.193,
+     "end": 160.326
+    },
+    {
+     "w": "mesin.",
+     "start": 160.393,
+     "end": 161.126
+    },
+    {
+     "w": "Satu",
+     "start": 161.259,
+     "end": 161.526
+    },
+    {
+     "w": "yang",
+     "start": 161.593,
+     "end": 161.659
+    },
+    {
+     "w": "ngehasilin",
+     "start": 161.726,
+     "end": 162.259
+    },
+    {
+     "w": "dari",
+     "start": 162.303,
+     "end": 162.393
+    },
+    {
+     "w": "kerja",
+     "start": 162.459,
+     "end": 162.659
+    },
+    {
+     "w": "tiap",
+     "start": 162.693,
+     "end": 162.859
+    },
+    {
+     "w": "hari.",
+     "start": 162.993,
+     "end": 163.526
+    },
+    {
+     "w": "Satu",
+     "start": 163.626,
+     "end": 163.759
+    },
+    {
+     "w": "lagi",
+     "start": 163.793,
+     "end": 164.193
+    },
+    {
+     "w": "yang",
+     "start": 164.259,
+     "end": 164.393
+    },
+    {
+     "w": "tetap",
+     "start": 164.459,
+     "end": 164.726
+    },
+    {
+     "w": "ngehasilin",
+     "start": 164.793,
+     "end": 165.459
+    },
+    {
+     "w": "walau",
+     "start": 165.559,
+     "end": 165.793
+    },
+    {
+     "w": "kita",
+     "start": 165.859,
+     "end": 165.993
+    },
+    {
+     "w": "lagi",
+     "start": 166.059,
+     "end": 166.159
+    },
+    {
+     "w": "ngga",
+     "start": 166.193,
+     "end": 166.326
+    },
+    {
+     "w": "kerja.",
+     "start": 166.693,
+     "end": 167.082
+    },
+    {
+     "w": "Coba",
+     "start": 167.103,
+     "end": 167.259
+    },
+    {
+     "w": "pikirin,",
+     "start": 167.293,
+     "end": 167.959
+    },
+    {
+     "w": "usahamu",
+     "start": 167.993,
+     "end": 168.526
+    },
+    {
+     "w": "bisa",
+     "start": 168.593,
+     "end": 168.726
+    },
+    {
+     "w": "punya",
+     "start": 168.793,
+     "end": 168.926
+    },
+    {
+     "w": "turunan",
+     "start": 168.993,
+     "end": 169.259
+    },
+    {
+     "w": "digital",
+     "start": 169.426,
+     "end": 169.593
+    },
+    {
+     "w": "apa.",
+     "start": 169.659,
+     "end": 170.493
+    },
+    {
+     "w": "Terima",
+     "start": 170.526,
+     "end": 170.726
+    },
+    {
+     "w": "kasih",
+     "start": 170.826,
+     "end": 170.959
+    },
+    {
+     "w": "udah",
+     "start": 170.993,
+     "end": 171.126
+    },
+    {
+     "w": "nonton.",
+     "start": 171.159,
+     "end": 171.859
+    }
+   ]
+  }
+ ]
+}

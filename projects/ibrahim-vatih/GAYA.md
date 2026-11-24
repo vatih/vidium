@@ -24,6 +24,8 @@ Sejak episode 02: **2D flat** (garis tebal 6 px, krem/oranye/kuning, pola kotak-
 Episode 01 (lama): 
 Ilustrasi 3D satu kota bersama (Kenney CC0, `library/3d/kenney/`): orang, mobil, billboard, tumpukan koin, peti. Setiap scene berisi properti, gerak kamera, dan overlay HTML-nya sendiri. Modul dunia 3D: `episodes/01-distribusi-mendekat/assets/js/world3d.js`, dipakai ulang untuk episode baru.
 
+**Foto & gambar dari web (sejak episode 11):** boleh memakai foto atau gambar hasil pencarian Google/web supaya animasi lebih hidup. Pengguna menerima risiko klaim/takedown yang kecil. Objek dijadikan stiker potongan (latar dihapus dengan `library/tools/cutout.py`, garis tepi putih) dan ditempel di atas ilustrasi 2D flat; sampul buku tetap persegi dengan bayangan. Hindari wajah orang sungguhan sebagai subjek utama dan logo pihak ketiga sebagai hiasan. Sumber tiap gambar dicatat di `assets/SUMBER.md` episode.
+
 **Margin:** semua kotak teks (label, chip judul, tag) harus berada di dalam margin samping 90 px. Jangan sampai menempel ke tepi kanan. Judul yang panjang dibiarkan turun baris di dalam kotak (`max-width`), bukan melebar (temuan episode 04).
 
 **Tanpa titik dua (:) di teks layar:** judul, label, dan tag tidak memakai ":". Kalimat yang menggantung pakai dua titik "..", misalnya "Yang berhak cuma satu.." (bukan "cuma satu:"). Label daftar ditulis tanpa ":", misalnya "Offset dua sisi sekaligus" (bukan "Offset: dua sisi sekaligus"). Permintaan pengguna, episode 06. **Pengecualian:** label sumber ditulis "**Sumber:** nama media", dengan kata "Sumber:" dicetak tebal (permintaan pengguna, episode 08).
@@ -38,7 +40,7 @@ Daftar rubrik, wilayah, nada, dan polanya ada di PROJECT.md → Rubrik. Di sini 
 
 - **Label rubrik** muncul di cover (sebagai kicker) dan di 1–2 detik pertama video. Tanpa titik dua, misalnya "BEDAH STRATEGI", bukan "Rubrik: Bedah Strategi".
 - **Warna aksen per rubrik:** belum ditentukan. Ditetapkan bersama pengguna saat episode pertama tiap rubrik dibuat (atau saat cover lama diperbarui), lalu dicatat di tabel ini.
-- Gaya 2D flat, font, SFX, tempo, dan penutup tetap sama di semua rubrik.
+- Gaya 2D flat, font, SFX, tempo, dan pola penutup ("Menurut saya ..." lalu kalimat pamit yang bervariasi) sama di semua rubrik.
 
 | Rubrik | Motif visual | Warna aksen |
 |---|---|---|
@@ -110,4 +112,4 @@ Animasinya harus detail, jadi tidak ada elemen yang muncul utuh sekaligus kalau 
 
 ## Pembuka & penutup tetap
 
-Penutup: foto Ibrahim Vatih (`assets/images/vatih-foto.jpg`) + "Semoga bermanfaat."
+Penutup: foto Ibrahim Vatih (`assets/images/vatih-foto.jpg`) + kalimat pamit yang diucapkan di VO. Kalimatnya tidak harus "Semoga bermanfaat"; bisa juga "Sampai jumpa di video berikutnya" atau "Terima kasih", dan ajakan komentar tidak wajib (PROJECT.md → Penutup).

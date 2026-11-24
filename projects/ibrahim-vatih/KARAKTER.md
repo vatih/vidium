@@ -8,7 +8,7 @@ Gambar/model karakter disimpan di `assets/karakter/`.
 - **Nama:** Ibrahim Vatih (saya sendiri)
 - **Peran di seri:** narator; berbagi insight bisnis dari pengalaman
 - **Kepribadian:** santai, reflektif, to the point
-- **Cara bicara / frasa khas:** bahasa Indonesia santai ("ngga", "udah", "kalo", "musti", "Nah,", "Mbok ya"); penutup "... Semoga bermanfaat."
+- **Cara bicara / frasa khas:** bahasa Indonesia santai ("ngga", "udah", "kalo", "musti", "Nah,", "Mbok ya"); penutup "Menurut saya ..." lalu pamit yang bervariasi ("Semoga bermanfaat.", "Sampai jumpa di video berikutnya.", "Terima kasih.")
 
 ### Tampilan
 

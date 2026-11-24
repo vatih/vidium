@@ -1,0 +1,2603 @@
+{
+ "total": 199.29,
+ "lines": [
+  {
+   "n": 1,
+   "text": "Coba bayangin. Besok pagi, tiga dari empat brand yang biasa kamu lihat, tiba-tiba hilang. Kamu sadar ngga? Kata satu riset besar, kebanyakan orang ngga bakal peduli. Paling cuma ganti ke merek lain, terus hidup jalan terus. Kok bisa? Yuk, kita selancar.",
+   "start": 0.15,
+   "end": 15.82,
+   "words": [
+    {
+     "w": "Coba",
+     "start": 0.15,
+     "end": 0.35
+    },
+    {
+     "w": "bayangin.",
+     "start": 0.417,
+     "end": 0.883
+    },
+    {
+     "w": "Besok",
+     "start": 1.217,
+     "end": 1.417
+    },
+    {
+     "w": "pagi,",
+     "start": 1.483,
+     "end": 1.883
+    },
+    {
+     "w": "tiga",
+     "start": 2.15,
+     "end": 2.417
+    },
+    {
+     "w": "dari",
+     "start": 2.483,
+     "end": 2.617
+    },
+    {
+     "w": "empat",
+     "start": 2.683,
+     "end": 2.883
+    },
+    {
+     "w": "brand",
+     "start": 3.017,
+     "end": 3.217
+    },
+    {
+     "w": "yang",
+     "start": 3.283,
+     "end": 3.35
+    },
+    {
+     "w": "biasa",
+     "start": 3.417,
+     "end": 3.75
+    },
+    {
+     "w": "kamu",
+     "start": 3.783,
+     "end": 3.95
+    },
+    {
+     "w": "lihat,",
+     "start": 4.017,
+     "end": 4.55
+    },
+    {
+     "w": "tiba-tiba",
+     "start": 4.583,
+     "end": 4.95
+    },
+    {
+     "w": "hilang.",
+     "start": 5.05,
+     "end": 5.35
+    },
+    {
+     "w": "Kamu",
+     "start": 5.817,
+     "end": 5.95
+    },
+    {
+     "w": "sadar",
+     "start": 6.017,
+     "end": 6.283
+    },
+    {
+     "w": "ngga?",
+     "start": 6.317,
+     "end": 6.55
+    },
+    {
+     "w": "Kata",
+     "start": 7.017,
+     "end": 7.217
+    },
+    {
+     "w": "satu",
+     "start": 7.283,
+     "end": 7.417
+    },
+    {
+     "w": "riset",
+     "start": 7.483,
+     "end": 7.683
+    },
+    {
+     "w": "besar,",
+     "start": 7.783,
+     "end": 8.35
+    },
+    {
+     "w": "kebanyakan",
+     "start": 8.417,
+     "end": 8.75
+    },
+    {
+     "w": "orang",
+     "start": 8.817,
+     "end": 9.083
+    },
+    {
+     "w": "ngga",
+     "start": 9.117,
+     "end": 9.217
+    },
+    {
+     "w": "bakal",
+     "start": 9.283,
+     "end": 9.483
+    },
+    {
+     "w": "peduli.",
+     "start": 9.583,
+     "end": 10.017
+    },
+    {
+     "w": "Paling",
+     "start": 10.417,
+     "end": 10.683
+    },
+    {
+     "w": "cuma",
+     "start": 10.75,
+     "end": 10.95
+    },
+    {
+     "w": "ganti",
+     "start": 10.983,
+     "end": 11.217
+    },
+    {
+     "w": "ke",
+     "start": 11.25,
+     "end": 11.283
+    },
+    {
+     "w": "merek",
+     "start": 11.317,
+     "end": 11.483
+    },
+    {
+     "w": "lain,",
+     "start": 11.55,
+     "end": 12.017
+    },
+    {
+     "w": "terus",
+     "start": 12.083,
+     "end": 12.283
+    },
+    {
+     "w": "hidup",
+     "start": 12.417,
+     "end": 12.617
+    },
+    {
+     "w": "jalan",
+     "start": 12.683,
+     "end": 12.95
+    },
+    {
+     "w": "terus.",
+     "start": 13.017,
+     "end": 13.35
+    },
+    {
+     "w": "Kok",
+     "start": 13.75,
+     "end": 13.817
+    },
+    {
+     "w": "bisa?",
+     "start": 13.883,
+     "end": 14.45
+    },
+    {
+     "w": "Yuk,",
+     "start": 14.683,
+     "end": 14.983
+    },
+    {
+     "w": "kita",
+     "start": 15.083,
+     "end": 15.217
+    },
+    {
+     "w": "selancar.",
+     "start": 15.283,
+     "end": 15.817
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Angka ini datang dari Havas, grup agensi iklan dari Prancis. Sejak dua ribu sembilan, mereka rutin survei ratusan ribu orang di banyak negara. Tahun dua ribu dua puluh satu aja, respondennya hampir empat ratus ribu orang. Yang ditanya sederhana, brand mana yang beneran berarti buat hidupmu, dan mana yang kalau hilang, ya udah, tinggal cari gantinya.",
+   "start": 16.27,
+   "end": 36.665,
+   "words": [
+    {
+     "w": "Angka",
+     "start": 16.27,
+     "end": 16.537
+    },
+    {
+     "w": "ini",
+     "start": 16.67,
+     "end": 16.803
+    },
+    {
+     "w": "datang",
+     "start": 16.903,
+     "end": 17.137
+    },
+    {
+     "w": "dari",
+     "start": 17.203,
+     "end": 17.337
+    },
+    {
+     "w": "Havas,",
+     "start": 17.37,
+     "end": 18.07
+    },
+    {
+     "w": "grup",
+     "start": 18.137,
+     "end": 18.27
+    },
+    {
+     "w": "agensi",
+     "start": 18.337,
+     "end": 18.637
+    },
+    {
+     "w": "iklan",
+     "start": 18.67,
+     "end": 18.937
+    },
+    {
+     "w": "dari",
+     "start": 19.003,
+     "end": 19.137
+    },
+    {
+     "w": "Prancis.",
+     "start": 19.203,
+     "end": 20.137
+    },
+    {
+     "w": "Sejak",
+     "start": 20.203,
+     "end": 20.403
+    },
+    {
+     "w": "dua",
+     "start": 20.47,
+     "end": 20.57
+    },
+    {
+     "w": "ribu",
+     "start": 20.603,
+     "end": 20.703
+    },
+    {
+     "w": "sembilan,",
+     "start": 20.737,
+     "end": 21.403
+    },
+    {
+     "w": "mereka",
+     "start": 21.47,
+     "end": 21.737
+    },
+    {
+     "w": "rutin",
+     "start": 21.837,
+     "end": 22.07
+    },
+    {
+     "w": "survei",
+     "start": 22.137,
+     "end": 22.47
+    },
+    {
+     "w": "ratusan",
+     "start": 22.537,
+     "end": 22.937
+    },
+    {
+     "w": "ribu",
+     "start": 23.003,
+     "end": 23.137
+    },
+    {
+     "w": "orang",
+     "start": 23.203,
+     "end": 23.47
+    },
+    {
+     "w": "di",
+     "start": 23.603,
+     "end": 23.737
+    },
+    {
+     "w": "banyak",
+     "start": 23.77,
+     "end": 24.003
+    },
+    {
+     "w": "negara.",
+     "start": 24.103,
+     "end": 24.87
+    },
+    {
+     "w": "Tahun",
+     "start": 24.937,
+     "end": 25.07
+    },
+    {
+     "w": "dua",
+     "start": 25.137,
+     "end": 25.247
+    },
+    {
+     "w": "ribu",
+     "start": 25.292,
+     "end": 25.37
+    },
+    {
+     "w": "dua",
+     "start": 25.403,
+     "end": 25.503
+    },
+    {
+     "w": "puluh",
+     "start": 25.537,
+     "end": 25.637
+    },
+    {
+     "w": "satu",
+     "start": 25.67,
+     "end": 25.803
+    },
+    {
+     "w": "aja,",
+     "start": 25.937,
+     "end": 26.47
+    },
+    {
+     "w": "respondennya",
+     "start": 26.67,
+     "end": 27.203
+    },
+    {
+     "w": "hampir",
+     "start": 27.27,
+     "end": 27.67
+    },
+    {
+     "w": "empat",
+     "start": 27.77,
+     "end": 27.937
+    },
+    {
+     "w": "ratus",
+     "start": 28.003,
+     "end": 28.203
+    },
+    {
+     "w": "ribu",
+     "start": 28.27,
+     "end": 28.47
+    },
+    {
+     "w": "orang.",
+     "start": 28.537,
+     "end": 29.27
+    },
+    {
+     "w": "Yang",
+     "start": 29.337,
+     "end": 29.403
+    },
+    {
+     "w": "ditanya",
+     "start": 29.47,
+     "end": 29.937
+    },
+    {
+     "w": "sederhana,",
+     "start": 30.003,
+     "end": 30.903
+    },
+    {
+     "w": "brand",
+     "start": 30.937,
+     "end": 31.137
+    },
+    {
+     "w": "mana",
+     "start": 31.303,
+     "end": 31.47
+    },
+    {
+     "w": "yang",
+     "start": 31.537,
+     "end": 31.67
+    },
+    {
+     "w": "beneran",
+     "start": 31.737,
+     "end": 32.003
+    },
+    {
+     "w": "berarti",
+     "start": 32.103,
+     "end": 32.47
+    },
+    {
+     "w": "buat",
+     "start": 32.537,
+     "end": 32.603
+    },
+    {
+     "w": "hidupmu,",
+     "start": 32.67,
+     "end": 33.403
+    },
+    {
+     "w": "dan",
+     "start": 33.47,
+     "end": 33.537
+    },
+    {
+     "w": "mana",
+     "start": 33.67,
+     "end": 33.803
+    },
+    {
+     "w": "yang",
+     "start": 33.87,
+     "end": 34.003
+    },
+    {
+     "w": "kalau",
+     "start": 34.037,
+     "end": 34.203
+    },
+    {
+     "w": "hilang,",
+     "start": 34.303,
+     "end": 34.77
+    },
+    {
+     "w": "ya",
+     "start": 34.803,
+     "end": 34.87
+    },
+    {
+     "w": "udah,",
+     "start": 34.937,
+     "end": 35.447
+    },
+    {
+     "w": "tinggal",
+     "start": 35.492,
+     "end": 35.603
+    },
+    {
+     "w": "cari",
+     "start": 35.637,
+     "end": 35.803
+    },
+    {
+     "w": "gantinya.",
+     "start": 35.87,
+     "end": 36.737
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Hasilnya, tujuh puluh lima persen brand bisa hilang, dan kebanyakan orang ngga peduli. Hati-hati ya, yang tujuh puluh lima persen itu brand-nya, bukan orangnya. Dan angkanya ngga membaik. Tahun dua ribu dua puluh empat, tujuh puluh empat persen. Tahun lalu, naik lagi jadi tujuh puluh delapan persen.",
+   "start": 37.115,
+   "end": 54.25,
+   "words": [
+    {
+     "w": "Hasilnya,",
+     "start": 37.115,
+     "end": 37.915
+    },
+    {
+     "w": "tujuh",
+     "start": 37.981,
+     "end": 38.181
+    },
+    {
+     "w": "puluh",
+     "start": 38.248,
+     "end": 38.348
+    },
+    {
+     "w": "lima",
+     "start": 38.381,
+     "end": 38.548
+    },
+    {
+     "w": "persen",
+     "start": 38.581,
+     "end": 38.848
+    },
+    {
+     "w": "brand",
+     "start": 38.915,
+     "end": 39.181
+    },
+    {
+     "w": "bisa",
+     "start": 39.248,
+     "end": 39.448
+    },
+    {
+     "w": "hilang,",
+     "start": 39.515,
+     "end": 40.181
+    },
+    {
+     "w": "dan",
+     "start": 40.248,
+     "end": 40.315
+    },
+    {
+     "w": "kebanyakan",
+     "start": 40.381,
+     "end": 40.781
+    },
+    {
+     "w": "orang",
+     "start": 40.848,
+     "end": 41.115
+    },
+    {
+     "w": "ngga",
+     "start": 41.248,
+     "end": 41.381
+    },
+    {
+     "w": "peduli.",
+     "start": 41.481,
+     "end": 42.315
+    },
+    {
+     "w": "Hati-hati",
+     "start": 42.348,
+     "end": 42.715
+    },
+    {
+     "w": "ya,",
+     "start": 42.781,
+     "end": 43.248
+    },
+    {
+     "w": "yang",
+     "start": 43.315,
+     "end": 43.448
+    },
+    {
+     "w": "tujuh",
+     "start": 43.515,
+     "end": 43.748
+    },
+    {
+     "w": "puluh",
+     "start": 43.781,
+     "end": 43.881
+    },
+    {
+     "w": "lima",
+     "start": 43.915,
+     "end": 44.081
+    },
+    {
+     "w": "persen",
+     "start": 44.115,
+     "end": 44.381
+    },
+    {
+     "w": "itu",
+     "start": 44.448,
+     "end": 44.648
+    },
+    {
+     "w": "brand-nya,",
+     "start": 44.781,
+     "end": 45.515
+    },
+    {
+     "w": "bukan",
+     "start": 45.604,
+     "end": 45.781
+    },
+    {
+     "w": "orangnya.",
+     "start": 45.848,
+     "end": 46.715
+    },
+    {
+     "w": "Dan",
+     "start": 46.815,
+     "end": 46.915
+    },
+    {
+     "w": "angkanya",
+     "start": 46.981,
+     "end": 47.315
+    },
+    {
+     "w": "ngga",
+     "start": 47.348,
+     "end": 47.448
+    },
+    {
+     "w": "membaik.",
+     "start": 47.548,
+     "end": 48.315
+    },
+    {
+     "w": "Tahun",
+     "start": 48.381,
+     "end": 48.515
+    },
+    {
+     "w": "dua",
+     "start": 48.581,
+     "end": 48.681
+    },
+    {
+     "w": "ribu",
+     "start": 48.715,
+     "end": 48.881
+    },
+    {
+     "w": "dua",
+     "start": 48.915,
+     "end": 49.015
+    },
+    {
+     "w": "puluh",
+     "start": 49.048,
+     "end": 49.181
+    },
+    {
+     "w": "empat,",
+     "start": 49.248,
+     "end": 49.715
+    },
+    {
+     "w": "tujuh",
+     "start": 49.781,
+     "end": 49.981
+    },
+    {
+     "w": "puluh",
+     "start": 50.048,
+     "end": 50.115
+    },
+    {
+     "w": "empat",
+     "start": 50.181,
+     "end": 50.281
+    },
+    {
+     "w": "persen.",
+     "start": 50.315,
+     "end": 51.098
+    },
+    {
+     "w": "Tahun",
+     "start": 51.148,
+     "end": 51.248
+    },
+    {
+     "w": "lalu,",
+     "start": 51.315,
+     "end": 51.871
+    },
+    {
+     "w": "naik",
+     "start": 51.892,
+     "end": 52.048
+    },
+    {
+     "w": "lagi",
+     "start": 52.115,
+     "end": 52.515
+    },
+    {
+     "w": "jadi",
+     "start": 52.581,
+     "end": 52.781
+    },
+    {
+     "w": "tujuh",
+     "start": 52.848,
+     "end": 53.115
+    },
+    {
+     "w": "puluh",
+     "start": 53.181,
+     "end": 53.281
+    },
+    {
+     "w": "delapan",
+     "start": 53.315,
+     "end": 53.515
+    },
+    {
+     "w": "persen.",
+     "start": 53.581,
+     "end": 54.315
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Kenapa orang secuek itu? Ternyata masalahnya kepercayaan. Di survei yang sama, tujuh puluh satu persen orang ngga yakin brand bakal nepatin janjinya. Cuma sekitar separuh brand yang dianggap bisa dipercaya. Dan tahun lalu, tujuh dari sepuluh orang bilang, kalau nemu yang lebih murah atau lebih praktis, mereka langsung pindah.",
+   "start": 54.75,
+   "end": 73.354,
+   "words": [
+    {
+     "w": "Kenapa",
+     "start": 54.75,
+     "end": 55.083
+    },
+    {
+     "w": "orang",
+     "start": 55.183,
+     "end": 55.283
+    },
+    {
+     "w": "secuek",
+     "start": 55.383,
+     "end": 55.65
+    },
+    {
+     "w": "itu?",
+     "start": 55.683,
+     "end": 56.483
+    },
+    {
+     "w": "Ternyata",
+     "start": 56.517,
+     "end": 57.15
+    },
+    {
+     "w": "masalahnya",
+     "start": 57.217,
+     "end": 57.75
+    },
+    {
+     "w": "kepercayaan.",
+     "start": 57.817,
+     "end": 59.05
+    },
+    {
+     "w": "Di",
+     "start": 59.083,
+     "end": 59.15
+    },
+    {
+     "w": "survei",
+     "start": 59.217,
+     "end": 59.45
+    },
+    {
+     "w": "yang",
+     "start": 59.483,
+     "end": 59.617
+    },
+    {
+     "w": "sama,",
+     "start": 59.683,
+     "end": 60.25
+    },
+    {
+     "w": "tujuh",
+     "start": 60.283,
+     "end": 60.483
+    },
+    {
+     "w": "puluh",
+     "start": 60.55,
+     "end": 60.65
+    },
+    {
+     "w": "satu",
+     "start": 60.683,
+     "end": 60.883
+    },
+    {
+     "w": "persen",
+     "start": 60.983,
+     "end": 61.15
+    },
+    {
+     "w": "orang",
+     "start": 61.217,
+     "end": 61.617
+    },
+    {
+     "w": "ngga",
+     "start": 61.65,
+     "end": 61.817
+    },
+    {
+     "w": "yakin",
+     "start": 61.883,
+     "end": 62.283
+    },
+    {
+     "w": "brand",
+     "start": 62.35,
+     "end": 62.55
+    },
+    {
+     "w": "bakal",
+     "start": 62.617,
+     "end": 62.75
+    },
+    {
+     "w": "nepatin",
+     "start": 62.817,
+     "end": 63.15
+    },
+    {
+     "w": "janjinya.",
+     "start": 63.25,
+     "end": 64.183
+    },
+    {
+     "w": "Cuma",
+     "start": 64.217,
+     "end": 64.35
+    },
+    {
+     "w": "sekitar",
+     "start": 64.417,
+     "end": 64.683
+    },
+    {
+     "w": "separuh",
+     "start": 64.75,
+     "end": 65.083
+    },
+    {
+     "w": "brand",
+     "start": 65.183,
+     "end": 65.283
+    },
+    {
+     "w": "yang",
+     "start": 65.35,
+     "end": 65.417
+    },
+    {
+     "w": "dianggap",
+     "start": 65.483,
+     "end": 65.75
+    },
+    {
+     "w": "bisa",
+     "start": 65.817,
+     "end": 65.95
+    },
+    {
+     "w": "dipercaya.",
+     "start": 66.017,
+     "end": 67.127
+    },
+    {
+     "w": "Dan",
+     "start": 67.172,
+     "end": 67.217
+    },
+    {
+     "w": "tahun",
+     "start": 67.283,
+     "end": 67.417
+    },
+    {
+     "w": "lalu,",
+     "start": 67.483,
+     "end": 68.117
+    },
+    {
+     "w": "tujuh",
+     "start": 68.15,
+     "end": 68.417
+    },
+    {
+     "w": "dari",
+     "start": 68.483,
+     "end": 68.617
+    },
+    {
+     "w": "sepuluh",
+     "start": 68.683,
+     "end": 68.917
+    },
+    {
+     "w": "orang",
+     "start": 68.95,
+     "end": 69.15
+    },
+    {
+     "w": "bilang,",
+     "start": 69.25,
+     "end": 69.717
+    },
+    {
+     "w": "kalau",
+     "start": 69.75,
+     "end": 69.95
+    },
+    {
+     "w": "nemu",
+     "start": 69.983,
+     "end": 70.15
+    },
+    {
+     "w": "yang",
+     "start": 70.217,
+     "end": 70.283
+    },
+    {
+     "w": "lebih",
+     "start": 70.317,
+     "end": 70.483
+    },
+    {
+     "w": "murah",
+     "start": 70.55,
+     "end": 70.883
+    },
+    {
+     "w": "atau",
+     "start": 70.95,
+     "end": 71.05
+    },
+    {
+     "w": "lebih",
+     "start": 71.083,
+     "end": 71.283
+    },
+    {
+     "w": "praktis,",
+     "start": 71.317,
+     "end": 71.927
+    },
+    {
+     "w": "mereka",
+     "start": 71.972,
+     "end": 72.083
+    },
+    {
+     "w": "langsung",
+     "start": 72.15,
+     "end": 72.417
+    },
+    {
+     "w": "pindah.",
+     "start": 72.483,
+     "end": 73.417
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Tapi ada juga brand yang kalau hilang, orang beneran nyariin. Havas nyebutnya meaningful brand, brand yang bermakna. Menurut mereka, brand kayak gini kuat di tiga hal sekaligus. Manfaat fungsional, manfaat personal, dan manfaat kolektif. Kita bongkar satu-satu.",
+   "start": 73.854,
+   "end": 89.925,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 73.854,
+     "end": 74.121
+    },
+    {
+     "w": "ada",
+     "start": 74.254,
+     "end": 74.454
+    },
+    {
+     "w": "juga",
+     "start": 74.487,
+     "end": 74.721
+    },
+    {
+     "w": "brand",
+     "start": 74.787,
+     "end": 74.987
+    },
+    {
+     "w": "yang",
+     "start": 75.054,
+     "end": 75.121
+    },
+    {
+     "w": "kalau",
+     "start": 75.187,
+     "end": 75.321
+    },
+    {
+     "w": "hilang,",
+     "start": 75.387,
+     "end": 75.921
+    },
+    {
+     "w": "orang",
+     "start": 76.054,
+     "end": 76.187
+    },
+    {
+     "w": "beneran",
+     "start": 76.276,
+     "end": 76.521
+    },
+    {
+     "w": "nyariin.",
+     "start": 76.587,
+     "end": 77.054
+    },
+    {
+     "w": "Havas",
+     "start": 77.454,
+     "end": 77.787
+    },
+    {
+     "w": "nyebutnya",
+     "start": 77.821,
+     "end": 78.254
+    },
+    {
+     "w": "meaningful",
+     "start": 78.454,
+     "end": 78.921
+    },
+    {
+     "w": "brand,",
+     "start": 78.987,
+     "end": 79.654
+    },
+    {
+     "w": "brand",
+     "start": 79.721,
+     "end": 79.987
+    },
+    {
+     "w": "yang",
+     "start": 80.054,
+     "end": 80.121
+    },
+    {
+     "w": "bermakna.",
+     "start": 80.187,
+     "end": 80.987
+    },
+    {
+     "w": "Menurut",
+     "start": 81.254,
+     "end": 81.587
+    },
+    {
+     "w": "mereka,",
+     "start": 81.687,
+     "end": 82.187
+    },
+    {
+     "w": "brand",
+     "start": 82.254,
+     "end": 82.454
+    },
+    {
+     "w": "kayak",
+     "start": 82.487,
+     "end": 82.654
+    },
+    {
+     "w": "gini",
+     "start": 82.721,
+     "end": 82.987
+    },
+    {
+     "w": "kuat",
+     "start": 83.121,
+     "end": 83.387
+    },
+    {
+     "w": "di",
+     "start": 83.454,
+     "end": 83.521
+    },
+    {
+     "w": "tiga",
+     "start": 83.654,
+     "end": 83.854
+    },
+    {
+     "w": "hal",
+     "start": 83.921,
+     "end": 84.054
+    },
+    {
+     "w": "sekaligus.",
+     "start": 84.087,
+     "end": 84.654
+    },
+    {
+     "w": "Manfaat",
+     "start": 84.987,
+     "end": 85.321
+    },
+    {
+     "w": "fungsional,",
+     "start": 85.387,
+     "end": 86.187
+    },
+    {
+     "w": "manfaat",
+     "start": 86.287,
+     "end": 86.521
+    },
+    {
+     "w": "personal,",
+     "start": 86.587,
+     "end": 87.254
+    },
+    {
+     "w": "dan",
+     "start": 87.354,
+     "end": 87.454
+    },
+    {
+     "w": "manfaat",
+     "start": 87.554,
+     "end": 87.854
+    },
+    {
+     "w": "kolektif.",
+     "start": 87.921,
+     "end": 88.454
+    },
+    {
+     "w": "Kita",
+     "start": 88.854,
+     "end": 88.987
+    },
+    {
+     "w": "bongkar",
+     "start": 89.054,
+     "end": 89.321
+    },
+    {
+     "w": "satu-satu.",
+     "start": 89.354,
+     "end": 89.921
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Yang pertama, fungsional. Ini dasar banget. Produknya beneran kerja, dan janjinya ditepati. Sabun yang bilang wangi seharian, ya beneran wangi seharian. Kedengarannya sepele, tapi inget tadi, tujuh puluh satu persen orang ngga yakin brand nepatin janji. Jadi brand yang konsisten nepatin janji, udah selangkah di depan.",
+   "start": 90.375,
+   "end": 108.511,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 90.375,
+     "end": 90.508
+    },
+    {
+     "w": "pertama,",
+     "start": 90.608,
+     "end": 91.108
+    },
+    {
+     "w": "fungsional.",
+     "start": 91.175,
+     "end": 92.175
+    },
+    {
+     "w": "Ini",
+     "start": 92.275,
+     "end": 92.375
+    },
+    {
+     "w": "dasar",
+     "start": 92.475,
+     "end": 92.641
+    },
+    {
+     "w": "banget.",
+     "start": 92.708,
+     "end": 93.375
+    },
+    {
+     "w": "Produknya",
+     "start": 93.508,
+     "end": 93.841
+    },
+    {
+     "w": "beneran",
+     "start": 93.875,
+     "end": 94.175
+    },
+    {
+     "w": "kerja,",
+     "start": 94.508,
+     "end": 94.908
+    },
+    {
+     "w": "dan",
+     "start": 94.975,
+     "end": 95.041
+    },
+    {
+     "w": "janjinya",
+     "start": 95.108,
+     "end": 95.508
+    },
+    {
+     "w": "ditepati.",
+     "start": 95.541,
+     "end": 96.475
+    },
+    {
+     "w": "Sabun",
+     "start": 96.508,
+     "end": 96.775
+    },
+    {
+     "w": "yang",
+     "start": 96.841,
+     "end": 96.975
+    },
+    {
+     "w": "bilang",
+     "start": 97.041,
+     "end": 97.175
+    },
+    {
+     "w": "wangi",
+     "start": 97.241,
+     "end": 97.441
+    },
+    {
+     "w": "seharian,",
+     "start": 97.508,
+     "end": 98.208
+    },
+    {
+     "w": "ya",
+     "start": 98.241,
+     "end": 98.308
+    },
+    {
+     "w": "beneran",
+     "start": 98.375,
+     "end": 98.641
+    },
+    {
+     "w": "wangi",
+     "start": 98.708,
+     "end": 98.841
+    },
+    {
+     "w": "seharian.",
+     "start": 98.908,
+     "end": 99.858
+    },
+    {
+     "w": "Kedengarannya",
+     "start": 99.875,
+     "end": 100.308
+    },
+    {
+     "w": "sepele,",
+     "start": 100.341,
+     "end": 100.997
+    },
+    {
+     "w": "tapi",
+     "start": 101.019,
+     "end": 101.175
+    },
+    {
+     "w": "inget",
+     "start": 101.208,
+     "end": 101.308
+    },
+    {
+     "w": "tadi,",
+     "start": 101.375,
+     "end": 101.952
+    },
+    {
+     "w": "tujuh",
+     "start": 101.997,
+     "end": 102.13
+    },
+    {
+     "w": "puluh",
+     "start": 102.175,
+     "end": 102.275
+    },
+    {
+     "w": "satu",
+     "start": 102.308,
+     "end": 102.441
+    },
+    {
+     "w": "persen",
+     "start": 102.508,
+     "end": 102.775
+    },
+    {
+     "w": "orang",
+     "start": 102.841,
+     "end": 103.175
+    },
+    {
+     "w": "ngga",
+     "start": 103.241,
+     "end": 103.375
+    },
+    {
+     "w": "yakin",
+     "start": 103.441,
+     "end": 103.775
+    },
+    {
+     "w": "brand",
+     "start": 103.841,
+     "end": 103.908
+    },
+    {
+     "w": "nepatin",
+     "start": 103.975,
+     "end": 104.241
+    },
+    {
+     "w": "janji.",
+     "start": 104.308,
+     "end": 105.008
+    },
+    {
+     "w": "Jadi",
+     "start": 105.041,
+     "end": 105.441
+    },
+    {
+     "w": "brand",
+     "start": 105.541,
+     "end": 105.641
+    },
+    {
+     "w": "yang",
+     "start": 105.708,
+     "end": 105.775
+    },
+    {
+     "w": "konsisten",
+     "start": 105.808,
+     "end": 106.175
+    },
+    {
+     "w": "nepatin",
+     "start": 106.241,
+     "end": 106.508
+    },
+    {
+     "w": "janji,",
+     "start": 106.575,
+     "end": 107.197
+    },
+    {
+     "w": "udah",
+     "start": 107.219,
+     "end": 107.308
+    },
+    {
+     "w": "selangkah",
+     "start": 107.375,
+     "end": 107.641
+    },
+    {
+     "w": "di",
+     "start": 107.708,
+     "end": 107.741
+    },
+    {
+     "w": "depan.",
+     "start": 107.775,
+     "end": 108.575
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Yang kedua, personal. Brand-nya bikin hidup pemakainya lebih gampang, lebih enak, atau bikin dia ngerasa sesuatu. Hemat waktu, ngurangin repot, bikin percaya diri. Di laporan Havas dua ribu dua puluh tiga, brand paling bermakna unggul jauh justru di manfaat personal ini, lima puluh tujuh persen lebih baik dari rata-rata.",
+   "start": 108.961,
+   "end": 128.163,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 108.961,
+     "end": 109.095
+    },
+    {
+     "w": "kedua,",
+     "start": 109.161,
+     "end": 109.828
+    },
+    {
+     "w": "personal.",
+     "start": 110.128,
+     "end": 110.895
+    },
+    {
+     "w": "Brand-nya",
+     "start": 111.028,
+     "end": 111.295
+    },
+    {
+     "w": "bikin",
+     "start": 111.361,
+     "end": 111.561
+    },
+    {
+     "w": "hidup",
+     "start": 111.628,
+     "end": 111.761
+    },
+    {
+     "w": "pemakainya",
+     "start": 111.805,
+     "end": 112.228
+    },
+    {
+     "w": "lebih",
+     "start": 112.295,
+     "end": 112.495
+    },
+    {
+     "w": "gampang,",
+     "start": 112.528,
+     "end": 113.228
+    },
+    {
+     "w": "lebih",
+     "start": 113.295,
+     "end": 113.495
+    },
+    {
+     "w": "enak,",
+     "start": 113.561,
+     "end": 114.161
+    },
+    {
+     "w": "atau",
+     "start": 114.228,
+     "end": 114.361
+    },
+    {
+     "w": "bikin",
+     "start": 114.395,
+     "end": 114.561
+    },
+    {
+     "w": "dia",
+     "start": 114.628,
+     "end": 114.761
+    },
+    {
+     "w": "ngerasa",
+     "start": 114.795,
+     "end": 115.095
+    },
+    {
+     "w": "sesuatu.",
+     "start": 115.195,
+     "end": 116.117
+    },
+    {
+     "w": "Hemat",
+     "start": 116.139,
+     "end": 116.361
+    },
+    {
+     "w": "waktu,",
+     "start": 116.395,
+     "end": 117.05
+    },
+    {
+     "w": "ngurangin",
+     "start": 117.072,
+     "end": 117.361
+    },
+    {
+     "w": "repot,",
+     "start": 117.428,
+     "end": 118.061
+    },
+    {
+     "w": "bikin",
+     "start": 118.095,
+     "end": 118.295
+    },
+    {
+     "w": "percaya",
+     "start": 118.395,
+     "end": 118.628
+    },
+    {
+     "w": "diri.",
+     "start": 118.761,
+     "end": 119.517
+    },
+    {
+     "w": "Di",
+     "start": 119.539,
+     "end": 119.561
+    },
+    {
+     "w": "laporan",
+     "start": 119.661,
+     "end": 119.895
+    },
+    {
+     "w": "Havas",
+     "start": 119.961,
+     "end": 120.228
+    },
+    {
+     "w": "dua",
+     "start": 120.295,
+     "end": 120.395
+    },
+    {
+     "w": "ribu",
+     "start": 120.428,
+     "end": 120.561
+    },
+    {
+     "w": "dua",
+     "start": 120.628,
+     "end": 120.695
+    },
+    {
+     "w": "puluh",
+     "start": 120.761,
+     "end": 120.895
+    },
+    {
+     "w": "tiga,",
+     "start": 120.961,
+     "end": 121.661
+    },
+    {
+     "w": "brand",
+     "start": 121.695,
+     "end": 121.895
+    },
+    {
+     "w": "paling",
+     "start": 121.961,
+     "end": 122.095
+    },
+    {
+     "w": "bermakna",
+     "start": 122.161,
+     "end": 122.695
+    },
+    {
+     "w": "unggul",
+     "start": 122.761,
+     "end": 123.161
+    },
+    {
+     "w": "jauh",
+     "start": 123.228,
+     "end": 123.628
+    },
+    {
+     "w": "justru",
+     "start": 123.661,
+     "end": 123.961
+    },
+    {
+     "w": "di",
+     "start": 123.995,
+     "end": 124.028
+    },
+    {
+     "w": "manfaat",
+     "start": 124.128,
+     "end": 124.428
+    },
+    {
+     "w": "personal",
+     "start": 124.595,
+     "end": 124.761
+    },
+    {
+     "w": "ini,",
+     "start": 124.828,
+     "end": 125.395
+    },
+    {
+     "w": "lima",
+     "start": 125.428,
+     "end": 125.695
+    },
+    {
+     "w": "puluh",
+     "start": 125.761,
+     "end": 125.861
+    },
+    {
+     "w": "tujuh",
+     "start": 125.895,
+     "end": 126.117
+    },
+    {
+     "w": "persen",
+     "start": 126.161,
+     "end": 126.428
+    },
+    {
+     "w": "lebih",
+     "start": 126.495,
+     "end": 126.761
+    },
+    {
+     "w": "baik",
+     "start": 126.828,
+     "end": 127.028
+    },
+    {
+     "w": "dari",
+     "start": 127.061,
+     "end": 127.228
+    },
+    {
+     "w": "rata-rata.",
+     "start": 127.261,
+     "end": 128.161
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Yang ketiga, kolektif. Artinya brand itu ikut baik buat lingkungan dan orang di sekitarnya. Tapi hati-hati. Tujuh puluh dua persen orang udah capek sama brand yang pura-pura peduli, padahal cuma mau jualan. Jadi kolektif itu bukan soal kampanye besar. Cukup dari yang nyata, misalnya bayar supplier tepat waktu, atau ngga buang limbah sembarangan.",
+   "start": 128.613,
+   "end": 149.681,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 128.613,
+     "end": 128.747
+    },
+    {
+     "w": "ketiga,",
+     "start": 128.847,
+     "end": 129.48
+    },
+    {
+     "w": "kolektif.",
+     "start": 129.547,
+     "end": 130.547
+    },
+    {
+     "w": "Artinya",
+     "start": 130.647,
+     "end": 131.28
+    },
+    {
+     "w": "brand",
+     "start": 131.347,
+     "end": 131.547
+    },
+    {
+     "w": "itu",
+     "start": 131.647,
+     "end": 131.747
+    },
+    {
+     "w": "ikut",
+     "start": 131.88,
+     "end": 132.013
+    },
+    {
+     "w": "baik",
+     "start": 132.113,
+     "end": 132.347
+    },
+    {
+     "w": "buat",
+     "start": 132.413,
+     "end": 132.547
+    },
+    {
+     "w": "lingkungan",
+     "start": 132.613,
+     "end": 133.213
+    },
+    {
+     "w": "dan",
+     "start": 133.28,
+     "end": 133.413
+    },
+    {
+     "w": "orang",
+     "start": 133.48,
+     "end": 133.68
+    },
+    {
+     "w": "di",
+     "start": 133.713,
+     "end": 133.747
+    },
+    {
+     "w": "sekitarnya.",
+     "start": 133.78,
+     "end": 134.797
+    },
+    {
+     "w": "Tapi",
+     "start": 134.913,
+     "end": 135.147
+    },
+    {
+     "w": "hati-hati.",
+     "start": 135.213,
+     "end": 136.047
+    },
+    {
+     "w": "Tujuh",
+     "start": 136.08,
+     "end": 136.28
+    },
+    {
+     "w": "puluh",
+     "start": 136.347,
+     "end": 136.447
+    },
+    {
+     "w": "dua",
+     "start": 136.48,
+     "end": 136.613
+    },
+    {
+     "w": "persen",
+     "start": 136.68,
+     "end": 136.947
+    },
+    {
+     "w": "orang",
+     "start": 137.013,
+     "end": 137.413
+    },
+    {
+     "w": "udah",
+     "start": 137.48,
+     "end": 137.68
+    },
+    {
+     "w": "capek",
+     "start": 137.747,
+     "end": 138.08
+    },
+    {
+     "w": "sama",
+     "start": 138.113,
+     "end": 138.347
+    },
+    {
+     "w": "brand",
+     "start": 138.447,
+     "end": 138.547
+    },
+    {
+     "w": "yang",
+     "start": 138.613,
+     "end": 138.68
+    },
+    {
+     "w": "pura-pura",
+     "start": 138.713,
+     "end": 139.08
+    },
+    {
+     "w": "peduli,",
+     "start": 139.147,
+     "end": 139.747
+    },
+    {
+     "w": "padahal",
+     "start": 139.813,
+     "end": 140.213
+    },
+    {
+     "w": "cuma",
+     "start": 140.28,
+     "end": 140.413
+    },
+    {
+     "w": "mau",
+     "start": 140.48,
+     "end": 140.613
+    },
+    {
+     "w": "jualan.",
+     "start": 141.013,
+     "end": 141.447
+    },
+    {
+     "w": "Jadi",
+     "start": 141.48,
+     "end": 141.947
+    },
+    {
+     "w": "kolektif",
+     "start": 141.98,
+     "end": 142.347
+    },
+    {
+     "w": "itu",
+     "start": 142.413,
+     "end": 142.547
+    },
+    {
+     "w": "bukan",
+     "start": 142.613,
+     "end": 142.813
+    },
+    {
+     "w": "soal",
+     "start": 142.88,
+     "end": 143.013
+    },
+    {
+     "w": "kampanye",
+     "start": 143.08,
+     "end": 143.38
+    },
+    {
+     "w": "besar.",
+     "start": 143.413,
+     "end": 144.113
+    },
+    {
+     "w": "Cukup",
+     "start": 144.147,
+     "end": 144.413
+    },
+    {
+     "w": "dari",
+     "start": 144.447,
+     "end": 144.547
+    },
+    {
+     "w": "yang",
+     "start": 144.613,
+     "end": 144.68
+    },
+    {
+     "w": "nyata,",
+     "start": 144.747,
+     "end": 145.391
+    },
+    {
+     "w": "misalnya",
+     "start": 145.436,
+     "end": 146.013
+    },
+    {
+     "w": "bayar",
+     "start": 146.08,
+     "end": 146.28
+    },
+    {
+     "w": "supplier",
+     "start": 146.447,
+     "end": 146.613
+    },
+    {
+     "w": "tepat",
+     "start": 146.68,
+     "end": 146.88
+    },
+    {
+     "w": "waktu,",
+     "start": 146.913,
+     "end": 147.513
+    },
+    {
+     "w": "atau",
+     "start": 147.547,
+     "end": 148.013
+    },
+    {
+     "w": "ngga",
+     "start": 148.047,
+     "end": 148.213
+    },
+    {
+     "w": "buang",
+     "start": 148.247,
+     "end": 148.413
+    },
+    {
+     "w": "limbah",
+     "start": 148.48,
+     "end": 148.68
+    },
+    {
+     "w": "sembarangan.",
+     "start": 148.747,
+     "end": 149.747
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Terus, apa untungnya jadi brand yang bermakna? Havas ngeklaim, brand paling bermakna performa sahamnya ngungguli pasar sampai dua ratus dua puluh dua persen. Cara ngitungnya ngga dijelasin detail, jadi anggap aja ini klaim mereka. Tapi logikanya masuk. Brand yang dikangenin ngga gampang ditinggal, walaupun ada yang lebih murah.",
+   "start": 150.181,
+   "end": 167.851,
+   "words": [
+    {
+     "w": "Terus,",
+     "start": 150.181,
+     "end": 150.781
+    },
+    {
+     "w": "apa",
+     "start": 150.848,
+     "end": 150.981
+    },
+    {
+     "w": "untungnya",
+     "start": 151.048,
+     "end": 151.381
+    },
+    {
+     "w": "jadi",
+     "start": 151.448,
+     "end": 151.648
+    },
+    {
+     "w": "brand",
+     "start": 151.715,
+     "end": 151.781
+    },
+    {
+     "w": "yang",
+     "start": 151.848,
+     "end": 151.915
+    },
+    {
+     "w": "bermakna?",
+     "start": 151.981,
+     "end": 152.881
+    },
+    {
+     "w": "Havas",
+     "start": 152.915,
+     "end": 153.181
+    },
+    {
+     "w": "ngeklaim,",
+     "start": 153.281,
+     "end": 153.915
+    },
+    {
+     "w": "brand",
+     "start": 154.015,
+     "end": 154.115
+    },
+    {
+     "w": "paling",
+     "start": 154.181,
+     "end": 154.381
+    },
+    {
+     "w": "bermakna",
+     "start": 154.448,
+     "end": 154.981
+    },
+    {
+     "w": "performa",
+     "start": 155.148,
+     "end": 155.381
+    },
+    {
+     "w": "sahamnya",
+     "start": 155.448,
+     "end": 155.848
+    },
+    {
+     "w": "ngungguli",
+     "start": 155.881,
+     "end": 156.248
+    },
+    {
+     "w": "pasar",
+     "start": 156.348,
+     "end": 156.648
+    },
+    {
+     "w": "sampai",
+     "start": 156.781,
+     "end": 157.048
+    },
+    {
+     "w": "dua",
+     "start": 157.115,
+     "end": 157.215
+    },
+    {
+     "w": "ratus",
+     "start": 157.248,
+     "end": 157.648
+    },
+    {
+     "w": "dua",
+     "start": 157.681,
+     "end": 157.781
+    },
+    {
+     "w": "puluh",
+     "start": 157.848,
+     "end": 157.948
+    },
+    {
+     "w": "dua",
+     "start": 157.981,
+     "end": 158.115
+    },
+    {
+     "w": "persen.",
+     "start": 158.181,
+     "end": 159.015
+    },
+    {
+     "w": "Cara",
+     "start": 159.048,
+     "end": 159.181
+    },
+    {
+     "w": "ngitungnya",
+     "start": 159.215,
+     "end": 159.581
+    },
+    {
+     "w": "ngga",
+     "start": 159.648,
+     "end": 159.748
+    },
+    {
+     "w": "dijelasin",
+     "start": 159.781,
+     "end": 160.181
+    },
+    {
+     "w": "detail,",
+     "start": 160.481,
+     "end": 160.815
+    },
+    {
+     "w": "jadi",
+     "start": 160.848,
+     "end": 161.181
+    },
+    {
+     "w": "anggap",
+     "start": 161.248,
+     "end": 161.448
+    },
+    {
+     "w": "aja",
+     "start": 161.548,
+     "end": 161.648
+    },
+    {
+     "w": "ini",
+     "start": 161.715,
+     "end": 161.781
+    },
+    {
+     "w": "klaim",
+     "start": 161.848,
+     "end": 161.981
+    },
+    {
+     "w": "mereka.",
+     "start": 162.081,
+     "end": 162.737
+    },
+    {
+     "w": "Tapi",
+     "start": 162.759,
+     "end": 163.115
+    },
+    {
+     "w": "logikanya",
+     "start": 163.181,
+     "end": 163.581
+    },
+    {
+     "w": "masuk.",
+     "start": 163.681,
+     "end": 164.215
+    },
+    {
+     "w": "Brand",
+     "start": 164.248,
+     "end": 164.381
+    },
+    {
+     "w": "yang",
+     "start": 164.448,
+     "end": 164.515
+    },
+    {
+     "w": "dikangenin",
+     "start": 164.548,
+     "end": 165.181
+    },
+    {
+     "w": "ngga",
+     "start": 165.215,
+     "end": 165.315
+    },
+    {
+     "w": "gampang",
+     "start": 165.381,
+     "end": 165.648
+    },
+    {
+     "w": "ditinggal,",
+     "start": 165.715,
+     "end": 166.348
+    },
+    {
+     "w": "walaupun",
+     "start": 166.381,
+     "end": 166.781
+    },
+    {
+     "w": "ada",
+     "start": 166.848,
+     "end": 166.915
+    },
+    {
+     "w": "yang",
+     "start": 166.948,
+     "end": 166.981
+    },
+    {
+     "w": "lebih",
+     "start": 167.048,
+     "end": 167.181
+    },
+    {
+     "w": "murah.",
+     "start": 167.248,
+     "end": 167.915
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Buat yang usahanya masih kecil, ada satu tes yang gampang. Tanya diri sendiri, kalau usahaku tutup besok, siapa yang bakal nyariin? Kalau jawabannya belum ada, cek tiga hal tadi. Janji apa yang selalu kutepati? Repot apa yang kuhilangkan dari hidup pembeli? Dan kebaikan nyata apa yang kuberikan ke sekitar?",
+   "start": 168.351,
+   "end": 186.088,
+   "words": [
+    {
+     "w": "Buat",
+     "start": 168.351,
+     "end": 168.551
+    },
+    {
+     "w": "yang",
+     "start": 168.617,
+     "end": 168.684
+    },
+    {
+     "w": "usahanya",
+     "start": 168.751,
+     "end": 169.084
+    },
+    {
+     "w": "masih",
+     "start": 169.151,
+     "end": 169.284
+    },
+    {
+     "w": "kecil,",
+     "start": 169.351,
+     "end": 170.017
+    },
+    {
+     "w": "ada",
+     "start": 170.084,
+     "end": 170.217
+    },
+    {
+     "w": "satu",
+     "start": 170.284,
+     "end": 170.484
+    },
+    {
+     "w": "tes",
+     "start": 170.551,
+     "end": 170.684
+    },
+    {
+     "w": "yang",
+     "start": 170.751,
+     "end": 170.817
+    },
+    {
+     "w": "gampang.",
+     "start": 170.851,
+     "end": 171.284
+    },
+    {
+     "w": "Tanya",
+     "start": 171.684,
+     "end": 171.884
+    },
+    {
+     "w": "diri",
+     "start": 171.951,
+     "end": 172.051
+    },
+    {
+     "w": "sendiri,",
+     "start": 172.084,
+     "end": 172.817
+    },
+    {
+     "w": "kalau",
+     "start": 172.884,
+     "end": 173.084
+    },
+    {
+     "w": "usahaku",
+     "start": 173.151,
+     "end": 173.551
+    },
+    {
+     "w": "tutup",
+     "start": 173.584,
+     "end": 173.817
+    },
+    {
+     "w": "besok,",
+     "start": 173.951,
+     "end": 174.551
+    },
+    {
+     "w": "siapa",
+     "start": 174.617,
+     "end": 174.884
+    },
+    {
+     "w": "yang",
+     "start": 174.917,
+     "end": 174.951
+    },
+    {
+     "w": "bakal",
+     "start": 175.017,
+     "end": 175.151
+    },
+    {
+     "w": "nyariin?",
+     "start": 175.217,
+     "end": 175.617
+    },
+    {
+     "w": "Kalau",
+     "start": 176.151,
+     "end": 176.351
+    },
+    {
+     "w": "jawabannya",
+     "start": 176.451,
+     "end": 176.817
+    },
+    {
+     "w": "belum",
+     "start": 176.917,
+     "end": 177.017
+    },
+    {
+     "w": "ada,",
+     "start": 177.084,
+     "end": 177.684
+    },
+    {
+     "w": "cek",
+     "start": 177.751,
+     "end": 177.884
+    },
+    {
+     "w": "tiga",
+     "start": 177.951,
+     "end": 178.084
+    },
+    {
+     "w": "hal",
+     "start": 178.151,
+     "end": 178.217
+    },
+    {
+     "w": "tadi.",
+     "start": 178.284,
+     "end": 178.784
+    },
+    {
+     "w": "Janji",
+     "start": 179.017,
+     "end": 179.351
+    },
+    {
+     "w": "apa",
+     "start": 179.417,
+     "end": 179.617
+    },
+    {
+     "w": "yang",
+     "start": 179.684,
+     "end": 179.751
+    },
+    {
+     "w": "selalu",
+     "start": 179.817,
+     "end": 180.017
+    },
+    {
+     "w": "kutepati?",
+     "start": 180.051,
+     "end": 180.784
+    },
+    {
+     "w": "Repot",
+     "start": 181.017,
+     "end": 181.351
+    },
+    {
+     "w": "apa",
+     "start": 181.484,
+     "end": 181.617
+    },
+    {
+     "w": "yang",
+     "start": 181.684,
+     "end": 181.751
+    },
+    {
+     "w": "kuhilangkan",
+     "start": 181.817,
+     "end": 182.284
+    },
+    {
+     "w": "dari",
+     "start": 182.351,
+     "end": 182.484
+    },
+    {
+     "w": "hidup",
+     "start": 182.551,
+     "end": 182.684
+    },
+    {
+     "w": "pembeli?",
+     "start": 182.717,
+     "end": 183.317
+    },
+    {
+     "w": "Dan",
+     "start": 183.551,
+     "end": 183.751
+    },
+    {
+     "w": "kebaikan",
+     "start": 183.951,
+     "end": 184.351
+    },
+    {
+     "w": "nyata",
+     "start": 184.384,
+     "end": 184.617
+    },
+    {
+     "w": "apa",
+     "start": 184.684,
+     "end": 184.951
+    },
+    {
+     "w": "yang",
+     "start": 185.017,
+     "end": 185.084
+    },
+    {
+     "w": "kuberikan",
+     "start": 185.151,
+     "end": 185.484
+    },
+    {
+     "w": "ke",
+     "start": 185.517,
+     "end": 185.551
+    },
+    {
+     "w": "sekitar?",
+     "start": 185.617,
+     "end": 186.084
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Menurut saya, tujuan brand itu bukan cuma dikenal. Tapi dikangenin. Karena brand yang cuma dikenal, gampang diganti. Brand yang dikangenin, bakal dicariin. Sampai jumpa di video berikutnya.",
+   "start": 186.688,
+   "end": 197.889,
+   "words": [
+    {
+     "w": "Menurut",
+     "start": 186.688,
+     "end": 187.021
+    },
+    {
+     "w": "saya,",
+     "start": 187.055,
+     "end": 187.621
+    },
+    {
+     "w": "tujuan",
+     "start": 187.688,
+     "end": 188.021
+    },
+    {
+     "w": "brand",
+     "start": 188.088,
+     "end": 188.221
+    },
+    {
+     "w": "itu",
+     "start": 188.288,
+     "end": 188.555
+    },
+    {
+     "w": "bukan",
+     "start": 188.621,
+     "end": 188.755
+    },
+    {
+     "w": "cuma",
+     "start": 188.788,
+     "end": 188.955
+    },
+    {
+     "w": "dikenal.",
+     "start": 188.988,
+     "end": 189.844
+    },
+    {
+     "w": "Tapi",
+     "start": 189.866,
+     "end": 190.221
+    },
+    {
+     "w": "dikangenin.",
+     "start": 190.266,
+     "end": 191.188
+    },
+    {
+     "w": "Karena",
+     "start": 191.221,
+     "end": 191.488
+    },
+    {
+     "w": "brand",
+     "start": 191.588,
+     "end": 191.688
+    },
+    {
+     "w": "yang",
+     "start": 191.755,
+     "end": 191.821
+    },
+    {
+     "w": "cuma",
+     "start": 191.855,
+     "end": 192.021
+    },
+    {
+     "w": "dikenal,",
+     "start": 192.132,
+     "end": 192.711
+    },
+    {
+     "w": "gampang",
+     "start": 192.732,
+     "end": 193.021
+    },
+    {
+     "w": "diganti.",
+     "start": 193.121,
+     "end": 193.888
+    },
+    {
+     "w": "Brand",
+     "start": 193.988,
+     "end": 194.088
+    },
+    {
+     "w": "yang",
+     "start": 194.155,
+     "end": 194.221
+    },
+    {
+     "w": "dikangenin,",
+     "start": 194.266,
+     "end": 195.111
+    },
+    {
+     "w": "bakal",
+     "start": 195.199,
+     "end": 195.355
+    },
+    {
+     "w": "dicariin.",
+     "start": 195.421,
+     "end": 196.221
+    },
+    {
+     "w": "Sampai",
+     "start": 196.255,
+     "end": 196.421
+    },
+    {
+     "w": "jumpa",
+     "start": 196.488,
+     "end": 196.888
+    },
+    {
+     "w": "di",
+     "start": 196.921,
+     "end": 196.955
+    },
+    {
+     "w": "video",
+     "start": 197.021,
+     "end": 197.221
+    },
+    {
+     "w": "berikutnya.",
+     "start": 197.255,
+     "end": 197.955
+    }
+   ]
+  }
+ ]
+}

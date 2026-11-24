@@ -1,0 +1,42 @@
+{
+ "sewing.png": {
+  "image": "https://img.freepik.com/premium-photo/modern-sewing-machine-isolated-white-background_1128603-26580.jpg?w=1380",
+  "page": "https://www.freepik.com/premium-ai-image/modern-sewing-machine-isolated-white-background_226263933.htm",
+  "size": [
+   1380,
+   1380
+  ]
+ },
+ "mic.png": {
+  "image": "https://img.freepik.com/premium-photo/microphone-with-stand-isolated-white-background_39665-404.jpg",
+  "page": "https://www.freepik.com/premium-photo/microphone-with-stand-isolated-white-background_27313150.htm",
+  "size": [
+   626,
+   417
+  ]
+ },
+ "clap.png": {
+  "image": "https://img.freepik.com/premium-vector/clapper-film-clapperboard-isolated-white-background_819382-46.jpg?w=2000",
+  "page": "https://www.freepik.com/premium-vector/clapper-film-clapperboard-isolated-white-background_37818128.htm",
+  "size": [
+   2000,
+   2000
+  ]
+ },
+ "piggy.png": {
+  "image": "https://img.freepik.com/premium-photo/piggy-bank-isolated-piggy-bank-white-background-isolated_943281-56282.jpg?w=1060",
+  "page": "https://www.freepik.com/premium-ai-image/piggy-bank-isolated-piggy-bank-white-background-isolated_174300586.htm",
+  "size": [
+   798,
+   1060
+  ]
+ },
+ "paperball.png": {
+  "image": "https://img.freepik.com/premium-photo/crumpled-paper-ball-isolated-plain-white-background-only_971975-18059.jpg?w=2000",
+  "page": "https://www.freepik.com/premium-ai-image/crumpled-paper-ball-isolated-plain-white-background-only_174649714.htm",
+  "size": [
+   2000,
+   2000
+  ]
+ }
+}

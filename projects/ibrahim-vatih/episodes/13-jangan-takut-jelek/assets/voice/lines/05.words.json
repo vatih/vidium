@@ -1,0 +1,292 @@
+[
+ {
+  "w": "Ada",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "satu",
+  "start": 0.28,
+  "end": 0.48
+ },
+ {
+  "w": "pertanyaan",
+  "start": 0.6,
+  "end": 1.2
+ },
+ {
+  "w": "yang",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "w": "bikin",
+  "start": 1.4,
+  "end": 1.68
+ },
+ {
+  "w": "takut",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "w": "itu",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "w": "jadi",
+  "start": 2.44,
+  "end": 2.56
+ },
+ {
+  "w": "kecil.",
+  "start": 2.64,
+  "end": 3.48
+ },
+ {
+  "w": "Apa",
+  "start": 3.92,
+  "end": 4.16
+ },
+ {
+  "w": "hal",
+  "start": 4.24,
+  "end": 4.4
+ },
+ {
+  "w": "terburuk",
+  "start": 4.52,
+  "end": 4.96
+ },
+ {
+  "w": "kalo",
+  "start": 5.12,
+  "end": 5.28
+ },
+ {
+  "w": "ini",
+  "start": 5.36,
+  "end": 5.52
+ },
+ {
+  "w": "gagal?",
+  "start": 5.6,
+  "end": 6.08
+ },
+ {
+  "w": "Waktu",
+  "start": 7.04,
+  "end": 7.36
+ },
+ {
+  "w": "pertama",
+  "start": 7.48,
+  "end": 7.76
+ },
+ {
+  "w": "bikin",
+  "start": 7.8,
+  "end": 8.08
+ },
+ {
+  "w": "serial",
+  "start": 8.16,
+  "end": 8.48
+ },
+ {
+  "w": "Malam",
+  "start": 8.56,
+  "end": 8.72
+ },
+ {
+  "w": "Minggu",
+  "start": 8.8,
+  "end": 9.04
+ },
+ {
+  "w": "Miko,",
+  "start": 9.08,
+  "end": 9.92
+ },
+ {
+  "w": "Radit",
+  "start": 10.04,
+  "end": 10.32
+ },
+ {
+  "w": "belum",
+  "start": 10.44,
+  "end": 10.56
+ },
+ {
+  "w": "pernah",
+  "start": 10.68,
+  "end": 10.96
+ },
+ {
+  "w": "nyutradarain",
+  "start": 11.0,
+  "end": 11.68
+ },
+ {
+  "w": "apa",
+  "start": 11.84,
+  "end": 12.0
+ },
+ {
+  "w": "pun.",
+  "start": 12.16,
+  "end": 12.64
+ },
+ {
+  "w": "Di",
+  "start": 12.96,
+  "end": 13.04
+ },
+ {
+  "w": "hari",
+  "start": 13.16,
+  "end": 13.28
+ },
+ {
+  "w": "pertama",
+  "start": 13.36,
+  "end": 13.6
+ },
+ {
+  "w": "syuting,",
+  "start": 13.68,
+  "end": 14.4
+ },
+ {
+  "w": "ditanya",
+  "start": 14.52,
+  "end": 14.96
+ },
+ {
+  "w": "mau",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "w": "ambil",
+  "start": 15.36,
+  "end": 15.52
+ },
+ {
+  "w": "master",
+  "start": 15.68,
+  "end": 15.84
+ },
+ {
+  "w": "shot",
+  "start": 15.92,
+  "end": 16.08
+ },
+ {
+  "w": "dulu",
+  "start": 16.16,
+  "end": 16.4
+ },
+ {
+  "w": "atau",
+  "start": 16.48,
+  "end": 16.68
+ },
+ {
+  "w": "ngga,",
+  "start": 16.72,
+  "end": 17.44
+ },
+ {
+  "w": "dia",
+  "start": 17.52,
+  "end": 17.68
+ },
+ {
+  "w": "pamit",
+  "start": 17.76,
+  "end": 18.0
+ },
+ {
+  "w": "ke",
+  "start": 18.08,
+  "end": 18.16
+ },
+ {
+  "w": "WC",
+  "start": 18.28,
+  "end": 18.64
+ },
+ {
+  "w": "buat",
+  "start": 18.72,
+  "end": 18.96
+ },
+ {
+  "w": "googling",
+  "start": 19.04,
+  "end": 19.36
+ },
+ {
+  "w": "istilahnya.",
+  "start": 19.48,
+  "end": 20.08
+ },
+ {
+  "w": "Hal",
+  "start": 20.64,
+  "end": 20.8
+ },
+ {
+  "w": "terburuknya?",
+  "start": 20.88,
+  "end": 21.52
+ },
+ {
+  "w": "Paling",
+  "start": 22.0,
+  "end": 22.24
+ },
+ {
+  "w": "ngga",
+  "start": 22.32,
+  "end": 22.48
+ },
+ {
+  "w": "dapet",
+  "start": 22.64,
+  "end": 22.88
+ },
+ {
+  "w": "kerjaan",
+  "start": 23.0,
+  "end": 23.28
+ },
+ {
+  "w": "lagi.",
+  "start": 23.4,
+  "end": 23.96
+ },
+ {
+  "w": "Ternyata",
+  "start": 24.24,
+  "end": 24.8
+ },
+ {
+  "w": "ngga",
+  "start": 25.04,
+  "end": 25.2
+ },
+ {
+  "w": "semenakutkan",
+  "start": 25.28,
+  "end": 25.84
+ },
+ {
+  "w": "itu.",
+  "start": 25.92,
+  "end": 26.4
+ }
+]

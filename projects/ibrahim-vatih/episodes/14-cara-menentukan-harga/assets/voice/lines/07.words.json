@@ -1,0 +1,292 @@
+[
+ {
+  "w": "Jadi",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "gimana",
+  "start": 0.56,
+  "end": 0.96
+ },
+ {
+  "w": "nyari",
+  "start": 1.0,
+  "end": 1.2
+ },
+ {
+  "w": "harga",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "w": "yang",
+  "start": 1.64,
+  "end": 1.76
+ },
+ {
+  "w": "pas?",
+  "start": 1.96,
+  "end": 2.64
+ },
+ {
+  "w": "Rumusnya",
+  "start": 2.72,
+  "end": 3.2
+ },
+ {
+  "w": "sederhana.",
+  "start": 3.24,
+  "end": 4.36
+ },
+ {
+  "w": "Jumlah",
+  "start": 4.4,
+  "end": 4.72
+ },
+ {
+  "w": "barang",
+  "start": 4.84,
+  "end": 4.96
+ },
+ {
+  "w": "yang",
+  "start": 5.04,
+  "end": 5.12
+ },
+ {
+  "w": "terjual,",
+  "start": 5.24,
+  "end": 6.04
+ },
+ {
+  "w": "dikali",
+  "start": 6.08,
+  "end": 6.64
+ },
+ {
+  "w": "untung",
+  "start": 6.72,
+  "end": 7.12
+ },
+ {
+  "w": "per",
+  "start": 7.2,
+  "end": 7.28
+ },
+ {
+  "w": "barang.",
+  "start": 7.72,
+  "end": 8.24
+ },
+ {
+  "w": "Contohnya",
+  "start": 8.32,
+  "end": 8.72
+ },
+ {
+  "w": "warung",
+  "start": 8.8,
+  "end": 8.96
+ },
+ {
+  "w": "kopi.",
+  "start": 9.0,
+  "end": 9.88
+ },
+ {
+  "w": "Harga",
+  "start": 9.92,
+  "end": 10.16
+ },
+ {
+  "w": "lima",
+  "start": 10.24,
+  "end": 10.44
+ },
+ {
+  "w": "ribu,",
+  "start": 10.48,
+  "end": 11.24
+ },
+ {
+  "w": "untungnya",
+  "start": 11.28,
+  "end": 11.84
+ },
+ {
+  "w": "dua",
+  "start": 11.88,
+  "end": 12.0
+ },
+ {
+  "w": "ribu,",
+  "start": 12.08,
+  "end": 12.76
+ },
+ {
+  "w": "laku",
+  "start": 12.8,
+  "end": 13.2
+ },
+ {
+  "w": "seratus",
+  "start": 13.28,
+  "end": 13.6
+ },
+ {
+  "w": "gelas.",
+  "start": 13.68,
+  "end": 14.48
+ },
+ {
+  "w": "Totalnya",
+  "start": 14.64,
+  "end": 15.2
+ },
+ {
+  "w": "dua",
+  "start": 15.28,
+  "end": 15.4
+ },
+ {
+  "w": "ratus",
+  "start": 15.44,
+  "end": 15.68
+ },
+ {
+  "w": "ribu.",
+  "start": 15.76,
+  "end": 16.68
+ },
+ {
+  "w": "Naikin",
+  "start": 16.72,
+  "end": 17.12
+ },
+ {
+  "w": "jadi",
+  "start": 17.24,
+  "end": 17.36
+ },
+ {
+  "w": "delapan",
+  "start": 17.44,
+  "end": 17.68
+ },
+ {
+  "w": "ribu,",
+  "start": 17.84,
+  "end": 18.52
+ },
+ {
+  "w": "untungnya",
+  "start": 18.56,
+  "end": 19.04
+ },
+ {
+  "w": "lima",
+  "start": 19.12,
+  "end": 19.24
+ },
+ {
+  "w": "ribu,",
+  "start": 19.28,
+  "end": 20.053
+ },
+ {
+  "w": "yang",
+  "start": 20.107,
+  "end": 20.16
+ },
+ {
+  "w": "beli",
+  "start": 20.24,
+  "end": 20.64
+ },
+ {
+  "w": "turun",
+  "start": 20.72,
+  "end": 21.04
+ },
+ {
+  "w": "jadi",
+  "start": 21.12,
+  "end": 21.28
+ },
+ {
+  "w": "enam",
+  "start": 21.36,
+  "end": 21.52
+ },
+ {
+  "w": "puluh",
+  "start": 21.6,
+  "end": 21.72
+ },
+ {
+  "w": "gelas.",
+  "start": 21.76,
+  "end": 22.52
+ },
+ {
+  "w": "Totalnya",
+  "start": 22.56,
+  "end": 23.28
+ },
+ {
+  "w": "tiga",
+  "start": 23.32,
+  "end": 23.52
+ },
+ {
+  "w": "ratus",
+  "start": 23.56,
+  "end": 23.76
+ },
+ {
+  "w": "ribu.",
+  "start": 23.92,
+  "end": 24.68
+ },
+ {
+  "w": "Yang",
+  "start": 24.72,
+  "end": 24.88
+ },
+ {
+  "w": "beli",
+  "start": 24.96,
+  "end": 25.12
+ },
+ {
+  "w": "lebih",
+  "start": 25.2,
+  "end": 25.36
+ },
+ {
+  "w": "sedikit,",
+  "start": 25.48,
+  "end": 26.34
+ },
+ {
+  "w": "tapi",
+  "start": 26.44,
+  "end": 26.64
+ },
+ {
+  "w": "untungnya",
+  "start": 26.76,
+  "end": 27.12
+ },
+ {
+  "w": "lebih",
+  "start": 27.16,
+  "end": 27.36
+ },
+ {
+  "w": "besar.",
+  "start": 27.52,
+  "end": 28.32
+ }
+]

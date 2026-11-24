@@ -1,0 +1,282 @@
+[
+ {
+  "w": "Buat",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "w": "pelaku",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "w": "usaha,",
+  "start": 0.88,
+  "end": 1.52
+ },
+ {
+  "w": "praktiknya",
+  "start": 1.56,
+  "end": 2.16
+ },
+ {
+  "w": "bisa",
+  "start": 2.213,
+  "end": 2.32
+ },
+ {
+  "w": "dimulai",
+  "start": 2.4,
+  "end": 2.8
+ },
+ {
+  "w": "dari",
+  "start": 2.88,
+  "end": 3.12
+ },
+ {
+  "w": "tiga",
+  "start": 3.2,
+  "end": 3.44
+ },
+ {
+  "w": "hal.",
+  "start": 3.52,
+  "end": 4.24
+ },
+ {
+  "w": "Satu,",
+  "start": 4.4,
+  "end": 5.04
+ },
+ {
+  "w": "berhenti",
+  "start": 5.16,
+  "end": 5.6
+ },
+ {
+  "w": "nyontek",
+  "start": 5.68,
+  "end": 6.08
+ },
+ {
+  "w": "harga",
+  "start": 6.24,
+  "end": 6.4
+ },
+ {
+  "w": "pesaing,",
+  "start": 6.52,
+  "end": 7.28
+ },
+ {
+  "w": "mulai",
+  "start": 7.4,
+  "end": 7.6
+ },
+ {
+  "w": "dari",
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "w": "nilai",
+  "start": 8.12,
+  "end": 8.32
+ },
+ {
+  "w": "buat",
+  "start": 8.4,
+  "end": 8.56
+ },
+ {
+  "w": "pembeli.",
+  "start": 8.6,
+  "end": 9.44
+ },
+ {
+  "w": "Dua,",
+  "start": 9.52,
+  "end": 10.24
+ },
+ {
+  "w": "taruh",
+  "start": 10.32,
+  "end": 10.56
+ },
+ {
+  "w": "harga",
+  "start": 10.64,
+  "end": 10.88
+ },
+ {
+  "w": "lebih",
+  "start": 10.96,
+  "end": 11.2
+ },
+ {
+  "w": "tinggi",
+  "start": 11.32,
+  "end": 11.52
+ },
+ {
+  "w": "di",
+  "start": 11.56,
+  "end": 11.6
+ },
+ {
+  "w": "awal,",
+  "start": 11.68,
+  "end": 12.4
+ },
+ {
+  "w": "misalnya",
+  "start": 12.48,
+  "end": 12.96
+ },
+ {
+  "w": "lewat",
+  "start": 13.04,
+  "end": 13.28
+ },
+ {
+  "w": "biaya",
+  "start": 13.36,
+  "end": 13.6
+ },
+ {
+  "w": "pendaftaran,",
+  "start": 13.68,
+  "end": 14.6
+ },
+ {
+  "w": "waktu",
+  "start": 14.64,
+  "end": 14.96
+ },
+ {
+  "w": "rasa",
+  "start": 15.04,
+  "end": 15.28
+ },
+ {
+  "w": "butuhnya",
+  "start": 15.36,
+  "end": 15.76
+ },
+ {
+  "w": "paling",
+  "start": 15.84,
+  "end": 16.08
+ },
+ {
+  "w": "besar.",
+  "start": 16.2,
+  "end": 16.84
+ },
+ {
+  "w": "Tiga,",
+  "start": 16.88,
+  "end": 17.72
+ },
+ {
+  "w": "bikin",
+  "start": 17.76,
+  "end": 18.08
+ },
+ {
+  "w": "paket",
+  "start": 18.12,
+  "end": 18.32
+ },
+ {
+  "w": "tambahan",
+  "start": 18.4,
+  "end": 18.88
+ },
+ {
+  "w": "di",
+  "start": 19.0,
+  "end": 19.12
+ },
+ {
+  "w": "atas",
+  "start": 19.2,
+  "end": 19.52
+ },
+ {
+  "w": "paket",
+  "start": 19.56,
+  "end": 19.84
+ },
+ {
+  "w": "inti,",
+  "start": 19.92,
+  "end": 20.52
+ },
+ {
+  "w": "harganya",
+  "start": 20.56,
+  "end": 21.04
+ },
+ {
+  "w": "sekitar",
+  "start": 21.08,
+  "end": 21.36
+ },
+ {
+  "w": "lima",
+  "start": 21.44,
+  "end": 21.68
+ },
+ {
+  "w": "kali,",
+  "start": 21.72,
+  "end": 22.347
+ },
+ {
+  "w": "lalu",
+  "start": 22.373,
+  "end": 22.56
+ },
+ {
+  "w": "pikirkan",
+  "start": 22.6,
+  "end": 23.28
+ },
+ {
+  "w": "apa",
+  "start": 23.36,
+  "end": 23.6
+ },
+ {
+  "w": "yang",
+  "start": 23.68,
+  "end": 23.84
+ },
+ {
+  "w": "layak",
+  "start": 23.92,
+  "end": 24.16
+ },
+ {
+  "w": "dikasih",
+  "start": 24.24,
+  "end": 24.64
+ },
+ {
+  "w": "di",
+  "start": 24.72,
+  "end": 24.8
+ },
+ {
+  "w": "harga",
+  "start": 24.92,
+  "end": 25.04
+ },
+ {
+  "w": "itu.",
+  "start": 25.12,
+  "end": 25.84
+ }
+]

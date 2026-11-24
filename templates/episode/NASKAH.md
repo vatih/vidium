@@ -33,6 +33,8 @@ Visual:
 
 ### Penutup
 
+<!-- "Menurut saya ..." lalu pamit yang bervariasi: "Semoga bermanfaat." / "Sampai jumpa di video berikutnya." / "Terima kasih." Ajakan komentar tidak wajib. -->
+
 > 
 
 Visual:

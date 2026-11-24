@@ -1,0 +1,391 @@
+[0:00] Okay. A deep dive into how much to
+[0:01] charge.
+[0:03] Uh increase how much percentage and when
+[0:05] if currently priced at commodity
+[0:06] pricing. A formula which we can use. All
+[0:08] right. Um
+[0:10] Follow the topic of related to beach.
+[0:11] I'm going to stop I'm going to stop at
+[0:12] the first one. So so pricing-wise, there
+[0:14] is
+[0:20] The reason that pricing can be somewhat
+[0:21] amorphous is that
+[0:23] in some ways, it's like
+[0:26] pricing is speculative
+[0:29] for many people and many businesses.
+[0:30] Meaning,
+[0:31] if you have a house in the middle of
+[0:33] nowhere and there's no comparables,
+[0:36] what that house is worth is directly
+[0:38] proportional to what someone else is
+[0:40] willing to pay. And that can have huge
+[0:42] variety. If there's a billionaire who
+[0:43] decides that that house is the house
+[0:45] that he has set his eyes on, the the
+[0:47] value of that house could be tremendous.
+[0:49] Now, there are some hard costs that can
+[0:50] be related to that, which is like how
+[0:51] much would it be for him to buy,
+[0:53] you know, the adjacent part of the
+[0:54] mountain and build the house himself.
+[0:56] That would be kind of like the baseline.
+[0:58] And then the the value on top of it is
+[1:00] just how much time you're going to save
+[1:01] that person for not having to do that,
+[1:02] right? And so
+[1:04] from a pricing perspective, there are
+[1:05] very formal ways there's entire books on
+[1:07] pricing. Um but I would say that the
+[1:10] back of the napkin way of coming up with
+[1:12] pricing is typically the one that I use
+[1:15] most often. So I'll give you two
+[1:16] different ways of thinking about
+[1:17] pricing.
+[1:18] Um and then I'll give you a bunch of
+[1:19] wrong ways. So wrong way number one of
+[1:21] thinking about pricing is look what
+[1:22] everyone else is charging and then take
+[1:23] the average. That's number one. That is
+[1:25] how you guarantee that you are a
+[1:25] commodity in a commoditized marketplace.
+[1:28] Number two,
+[1:29] do that and then do a little bit more
+[1:30] for a little bit less. That's even
+[1:32] worse.
+[1:33] Number three, cost plus pricing. This is
+[1:35] far more common. Cost me $10, I have a
+[1:37] fixed 50% markup, so $15 is what I
+[1:40] charge for everything, and that's what
+[1:42] it is. 50% markup. That is at least
+[1:44] better in that you have some you've at
+[1:47] least thought of your margin. Um but
+[1:49] worse in that it's all about you. But
+[1:51] it's not about you. It's about the
+[1:52] customer. It's about what they're
+[1:53] willing to pay, not what you're willing
+[1:54] to charge. All right? So
+[1:57] the perfect price is one that a customer
+[2:00] will buy that is the maximum that
+[2:02] they're able to spend. The difficulty is
+[2:05] that this changes
+[2:06] within a customer's purchasing history
+[2:09] in the moment and between customers. So,
+[2:12] for example, if I've had a long day of
+[2:15] skiing and I go to the lodge at the top
+[2:18] of the, you know, the hill in the
+[2:19] mountain and I want a beer, the value of
+[2:22] the first beer is significantly higher
+[2:24] than the value of the second beer.
+[2:26] And the value of the second is is higher
+[2:27] than the value of the third. And at some
+[2:29] point, they couldn't pay me to have
+[2:31] another beer.
+[2:33] And so, value diminishes and this
+[2:36] happens all the time within existing
+[2:37] products. And so, how do you figure out
+[2:40] if the if the beer is worth, you know,
+[2:42] $7 for the first beer and then
+[2:45] $3 for the second beer and $1 for the
+[2:47] third beer and the fourth beer, they
+[2:48] don't want it anymore.
+[2:50] Okay. Well, how much more is that first
+[2:52] beer worth? And how many average beers
+[2:53] do people buy? And so, we do some math
+[2:55] until eventually say, "I think the
+[2:56] average person will buy three beers if
+[2:58] the average price is
+[3:00] uh let's say $1." If it's $1, they're
+[3:02] going to buy one, two, three and on the
+[3:03] third beer, we get $3 total. We got
+[3:06] three beers sold. Now, I said before the
+[3:08] second beer was $3. So, if I price it at
+[3:10] $3, I'm going to get three and then
+[3:12] three. So, I'm going to have $6. So, at
+[3:13] three at $1, I have $6 at $2. I'm sorry,
+[3:16] uh $6 at a $3 price point. And then if I
+[3:19] said the first beer was worth seven,
+[3:21] then I should price my beer at seven.
+[3:22] And no, I'm only going to sell one beer
+[3:24] cuz six seven is higher than six.
+[3:27] That is how pricing can change within an
+[3:29] existing customer's experience, which
+[3:31] for many of you guys who sell recurring
+[3:33] stuff, this is very real. And this is
+[3:34] why I'm such a big advocate of not
+[3:36] having uh linear pricing when you can
+[3:39] when you can afford to do it. Meaning, I
+[3:40] like having onboarding fees. I like
+[3:42] having upfront charges because in the
+[3:43] beginning is when the person typically
+[3:45] has the most pain. They're the most
+[3:47] deprived of uh the service or or, you
+[3:50] know, whatever promise that you're
+[3:51] delivering for them.
+[3:52] Um,
+[3:53] and this is also really common with
+[3:54] service businesses that you actually
+[3:56] have to front-load all of the work. And
+[3:57] so, it makes sense to have the customer
+[3:58] pay for that additional onboarding cuz
+[4:00] it can help you offset the cost of
+[4:01] getting the customer,
+[4:02] um,
+[4:04] while also matching to their level of
+[4:05] deprivation. And so, the big
+[4:06] breakthrough that I had in the gym
+[4:07] industry, which is what, I mean,
+[4:08] fundamentally changed a lot of your
+[4:09] train- large group training space, was
+[4:11] that when people came in, when I got
+[4:13] into the gym business, people would try
+[4:15] and sell them a trial. And I thought
+[4:16] that was really interesting cuz it's
+[4:17] like, I paid all this money to get this
+[4:18] person in the door.
+[4:19] And the thing that I'm going to try and
+[4:20] give them
+[4:21] is free. Is a taste. But, today is the
+[4:25] day they're the most motivated they're
+[4:26] going to be. They're in the most pain
+[4:27] today. They're the most out of shape.
+[4:30] They haven't done anything for
+[4:31] themselves, and they've decided to get
+[4:32] their butt in the car and drive to the
+[4:34] gym. This moment is the maximum moment
+[4:36] where I can charge.
+[4:38] And so, I flipped the model and I
+[4:39] started charging for 500, 2,000, 5,000
+[4:42] on those first transactions, and then
+[4:44] having a much cheaper price after the
+[4:45] fact because the value that was
+[4:47] conferred through a community of the gym
+[4:49] was valuable, but less so than losing
+[4:51] weight.
+[4:53] And so, what also happens with any kind
+[4:55] of service, especially if it's
+[4:55] recurring, is the nature of the
+[4:57] deliverable will also change. The reason
+[4:58] people buy is not always the reason
+[5:00] people stay. And so, we have to price
+[5:03] based on the on the relative value of
+[5:04] that specific moment.
+[5:06] And so,
+[5:07] someone might come to lose weight, but
+[5:09] then stay for friends.
+[5:10] Losing weight is more valuable than
+[5:12] making friends, and I'm only saying this
+[5:13] based on what people are willing to pay
+[5:14] for. Not whether that actually is true
+[5:16] for your life, but by willingness to
+[5:17] pay, people are willing to pay more.
+[5:20] And so,
+[5:21] it would make sense that I should have
+[5:22] something that is my weight loss price
+[5:24] and my community price.
+[5:25] And then have those things reconcile.
+[5:28] Now, the third element of this
+[5:30] is between customers. So, rich guy, poor
+[5:34] guy, both get pitched the same thing.
+[5:36] For me, if $2,000 comes out of my
+[5:38] account and I'm rich guy, I might not
+[5:40] even notice it. In fact, $2,000 might
+[5:42] might be too cheap for me to even care.
+[5:44] If I'm poor guy, $2,000 might be all the
+[5:45] money in the entire world. And so, in
+[5:47] which case, I'm not the right fit for
+[5:49] this. Even though the actual service is
+[5:50] the same and we still might both still
+[5:52] need the the core deliverable. And so,
+[5:55] all of this comes down to what's the
+[5:56] sweet spot on pricing. How do we sell
+[5:58] the most number of units with the
+[6:00] maximum number of gross margin? And so,
+[6:02] this is the this is the math. So, if you
+[6:04] want the formula, it's number of units
+[6:06] sold
+[6:07] times gross margin.
+[6:10] That gives you the highest absolute
+[6:11] amount of money that you make in a given
+[6:12] marketplace.
+[6:14] Typically, and just so you get a little
+[6:16] bit of uh you know
+[6:17] uh you don't stress yourself out about
+[6:18] this. It's a curve. Meaning, there's two
+[6:21] points on either side where you will
+[6:22] make the same amount of money selling a
+[6:24] lot more units and selling fewer units
+[6:26] at a higher price.
+[6:28] The question is what type of business
+[6:30] you want. And so, for most service
+[6:32] businesses that include humans, I make a
+[6:33] very strong argument for being a premium
+[6:35] price leader because if you make the
+[6:36] same money serving 10 customers as 100
+[6:38] customers, wouldn't it be nicer to scale
+[6:40] the 10 customer business?
+[6:42] Because once you sell 100 Once you're
+[6:43] servicing 100 customers, you have the
+[6:44] operational infrastructure being able to
+[6:46] deliver those to that 100 customer base,
+[6:48] you're already 10 times as big in terms
+[6:49] of absolute profit. And your ability to
+[6:51] advertise those people, those people are
+[6:52] willing willing to pay, etc. etc. down
+[6:54] the road, right? And so, you can make
+[6:56] the same amount of money on either side.
+[6:58] And so, if you get stressed about this,
+[7:00] remember that these these decisions it's
+[7:02] a zone, not a correct answer, and it's
+[7:04] going to change.
+[7:06] The market changes. And so, you will
+[7:08] never have a perfect price unless you
+[7:09] have a pure marketplace function like
+[7:11] Uber does. In the moment, for people at
+[7:14] this at this minute in this micro
+[7:16] locality, the band just came out,
+[7:17] there's surge pricing. Unless you have a
+[7:19] perfectly efficient marketplace like
+[7:21] that based into how you charge, you're
+[7:22] going to always have inefficient
+[7:24] pricing. And so, the solve to this is
+[7:26] having tiers of service that attract or
+[7:29] clearly
+[7:31] articulate or signal to a specific type
+[7:32] of customer um
+[7:35] that this [clears throat] is for them.
+[7:37] Set differently, my favorite video that
+[7:39] I made this whole year
+[7:40] uh was I think called like the 51-1
+[7:42] rule.
+[7:43] You can look it up on my channel. Uh Um,
+[7:45] but basically it's about the fractal
+[7:46] nature of customers. And so where this
+[7:48] is really interesting is that if you
+[7:49] were to spread out $100 on 100 circles
+[7:52] that represent America, um, the bottom
+[7:55] 50% of those circles in terms of
+[7:57] absolute wealth have something like
+[7:58] $2.70
+[8:00] of the $100 that's available of total
+[8:02] wealth. How crazy that is? The bottom
+[8:04] 50, half the people, all of them. Now,
+[8:07] the reason this is so difficult is that
+[8:08] if you are poor and you only know poor
+[8:10] people, you will look at all the people
+[8:12] you know and assume that is how the
+[8:13] world is, that no one has money, and
+[8:14] that is not true. It's just that no one
+[8:16] you know has money.
+[8:17] So, if we look at the top 50%, the next
+[8:20] 40, so from 50 to 90%, that next 40 has
+[8:24] some money in it but like 30-ish dollars
+[8:26] of that total 100.
+[8:28] The next 9%, so from from 90 to 99, all
+[8:32] right, percentile.
+[8:33] The next 9% has, I think,
+[8:37] another like mid-30s dollars, and the
+[8:40] top 1% has 30-something dollars.
+[8:44] And so that means, in a very real way,
+[8:45] the top 1% has
+[8:49] 11, 12, 13, whatever the math is there,
+[8:51] times the money of the bottom 50.
+[8:55] And so it makes sense logically, not
+[8:57] because you're you're some person
+[8:59] doesn't want to help poor people, but
+[9:00] because that's where the money is. And
+[9:02] so you go where the money is and service
+[9:04] those customers because they will give
+[9:06] some of it to you.
+[9:09] And so having tiers of service that that
+[9:11] appeal to different fractals of
+[9:13] customers allows you to maximize the
+[9:15] revenue you generate from an existing
+[9:17] audience. And so for example, and
+[9:19] typically, and I would say the big
+[9:20] mistake with a lot of pricing, and hey,
+[9:22] he asked for pricing. I talk about
+[9:23] pricing all day. All right, the big
+[9:25] mistake a lot of people make with
+[9:26] pricing is that they do not go high
+[9:27] enough and they do not go low enough. So
+[9:28] what I mean is, let's say you've got A B
+[9:30] C D tier, all right, for prices.
+[9:34] Whenever there's a tier increase, what
+[9:36] most people do is is like, I saw this in
+[9:37] the gym space all the time. I've got a
+[9:39] I've got a uh, you know,
+[9:40] 129 a month for my A and then I've got
+[9:43] 149 a month for my B.
+[9:45] Well, the thing is is that that's the
+[9:46] exact same buyer. And so this is that's
+[9:49] the person who's the the the gym owner
+[9:51] thinking of selling from their own
+[9:52] wallet. They're thinking about the cost
+[9:54] basis of coming more times or whatever
+[9:56] other doodads they added. But they're
+[9:57] not thinking about the customer they're
+[9:58] selling to. And so when I'm designing a
+[10:01] pricing schema or offer schema for an
+[10:04] audience, I have to think how valuable
+[10:06] is solving this problem for this person.
+[10:08] And I start with the price and then I
+[10:09] work backwards. And so we know
+[10:13] there's a buyer for a $9 a month
+[10:14] product. And then the next tier of buyer
+[10:17] for school for example
+[10:18] might be $99. It's 11 times more
+[10:20] expensive, right? Now, let's do again do
+[10:23] the math on this.
+[10:26] If I have 20% of customers buy something
+[10:29] that's five times as expensive, me
+[10:31] adding that 5x price point above my my
+[10:34] core offer doubles my revenue. And so
+[10:37] for me I typically like to make sure
+[10:38] that every offer tier doubles my revenue
+[10:41] overall of my core. And the only way you
+[10:43] can do that is with basic assumptions of
+[10:45] what the uptake rates are going to be
+[10:47] for
+[10:49] for a given population. And so most
+[10:51] upsells of customers you're probably
+[10:53] going to be in the 20 to 30% range most
+[10:56] times. And so if that's the range, then
+[10:58] I want to make it worth it which means
+[10:59] I'm going to 5x the price relative to
+[11:00] the base. And then think what could I
+[11:02] possibly deliver to this person that
+[11:04] would be worth five times the price?
+[11:08] So hopefully that helped. If you are a
+[11:09] business owner and you are not growing
+[11:11] as fast as you'd like, I'd like to give
+[11:12] you a free gift. So my team and I put
+[11:15] together the $100 million scaling road
+[11:17] map, which is basically 200 hours of us
+[11:19] looking over all the portfolio companies
+[11:20] we've had and what stages of growth they
+[11:22] went through and more importantly where
+[11:24] they got stuck and how they got past it.
+[11:26] And so we broke it into these 10 stages
+[11:28] and we made this little kind of quiz
+[11:29] thing where if you put in your business
+[11:31] information, it'll tell you where you're
+[11:32] at and the most important part for you,
+[11:34] what to do for each of functions of the
+[11:36] business across product, marketing,
+[11:37] sales, customer success, recruiting, IT,
+[11:39] human resources, and finance. And so, no
+[11:41] matter what you're struggling with,
+[11:43] someone else has already struggled with
+[11:44] it and solved it. And so, I'd like to
+[11:46] give you this thing absolutely free. You
+[11:48] can go to acquisition.com/roadmap,
+[11:50] plug in your business information, and
+[11:51] if you want us to actually help you
+[11:53] deconstruct the business and you're
+[11:55] trying to scale, we'd love to help you
+[11:56] out. On the thank you page, you can book
+[11:58] a call with my team and we will
+[12:00] look at the business, see if we can
+[12:02] help, and if we can, we'll invite you
+[12:03] out to Vegas and we'll do this in person
+[12:05] live.
