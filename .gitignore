@@ -20,3 +20,6 @@ desktop.ini
 
 # VO hasil generate per episode (besar, bisa dibuat ulang)
 projects/*/episodes/*/assets/voice/**/*.wav
+projects/*/episodes/*/youtube/assets/voice/*.wav
+projects/*/episodes/*/youtube/.thumbnails/
+projects/*/episodes/*/youtube/.waveform-cache/

@@ -101,5 +101,5 @@ Setiap langkah yang bertanda **ACC** harus disetujui pengguna dulu sebelum lanju
 | 14 | Cara Menentukan Harga Apa Pun | Markethink | v1 (2D + stiker foto, 1,2x, 4:27) sudah dirender | [cover.png](episodes/14-cara-menentukan-harga/cover.png) |
 | 15 | Kalau Brand Kamu Hilang, Konsumen Ngga Peduli | Selancar | v1 (2D, 1,2x, 3:19) sudah dirender | [cover.png](episodes/15-brand-hilang-konsumen-ngga-peduli/cover.png) |
 | 16 | Konsisten Itu Membosankan, Justru Itu Kuncinya | Growth Mindset | v1 (2D, 1,2x, 3:30) sudah dirender | [cover.png](episodes/16-konsisten-itu-membosankan/cover.png) |
-| 17 | Sebelum Ambil Keputusan, Tanya Ini Dulu | Growth Mindset | v1 (2D, 1,2x, 3:45) sudah dirender | [cover.png](episodes/17-sebelum-ambil-keputusan/cover.png) |
+| 17 | Sebelum Ambil Keputusan, Tanya Ini Dulu | Growth Mindset | v1 (2D, 1,2x, 3:45) sudah dirender, Reels 9:16 + YouTube 16:9 | [cover.png](episodes/17-sebelum-ambil-keputusan/cover.png) |
 | – | Cara Belajar yang Bikin Ilmu Nempel (`episodes/_ditunda/`) | Buku Seru | ditunda, draf naskah | belum |

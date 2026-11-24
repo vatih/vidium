@@ -1,6 +1,7 @@
 """Shared infinite-canvas engine for @vatih episodes (taken from episode 09): timing lookup, tweens, typing, panels, camera, SFX and the writers.
 build.py does `from board import *`, places panels and HUD, moves the camera, then calls write(extra_css)."""
 import json
+import os
 import re
 import math
 from pathlib import Path
@@ -9,7 +10,9 @@ ROOT = Path(__file__).resolve().parent.parent
 T = json.loads((ROOT / "tools/timing.json").read_text(encoding="utf-8"))
 TOTAL = T["total"]
 ANIM = 1 / 1.2  # every tween runs 1.2x faster, matching the sped-up VO
-W, H = 1080, 1920
+WIDE = os.environ.get("WIDE") == "1"   # WIDE=1: 16:9 YouTube version, written to youtube/
+W, H = (1920, 1080) if WIDE else (1080, 1920)
+OUT = ROOT / "youtube" if WIDE else ROOT
 
 INK, CREAM, PAPER = "#2b2118", "#f3ead2", "#fdf9da"
 ORANGE, RUST, YELLOW = "#ff7a1a", "#d4560a", "#ffc83d"
@@ -142,7 +145,7 @@ PANELS = {}
 
 
 def panel(pid, x, y, inner, src=None, jalur=None, s=1.0):
-    """A 1080x1920 card on the map at world (x, y), drawn at scale s. The wrapper is what tweens animate."""
+    """A WxH card on the map at world (x, y), drawn at scale s. The wrapper is what tweens animate."""
     PANELS[pid] = (x, y, s)
     foot = f'<div class="src"><b>Sumber:</b> {src}</div>' if src else ""
     rib = ""
@@ -208,7 +211,7 @@ def draw(lid, t, dur=0.6, ease="power1.inOut"):
 
 
 def svg(inner, sid="", style=""):
-    return f'<svg {f"id={json.dumps(sid)} " if sid else ""}class="sv" viewBox="0 0 1080 1920" style="{style}">{inner}</svg>'
+    return f'<svg {f"id={json.dumps(sid)} " if sid else ""}class="sv" viewBox="0 0 {W} {H}" style="{style}">{inner}</svg>'
 
 
 def arrow_svg(x1, y1, x2, y2, color=INK, sw=9, dash=False):
@@ -222,8 +225,8 @@ def arrow_svg(x1, y1, x2, y2, color=INK, sw=9, dash=False):
 
 def dash_draw(sid, t, x0, x1, n, dur=0.5):
     """Grow a dashed arrow left to right, one clip step per dash (series rule: no scaleX on arrows)."""
-    tw(f"#{sid}", {"clipPath": f"inset(0% {100 * (1080 - x0) / 1080:.2f}% 0% 0%)"},
-       {"clipPath": f"inset(0% {100 * (1080 - x1) / 1080:.2f}% 0% 0%)"}, t, dur, f"steps({n})")
+    tw(f"#{sid}", {"clipPath": f"inset(0% {100 * (W - x0) / W:.2f}% 0% 0%)"},
+       {"clipPath": f"inset(0% {100 * (W - x1) / W:.2f}% 0% 0%)"}, t, dur, f"steps({n})")
 
 
 def wobble_h(x0, x1, y):
@@ -317,17 +320,17 @@ def road(rid, pts, color, t, dur, width=150):
 BASE_CSS = f"""
 @font-face {{ font-family: "Rubik"; src: url("assets/fonts/rubik.woff2") format("woff2"); font-weight: 300 900; }}
 @font-face {{ font-family: "Open Sans"; src: url("assets/fonts/open-sans.woff2") format("woff2"); font-weight: 300 800; }}
-#board-root {{ position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #e9dfc3; font-family: "Open Sans", sans-serif; color: {INK}; }}
+#board-root {{ position: relative; width: {W}px; height: {H}px; overflow: hidden; background: #e9dfc3; font-family: "Open Sans", sans-serif; color: {INK}; }}
 #world {{ position: absolute; left: 0; top: 0; width: 1px; height: 1px; transform-origin: 0 0; }}
 #bg {{ position: absolute; left: -8000px; top: -6000px; width: 22000px; height: 30000px; background-color: #ede3c8;
   background-image: linear-gradient(rgba(43,33,24,.07) 4px, transparent 4px), linear-gradient(90deg, rgba(43,33,24,.07) 4px, transparent 4px);
   background-size: 120px 120px; }}
 .road {{ position: absolute; overflow: visible; }}
 .pw {{ position: absolute; }}
-.pn {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; background: {PAPER}; border: 10px solid {INK};
+.pn {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; transform-origin: 0 0; background: {PAPER}; border: 10px solid {INK};
   border-radius: 44px; box-shadow: 22px 22px 0 rgba(43,33,24,.16); overflow: hidden; }}
 .pn > div {{ position: absolute; }}
-.sv {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }}
+.sv {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; overflow: visible; }}
 .hd {{ font-family: "Rubik"; font-weight: 900; letter-spacing: -.02em; line-height: 1.04; color: {INK}; }}
 .hd b, .lab b, .fact b, .hq b {{ color: {RUST}; }}
 .lab {{ display: inline-block; padding: 14px 28px 16px; border-radius: 22px; background: {PAPER}; color: {INK}; font: 800 44px/1.15 "Rubik"; border: 6px solid {INK}; white-space: nowrap; }}
@@ -366,7 +369,7 @@ def write(extra_css=""):
           const cy = k[2][1] + (k[3][1] - k[2][1]) * f;
           const ln = k[2][2] + (k[3][2] - k[2][2]) * f + k[4] * Math.sin(Math.PI * f);
           const s = Math.exp(ln);
-          world.style.transform = "translate(" + (540 - cx * s).toFixed(2) + "px," + (960 - cy * s).toFixed(2) + "px) scale(" + s.toFixed(5) + ")";
+          world.style.transform = "translate(" + ({W // 2} - cx * s).toFixed(2) + "px," + ({H // 2} - cy * s).toFixed(2) + "px) scale(" + s.toFixed(5) + ")";
         }}
         applyCam(0);
         tl.to(cam, {{ t: {TOTAL}, duration: {TOTAL}, ease: "none", onUpdate: () => applyCam(cam.t) }}, 0);
@@ -377,12 +380,12 @@ def write(extra_css=""):
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=1080, height=1920" />
+    <meta name="viewport" content="width={W}, height={H}" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>{BASE_CSS}{extra_css}</style>
   </head>
   <body>
-    <div id="board-root" data-composition-id="board" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="board-root" data-composition-id="board" data-start="0" data-duration="{TOTAL}" data-width="{W}" data-height="{H}" data-layout-allow-overflow data-layout-allow-overlap>
       <div id="world"><div id="bg"></div>
 {nl.join(WORLD)}
       </div>
@@ -400,11 +403,11 @@ def write(extra_css=""):
   </body>
 </html>
 """
-    (ROOT / "compositions").mkdir(exist_ok=True)
+    (OUT / "compositions").mkdir(exist_ok=True)
     for eid in TYPED:
         board, n = split_chars(board, eid)
         board = board.replace(f"__ST_{eid}__", str(round(min(0.04, 1.0 / max(1, n)), 4)))
-    (ROOT / "compositions/board.html").write_text(board, encoding="utf-8")
+    (OUT / "compositions/board.html").write_text(board, encoding="utf-8")
 
     lanes, rows = [], []
     for i, (t, f, v, d) in enumerate(sorted(SFX, key=lambda x: x[0])):
@@ -415,21 +418,21 @@ def write(extra_css=""):
             k = len(lanes) - 1
         lanes[k] = t + d
         rows.append(f'      <audio id="sfx-{i + 1}" data-start="{t}" data-duration="{d}" data-track-index="{12 + k}" data-volume="{v}" src="assets/sfx/{f}"></audio>')
-    (ROOT / "index.html").write_text(f"""<!doctype html>
-<html lang="id" data-resolution="portrait">
+    (OUT / "index.html").write_text(f"""<!doctype html>
+<html lang="id" data-resolution="{"landscape" if WIDE else "portrait"}">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=1080, height=1920" />
+    <meta name="viewport" content="width={W}, height={H}" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
-      html, body {{ margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #e9dfc3; }}
+      html, body {{ margin: 0; width: {W}px; height: {H}px; overflow: hidden; background: #e9dfc3; }}
       #root {{ position: relative; width: 100%; height: 100%; background: #e9dfc3; }}
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
-      <div id="board" class="clip" data-composition-id="board" data-composition-src="compositions/board.html" data-start="0" data-duration="{TOTAL}" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="{W}" data-height="{H}">
+      <div id="board" class="clip" data-composition-id="board" data-composition-src="compositions/board.html" data-start="0" data-duration="{TOTAL}" data-track-index="0" data-track-kind="graphics" data-width="{W}" data-height="{H}"></div>
       <audio id="vo" data-start="0" data-duration="{TOTAL}" data-track-index="10" data-volume="1" src="assets/voice/vo.wav"></audio>
 {nl.join(rows)}
     </div>
