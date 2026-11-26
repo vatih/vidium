@@ -1,4 +1,5 @@
-"""YouTube thumbnail for episode 17 -> thumbnail-youtube.png (1280x720), same look as cover.png.
+"""YouTube thumbnail + 16:9 cover for episode 17, same look as cover.png:
+  thumbnail-youtube.png (1280x720) and youtube/cover.png (1920x1080, same layout at 1.5x).
 
   python tools/thumb_yt.py
 """
@@ -54,8 +55,9 @@ html = f"""<!doctype html>
 src = ROOT / "cover/thumb-youtube.html"
 src.write_text(html, encoding="utf-8")
 out, raw = ROOT / "thumbnail-youtube.png", ROOT / "cover/thumb-raw.png"
-subprocess.run([str(CHROME), "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
-                "--window-size=1320,900", "--virtual-time-budget=3000", f"--screenshot={raw}", src.as_uri()], check=True,
-               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-vf", "crop=1280:720:0:0", str(out)], check=True)
-print("ok", out)
+for scale, dst, size in ((1, out, "1280:720"), (1.5, ROOT / "youtube/cover.png", "1920:1080")):
+    subprocess.run([str(CHROME), "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--force-device-scale-factor={scale}",
+                    "--window-size=1320,900", "--virtual-time-budget=3000", f"--screenshot={raw}", src.as_uri()], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-vf", f"crop={size}:0:0", str(dst)], check=True)
+print("ok", out, ROOT / "youtube/cover.png")

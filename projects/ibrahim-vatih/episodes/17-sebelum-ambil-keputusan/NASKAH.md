@@ -4,7 +4,7 @@
 - **Rubrik:** Growth Mindset
 - **Format:** Reels 9:16 (1080×1920)
 - **Dibuat:** 2026-11-24
-- **Status:** v1 sudah dirender: Reels 9:16 (`renders/sebelum-ambil-keputusan-v1.mp4`, 3:45) dan YouTube 16:9 (`renders/sebelum-ambil-keputusan-youtube-v1.mp4`, 3:45, proyek di `youtube/`, dibuat `tools/build_yt.py`, thumbnail `thumbnail-youtube.png`)
+- **Status:** v1 sudah dirender: Reels 9:16 (`renders/sebelum-ambil-keputusan-v1.mp4`, 3:45) dan YouTube 16:9 (`renders/sebelum-ambil-keputusan-youtube-v1.mp4`, 3:45, proyek di `youtube/`, dibuat `tools/build_yt.py`, thumbnail `thumbnail-youtube.png` 1280x720, cover 16:9 `youtube/cover.png` 1920x1080)
 - **Durasi:** VO 3:45 di 1,2x
 - **Sumber ide:** outline pengguna (2026-11-24): decision-making framework untuk hidup, 8 pertanyaan sebelum memutuskan, diringkas jadi 5 pertanyaan inti WHY, COST, RISK, TIME, VALUE.
 
